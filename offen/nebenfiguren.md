@@ -25,3 +25,6 @@ Wen die Spielfigur kennt und was sie über sie weiss. Nur Sichtbares. Aussehen b
 
 ## Umfeld
 - **Barmann am Hafen von Porto Scuro** (Sa 27.9.): dick, Schnauz, Geschirrtuch über der Schulter. Hat den Zwanziger genommen und den Weg erklärt, ohne William dabei anzusehen.
+
+## Kaspar (kennengelernt So 28.9., ca. 10:29, grosse Halle)
+- Gross, massig, breite Unterarme, kahl geschoren, grauer Stoppelbart, blaue harte Augen, schwarzes T-Shirt, schwarze Trainingshose, Stahluhr. Gut fünfzig. Wolf (riecht nach Leder, Waffenöl, kaltem Kaffee). Redet in Befehlen. Hat gesagt: ab morgen jeden Morgen um sechs «schau ich dich an».

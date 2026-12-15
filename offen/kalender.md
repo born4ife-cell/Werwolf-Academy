@@ -32,6 +32,8 @@ Spielzeit ohne Jahreszahl. Herbstsemester der Akademie Monteluna (läuft schon s
 - So 28.9.: meine eigenen Kleider gewaschen (Agata, laut Magnus).
 - Ab Mo 29.9.: Akademie Monteluna (laut Magnus: «ab Montag Akademie»; Laptop kommt von dort).
 
+- Ab Mo 29.9.: jeden Morgen um 06:00 (laut Kaspar, So 28.9., 10:31: «Ab morgen schau ich dich an. Jeden Morgen um sechs.» Magnus hat dazu noch nichts gesagt).
+
 ## 4. Hausaufgaben und Abgaben
 
 ## 5. Prüfungen
