@@ -174,6 +174,10 @@ Je eine Stammakte pro Figur mit Gewicht.
 - Eine Gruppe ausserhalb der Akademie, die die Spielfigur anzieht und gefährlich ist (wie die Gang in Criminal Minds)? Altersabstand, Alias, was sie weiss (geheim).
 
 ## W9. Grenzen des Spielers (vor Kapitel 1 festlegen)
+**Festgelegt (Spielerfestlegung 15.12.2026):**
+- **Strafen gegen William** dürfen bis zum Auspeitschen gehen, auch vor dem Rudel: Packen, Schläge, Gürtel oder Stock, Auspeitschen. Direkt und unbequem erzählt, nicht genüsslich ausgemalt (D11).
+- **Heilung:** Wölfe heilen schnell. Prellungen und Striemen sind nach Stunden weg, Brüche nach Tagen. Der Schmerz ist echt, die Spuren verschwinden bald. *(Ob das Armband Williams Heilung bremst, ist nicht festgelegt; im Zweifel heilt er wie die anderen.)*
+
 **OFFEN**
 - **Zielbereich:** wie viel echte, sichtbare Gefahr, Verletzungen, Tote?
 - **Obergrenze:** die härtesten Momente, die gerade noch gehen (Beispiele aus Filmen/Serien helfen).
