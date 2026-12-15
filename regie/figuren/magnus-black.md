@@ -43,7 +43,7 @@ OFFEN
 - **Hoher Rat:** drängt ihn zu Nachkommen. Weiteres OFFEN.
 
 ## 5. Sprache und Körper
-OFFEN
+- **Im Alltag** (Spielerfestlegung 15.12.2026): **wortkarg und kontrolliert**, wenige Worte, ruhige Stimme, meist nie laut; gerade das macht ihn so bedrohlich. **Trockener Humor**, selten, aber knochentrocken; William merkt oft erst später, dass es ein Witz war. **Explosiv**, wenn er die Kontrolle verliert: dann wird er laut, zerschlägt Dinge, und es ist furchterregend (selten, umso wirkungsvoller).
 
 ## 8. Vorgeschichte ohne Bezug zum Hauptstrang
 - Vater eines Kindes aus einer verbotenen Kreuzung mit Lilith. Danach allein geblieben.
