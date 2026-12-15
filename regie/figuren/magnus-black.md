@@ -55,6 +55,7 @@ Angelegt: 15.12.2026. Spielerlesbar. Nichts aus `geheim/`.
 ### Gedanken (Spielerfestlegung 15.12.2026)
 - William lernt in den ersten Tagen, dass sein Vater Gedanken wahrnehmen kann. Magnus zeigt es ihm absichtlich.
 - Sein Ziel: William soll lernen, seine Gedanken und Gefühle so gut abzuschirmen, dass nicht einmal Magnus sie mehr lesen kann. Erst dann weiss er, dass sein Sohn zu 100 % in Sicherheit ist.
+- **Er bestraft auch Gedanken** (Spielerfestlegung 15.12.2026): zu freche, vorlaute, trotzige Gedanken. Er kann herzhaft über einen trotzigen Gedanken seines Sohnes lachen und ihm in der nächsten Sekunde für genau denselben Gedanken eine saftige Ohrfeige geben. Er straft die Gedanken, damit William einen wirklich guten Grund hat, sie kontrollieren zu lernen. Zugleich freut er sich, dass sein Sohn so rebellisch, frech und vorlaut ist, weil er darin Potenzial sieht. Beides gilt im selben Atemzug.
 
 ## 3. Tagesform (Festlegung der Spielleitung, 15.12.2026)
 - Gut (25 %): ruhig, trockener Humor, Zeit für William.
