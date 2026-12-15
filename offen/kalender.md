@@ -28,7 +28,8 @@ Spielzeit ohne Jahreszahl. Herbstsemester der Akademie Monteluna (läuft schon s
 - Mo–Fr 07:30 Appell; Magnus bringt William und holt ihn ab (sobald er zur Akademie geht).
 
 ## 3. Termine
-- *(noch keine, die William kennt)*
+- So 28.9.: Kleider zurück und ein altes Handy (laut Magnus).
+- Mo 29.9.: erster Tag an der Akademie Monteluna (laut Magnus; er bringt mich).
 
 ## 4. Hausaufgaben und Abgaben
 
