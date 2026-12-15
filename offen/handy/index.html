@@ -1,0 +1,706 @@
+<meta charset="utf-8">
+<title>Kyles Handy</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: ein Handy-Rahmen, darin Startbildschirm und App-Ansichten; dunkler, ruhiger Messenger-Look */
+:root{
+  color-scheme:dark;
+  --bg:#070b0e; --screen:#0d151a; --panel:#18232a; --panel2:#22313a; --line:#2b3b45;
+  --fg:#e6edf0; --muted:#8fa3ad; --accent:#1fae8c; --out:#0f5e51; --warn:#e0a23a; --bad:#d9534f;
+  --kyle:#4a90e2; --jack:#3fb36b; --fam:#9b6bd6; --eltern:#8e9aa3;
+  --font:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{background:var(--bg);color:var(--fg);font-family:var(--font);display:flex;justify-content:center;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:16px}
+.phone{width:100%;max-width:420px;min-height:min(860px,calc(100vh - 32px));background:var(--screen);border:1px solid var(--line);
+  border-radius:36px;display:flex;flex-direction:column;overflow:hidden}
+.status{display:flex;justify-content:space-between;align-items:center;padding:14px 26px 6px;font-size:14px;font-variant-numeric:tabular-nums}
+.status .r{display:flex;gap:8px;align-items:center;color:var(--muted)}
+.batt{border:1px solid var(--muted);border-radius:4px;padding:0 5px;font-size:11px;color:var(--fg);background:none;cursor:pointer;font-family:inherit}
+.batt.low{border-color:var(--bad);color:var(--bad)}
+.batt.charge{border-color:var(--accent);color:var(--accent)}
+.view{flex:1;display:flex;flex-direction:column;min-height:0}
+.scroll{flex:1;overflow-y:auto;padding:8px 16px 20px}
+header.bar{display:flex;align-items:center;gap:12px;padding:10px 14px;background:var(--panel);border-bottom:1px solid var(--line)}
+header.bar button.back{background:none;border:0;color:var(--fg);font-size:22px;cursor:pointer;padding:4px 8px}
+header.bar h1{font-size:17px;margin:0;font-weight:600}
+header.bar .sub{font-size:12px;color:var(--muted)}
+.av{width:42px;height:42px;border-radius:50%;object-fit:cover;background:var(--panel2);flex:none;display:grid;place-items:center;font-weight:600;color:var(--muted)}
+.av.lg{width:120px;height:120px;font-size:40px}
+/* Home */
+.clock{text-align:center;padding:28px 0 6px}
+.clock .t{font-size:58px;font-weight:300;letter-spacing:-1px;font-variant-numeric:tabular-nums}
+.clock .d{color:var(--muted)}
+.notes{display:flex;flex-direction:column;gap:8px;margin:18px 0}
+.note{background:var(--panel);border-radius:14px;padding:10px 12px;font-size:13px}
+.note b{display:block;font-size:12px;color:var(--muted);font-weight:500;margin-bottom:2px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px 8px;margin-top:20px}
+.app{background:none;border:0;color:var(--fg);display:flex;flex-direction:column;align-items:center;gap:6px;font-size:11.5px;cursor:pointer}
+.app i{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;font-style:normal;font-size:24px;font-weight:700;color:#fff;position:relative}
+.app .badge{position:absolute;top:-4px;right:-4px;background:var(--bad);border-radius:10px;font-size:11px;padding:1px 6px}
+.app:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.switch{margin:26px auto 0;display:block;background:var(--panel);border:1px solid var(--line);color:var(--muted);border-radius:20px;padding:8px 16px;font-size:12px;cursor:pointer}
+/* Lists */
+.row{display:flex;gap:12px;align-items:center;padding:12px 4px;border-bottom:1px solid var(--line);cursor:pointer;background:none;border-left:0;border-right:0;border-top:0;color:inherit;width:100%;text-align:left}
+.row .mid{flex:1;min-width:0}
+.row .name{font-weight:600}
+.row .prev{color:var(--muted);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row .time{font-size:12px;color:var(--muted)}
+.empty{color:var(--muted);text-align:center;padding:40px 10px;font-size:14px}
+/* Chat */
+.chat{display:flex;flex-direction:column;gap:6px;padding:12px 12px 20px}
+.day{align-self:center;background:var(--panel);color:var(--muted);font-size:12px;padding:4px 12px;border-radius:10px;margin:8px 0}
+.msg{max-width:80%;padding:8px 10px 6px;border-radius:12px;background:var(--panel2);font-size:15px;line-height:1.35;white-space:pre-wrap;overflow-wrap:anywhere}
+.msg.out{align-self:flex-end;background:var(--out)}
+.msg .meta{font-size:11px;color:var(--muted);text-align:right;margin-top:2px}
+.msg.out .meta{color:#a9d6cb}
+.msg .who{font-size:12px;font-weight:600;color:var(--accent);margin-bottom:2px}
+.msg img{border-radius:8px;display:block;margin-bottom:4px}
+.mrow{display:flex;gap:6px;align-items:flex-end;max-width:88%}
+.mrow.out{align-self:flex-end;flex-direction:row-reverse}
+.mrow .msg{max-width:none;min-width:0}
+.mav{width:28px;height:28px;border-radius:50%;object-fit:cover;flex:none;background:var(--panel2);display:flex;align-items:center;justify-content:center;font-size:12px;color:var(--muted)}
+/* Calendar */
+.tabs{display:flex;gap:6px;padding:10px 16px 0;flex-wrap:wrap}
+.tabs button{background:var(--panel);border:1px solid var(--line);color:var(--muted);border-radius:16px;padding:6px 12px;font-size:13px;cursor:pointer}
+.tabs button[aria-pressed="true"]{background:var(--accent);color:#04261f;border-color:var(--accent)}
+.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--muted);padding:8px 16px 0}
+.legend span::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px;background:var(--c)}
+.dayh{font-size:13px;font-weight:600;color:var(--muted);margin:16px 0 6px;text-transform:uppercase;letter-spacing:.06em}
+.dayh.today{color:var(--accent)}
+.ev{display:flex;gap:10px;padding:7px 10px;border-left:3px solid var(--c);background:var(--panel);border-radius:6px;margin-bottom:5px;font-size:14px}
+.ev .tm{color:var(--muted);font-variant-numeric:tabular-nums;min-width:86px;font-size:13px}
+.ev.wichtig{outline:1px solid var(--bad)}
+/* Cards */
+.card{background:var(--panel);border-radius:12px;padding:12px;margin-bottom:10px}
+.card .top{display:flex;justify-content:space-between;gap:8px;font-size:12px;color:var(--muted);margin-bottom:4px}
+.card .ttl{font-weight:600;margin-bottom:4px}
+.read{font-size:11px;color:var(--muted);margin-top:6px}
+.chk{display:flex;gap:10px;align-items:flex-start}
+.box{width:18px;height:18px;border:2px solid var(--muted);border-radius:4px;flex:none;margin-top:2px}
+.box.on{background:var(--accent);border-color:var(--accent)}
+.due{font-size:12px;color:var(--muted)}
+.due.soon{color:var(--warn)}
+.money{font-size:34px;font-weight:600;font-variant-numeric:tabular-nums;margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}
+td{padding:7px 4px;border-bottom:1px solid var(--line)}
+td.r{text-align:right}
+/* Call */
+.call{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:30px;text-align:center}
+.call .lab{color:var(--muted);font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+.call h2{font-size:30px;margin:4px 0 0}
+.call .btns{display:flex;gap:14px;margin-top:24px;width:100%}
+.call .btns div{flex:1;padding:14px;border-radius:30px;font-weight:600}
+.hint{background:var(--panel2);color:var(--muted);font-size:12.5px;border-radius:10px;padding:8px 10px;margin:10px 0;text-align:center}
+.ubadge{background:var(--accent);color:#04261f;border-radius:10px;padding:0 6px;text-align:center;margin-top:3px;font-size:11px}
+.comp{display:flex;gap:8px;padding:8px 10px;border-top:1px solid var(--line);background:var(--panel)}
+.comp textarea{flex:1;min-width:0;resize:none;background:var(--panel2);color:var(--fg);border:1px solid var(--line);border-radius:18px;padding:9px 14px;font:inherit;font-size:15px}
+.comp button{width:42px;height:42px;border-radius:50%;border:0;background:var(--accent);color:#04261f;font-size:18px;cursor:pointer;flex:none}
+.mini{background:var(--panel2);border:1px solid var(--line);color:var(--fg);border-radius:14px;padding:5px 10px;font-size:12px;cursor:pointer}
+.mini.call{background:#1e9a52;border-color:#1e9a52}
+.cb{flex:1;padding:14px;border-radius:30px;font-weight:600;border:0;color:#fff;font:inherit;font-weight:600;cursor:pointer}
+.dc{--accent:#c94a7a;--out:#5a1f37}
+.dc .screen-tint{color:#e9a6c1}
+.jk{--accent:#4a8fd9;--out:#1f3a5a}
+.jk .screen-tint{color:#a9c9ee}
+/* ---- Laptop ---- */
+body{flex-direction:column;align-items:center}
+.devsw{display:flex;gap:4px;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:3px;margin-bottom:12px}
+.devsw button{background:none;border:0;color:var(--muted);font:inherit;font-size:13px;padding:6px 14px;border-radius:16px;cursor:pointer}
+.devsw button[aria-pressed="true"]{background:var(--accent);color:#04261f}
+.laptop{display:none;width:100%;max-width:1440px}
+body.lap-on{height:100vh;height:100dvh;overflow:hidden}
+.lap-on .phone{display:none}.lap-on .laptop{display:block}
+.lid{background:#1b1f23;border:1px solid #2e353b;border-radius:16px 16px 6px 6px;padding:10px}
+.base{height:14px;margin:0 -2%;background:linear-gradient(#3a4046,#24292e);border-radius:0 0 14px 14px}
+.lscreen{--p-bg:#f4f6f8;--p-card:#fff;--p-line:#dfe4e8;--p-fg:#1d2a33;--p-muted:#5f707b;--p-acc:#7a1f2b;--p-acc2:#f3e6e8;--p-warn:#a15c00;
+  color-scheme:light;background:var(--p-bg);color:var(--p-fg);border-radius:6px;overflow:hidden;height:calc(100vh - 130px);height:calc(100dvh - 130px);min-height:360px;display:flex;flex-direction:column;font-size:14px}
+.ltop{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#20262b;color:#cfd8de;font-size:12px;padding:5px 12px;font-variant-numeric:tabular-nums}
+.ltop .r{display:flex;gap:12px}
+.lhead{display:flex;align-items:center;gap:12px;background:var(--p-acc);color:#fff;padding:10px 16px}
+.lhead .crest{width:30px;height:30px;border-radius:50%;background:#fff;color:var(--p-acc);display:grid;place-items:center;font-weight:700;font-size:13px;flex:none}
+.lhead b{font-size:15px}.lhead small{display:block;opacity:.8;font-size:12px}
+.lbody{flex:1;display:flex;min-height:0;overflow:hidden}
+.ltop,.lhead,.lnote{flex:none}
+.lnav{width:190px;flex:none;background:var(--p-card);border-right:1px solid var(--p-line);padding:10px 8px;display:flex;flex-direction:column;gap:2px;overflow-y:auto}
+.lnav button{text-align:left;background:none;border:0;font:inherit;color:var(--p-fg);padding:8px 10px;border-radius:6px;cursor:pointer;display:flex;justify-content:space-between}
+.lnav button[aria-current="page"]{background:var(--p-acc2);color:var(--p-acc);font-weight:600}
+.lnav .cnt{background:var(--p-acc);color:#fff;border-radius:9px;font-size:11px;padding:0 6px}
+.lmain{flex:1;overflow:auto;padding:18px 20px 30px;min-width:0}
+.lmain h2{font-size:19px;margin:0 0 12px}
+.lmain h3{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--p-muted);margin:18px 0 8px}
+.lgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.pc{background:var(--p-card);border:1px solid var(--p-line);border-radius:8px;padding:12px 14px;margin-bottom:10px}
+.pc .meta{font-size:12px;color:var(--p-muted);display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.pc .ttl{font-weight:600;margin:2px 0 4px}
+.lrow{display:flex;gap:10px;padding:6px 0;border-bottom:1px solid var(--p-line)}.lrow:last-child{border:0}
+.lrow .tm{min-width:92px;color:var(--p-muted);font-variant-numeric:tabular-nums}
+.lrow.now{color:var(--p-acc);font-weight:600}
+.lt{width:100%;border-collapse:collapse;background:var(--p-card);border:1px solid var(--p-line);border-radius:8px;overflow:hidden;font-variant-numeric:tabular-nums}
+.lt th{text-align:left;font-size:12px;color:var(--p-muted);font-weight:600;background:#eef1f4;padding:8px}
+.lt td{padding:8px;border-bottom:1px solid var(--p-line);vertical-align:top}
+.tag{display:inline-block;font-size:11px;border-radius:9px;padding:1px 8px;background:#e8edf1;color:var(--p-muted)}
+.tag.warn{background:#fbecd6;color:var(--p-warn)}.tag.bad{background:#f7dcdc;color:#a12a2a}.tag.ok{background:#dcefe3;color:#23704a}
+.lnote{font-size:12px;color:var(--p-muted);border-top:1px solid var(--p-line);padding:6px 16px;background:var(--p-card)}
+.lday{font-weight:600;margin:16px 0 6px}.lday.today{color:var(--p-acc)}
+.lmain .empty{color:var(--p-muted)}
+.paper{background:#fff;border:1px solid var(--p-line);border-radius:6px;padding:16px 18px;white-space:pre-wrap;line-height:1.55;font-family:Georgia,"Times New Roman",serif;font-size:15px}
+.grade{font-size:28px;font-weight:700;color:var(--p-acc);font-variant-numeric:tabular-nums}
+.anm{border-left:3px solid var(--p-acc);background:var(--p-acc2);padding:6px 10px;margin:6px 0;border-radius:0 6px 6px 0;font-size:13px}
+.anm i{color:var(--p-muted);font-style:normal;display:block;font-size:12px}
+.seb{flex:1;display:flex;flex-direction:column;background:#eef1f4}
+.seb .sbar{display:flex;justify-content:space-between;align-items:center;background:#0f3b5f;color:#fff;padding:8px 14px;font-size:13px}
+.seb .sbar b{font-size:14px}
+.seb .sbody{flex:1;overflow:auto;padding:18px 20px}
+.q{background:#fff;border:1px solid var(--p-line);border-radius:6px;padding:12px 14px;margin-bottom:10px}
+.q .qh{display:flex;justify-content:space-between;font-size:12px;color:var(--p-muted);margin-bottom:4px}
+.q .ans{margin-top:8px;padding:8px 10px;background:#f7f9fb;border:1px dashed var(--p-line);border-radius:4px;white-space:pre-wrap}
+.lbtn{background:var(--p-acc);color:#fff;border:0;border-radius:6px;padding:6px 12px;font:inherit;font-size:13px;cursor:pointer;white-space:nowrap}
+.lbtn.sec{background:#e8edf1;color:var(--p-fg)}
+.lform{display:flex;flex-direction:column;gap:10px;max-width:560px}
+.lform select,.lform textarea{font:inherit;padding:8px 10px;border:1px solid var(--p-line);border-radius:6px;background:#fff;color:var(--p-fg)}
+.lform label{display:block}
+.lform textarea{min-height:70px;resize:vertical;width:100%;margin-top:4px}
+.lform select{margin-top:4px}
+.lhint{background:#fff7e6;border:1px solid #f0d9a8;color:#6b4a00;border-radius:6px;padding:8px 10px;font-size:13px;margin:10px 0}
+.back2{background:none;border:0;color:var(--p-acc);font:inherit;cursor:pointer;padding:0;margin-bottom:10px}
+.lscreen .lock{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:40px;text-align:center;color:var(--p-muted)}
+.spw{display:grid;grid-template-columns:repeat(5,minmax(150px,1fr));gap:8px;overflow-x:auto}
+.spw .col{background:var(--p-card);border:1px solid var(--p-line);border-radius:8px;padding:8px}
+.spw .col.today{border-color:var(--p-acc)}
+.spw .l{font-size:12.5px;padding:5px 0;border-bottom:1px solid var(--p-line)}.spw .l:last-child{border:0}
+.spw .l span{display:block;color:var(--p-muted);font-size:11px;font-variant-numeric:tabular-nums}
+@media (max-width:700px){.lscreen{height:calc(100vh - 100px);height:calc(100dvh - 100px)}.lbody{flex-direction:column}.lnav{flex:none}.lmain{flex:1;min-height:0}.lnav{width:auto;flex-direction:row;overflow-x:auto;border-right:0;border-bottom:1px solid var(--p-line)}.lnav button{white-space:nowrap}.lnav .cnt{margin-left:6px}.lmain{padding:14px}.base{display:none}}
+@media (prefers-reduced-motion:no-preference){.view{animation:fade .18s ease-out}@keyframes fade{from{opacity:.6}to{opacity:1}}}
+</style>
+
+<div class="devsw" role="group" aria-label="Gerät"><button id="sw-handy" aria-pressed="true" onclick="setLap(false);if(jk)setDev('normal')">Kyles Handy</button><button id="sw-jack" aria-pressed="false" onclick="setLap(false);setDev('jack')">Jacks Handy</button><button id="sw-lap" aria-pressed="false" onclick="setLap(true)">Laptop</button><button id="sw-plan" aria-pressed="false" onclick="setLap(true,'',true)">Planer</button></div>
+<div class="laptop" id="laptop"><div class="lid"><div class="lscreen" id="lscreen"><div class="lock">Laptop startet …</div></div></div><div class="base"></div></div>
+<div class="phone" id="phone">
+  <div class="status"><span id="st-time">--:--</span><span class="r"><span id="st-mode"></span><button class="batt" id="st-ton" onclick="tonWechsel()" aria-label="Ton umschalten" style="border:0">🔔</button><span id="st-netz">▂▄▆</span><button class="batt" id="st-batt" onclick="laden()" aria-label="Akku: zum Laden antippen">--</button></span></div>
+  <div class="view" id="view"><div class="empty">Handy startet …</div></div>
+</div>
+
+<script>
+const $=s=>document.querySelector(s);
+let D=null, dc=false, jk=false, d2=false, DB=null;
+const live={msgs:[],gel:{},zeit:null,anrufe:[],anruf:null,besitz:{},akku:null,lj:[],netz:{},sperre:{},modus:{},daten:{},btc:[],abg:[],pr:[],arbeit:[],ok:false,warn:""};
+const WTL=["Sonntag","Montag","Dienstag","Mittwoch","Donnerstag","Freitag","Samstag"];
+const MON=["Januar","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"];
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const dt=s=>{const [y,m,d]=s.split("-").map(Number);return new Date(y,m-1,d)};
+const dlabel=s=>{const d=dt(s);return `${WTL[d.getDay()]}, ${d.getDate()}. ${MON[d.getMonth()]} ${d.getFullYear()}`};
+const G=()=>jk?"jack":d2?"dc2":dc?"dc":"normal";
+const JN=()=>(D&&D.jack&&D.jack.name)||"Jacks Handy";
+/* Jacks Handy: eigene Daten + gespiegelte Chats mit Kyle und Familie */
+const OWNER={normal:"kyle",jack:"jack"}, PEER={normal:{jack:"kyle",familie:"familie"},jack:{kyle:"jack",familie:"familie"}};
+const swapVon=(von,from,to)=>von==="ich"?OWNER[from]:(von===OWNER[to]?"ich":von);
+let JDc=null;
+function JD(){
+  if(JDc) return JDc;
+  const J=D.jack||{kontakte:[],chats:[],anrufe:[]};
+  const chats=J.chats.map(c=>({...c,nachrichten:c.nachrichten.slice()}));
+  for(const c of D.chats){const to=PEER.normal[c.mit];if(!to)continue;
+    const m=c.nachrichten.map(x=>({...x,von:swapVon(x.von,"normal","jack"),gelesen:true}));
+    const ex=chats.find(x=>x.mit===to);
+    if(ex){ex.nachrichten=ex.nachrichten.concat(m).sort((a,b)=>(a.datum+a.uhrzeit).localeCompare(b.datum+b.uhrzeit));}
+    else chats.push({...c,mit:to,nachrichten:m});}
+  JDc={...J,chats}; return JDc;
+}
+const SRC=g=>g==="dc"?D.dc:g==="dc2"?D.dc2:g==="jack"?JD():D;
+const DCN=()=>(D&&D.dc&&D.dc.name)||"DC-Handy";
+const D2N=()=>(D&&D.dc2&&D.dc2.name)||"Zweithandy";
+const GN=g=>g==="dc"?DCN():g==="dc2"?D2N():g==="jack"?JN():"Dein Handy";
+const kontakte=()=>SRC(G()).kontakte;
+const kont=id=>kontakte().find(k=>k.id===id)||{name:id,bild:""};
+const ichBild=()=>SRC(G()).ich_bild;
+const mav=von=>{const src=von==="ich"?ichBild():(kont(von).bild||kont(von).gross);return src?`<img class="mav" src="bilder/${esc(src)}" alt="">`:`<div class="mav">${esc(((von==="ich"?"Ich":kont(von).name)||"?")[0])}</div>`};
+const av=(k,cls="")=>{const src=k.gross||k.bild;return src?`<img class="av ${cls}" src="bilder/${esc(src)}" alt="">`:`<div class="av ${cls}">${esc((k.name||"?")[0])}</div>`};
+const COL={kyle:"var(--kyle)",jack:"var(--jack)",gemeinsam:"var(--fam)",eltern:"var(--eltern)"};
+const jetzt=()=>live.zeit||D.jetzt;
+const SPECIAL=m=>m==="briefkasten"||String(m).startsWith("forum-");
+const idsafe=s=>String(s).replace(/[^a-zA-Z0-9_-]/g,"");
+
+function bar(title,sub="",img="",back=""){return `<header class="bar"><button class="back" aria-label="Zurück" onclick="go('${back}')">‹</button>${img}<div><h1>${esc(title)}</h1>${sub?`<div class="sub">${esc(sub)}</div>`:""}</div></header>`}
+
+/* ---- Chats: Grunddaten + Live-Nachrichten ---- */
+function allChats(g){
+  const base=SRC(g).chats.map(c=>({...c,nachrichten:c.nachrichten.slice()}));
+  const pair=g==="jack"?"normal":g==="normal"?"jack":null;
+  for(const m0 of live.msgs){
+    let m=m0; const mg=m.geraet||"normal";
+    if(Array.isArray(m0.geloescht)&&m0.geloescht.includes(g)) continue; /* auf diesem Geraet geloescht (Daten bleiben fuer Forensik) */
+    if(SPECIAL(m.mit)) continue;
+    if(mg!==g){ if(mg!==pair||!PEER[pair][m.mit]) continue; m={...m,mit:PEER[pair][m.mit],von:swapVon(m.von,pair,g)}; }
+    let c=base.find(x=>x.mit===m.mit);
+    if(!c){c={mit:m.mit,nachrichten:[]};base.push(c);}
+    c.nachrichten.push(m);
+  }
+  return base.map(c=>ablauf(g,c));
+}
+const minOf=(d,t)=>{const [y,m,dd]=d.split("-").map(Number);const [h,mi]=(t||"00:00").split(":").map(Number);return Date.UTC(y,m-1,dd,h,mi)/60000};
+function ablauf(g,c){const k=SRC(g).kontakte.find(x=>x.id===c.mit);const lim=k&&k.loeschen_min;if(!lim)return c;const j=jetzt(),now=minOf(j.datum,j.uhrzeit);return {...c,loeschen_min:lim,nachrichten:c.nachrichten.filter(m=>now-minOf(m.datum,m.uhrzeit)<lim)};}
+const key=(g,mit)=>g+":"+mit;
+function unread(g,c){
+  const others=c.nachrichten.map((m,i)=>({m,i})).filter(x=>x.m.von!=="ich");
+  const seen=live.gel[key(g,c.mit)];
+  if(seen===undefined) return others.filter(x=>x.m.gelesen===false||x.m.status!==undefined).length;
+  return others.filter(x=>x.i>=seen).length;
+}
+const lastOf=c=>{const m=c.nachrichten[c.nachrichten.length-1];return m?`${m.datum} ${m.uhrzeit}`:""};
+
+function home(){
+  const j=jetzt(), g=G();
+  const unreadAll=allChats(g).reduce((n,c)=>n+unread(g,c),0);
+  const notes=(dc||jk||d2?[]:D.benachrichtigungen||[]).slice(-4).reverse();
+  const offenBK=(D.dc.briefkasten||[]).filter(b=>b.status==="offen").length+live.msgs.filter(m=>m.mit==="briefkasten"&&m.von!=="ich"&&m.status==="neu").length;
+  const apps=jk?[
+    ["chats","Nachrichten","#2f6fb8","✉",unreadAll],
+    ["anrufe","Telefon","#2a8f5c","✆",0],
+    ["kontakte","Kontakte","#3a7d8c","☺",0],
+    ["einstellungen","Einstellungen","#55606a","⚙",0],
+  ]:d2?[
+    ["chats","Nachrichten","#7a2a4a","✉",unreadAll],
+    ["anrufe","Telefon","#5a2f4a","✆",0],
+    ["kontakte","Kontakte","#4b3a5a","☺",0],
+    ["einstellungen","Einstellungen","#55606a","⚙",0],
+  ]:dc?[
+    ["chats","Nachrichten","#7a2a4a","✉",unreadAll],
+    ["anrufe","Telefon","#5a2f4a","✆",0],
+    ["foren","Foren","#4b3a7a","#",0],
+    ["briefkasten","Briefkasten","#8a5a2a","✦",offenBK],
+    ["tor","Tor","#5a3f8f","◎",0],
+    ["werkzeuge","Werkzeuge","#2f4a3a","›_",0],
+    ["cloud","Cloud","#2f5470","☁",0],
+    ["wallet","Wallet","#8a6d1f","₿",0],
+    ["markt","Markt","#2f6a5a","⌂",0],
+    ["einstellungen","Einstellungen","#55606a","⚙",0],
+  ]:[
+    ["chats","Nachrichten","#13836a","✉",unreadAll],
+    ["anrufe","Telefon","#2a8f5c","✆",Math.max(0,anrufListe("normal").filter(a=>a.verpasst&&!a.gesehen).length-(live.gel["anrufe:normal"]||0))],
+    ["kalender","Kalender","#2f6fb8","▦",0],
+    ["stundenplan","Stundenplan","#3a7d8c","▤",0],
+    ["projekte","Projekte","#8c6a2e","◆",0],
+    ["lernjournal","Lernjournal","#6b4fb3","✎",Math.max(0,ljAlle().filter(e=>e.neu).length-(live.gel["lernjournal"]||0))],
+    ["mail","E-Mail","#3c5a99","@",(D.mails||[]).filter(m=>m.ungelesen).length],
+    ["konto","Konto","#2d7d4f","$",0],
+    ["einstellungen","Einstellungen","#55606a","⚙",0],
+  ];
+  const HG=jk?JD().hintergrund:(!dc&&!d2&&D.hintergrund);const bg=HG?` style="background:linear-gradient(rgba(13,21,26,.45),rgba(13,21,26,.88)),url('bilder/${esc(HG)}') center 20%/cover no-repeat"`:"";
+  return `<div class="scroll ${dc||d2?"screen-tint":""}"${bg}>
+    <div class="clock"><div class="t">${esc(j.uhrzeit)}</div><div class="d">${esc(dlabel(j.datum))}</div>${jk?`<div style="display:flex;align-items:center;justify-content:center;gap:8px;margin-top:12px;color:var(--muted);font-size:13px"><img class="av" src="bilder/${esc(JD().ich_bild||"jack.webp")}" alt="">${esc(JN())}</div>`:""}${dc&&D.dc.ich_bild?`<div style="display:flex;align-items:center;justify-content:center;gap:8px;margin-top:12px;color:var(--muted);font-size:13px"><img class="av" src="bilder/${esc(D.dc.ich_bild)}" alt="">${esc(D.dc.name||"")}</div>`:""}${d2&&D.dc2.ich_bild?`<div style="display:flex;align-items:center;justify-content:center;gap:8px;margin-top:12px;color:var(--muted);font-size:13px"><img class="av" src="bilder/${esc(D.dc2.ich_bild)}" alt="">${esc(D2N())}</div>`:""}</div>
+    ${notes.length?`<div class="notes">${notes.map(n=>`<div class="note"><b>${esc(n.app)} · ${esc(n.uhrzeit)}</b>${esc(n.text)}</div>`).join("")}</div>`:""}
+    <div class="grid">${apps.map(([id,l,c,ic,b])=>`<button class="app" onclick="go('${id}')"><i style="background:${c}">${ic}${b?`<span class="badge">${b}</span>`:""}</i>${l}</button>`).join("")}</div>
+    ${jk?`<button class="switch" onclick="setDev('normal')">Zurück zu meinem Handy</button>`:d2?`<button class="switch" onclick="setDev('normal')">Zum normalen Handy</button>`:(dc||gibtDc())?`<button class="switch" onclick="toggleDc()">${dc?"Zum normalen Handy":(DCN()+" hervorholen")}</button>`:""}
+    ${!dc&&!jk&&!d2&&gibtDc2()?`<button class="switch" style="margin-top:6px" onclick="setDev('dc2')">${esc(D2N())} hervorholen</button>`:""}
+    ${!dc&&!jk&&!d2?`<button class="switch" style="margin-top:6px;opacity:.8" onclick="setDev('jack')">${esc(JN())}</button>`:""}
+    ${live.warn?`<div class="hint">${esc(live.warn)}</div>`:""}
+  </div>`;
+}
+
+function chats(){
+  const g=G(), list=allChats(g);
+  const body=list.length?list.slice().sort((a,b)=>lastOf(b).localeCompare(lastOf(a))).map(c=>{
+    const k=kont(c.mit), m=c.nachrichten[c.nachrichten.length-1]||{}, u=unread(g,c);
+    return `<button class="row" onclick="go('chat-${esc(c.mit)}')">${av(k)}<div class="mid"><div class="name">${esc(c.titel||k.name)}</div><div class="prev">${m.von==="ich"?"Du: ":""}${esc(m.text||"")}</div></div><div class="time">${esc(m.uhrzeit||"")}${u?`<div class="ubadge">${u}</div>`:""}</div></button>`}).join("")
+    :`<div class="empty">Noch keine Nachrichten.</div>`;
+  return bar(jk?JN()+" · Nachrichten":d2?D2N()+" · Nachrichten":dc?DCN()+" · Nachrichten":"Nachrichten")+`<div class="scroll">${body}<button class="switch" onclick="go('kontakte')">Neuer Chat</button></div>`;
+}
+
+function ticks(m){
+  if(m.von!=="ich") return "";
+  if(m.status==="neu") return m.offline?" 🕓":" ✓";
+  return m.gelesen?` <span style="color:#5fd0ff">✓✓</span>`:" ✓✓";
+}
+function pendingHint(list){
+  if(!online(G())&&list.some(m=>m.von==="ich"&&m.status==="neu"&&m.offline)) return `<div class="hint">Kein Netz. Die Nachricht wird gesendet, sobald du Empfang hast. Schreib im Spielchat «📱».</div>`;
+  return list.some(m=>m.von==="ich"&&m.status==="neu")?`<div class="hint">Gesendet. Schreib im Spielchat «📱», damit die Spielleitung antwortet.</div>`:"";
+}
+function composer(mit,ph="Nachricht schreiben …"){
+  if(!DB) return `<div class="hint">Schreiben geht nur in der veröffentlichten Handy-Seite.</div>`;
+  return `<form class="comp" onsubmit="event.preventDefault();senden('${esc(mit)}',this)"><textarea id="in-${idsafe(G()+mit)}" rows="1" placeholder="${esc(ph)}"></textarea><button aria-label="Senden">➤</button></form>`;
+}
+function chat(id){
+  const g=G(), c=allChats(g).find(x=>x.mit===id)||{mit:id,nachrichten:[]};
+  markRead(g,c);
+  const k=kont(id); let lastDay="", h="";
+  for(const m of c.nachrichten){
+    if(m.datum!==lastDay){h+=`<div class="day">${esc(dlabel(m.datum))}</div>`;lastDay=m.datum}
+    const out=m.von==="ich";
+    const who=(!out&&c.gruppe)?`<div class="who">${esc(kont(m.von).name)}</div>`:"";
+    const img=m.bild?`<img src="bilder/${esc(m.bild)}" alt="">`:"";
+    h+=`<div class="mrow ${out?"out":""}">${mav(out?"ich":(c.gruppe?m.von:id))}<div class="msg ${out?"out":""}">${who}${img}${esc(m.text)}<div class="meta">${esc(m.uhrzeit)}${ticks(m)}</div></div></div>`;
+  }
+  const sub=c.loeschen_min?`Selbstlöschend nach ${Math.round(c.loeschen_min/60)} Std.`:(c.gruppe?"Gruppe":(c.status||""));
+  return bar(c.titel||k.name,sub,av(k),"chats")+`<div class="scroll" id="chatscroll"><div class="chat">${h||'<div class="empty">Noch keine Nachrichten.</div>'}</div>${pendingHint(c.nachrichten)}</div>${composer(id)}`;
+}
+
+/* ---- Gelesen ---- */
+let gelWriting=false;
+async function markRead(g,c){
+  const k=key(g,c.mit), n=c.nachrichten.length;
+  if(live.gel[k]===n) return;
+  live.gel={...live.gel,[k]:n};
+  if(!DB||gelWriting) return;
+  gelWriting=true;
+  try{await DB.doc("status/gelesen").set(live.gel)}catch(e){}
+  gelWriting=false;
+}
+
+async function markSeen(k,n){
+  if((live.gel[k]||0)>=n) return;
+  live.gel={...live.gel,[k]:n};
+  if(!DB||gelWriting) return;
+  gelWriting=true;
+  try{await DB.doc("status/gelesen").set(live.gel)}catch(e){}
+  gelWriting=false;
+}
+
+/* ---- Senden ---- */
+async function senden(mit,form){
+  const ta=form.querySelector("textarea"); const text=(ta.value||"").trim(); if(!text||!DB) return;
+  const j=jetzt(); ta.value=""; drafts[ta.id]="";
+  try{
+    await DB.collection("nachrichten").add({geraet:G(),mit,von:"ich",datum:j.datum,uhrzeit:j.uhrzeit,text,status:"neu",offline:!online(G()),gelesen:false,ts:Date.now()});
+  }catch(e){ta.value=text;live.warn=e?.code==="quota_exceeded"?"Der Speicher des Handys ist voll. Sag der Spielleitung Bescheid.":"Senden hat nicht geklappt. Versuch es nochmal.";render();}
+}
+
+/* ---- Kontakte und Anrufe ---- */
+function anrufListe(g){
+  const base=(SRC(g).anrufe||[]).map(a=>({...a}));
+  for(const a of live.anrufe){ if((a.geraet||"normal")===g) base.push(a); }
+  return base.sort((a,b)=>(`${a.datum} ${a.uhrzeit}`).localeCompare(`${b.datum} ${b.uhrzeit}`));
+}
+function kontakteView(){
+  const K=kontakte().filter(k=>!["familie","serverraum","gang","nerdgang"].includes(k.id));
+  return bar("Kontakte","","", "")+`<div class="scroll">${K.slice().sort((a,b)=>a.name.localeCompare(b.name)).map(k=>`<div class="row" style="cursor:default">${av(k)}<div class="mid"><div class="name">${esc(k.name)}</div></div><button class="mini" onclick="go('chat-${esc(k.id)}')">Nachricht</button><button class="mini call" onclick="anrufen('${esc(k.id)}')">Anrufen</button></div>`).join("")}</div>`;
+}
+function anrufe(){
+  markSeen("anrufe:"+G(),anrufListe(G()).filter(a=>a.verpasst&&!a.gesehen).length);
+  const A=anrufListe(G()).slice().reverse();
+  const stat=a=>a.status==="waehlt"?"Wählt …":a.status==="besetzt"?"Besetzt":a.status==="abgelehnt"?"Abgelehnt":a.richtung==="aus"?"Ausgehend":a.verpasst?"Verpasst":"Eingehend";
+  return bar("Telefon")+`<div class="tabs"><button aria-pressed="true">Verlauf</button><button aria-pressed="false" onclick="go('kontakte')">Kontakte</button></div><div class="scroll">${A.map(a=>{const k=kont(a.mit);return `<div class="row" style="cursor:default">${av(k)}<div class="mid"><div class="name" style="${a.verpasst?"color:var(--bad)":""}">${esc(k.name)}</div><div class="prev">${stat(a)}${a.dauer?" · "+esc(a.dauer):""}</div></div><div class="time">${esc(a.datum.slice(8,10)+"."+a.datum.slice(5,7)+".")} ${esc(a.uhrzeit)}</div></div>`}).join("")||`<div class="empty">Keine Anrufe.</div>`}</div>`;
+}
+async function anrufen(mit){
+  if(!DB){live.warn="Anrufen geht nur in der veröffentlichten Handy-Seite.";go("");return;}
+  const j=jetzt();
+  try{await DB.collection("anrufe").add({geraet:G(),mit,richtung:"aus",status:"waehlt",datum:j.datum,uhrzeit:j.uhrzeit,ts:Date.now()});}catch(e){live.warn="Der Anruf konnte nicht gestartet werden.";}
+  go("waehlt-"+mit);
+}
+function waehlt(mit){
+  const k=kont(mit); const a=live.anrufe.filter(x=>x.mit===mit&&(x.geraet||"normal")===G()).slice(-1)[0];
+  const s=!a||a.status==="waehlt"?"Wählt …":a.status==="angenommen"?"Verbunden":a.status==="besetzt"?"Besetzt":a.status==="abgelehnt"?"Nimmt nicht ab":"Beendet";
+  return `<div class="call">${av(k,"lg")}<div class="lab">${esc(s)}</div><h2>${esc(k.name)}</h2>
+  ${(!a||a.status==="waehlt")?`<div class="hint">Schreib im Spielchat «📱», damit die Spielleitung den Anruf entgegennimmt.</div>`:""}
+  <div class="btns"><button class="cb" style="background:var(--bad)" onclick="go('anrufe')">Auflegen</button></div></div>`;
+}
+function eingehend(){
+  const a=live.anruf, k=SRC(a.geraet||"normal").kontakte.find(x=>x.id===a.mit)||{name:a.mit,bild:""};
+  return `<div class="call">${av(k,"lg")}<div class="lab">Eingehender Anruf${a.geraet==="dc"?(" · "+DCN()):a.geraet==="dc2"?(" · "+D2N()):a.geraet==="jack"?(" · "+JN()):""}</div><h2>${esc(k.name)}</h2><div class="due">Mobiltelefon</div>
+  <div class="btns"><button class="cb" style="background:var(--bad)" onclick="anrufAntwort('abgelehnt')">Ablehnen</button><button class="cb" style="background:#1e9a52" onclick="anrufAntwort('angenommen')">Annehmen</button></div></div>`;
+}
+async function anrufAntwort(s){
+  if(!DB) return;
+  try{await DB.doc("status/anruf").update({status:s,antwort_ts:Date.now()});}catch(e){}
+  live.warn=s==="angenommen"?"Angenommen. Schreib im Spielchat «📱», dann spricht die Figur.":"Abgelehnt. Schreib im Spielchat «📱», damit die Spielleitung es weiss.";
+}
+
+/* ---- Kalender, Stundenplan, Projekte, Lernjournal, Aufgaben, Mail, Konto ---- */
+let calMode="kyle";
+function kalender(){
+  const ev=D.kalender.filter(e=>calMode==="familie"||e.wer==="kyle"||e.wer==="gemeinsam");
+  const days=[...new Set(ev.map(e=>e.datum))].sort(), today=jetzt().datum;
+  const body=days.map(d=>{
+    const es=ev.filter(e=>e.datum===d).sort((a,b)=>(a.von||"00").localeCompare(b.von||"00"));
+    return `<div class="dayh ${d===today?"today":""}">${esc(dlabel(d))}${d===today?" · heute":""}</div>`+es.map(e=>`<div class="ev ${e.wichtig?"wichtig":""}" style="--c:${COL[e.wer]||"var(--muted)"}"><span class="tm">${esc(e.von||"")}${e.bis?"–"+esc(e.bis):""}</span><span>${esc(e.titel)}</span></div>`).join("");
+  }).join("");
+  return bar("Kalender")+`<div class="tabs"><button aria-pressed="${calMode==="kyle"}" onclick="calMode='kyle';render()">Mein Kalender</button><button aria-pressed="${calMode==="familie"}" onclick="calMode='familie';render()">Familienkalender</button></div>
+  <div class="legend"><span style="--c:var(--kyle)">Kyle</span><span style="--c:var(--jack)">Jack</span><span style="--c:var(--fam)">Gemeinsam</span><span style="--c:var(--eltern)">Eltern</span></div>
+  <div class="scroll">${body}</div>`;
+}
+function stundenplan(){
+  const SP=D.stundenplan||{}; const heute=WTL[dt(jetzt().datum).getDay()];
+  return bar("Stundenplan","Frühlingssemester 2017")+`<div class="scroll">${Object.entries(SP).map(([tag,rows])=>`<div class="dayh ${tag===heute?"today":""}">${esc(tag)}${tag===heute?" · heute":""}</div>`+rows.map(r=>`<div class="ev" style="--c:${/pause/i.test(r[2])?"var(--line)":"var(--kyle)"}"><span class="tm">${esc(r[0])}–${esc(r[1])}</span><span>${esc(r[2])}</span></div>`).join("")).join("")}</div>`;
+}
+function projekte(){
+  return bar("Projekte")+`<div class="scroll">${(D.projekte||[]).map(p=>`<div class="card"><div class="top"><span>${esc(p.fach)}</span><span>${p.mit?"mit "+esc(p.mit):""}</span></div><div class="ttl">${esc(p.name)}</div><div>${esc(p.stand)}</div>${p.naechstes?`<div class="due soon" style="margin-top:6px">${esc(p.naechstes)}</div>`:""}</div>`).join("")||`<div class="empty">Keine Projekte.</div>`}</div>`;
+}
+function ljAlle(){const base=D.lernjournal||[];const seen=new Set(base.map(e=>e.datum+e.uhrzeit+e.fach));return base.concat(live.lj.filter(e=>!seen.has(e.datum+e.uhrzeit+e.fach))).sort((a,b)=>(a.datum+(a.uhrzeit||"")).localeCompare(b.datum+(b.uhrzeit||"")));}
+function lernjournal(){
+  markSeen("lernjournal",ljAlle().filter(e=>e.neu).length);
+  return bar("Lernjournal","Kyle Hotchner")+`<div class="scroll">${ljAlle().slice().reverse().map(e=>`<div class="card"><div class="top"><span>${esc(dlabel(e.datum))}${e.uhrzeit?", "+esc(e.uhrzeit):""}</span><span>${esc(e.fach)}</span></div><div class="ttl">${esc(e.lehrkraft)}</div><div>${esc(e.text)}</div><div class="read">Gelesen: Mom ${e.gelesen?.mom?"✓":"–"} · Dad ${e.gelesen?.dad?"✓":"–"}</div></div>`).join("")||`<div class="empty">Keine Einträge.</div>`}</div>`;
+}
+function hausaufgaben(){
+  const j=jetzt(), now=`${j.datum} ${j.uhrzeit}`;
+  const H=D.hausaufgaben.slice().sort((a,b)=>(a.erledigt-b.erledigt)||a.faellig.localeCompare(b.faellig));
+  return bar("Aufgaben")+`<div class="scroll">${H.map(h=>{const [d,t]=h.faellig.split(" ");const late=!h.erledigt&&h.faellig<now;const soon=!h.erledigt&&!late&&(dt(d)-dt(j.datum))/864e5<=2;
+    return `<div class="card chk"><span class="box ${h.erledigt?"on":""}"></span><div><div class="ttl">${esc(h.fach)}</div><div>${esc(h.aufgabe)}</div><div class="due ${late||soon?"soon":""}">${late?"Überfällig · ":""}fällig ${esc(dlabel(d))}${t&&t!=="23:59"?", "+esc(t):""}</div></div></div>`}).join("")}</div>`;
+}
+function mail(){
+  return bar("E-Mail")+`<div class="scroll">${(D.mails||[]).slice().reverse().map(m=>`<button class="row" onclick="go('mail-${esc(m.id)}')"><div class="mid"><div class="name">${esc(m.von)}</div><div class="prev">${m.ungelesen?"● ":""}${esc(m.betreff)}</div></div><div class="time">${esc(m.uhrzeit)}</div></button>`).join("")||`<div class="empty">Posteingang leer.</div>`}</div>`;
+}
+function mailOne(id){
+  const m=(D.mails||[]).find(x=>x.id===id); if(!m) return mail();
+  return bar(m.betreff,"","","mail")+`<div class="scroll"><div class="card"><div class="top"><span>Von: ${esc(m.von)}</span><span>${esc(m.uhrzeit)}</span></div><div class="top"><span>An: ${esc(m.an||"Kyle Hotchner")}</span><span>${esc(dlabel(m.datum))}</span></div><div style="white-space:pre-wrap;margin-top:10px">${esc(m.text)}</div></div></div>`;
+}
+function konto(){
+  const k=D.konto;
+  return bar("Konto",k.karte)+`<div class="scroll"><div class="card"><div class="top"><span>Verfügbar</span><span>USD</span></div><div class="money">${Number(k.stand).toFixed(2)}</div></div>
+  ${k.buchungen.length?`<table>${k.buchungen.slice().reverse().map(b=>`<tr><td>${esc(b.datum.slice(8,10)+"."+b.datum.slice(5,7)+".")} ${esc(b.uhrzeit)}<br><span style="color:var(--muted)">${esc(b.ort)}</span></td><td class="r">${b.betrag<0?"−":"+"}${Math.abs(b.betrag).toFixed(2)}</td></tr>`).join("")}</table>`:`<div class="empty">Keine Buchungen seit Spielbeginn.</div>`}</div>`;
+}
+
+/* ---- DC-Apps ---- */
+function liveFor(mit){return live.msgs.filter(m=>m.mit===mit&&(m.geraet||"normal")==="dc");}
+function postList(L){return L.map(m=>`<div class="mrow ${m.von==="ich"?"out":""}">${mav(m.von)}<div class="msg ${m.von==="ich"?"out":""}">${m.von!=="ich"?`<div class="who">${esc(kont(m.von).name||m.von)}</div>`:""}${esc(m.text)}<div class="meta">${esc(m.datum.slice(8,10)+"."+m.datum.slice(5,7)+".")} ${esc(m.uhrzeit)}${ticks(m)}</div></div></div>`).join("");}
+function foren(){
+  const F=D.dc.foren||[];
+  return bar("Foren","angemeldet als "+(F[0]?.nick||""))+`<div class="scroll">${F.map(f=>{const mit="forum-"+idsafe(f.name.toLowerCase());const L=liveFor(mit);
+    return `<div class="dayh">${esc(f.name)} · ${esc(f.bereich)}</div>`+f.threads.map(t=>`<div class="card"><div class="ttl">${esc(t.titel)}</div><div class="due">${t.eigen?"Dein Thread · ":""}${esc(t.antworten)} Antworten · ${esc(t.letzte)}</div></div>`).join("")+(L.length?`<div class="chat" style="padding:4px 0">${postList(L)}</div>`:"")+pendingHint(L)+composer(mit,"Beitrag in "+f.name+" schreiben …")}).join("")}</div>`;
+}
+function briefkasten(){
+  const B=(D.dc.briefkasten||[]), L=liveFor("briefkasten");
+  return bar("Briefkasten","anonyme Nachrichten")+`<div class="scroll">${B.map(b=>`<div class="card"><div class="top"><span>${esc(dlabel(b.datum))}, ${esc(b.uhrzeit)}</span><span style="color:${b.status==="offen"?"var(--warn)":"var(--muted)"}">${esc(b.status)}</span></div><div style="white-space:pre-wrap">${esc(b.text)}</div></div>`).join("")}
+  ${L.length?`<div class="chat" style="padding:4px 0">${postList(L.map(m=>m.von==="ich"?m:{...m,von:m.von==="anonym"?"Anonym":m.von}))}</div>`:""}${pendingHint(L)}</div>${composer("briefkasten","Antwort …")}`;
+}
+function tor(){
+  const T=D.dc.tor||{lesezeichen:[],verlauf:[]};
+  return bar("Tor-Browser")+`<div class="scroll"><div class="dayh">Lesezeichen</div>${T.lesezeichen.map(l=>`<div class="ev" style="--c:var(--accent)"><span>${esc(l)}</span></div>`).join("")}<div class="dayh">Verlauf</div>${T.verlauf.map(v=>`<div class="ev" style="--c:var(--line)"><span class="tm">${esc(v.datum)}</span><span>${esc(v.titel)}</span></div>`).join("")}</div>`;
+}
+function kursAm(datum){const k=(D.dc.wallet&&D.dc.wallet.kurs_usd)||{};let best=null;for(const d of Object.keys(k).sort()){if(d<=datum)best=k[d];}return best;}
+function btcAlle(){const w=D.dc.wallet||{transaktionen:[]};return w.transaktionen.concat(live.btc).sort((a,b)=>(a.datum+a.uhrzeit).localeCompare(b.datum+b.uhrzeit));}
+function btcStand(){const w=D.dc.wallet||{start_btc:0};return Math.round((w.start_btc+btcAlle().reduce((n,t)=>n+Number(t.btc||0),0))*10000)/10000;}
+function wallet(){
+  const j=jetzt(),kurs=kursAm(j.datum),b=btcStand(),T=btcAlle().slice().reverse();
+  return bar("Wallet",(D.dc.wallet&&D.dc.wallet.adresse)||"")+`<div class="scroll"><div class="card"><div class="top"><span>Guthaben</span><span>BTC</span></div><div class="money">${b.toFixed(4)}</div><div class="due">${kurs?`≈ ${(b*kurs).toFixed(2)} USD · Kurs ${kurs.toLocaleString("de-CH")} USD`:""}</div></div>
+  ${T.length?`<table>${T.map(t=>`<tr><td>${esc(t.datum.slice(8,10)+"."+t.datum.slice(5,7)+".")} ${esc(t.uhrzeit)}<br><span style="color:var(--muted)">${esc(t.typ)} · ${esc(t.text)}${t.gegen?" · "+esc(t.gegen):""}</span></td><td class="r" style="color:${t.btc<0?"var(--fg)":"var(--accent)"}">${t.btc<0?"−":"+"}${Math.abs(t.btc).toFixed(4)}</td></tr>`).join("")}</table>`:`<div class="empty">Keine Transaktionen.</div>`}</div>`;
+}
+function markt(){
+  const m=D.dc.markt; if(!m) return bar("Markt")+`<div class="empty">Kein Shop.</div>`;
+  const kurs=kursAm(jetzt().datum);
+  const extra=p=>live.btc.filter(t=>t.typ==="Verkauf"&&String(t.text).startsWith(p)).length;
+  return bar(m.plattform,"Verkäufer: "+m.verkaeufer)+`<div class="scroll"><div class="card"><div class="top"><span>Bewertung</span><span>${esc(m.bewertungen)} Bewertungen</span></div><div class="ttl">★ ${esc(m.bewertung)}</div><div class="due">${esc(m.regeln||"")}</div></div>
+  ${m.angebote.map(a=>`<div class="card"><div class="top"><span>${a.aktiv?"aktiv":"pausiert"}</span><span>${a.verkauft+extra(a.produkt)} verkauft</span></div><div class="ttl">${esc(a.produkt)}</div><div>${esc(a.beschreibung)}</div><div class="due" style="margin-top:6px">${a.preis_btc.toFixed(4)} BTC${kurs?` ≈ ${(a.preis_btc*kurs).toFixed(2)} USD`:""}</div></div>`).join("")}
+  <button class="switch" onclick="go('chat-markt')">Nachrichten von Käufern</button></div>`;
+}
+function werkzeuge(){return bar("Werkzeuge")+`<div class="scroll"><div class="grid">${(D.dc.werkzeuge||[]).map(w=>`<div class="app" style="cursor:default"><i style="background:var(--panel2);font-size:15px">${esc(w.slice(0,2))}</i>${esc(w)}</div>`).join("")}</div></div>`;}
+function cloud(){
+  const c=D.dc.cloud||{}, v=D.dc.vpn||{};
+  return bar("Cloud")+`<div class="scroll"><div class="card"><div class="ttl">${esc(c.anbieter||"")}</div><div>${esc(c.speicher||"")}</div><div class="due">Bezahlt bis ${c.bezahlt_bis?esc(dlabel(c.bezahlt_bis)):"?"} · ${esc(c.zahlung||"")}</div></div><div class="card"><div class="ttl">VPN ${v.aktiv?"aktiv":"aus"}</div><div class="due">Server: ${esc(v.server||"")}</div></div></div>`;
+}
+
+/* ---- Laptop ---- */
+let LAP=false, lroute="", PLAN=false;
+function setLap(on,r,plan){LAP=on;PLAN=!!(on&&plan);lroute=r||"";document.body.classList.toggle("lap-on",on);$("#sw-handy").setAttribute("aria-pressed",String(!on&&!jk));$("#sw-jack").setAttribute("aria-pressed",String(!on&&jk));$("#sw-lap").setAttribute("aria-pressed",String(on&&!PLAN));$("#sw-plan").setAttribute("aria-pressed",String(on&&PLAN));
+  try{history.replaceState(null,"",on?(PLAN?"#planer":"#laptop")+(lroute?"-"+lroute:""):(route?"#"+route:location.pathname+location.search))}catch(e){} render();}
+function lgo(r){setLap(true,r,PLAN);const m=document.querySelector(".lmain");if(m)m.scrollTop=0;}
+const L=()=>D.laptop||{};
+const ABG_ST={offen:["offen",""],entwurf:["Entwurf","warn"],abgegeben:["abgegeben",""],verspaetet:["verspätet abgegeben","warn"],korrigiert:["korrigiert","ok"],fehlt:["nicht abgegeben","bad"]};
+const stTag=st=>{const x=ABG_ST[st]||[st||"",""];return `<span class="tag ${x[1]}">${esc(x[0])}</span>`};
+const ch=p=>(Math.round((1+5*p/100)*2)/2).toFixed(1);
+const chTag=p=>` <span class="tag" title="Schweizer Note, nur als Lesehilfe">CH ${ch(p)}</span>`;
+const buchst=p=>p>=93?"A":p>=90?"A−":p>=87?"B+":p>=83?"B":p>=80?"B−":p>=77?"C+":p>=73?"C":p>=70?"C−":p>=67?"D+":p>=60?"D":"F";
+const schaetz=x=>x.einschaetzung&&typeof x.einschaetzung.prozent==="number"&&!x.note?`<span style="color:var(--p-muted);font-weight:400" title="Kyles eigene Einschätzung">≈ ${buchst(x.einschaetzung.prozent)} (${x.einschaetzung.prozent} %)</span>${chTag(x.einschaetzung.prozent)}`:"";
+const note=x=>x.note?`${esc(x.note)}${typeof x.prozent==="number"?` <span style="color:var(--p-muted);font-weight:400;font-size:13px">(${x.prozent} %)</span>${chTag(x.prozent)}`:""}`:"";
+const letter=p=>p>=93?"A":p>=90?"A−":p>=87?"B+":p>=83?"B":p>=80?"B−":p>=77?"C+":p>=73?"C":p>=70?"C−":p>=67?"D+":p>=60?"D":"F";
+const abgaben=()=>live.abg.slice().sort((a,b)=>String(a.frist||"").localeCompare(String(b.frist||"")));
+const pruef=()=>live.pr.slice().sort((a,b)=>(a.datum+(a.von||"")).localeCompare(b.datum+(b.von||"")));
+const laeuft=()=>live.pr.find(x=>x.status==="laeuft");
+const wartend=()=>live.arbeit.filter(a=>a.status==="neu");
+async function arbeitSenden(form,extra){
+  if(!DB){live.warn="Keine Verbindung zum Speicher.";render();return;}
+  const j=jetzt(); const d=Object.fromEntries(new FormData(form).entries());
+  try{await DB.collection("arbeit").add({...extra,dauer_min:Number(d.dauer||0),notiz:(d.notiz||"").trim(),datum:j.datum,uhrzeit:j.uhrzeit,status:"neu",ts:Date.now()});lgo("lernzeit");}
+  catch(e){live.warn="Das hat nicht geklappt. Versuch es nochmal.";render();}
+}
+async function hochladen(id){
+  if(!DB)return; const a=live.abg.find(x=>x.id===id); if(!a)return; const j=jetzt();
+  try{await DB.collection("arbeit").add({typ:"abgeben",abgabe_id:id,fach:a.fach,aufgabe:a.titel,datum:j.datum,uhrzeit:j.uhrzeit,status:"neu",ts:Date.now()});lgo("lernzeit");}catch(e){}
+}
+function arbeitForm(titel,extraJson){
+  const opts=[5,10,15,30,45,60,90,120,180].map(m=>`<option value="${m}" ${m===60?"selected":""}>${m<60?m+" Minuten":m===60?"1 Stunde":(m/60)+" Stunden"}</option>`).join("");
+  return `<form class="lform" onsubmit="event.preventDefault();arbeitSenden(this,${esc(extraJson)})"><div class="pc"><div class="ttl">${esc(titel)}</div></div>
+  <label>Wie lange arbeitet Kyle daran?<br><select name="dauer">${opts}</select></label>
+  <label>Wo und wie? (freiwillig)<br><textarea name="notiz" placeholder="z. B. in der Küche, während Mom kocht · in der Mensa mit den Jungs · konzentriert in meinem Zimmer"></textarea></label>
+  <div><button class="lbtn" type="submit">Kyle arbeitet daran</button></div>
+  <div style="color:var(--p-muted);font-size:13px">Wie viel Kyle in der Zeit schafft und wie gut es wird, entscheidet die Spielleitung: nach seinem Zustand, dem Ort und seinem Können im Fach.</div></form>`;
+}
+const offeneAufg=()=>{const j=jetzt(),now=`${j.datum} ${j.uhrzeit}`;return (D.hausaufgaben||[]).filter(h=>!h.erledigt).map(h=>({...h,late:h.faellig<now})).sort((a,b)=>a.faellig.localeCompare(b.faellig));};
+const kurzD=d=>{const x=dt(d);return `${WTL[x.getDay()].slice(0,2)} ${x.getDate()}.${x.getMonth()+1}.`};
+function faelligTag(h){const j=jetzt();const [d,t]=h.faellig.split(" ");const tage=Math.round((dt(d)-dt(j.datum))/864e5);
+  const cls=h.late?"bad":tage<=1?"warn":"";const txt=h.late?"überfällig":tage===0?"heute":tage===1?"morgen":`in ${tage} Tagen`;return `<span class="tag ${cls}">${txt}</span> <span style="color:var(--p-muted)">${esc(kurzD(d))}${t&&t!=="23:59"?", "+esc(t):""}</span>`;}
+function heuteSP(){const SP=D.stundenplan||{};const j=jetzt();const tag=WTL[dt(j.datum).getDay()];const rows=SP[tag]||[];const n=minNow();
+  return rows.length?rows.map(r=>`<div class="lrow ${n>=hm(r[0])&&n<hm(r[1])?"now":""}"><span class="tm">${esc(r[0])}–${esc(r[1])}</span><span>${esc(r[2])}</span></div>`).join(""):`<div class="empty">Heute kein Unterricht.</div>`;}
+function morgenTag(){const d=dt(jetzt().datum);d.setDate(d.getDate()+1);return WTL[d.getDay()];}
+function ljZeile(e){return `<div class="pc"><div class="meta"><span>${esc(kurzD(e.datum))}${e.uhrzeit?", "+esc(e.uhrzeit):""} · ${esc(e.fach)} · ${esc(e.lehrkraft)}</span><span>Eltern: Mom ${e.gelesen?.mom?"✓":"–"} · Dad ${e.gelesen?.dad?"✓":"–"}</span></div><div>${esc(e.text)}</div></div>`;}
+const LV={
+  uebersicht(){const A=offeneAufg();const j=jetzt();const mt=morgenTag();const SP=D.stundenplan||{};
+    const hh=Math.floor(minNow()/60);return `<h2>${hh<11?"Guten Morgen":hh<18?"Hallo":"Guten Abend"}, Kyle</h2><div class="lgrid"><div><h3>Heute · ${esc(dlabel(j.datum))}</h3><div class="pc">${heuteSP()}</div>${SP[mt]?`<h3>Morgen · ${esc(mt)}</h3><div class="pc">${SP[mt].map(r=>`<div class="lrow"><span class="tm">${esc(r[0])}–${esc(r[1])}</span><span>${esc(r[2])}</span></div>`).join("")}</div>`:""}</div>
+    <div><h3>Nächste Abgaben</h3><div class="pc">${A.slice(0,6).map(h=>`<div class="lrow" style="flex-direction:column;gap:2px"><span><b>${esc(h.fach)}</b> · ${esc(h.aufgabe)}</span><span>${faelligTag(h)}</span></div>`).join("")||'<div class="empty">Nichts offen.</div>'}</div>
+    ${live.pr.filter(x=>x.status==="geplant").length?`<h3>Nächste Prüfungen</h3><div class="pc">${pruef().filter(x=>x.status==="geplant").slice(0,3).map(x=>`<div class="lrow"><span class="tm">${esc(kurzD(x.datum))}${x.von?", "+esc(x.von):""}</span><span><b>${esc(x.fach)}</b> · ${esc(x.titel)}</span></div>`).join("")}</div>`:""}${live.abg.concat(live.pr).filter(x=>x.status==="korrigiert").length?`<h3>Neue Korrekturen</h3><div class="pc">${live.abg.concat(live.pr).filter(x=>x.status==="korrigiert").slice(-3).reverse().map(x=>`<div class="lrow"><span><b>${esc(x.fach)}</b> · ${esc(x.titel)}</span><span style="margin-left:auto"><b>${esc(x.note||"")}</b></span></div>`).join("")}</div>`:""}<h3>Lernjournal · neueste Einträge</h3>${ljAlle().slice(-3).reverse().map(ljZeile).join("")||'<div class="empty">Keine Einträge.</div>'}</div></div>`;},
+  stundenplan(){const SP=D.stundenplan||{};const heute=WTL[dt(jetzt().datum).getDay()];
+    return `<h2>Stundenplan</h2><div style="color:var(--p-muted);margin:-6px 0 12px">Frühlingssemester 2017 · Kyle Hotchner</div><div class="spw">${Object.entries(SP).map(([t,rows])=>`<div class="col ${t===heute?"today":""}"><div class="lday ${t===heute?"today":""}" style="margin-top:0">${esc(t)}</div>${rows.map(r=>`<div class="l"><span>${esc(r[0])}–${esc(r[1])}</span>${esc(r[2])}</div>`).join("")}</div>`).join("")}</div>`;},
+  kalender(){const ev=(D.kalender||[]).filter(e=>e.wer==="kyle"||e.wer==="gemeinsam");const days=[...new Set(ev.map(e=>e.datum))].sort();const today=jetzt().datum;
+    return `<h2>Kalender</h2>${days.map(d=>`<div class="lday ${d===today?"today":""}">${esc(dlabel(d))}${d===today?" · heute":""}</div><div class="pc">${ev.filter(e=>e.datum===d).sort((a,b)=>(a.von||"").localeCompare(b.von||"")).map(e=>`<div class="lrow"><span class="tm">${esc(e.von||"")}${e.bis?"–"+esc(e.bis):""}</span><span>${esc(e.titel)}${e.wichtig?' <span class="tag bad">wichtig</span>':""}</span></div>`).join("")}</div>`).join("")||'<div class="empty">Keine Termine.</div>'}`;},
+  aufgaben(){const j=jetzt(),now=`${j.datum} ${j.uhrzeit}`;const H=(D.hausaufgaben||[]).map(h=>({...h,late:!h.erledigt&&h.faellig<now})).sort((a,b)=>(a.erledigt-b.erledigt)||a.faellig.localeCompare(b.faellig));
+    const idx=h=>(D.hausaufgaben||[]).findIndex(x=>x.fach===h.fach&&x.aufgabe===h.aufgabe);
+    return `<h2>Aufgaben</h2><div style="color:var(--p-muted);margin:-6px 0 12px">Wähl eine Aufgabe, an der Kyle jetzt arbeitet.</div><table class="lt"><tr><th>Fach</th><th>Aufgabe</th><th>Fällig</th><th>Status</th><th></th></tr>${H.map(h=>`<tr><td><b>${esc(h.fach)}</b></td><td>${esc(h.aufgabe)}${h.stand?`<br><span style="color:var(--p-muted);font-size:12px">Stand: ${esc(h.stand)}</span>`:""}</td><td style="white-space:nowrap">${h.erledigt?esc(kurzD(h.faellig.split(" ")[0])):faelligTag(h)}</td><td>${h.erledigt?'<span class="tag ok">erledigt</span>':'<span class="tag">offen</span>'}</td><td>${h.erledigt?"":`<button class="lbtn" onclick="lgo('arbeiten-a${idx(h)}')">Daran arbeiten</button>`}</td></tr>`).join("")}</table>`;},
+  arbeiten(arg){let titel="",extra={};
+    if(arg.startsWith("a")){const h=(D.hausaufgaben||[])[Number(arg.slice(1))];if(!h)return LV.aufgaben();titel=`${h.fach} · ${h.aufgabe}`;extra={typ:"arbeiten",fach:h.fach,aufgabe:h.aufgabe};}
+    else if(arg.startsWith("b")){const a=live.abg.find(x=>x.id===arg.slice(1));if(!a)return LV.abgaben();titel=`${a.fach} · ${a.titel}`;extra={typ:"arbeiten",fach:a.fach,aufgabe:a.titel,abgabe_id:a.id};}
+    return `<button class="back2" onclick="lgo('aufgaben')">‹ Aufgaben</button><h2>Daran arbeiten</h2>${arbeitForm(titel,JSON.stringify(extra))}`;},
+  lernzeit(){const A=live.arbeit.slice().sort((a,b)=>(b.ts||0)-(a.ts||0));
+    return `<h2>Lernzeit</h2>${wartend().length?`<div class="lhint">Schreib im Spielchat «💻», damit die Spielleitung Kyle arbeiten lässt.</div>`:""}${A.map(a=>`<div class="pc"><div class="meta"><span>${esc(kurzD(a.datum))}, ${esc(a.uhrzeit)}${a.dauer_min?" · "+esc(a.dauer_min)+" Min.":""}</span><span>${a.status==="neu"?'<span class="tag warn">wartet</span>':'<span class="tag ok">erledigt</span>'}</span></div><div class="ttl">${a.typ==="abgeben"?"Hochladen: ":""}${esc(a.fach)} · ${esc(a.aufgabe)}</div>${a.notiz?`<div style="color:var(--p-muted)">${esc(a.notiz)}</div>`:""}${a.ergebnis?`<div style="margin-top:6px">${esc(a.ergebnis)}</div>`:""}</div>`).join("")||'<div class="empty">Noch keine Lernzeit eingetragen. Wähl unter «Aufgaben» eine Aufgabe.</div>'}`;},
+  projekte(){return `<h2>Projekte</h2>${(D.projekte||[]).map(p=>`<div class="pc"><div class="meta"><span>${esc(p.fach)}</span><span>${p.mit?"mit "+esc(p.mit):""}</span></div><div class="ttl">${esc(p.name)}</div><div>${esc(p.stand)}</div>${p.naechstes?`<div style="margin-top:6px;color:var(--p-warn)">${esc(p.naechstes)}</div>`:""}</div>`).join("")||'<div class="empty">Keine Projekte.</div>'}`;},
+  lernjournal(){return `<h2>Lernjournal</h2><div style="color:var(--p-muted);margin:-6px 0 12px">Einträge der Lehrkräfte. Deine Eltern bekommen jeden Eintrag als Mitteilung.</div>${ljAlle().slice().reverse().map(ljZeile).join("")||'<div class="empty">Keine Einträge.</div>'}`;},
+  dokumente(){const Dk=L().dokumente||[];return `<h2>Dokumente</h2><table class="lt"><tr><th>Name</th><th>Fach</th><th>Stand</th><th>Geändert</th></tr>${Dk.map(d=>`<tr><td><b>${esc(d.name)}</b>${d.geteilt?`<br><span style="color:var(--p-muted);font-size:12px">geteilt mit ${esc(d.geteilt)}</span>`:""}</td><td>${esc(d.fach||"")}</td><td>${esc(d.stand||"")}</td><td style="white-space:nowrap">${esc(d.geaendert||"")}</td></tr>`).join("")||'<tr><td colspan="4" class="empty">Keine Dokumente.</td></tr>'}</table>`;},
+  abgaben(){const A=abgaben();
+    return `<h2>Abgaben</h2><div style="color:var(--p-muted);margin:-6px 0 12px">Hochgeladene Arbeiten, Korrekturen und Noten. Deine Eltern sehen Noten und Rückmeldungen.</div>${A.length?`<table class="lt"><tr><th>Fach</th><th>Arbeit</th><th>Frist</th><th>Status</th><th>Note</th></tr>${A.map(a=>`<tr style="cursor:pointer" onclick="lgo('abgabe-${esc(a.id)}')"><td><b>${esc(a.fach)}</b></td><td>${esc(a.titel)}<br><span style="color:var(--p-muted);font-size:12px">${esc(a.lehrkraft||"")}</span></td><td style="white-space:nowrap">${a.frist?esc(kurzD(a.frist.split(" ")[0]))+", "+esc(a.frist.split(" ")[1]||""):""}</td><td>${stTag(a.status)}</td><td style="white-space:nowrap"><b>${note(a)}</b>${schaetz(a)}</td></tr>`).join("")}</table>`:'<div class="empty">Noch keine Abgaben.</div>'}`;},
+  abgabe(id){const a=live.abg.find(x=>x.id===id);if(!a)return LV.abgaben();
+    return `<button class="back2" onclick="lgo('abgaben')">‹ Alle Abgaben</button><h2>${esc(a.titel)}</h2><div class="meta" style="color:var(--p-muted);margin:-6px 0 12px">${esc(a.fach)} · ${esc(a.lehrkraft||"")} · Frist ${esc(a.frist||"")}</div>
+    <div class="pc"><div class="meta"><span>${stTag(a.status)}${a.abgegeben_am?" · hochgeladen "+esc(a.abgegeben_am):""}${a.woerter?" · "+esc(a.woerter)+" Wörter":""}</span><span>${a.eltern_gesehen?`Eltern: Mom ${a.eltern_gesehen.mom?"✓":"–"} · Dad ${a.eltern_gesehen.dad?"✓":"–"}`:""}</span></div></div>
+    ${a.note?`<h3>Korrektur${a.korrigiert_am?" · "+esc(a.korrigiert_am):""}</h3><div class="pc"><div class="grade">${note(a)}</div>${a.kommentar?`<div style="margin-top:6px">${esc(a.kommentar)}</div>`:""}${(a.anmerkungen||[]).map(n=>`<div class="anm"><i>${esc(n.stelle||"")}</i>${esc(n.text)}</div>`).join("")}</div>`:""}
+    ${["offen","entwurf"].includes(a.status)?`<div style="display:flex;gap:8px;margin:6px 0 12px"><button class="lbtn" onclick="lgo('arbeiten-b${esc(a.id)}')">Daran arbeiten</button>${a.text?`<button class="lbtn sec" onclick="hochladen('${esc(a.id)}')">Hochladen und abgeben</button>`:""}</div>`:""}
+    ${typeof a.fortschritt==="number"&&!["abgegeben","verspaetet","korrigiert"].includes(a.status)?`<div class="pc">Fortschritt: <b>${a.fortschritt} %</b></div>`:""}
+    ${schaetz(a)?`<div class="pc">Kyles Einschätzung, so wie es jetzt ist: <b>${schaetz(a)}</b>${a.einschaetzung.text?`<div style="margin-top:6px">${esc(a.einschaetzung.text)}</div>`:""}</div>`:""}
+    ${a.text?`<h3>${["offen","entwurf"].includes(a.status)?"Entwurf":"Deine Abgabe"}</h3><div class="paper">${esc(a.text)}</div>`:""}`;},
+  pruefungen(){const P=pruef();
+    return `<h2>Prüfungen</h2><div style="color:var(--p-muted);margin:-6px 0 12px">Digitale Prüfungen laufen im Safe Exam Browser. Ergebnisse sehen auch deine Eltern.</div>${P.length?`<table class="lt"><tr><th>Datum</th><th>Fach</th><th>Prüfung</th><th>Status</th><th>Note</th></tr>${P.map(x=>`<tr style="cursor:pointer" onclick="lgo('pruefung-${esc(x.id)}')"><td style="white-space:nowrap">${esc(kurzD(x.datum))}${x.von?", "+esc(x.von):""}</td><td><b>${esc(x.fach)}</b></td><td>${esc(x.titel)}</td><td>${stTag({geplant:"offen",laeuft:"entwurf",abgegeben:"abgegeben",korrigiert:"korrigiert"}[x.status]||x.status).replace("Entwurf","läuft").replace(">offen<",">geplant<")}</td><td style="white-space:nowrap"><b>${note(x)}</b></td></tr>`).join("")}</table>`:'<div class="empty">Keine Prüfungen eingetragen.</div>'}`;},
+  pruefung(id){const x=live.pr.find(y=>y.id===id);if(!x)return LV.pruefungen();const F=x.fragen||[];const zeig=x.status==="abgegeben"||x.status==="korrigiert";
+    return `<button class="back2" onclick="lgo('pruefungen')">‹ Alle Prüfungen</button><h2>${esc(x.titel)}</h2><div style="color:var(--p-muted);margin:-6px 0 12px">${esc(x.fach)} · ${esc(x.lehrkraft||"")} · ${esc(dlabel(x.datum))}${x.von?", "+esc(x.von):""}${x.dauer_min?" · "+esc(x.dauer_min)+" Min.":""}</div>
+    ${x.note?`<div class="pc"><div class="grade">${note(x)}</div>${typeof x.punkte==="number"?`<div>${x.punkte} von ${esc(x.max)} Punkten</div>`:""}${x.kommentar?`<div style="margin-top:6px">${esc(x.kommentar)}</div>`:""}</div>`:""}
+    ${zeig?F.map(q=>`<div class="q"><div class="qh"><span>Aufgabe ${esc(q.nr)}</span><span>${typeof q.erreicht==="number"?q.erreicht+" / ":""}${esc(q.punkte)} P.</span></div><div>${esc(q.frage)}</div>${q.antwort!=null?`<div class="ans">${esc(q.antwort)}</div>`:""}${q.kommentar?`<div class="anm">${esc(q.kommentar)}</div>`:""}</div>`).join(""):'<div class="empty">Die Aufgaben sind erst während der Prüfung sichtbar.</div>'}`;},
+  noten(){const all=[...live.abg.filter(a=>typeof a.prozent==="number").map(a=>({...a,art:"Abgabe",datum:a.korrigiert_am||a.abgegeben_am||""})),...live.pr.filter(a=>typeof a.prozent==="number").map(a=>({...a,art:"Prüfung"})),...(L().noten||[]).map(a=>({...a,art:a.art||"Note"}))];
+    const pend=[...live.abg.filter(a=>["abgegeben","verspaetet"].includes(a.status)&&typeof a.prozent!=="number"&&a.fach!=="Lernjournal").map(a=>({fach:a.fach,titel:a.titel,art:"Abgabe",wann:a.abgegeben_am||"",x:a})),...live.pr.filter(a=>a.status==="abgegeben").map(a=>({fach:a.fach,titel:a.titel,art:"Prüfung",wann:a.datum||"",x:a}))];
+    const F=[...new Set(all.map(a=>a.fach).concat(pend.map(a=>a.fach)))].sort();
+    const dk=a=>String(a.datum||"");
+    return `<h2>Noten</h2><div style="color:var(--p-muted);margin:-6px 0 12px">Frühlingssemester 2017 · für Eltern sichtbar</div>${F.length?`<table class="lt"><tr><th>Fach</th><th>Einzelnoten</th><th>Schnitt</th></tr>${F.map(f=>{const N=all.filter(a=>a.fach===f).sort((a,b)=>dk(a).localeCompare(dk(b)));const P=pend.filter(a=>a.fach===f);const avg=N.length?Math.round(N.reduce((n,a)=>n+a.prozent,0)/N.length):null;return `<tr><td><b>${esc(f)}</b></td><td>${N.map(a=>`${a.datum?`<span style="color:var(--p-muted);font-size:12px">${esc(kurzD(String(a.datum).slice(0,10)))}</span> `:""}${esc(a.art)} «${esc(a.titel)}»: <b>${esc(a.note||letter(a.prozent))}</b> (${a.prozent} %)${chTag(a.prozent)}${a.hinweis?`<br><span style="color:var(--p-muted);font-size:12px">${esc(a.hinweis)}</span>`:""}`).join("<br>")}${P.map(a=>`${N.length?"<br>":""}${esc(a.art)} «${esc(a.titel)}»: <span class="tag">abgegeben, noch nicht bewertet</span>${schaetz(a.x)?` <span style="font-size:12px">${schaetz(a.x)}</span>`:""}`).join("")}</td><td style="white-space:nowrap">${avg!=null?`<b>${letter(avg)}</b> (${avg} %)${chTag(avg)}`:"–"}</td></tr>`}).join("")}</table>`:'<div class="empty">Noch keine Noten in diesem Semester.</div>'}`;},
+  mail(){const M=L().mails||[];return `<h2>Schul-Mail</h2><div style="color:var(--p-muted);margin:-6px 0 12px">${esc(L().adresse||"")}</div>${M.slice().reverse().map(m=>`<div class="pc"><div class="meta"><span>${m.ungelesen?"● ":""}${esc(m.von)}</span><span>${esc(kurzD(m.datum))}, ${esc(m.uhrzeit)}</span></div><div class="ttl">${esc(m.betreff)}</div><div style="white-space:pre-wrap">${esc(m.text)}</div></div>`).join("")||'<div class="empty">Posteingang leer.</div>'}`;}
+};
+const LNAV=[["uebersicht","Übersicht"],["stundenplan","Stundenplan"],["kalender","Kalender"],["aufgaben","Aufgaben"],["abgaben","Abgaben"],["lernzeit","Lernzeit"],["pruefungen","Prüfungen"],["noten","Noten"],["projekte","Projekte"],["lernjournal","Lernjournal"],["dokumente","Dokumente"],["mail","Schul-Mail"]];
+function renderLaptop(){
+  const el=$("#lscreen"), j=jetzt(), b=(live.besitz&&live.besitz.laptop)||{};
+  const n=(live.netz&&live.netz.laptop)||{}; const a=live.akku&&live.akku.laptop;
+  const top=`<div class="ltop"><span>${PLAN?"Kyles Planer · was Kyle weiss, immer zugänglich":"Kyles Laptop (privat) · Elternsteuerung im Heimnetz · im Schulnetz protokolliert"}</span><span class="r"><span>${n.wlan===false?"Kein WLAN":esc(n.wlan_name||"WLAN")}</span>${a&&typeof a.prozent==="number"?`<span>${a.laedt?"⚡":""}${a.prozent} %</span>`:""}<span>${esc(kurzD(j.datum))} ${esc(j.uhrzeit)}</span></span></div>`;
+  if(!PLAN&&(b.kyle===false||b.zugriff===false)){el.innerHTML=top+`<div class="lock"><b style="font-size:18px;color:var(--p-fg)">Der Laptop ist nicht greifbar.</b><div>${b.kyle===false?"Er ist gerade bei "+esc(b.bei||"jemand anderem")+".":esc(b.ort||"")}</div></div>`;return;}
+  if(!PLAN&&a&&a.prozent<=0&&!a.laedt){el.innerHTML=top+`<div class="lock"><b style="font-size:18px;color:var(--p-fg)">Akku leer.</b><div>Der Laptop muss ans Netzteil.</div></div>`;return;}
+  const pl=PLAN?null:laeuft();
+  if(pl){const F=pl.fragen||[];const rest=pl.bis?Math.max(0,hm(pl.bis)-minNow()):null;
+    el.innerHTML=`<div class="seb"><div class="sbar"><b>Safe Exam Browser</b><span>${esc(pl.fach)} · ${esc(pl.titel)}</span><span>${rest!=null?"noch "+rest+" Min.":""} · ${esc(j.uhrzeit)}</span></div><div class="sbody"><div style="color:var(--p-muted);margin-bottom:10px">Gesperrter Prüfungsmodus. Andere Programme, Internet und Chats sind blockiert. Die Arbeit wird bei Zeitablauf automatisch abgegeben.</div>${F.map(q=>`<div class="q"><div class="qh"><span>Aufgabe ${esc(q.nr)}</span><span>${esc(q.punkte)} P.</span></div><div>${esc(q.frage)}</div>${q.antwort!=null?`<div class="ans">${esc(q.antwort)}</div>`:""}</div>`).join("")||'<div class="empty">Die Prüfung wird geladen …</div>'}</div></div>`;return;}
+  const [rk,...rp]=lroute.split("-"); const r=LV[rk]?rk:"uebersicht"; const arg=rp.join("-");
+  const navr={abgabe:"abgaben",pruefung:"pruefungen",arbeiten:"aufgaben"}[r]||r; const offen=offeneAufg().filter(h=>h.late||Math.round((dt(h.faellig.split(" ")[0])-dt(j.datum))/864e5)<=1).length; const um=(L().mails||[]).filter(m=>m.ungelesen).length; const neuK=live.abg.filter(a=>a.status==="korrigiert"&&!a.gesehen).length+live.pr.filter(a=>a.status==="korrigiert"&&!a.gesehen).length;
+  el.innerHTML=top+`<div class="lhead"><span class="crest">CR</span><div><b>${PLAN?"Planer":"Schulportal"}</b><small>Covenant Ridge Academy · Kyle Hotchner, Klasse ${esc(L().klasse||"8E")}</small></div></div><div class="lbody"><nav class="lnav">${(PLAN?LNAV.filter(([k])=>!["dokumente","mail"].includes(k)):LNAV).map(([k,t])=>`<button aria-current="${k===navr?"page":"false"}" onclick="lgo('${k}')">${t}${k==="aufgaben"&&offen?`<span class="cnt">${offen}</span>`:k==="mail"&&um?`<span class="cnt">${um}</span>`:k==="lernzeit"&&wartend().length?`<span class="cnt">${wartend().length}</span>`:k==="noten"&&neuK?`<span class="cnt">${neuK}</span>`:""}</button>`).join("")}</nav><main class="lmain">${live.warn?`<div class="lhint">${esc(live.warn)}</div>`:""}${LV[r](arg)}</main></div><div class="lnote">${PLAN?"Was Kyle im Kopf hat: unabhängig davon, ob Handy oder Laptop gerade greifbar sind.":"Angemeldet über das Schulnetz. Nur für schulische Zwecke."}</div>`;
+  {const cur=el.querySelector('.lnav [aria-current="page"]');if(cur&&cur.parentElement.scrollWidth>cur.parentElement.clientWidth){const n=cur.parentElement;n.scrollLeft=cur.offsetLeft-n.clientWidth/2+cur.clientWidth/2;}}
+}
+
+/* ---- Routing und Rendern ---- */
+let route=""; const drafts={};
+function go(r){route=r;try{history.replaceState(null,"",r?"#"+r:location.pathname+location.search)}catch(e){}render();}
+const akkuOf=g=>{const a=live.akku&&live.akku[g];if(a&&typeof a.prozent==="number")return a;return g==="normal"&&typeof D?.jetzt?.akku==="number"&&!live.akku?{prozent:D.jetzt.akku,laedt:false}:null};
+const leer=g=>{const a=akkuOf(g);return a&&a.prozent<=0&&!a.laedt};
+async function laden(){
+  if(!DB){live.warn="Laden geht nur in der veröffentlichten Handy-Seite.";render();return;}
+  if(!hat(G()))return;
+  const g=G(), a=akkuOf(g)||{prozent:50,laedt:false}, j=jetzt();
+  const neu={...(live.akku||{}),[g]:{...a,laedt:!a.laedt,geaendert:`${j.datum} ${j.uhrzeit}`,von_kyle:true}};
+  try{await DB.doc("status/akku").set(neu);live.warn=!a.laedt?"Angesteckt. Schreib im Spielchat kurz, wo du das Handy lädst.":"Ladekabel ab.";}catch(e){live.warn="Das hat nicht geklappt.";}
+  render();
+}
+const BAR=["Kein Netz","▂","▂▄","▂▄▆","▂▄▆█"];
+const netzOf=g=>{const n=live.netz&&live.netz[g];return n||{balken:3,wlan:false}};
+const datenLeer=g=>{const d=live.daten&&live.daten[g];return d&&d.limit_mb&&d.verbraucht_mb>=d.limit_mb};
+const online=g=>{const n=netzOf(g);return n.wlan||(n.balken>0&&!datenLeer(g))};
+const TON={laut:"🔔",vibration:"📳",lautlos:"🔕"};
+const tonOf=g=>(live.modus&&live.modus[g])||(g==="dc"||g==="dc2"?"lautlos":"vibration");
+async function tonWechsel(){
+  if(!DB||!hat(G()))return;
+  const g=G(),order=["laut","vibration","lautlos"],n=order[(order.indexOf(tonOf(g))+1)%3];
+  try{await DB.doc("status/modus").set({...(live.modus||{}),[g]:n});}catch(e){}
+}
+const minNow=()=>{const j=jetzt();const [h,m]=j.uhrzeit.split(":").map(Number);return h*60+m};
+const hm=t=>{const [h,m]=(t||"00:00").split(":").map(Number);return h*60+m};
+function gesperrtZeit(g){const s=live.sperre&&live.sperre[g];if(!s||!s.aktiv)return null;const a=hm(s.von),b=hm(s.bis),n=minNow();const drin=a<=b?(n>=a&&n<b):(n>=a||n<b);return drin?s:null;}
+function sperrBild(s){return `<div class="call"><div class="lab">Bildschirmzeit</div><h2 style="font-size:22px">Gesperrt bis ${esc(s.bis)}</h2><div class="due">${esc(s.grund||"Eingestellt von deinen Eltern")}</div><div class="hint">Anrufe an Mom und Dad gehen trotzdem.</div><div class="btns"><button class="cb" style="background:#1e9a52" onclick="anrufen('mom')">Mom anrufen</button><button class="cb" style="background:#1e9a52" onclick="anrufen('dad')">Dad anrufen</button></div></div>`;}
+function einstellungen(){
+  const g=G(),n=netzOf(g),d=(live.daten&&live.daten[g])||null,s=live.sperre&&live.sperre[g];
+  const pct=d&&d.limit_mb?Math.min(100,Math.round(100*d.verbraucht_mb/d.limit_mb)):null;
+  return bar("Einstellungen")+`<div class="scroll">
+  <div class="card"><div class="ttl">Netz</div><div>${n.balken>0?"Mobilfunk "+BAR[n.balken]+" (4G/LTE)":"Kein Mobilfunk"}${n.wlan?" · WLAN verbunden"+(n.wlan_name?" ("+esc(n.wlan_name)+")":""):""}${n.ort?` · ${esc(n.ort)}`:""}</div>${datenLeer(g)&&!n.wlan?`<div class="due soon">Datenvolumen aufgebraucht: mobil keine Daten mehr.</div>`:""}</div>
+  ${d?`<div class="card"><div class="ttl">Datenvolumen ${esc(d.monat||"")}</div><div>${(d.verbraucht_mb/1024).toFixed(2)} von ${(d.limit_mb/1024).toFixed(1)} GB</div><div style="height:6px;background:var(--panel2);border-radius:3px;margin-top:6px"><div style="height:6px;width:${pct}%;background:${pct>=90?"var(--bad)":"var(--accent)"};border-radius:3px"></div></div></div>`:""}
+  <div class="card"><div class="ttl">Ton</div><div class="tabs" style="padding:6px 0 0">${["laut","vibration","lautlos"].map(m=>`<button aria-pressed="${tonOf(g)===m}" onclick="DB&&DB.doc('status/modus').set({...(live.modus||{}),${JSON.stringify(g)}:'${m}'})">${TON[m]} ${m==="laut"?"Laut":m==="vibration"?"Vibration":"Lautlos"}</button>`).join("")}</div></div>
+  ${g==="normal"?`<div class="card"><div class="ttl">Bildschirmzeit</div><div class="due">${s&&s.aktiv?`Gesperrt ${esc(s.von)}–${esc(s.bis)} · ${esc(s.grund||"eingestellt von deinen Eltern")}`:"Keine Sperrzeit eingestellt."}</div></div>`:""}
+  </div>`;
+}
+const gibtDc=()=>!(live.besitz&&live.besitz.dc&&live.besitz.dc.gibt===false);
+const gibtDc2=()=>!!(D&&D.dc2)&&!(live.besitz&&live.besitz.dc2&&live.besitz.dc2.gibt===false);
+const hat=g=>{if(g==="dc"&&!gibtDc())return false;if(g==="dc2"&&!gibtDc2())return false;const b=live.besitz&&live.besitz[g];if(g==="jack")return !!(b&&b.kyle===true&&b.zugriff!==false);return !(b&&(b.kyle===false||b.zugriff===false))};
+function gesperrt(){
+  if(jk){const b=(live.besitz&&live.besitz.jack)||{};const txt=b.kyle===true?`${esc(JN())} ${b.ort?esc(b.ort):"ist gerade nicht griffbereit"}.`:`Das ist ${esc(JN())}. ${b.bei&&b.bei!=="Jack"?"Gerade hat es "+esc(b.bei)+".":"Jack hat es bei sich."}`;
+    return `<div class="call"><div class="lab">Gesperrt</div><h2 style="font-size:22px">${txt}</h2>${b.seit?`<div class="due">seit ${esc(b.seit)}</div>`:""}<div class="hint">Wenn Jack es dir zeigt oder ausleiht, schreib es im Spielchat.</div><button class="switch" onclick="setDev('normal')">Zurück zu meinem Handy</button></div>`;}
+  const g=G(), b=(live.besitz&&live.besitz[g])||{}, other=g==="dc"||g==="dc2"?"normal":"dc";
+  const wer=b.bei?esc(b.bei):"jemand anderes";
+  const name=GN(g);
+  const txt=b.kyle!==false&&b.zugriff===false?`${name} ${b.ort?esc(b.ort):"ist gerade nicht griffbereit"}.`:(g==="dc"||g==="dc2"?`${name} ist gerade nicht bei dir.${b.bei?` (${wer})`:""}`:`Dein Handy hat gerade ${wer}.`);
+  const tip=b.kyle!==false&&b.zugriff===false?`<div class="hint">Wenn Kyle es hervorholt, schreib es im Spielchat.</div>`:"";
+  return `<div class="call"><div class="lab">Kein Zugriff</div><h2 style="font-size:22px">${txt}</h2>${b.seit?`<div class="due">seit ${esc(b.seit)}</div>`:""}${tip}
+  ${hat(other)?`<button class="switch" onclick="setDev('${other}')">${other==="dc"?(DCN()+" hervorholen"):"Zum normalen Handy"}</button>`:andersWo(other)}${g==="normal"&&hat("dc2")?`<button class="switch" style="margin-top:6px" onclick="setDev('dc2')">${esc(D2N())} hervorholen</button>`:""}</div>`;
+}
+function andersWo(o){const b=(live.besitz&&live.besitz[o])||{};if(b.gibt===false)return "";const n=o==="dc"?DCN():o==="dc2"?D2N():"Normales Handy";const t=b.kyle===false?`${n}: bei ${esc(b.bei||"jemand anderem")}`:(b.zugriff===false?`${n}: ${esc(b.ort||"nicht griffbereit")}`:"");return t?`<div class="due" style="margin-top:14px">${t}</div>`:"";}
+function setDev(d){dc=d==="dc";jk=d==="jack";d2=d==="dc2"&&!!(D&&D.dc2);const p=document.getElementById("phone");p.classList.toggle("dc",dc||d2);p.classList.toggle("jk",jk);$("#sw-handy").setAttribute("aria-pressed",String(!LAP&&!jk));$("#sw-jack").setAttribute("aria-pressed",String(!LAP&&jk));go("")}
+function toggleDc(){setDev(dc?"normal":"dc")}
+function render(){
+  if(!D) return;
+  if(LAP){renderLaptop();return;}
+  const act=document.activeElement, actId=act&&act.id, sel=act&&act.selectionStart;
+  document.querySelectorAll("textarea[id]").forEach(t=>drafts[t.id]=t.value);
+  const j=jetzt();
+  $("#st-time").textContent=j.uhrzeit;
+  {const a=akkuOf(G()), el=$("#st-batt"); el.textContent=a?(a.laedt?"⚡":"")+a.prozent+" %":"–"; el.className="batt"+(a&&a.laedt?" charge":a&&a.prozent<=15?" low":"");}
+  $("#st-mode").textContent=jk?JN():d2?D2N():dc?(D.dc.vpn?.aktiv?DCN()+" · VPN":DCN()):"";
+  {const n=netzOf(G());{const mob=n.balken>0?BAR[n.balken]+" LTE"+(datenLeer(G())&&!n.wlan?" ✕":""):"Kein Netz";$("#st-netz").textContent=n.wlan?(n.balken>0?BAR[n.balken]+" LTE · WLAN":"WLAN"):mob;}$("#st-ton").textContent=TON[tonOf(G())];}
+  if(!dc&&!jk&&!d2&&!hat("normal")&&hat("dc")){dc=true;document.getElementById("phone").classList.add("dc");}
+  const v=$("#view"); let h;
+  if(!hat(G())) h=gesperrt();
+  else if(gesperrtZeit(G())&&!route.startsWith("waehlt-")) h=sperrBild(gesperrtZeit(G()));
+  else if(leer(G())) h=`<div class="call"><div class="lab">Akku leer</div><h2 style="font-size:22px">${GN(G())} ist aus.</h2><div class="due">Steck es ein, um es zu laden.</div><button class="switch" onclick="laden()">Ladekabel anstecken</button></div>`;
+  else if(live.anruf&&live.anruf.status==="klingelt"&&(live.anruf.geraet||"normal")===G()) h=eingehend();
+  else if(route.startsWith("chat-")) h=chat(route.slice(5));
+  else if(route.startsWith("mail-")) h=mailOne(route.slice(5));
+  else if(route.startsWith("waehlt-")) h=waehlt(route.slice(7));
+  else h=({chats,kontakte:kontakteView,kalender,stundenplan,projekte,lernjournal,hausaufgaben,mail,konto,anrufe,foren,briefkasten,tor,werkzeuge,cloud,einstellungen,wallet,markt}[route]||home)();
+  v.innerHTML=h;
+  document.querySelectorAll("textarea[id]").forEach(t=>{if(drafts[t.id])t.value=drafts[t.id];t.addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.shiftKey){e.preventDefault();t.form.requestSubmit();}});});
+  if(actId){const n=document.getElementById(actId);if(n){n.focus();try{n.setSelectionRange(sel,sel)}catch(e){}}}
+  if(route==="kalender"||route==="stundenplan"){const t=v.querySelector(".dayh.today");if(t)t.scrollIntoView({block:"start"});}
+  const cs=document.getElementById("chatscroll"); if(cs) cs.scrollTop=cs.scrollHeight;
+}
+
+async function startLive(){
+  let db=null; try{db=await window.claude?.use?.("db")}catch(e){}
+  if(!db){render();return;}
+  DB=db;
+  const fail=e=>{if(e&&e.code!=="unavailable"){live.warn="Live-Nachrichten sind gerade nicht erreichbar.";render();}};
+  db.collection("nachrichten").orderBy("ts").onSnapshot(s=>{live.msgs=s.docs.map(d=>({id:d.id,...d.data()}));render()},fail);
+  db.collection("anrufe").orderBy("ts").onSnapshot(s=>{live.anrufe=s.docs.map(d=>({id:d.id,...d.data()}));render()},fail);
+  db.doc("status/gelesen").onSnapshot(s=>{if(!gelWriting){live.gel={...(s.exists?s.data():{}),...live.gel};}render()},fail);
+  db.doc("status/zeit").onSnapshot(s=>{live.zeit=s.exists?s.data():null;render()},fail);
+  db.doc("status/anruf").onSnapshot(s=>{live.anruf=s.exists?s.data():null;render()},fail);
+  db.collection("lernjournal").onSnapshot(s=>{live.lj=s.docs.map(d=>({id:d.id,...d.data()}));render()},fail);
+  db.doc("status/akku").onSnapshot(s=>{live.akku=s.exists?s.data():null;render()},fail);
+  db.collection("btc").onSnapshot(s=>{live.btc=s.docs.map(d=>({id:d.id,...d.data()}));render()},fail);
+  db.doc("status/netz").onSnapshot(s=>{live.netz=s.exists?s.data():{};render()},fail);
+  db.doc("status/sperre").onSnapshot(s=>{live.sperre=s.exists?s.data():{};render()},fail);
+  db.doc("status/modus").onSnapshot(s=>{live.modus=s.exists?s.data():{};render()},fail);
+  db.doc("status/daten").onSnapshot(s=>{live.daten=s.exists?s.data():{};render()},fail);
+  db.collection("abgaben").onSnapshot(s=>{live.abg=s.docs.map(d=>({id:d.id,...d.data()}));render()},fail);
+  db.collection("arbeit").onSnapshot(s=>{live.arbeit=s.docs.map(d=>({id:d.id,...d.data()}));render()},fail);
+  db.collection("pruefungen").onSnapshot(s=>{live.pr=s.docs.map(d=>({id:d.id,...d.data()}));render()},fail);
+  db.doc("status/besitz").onSnapshot(s=>{live.besitz=s.exists?s.data():{};render()},fail);
+  render();
+}
+const fromHash=()=>{const h=(location.hash||"").slice(1);if(h==="planer"||h.startsWith("planer-")){setLap(true,h.slice(7),true);}else if(h==="laptop"||h.startsWith("laptop-")){setLap(true,h.slice(7));}else{route=h;if(LAP)setLap(false);else render();}};
+fetch("daten.json",{cache:"no-store"}).then(r=>r.json()).then(j=>{D=j;fromHash();startLive();})
+  .catch(()=>{$("#view").innerHTML='<div class="empty">Die Handydaten konnten nicht geladen werden.</div>'});
+window.addEventListener("hashchange",fromHash);
+</script>

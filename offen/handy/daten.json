@@ -1,0 +1,304 @@
+{
+ "_hinweis": "Grundgerüst. Jede Liste zeigt ein leeres Beispielelement mit allen Feldern; bei der Vorbereitung durch echte Einträge ersetzen oder leeren. Feldbedeutungen: CLAUDE.md 6b und regie/oberflaechen.md.",
+ "jetzt": {
+  "datum": "",
+  "uhrzeit": "",
+  "wochentag": "",
+  "akku": 0
+ },
+ "kontakte": [
+  {
+   "id": "",
+   "name": "",
+   "bild": "",
+   "gross": ""
+  }
+ ],
+ "chats": [
+  {
+   "mit": "",
+   "nachrichten": [
+    {
+     "von": "",
+     "datum": "",
+     "uhrzeit": "",
+     "text": "",
+     "gelesen": false
+    }
+   ],
+   "gruppe": false
+  }
+ ],
+ "mails": [
+  {
+   "von": "",
+   "betreff": "",
+   "text": "",
+   "datum": "",
+   "uhrzeit": "",
+   "ungelesen": false,
+   "id": ""
+  }
+ ],
+ "kalender": [
+  {
+   "datum": "",
+   "von": "",
+   "bis": "",
+   "titel": "",
+   "wer": ""
+  }
+ ],
+ "hausaufgaben": [
+  {
+   "fach": "",
+   "aufgabe": "",
+   "faellig": "",
+   "erledigt": false,
+   "lehrkraft": ""
+  }
+ ],
+ "lernjournal": [
+  {
+   "datum": "",
+   "uhrzeit": "",
+   "fach": "",
+   "lehrkraft": "",
+   "text": "",
+   "gelesen": {
+    "mom": false,
+    "dad": false
+   }
+  }
+ ],
+ "konto": {
+  "karte": "",
+  "stand": 0,
+  "buchungen": [
+   {
+    "datum": "",
+    "uhrzeit": "",
+    "text": "",
+    "betrag": 0
+   }
+  ]
+ },
+ "anrufe": [
+  {
+   "mit": "",
+   "datum": "",
+   "uhrzeit": "",
+   "richtung": "",
+   "verpasst": false,
+   "dauer": ""
+  }
+ ],
+ "benachrichtigungen": [],
+ "dc": {
+  "name": "",
+  "kontakte": [
+   {
+    "id": "",
+    "name": ""
+   }
+  ],
+  "chats": [
+   {
+    "mit": "",
+    "ungelesen": 0,
+    "nachrichten": [
+     {
+      "von": "",
+      "datum": "",
+      "uhrzeit": "",
+      "text": "",
+      "gelesen": false
+     }
+    ]
+   }
+  ],
+  "foren": [
+   {
+    "name": "",
+    "bereich": "",
+    "nick": "",
+    "threads": [
+     {
+      "titel": "",
+      "antworten": 0,
+      "letzte": ""
+     }
+    ]
+   }
+  ],
+  "briefkasten": [],
+  "tor": {
+   "lesezeichen": [],
+   "verlauf": [
+    {
+     "datum": "",
+     "titel": ""
+    }
+   ]
+  },
+  "werkzeuge": [],
+  "cloud": {},
+  "vpn": {
+   "aktiv": false,
+   "server": ""
+  },
+  "anrufe": [],
+  "wallet": {
+   "name": "",
+   "adresse": "",
+   "start_btc": 0,
+   "guthaben_btc": 0,
+   "kurs_usd": {},
+   "transaktionen": []
+  },
+  "markt": {
+   "plattform": "",
+   "verkaeufer": "",
+   "bewertung": 0,
+   "bewertungen": 0,
+   "angebote": [],
+   "regeln": ""
+  },
+  "ich_bild": "",
+  "nummer": "",
+  "_hinweis": "Geheimgerät der Spielfigur (optional). Gibt es keins: status/besitz.dc = {gibt:false}. Name, Währung und Inhalte bei der Vorbereitung festlegen."
+ },
+ "stundenplan": {
+  "Montag": [
+   [
+    "07:45",
+    "08:35",
+    "Fach (Lehrkraft)"
+   ]
+  ],
+  "Dienstag": [
+   [
+    "07:45",
+    "08:35",
+    "Fach (Lehrkraft)"
+   ]
+  ],
+  "Mittwoch": [
+   [
+    "07:45",
+    "08:35",
+    "Fach (Lehrkraft)"
+   ]
+  ],
+  "Donnerstag": [
+   [
+    "07:45",
+    "08:35",
+    "Fach (Lehrkraft)"
+   ]
+  ],
+  "Freitag": [
+   [
+    "07:45",
+    "08:35",
+    "Fach (Lehrkraft)"
+   ]
+  ]
+ },
+ "projekte": [
+  {
+   "fach": "",
+   "name": "",
+   "stand": "",
+   "naechstes": ""
+  }
+ ],
+ "hintergrund": "",
+ "ich_bild": "",
+ "laptop": {
+  "adresse": "",
+  "dokumente": [
+   {
+    "name": "",
+    "fach": "",
+    "stand": "",
+    "geaendert": "",
+    "geteilt": ""
+   }
+  ],
+  "mails": [
+   {
+    "von": "",
+    "betreff": "",
+    "text": "",
+    "datum": "",
+    "uhrzeit": "",
+    "ungelesen": false
+   }
+  ],
+  "noten": [
+   {
+    "fach": "",
+    "titel": "",
+    "art": "",
+    "note": "",
+    "prozent": 0
+   }
+  ],
+  "klasse": ""
+ },
+ "jack": {
+  "name": "",
+  "ich_bild": "",
+  "kontakte": [
+   {
+    "id": "",
+    "name": "",
+    "bild": "",
+    "gross": ""
+   }
+  ],
+  "chats": [
+   {
+    "mit": "",
+    "nachrichten": [
+     {
+      "von": "",
+      "datum": "",
+      "uhrzeit": "",
+      "text": "",
+      "gelesen": false
+     }
+    ]
+   }
+  ],
+  "anrufe": [],
+  "hintergrund": "",
+  "_hinweis": "Zweites Handy (Geschwister/Freund). Feldname 'jack' ist technisch fest in index.html; Anzeigename steht in 'name'."
+ },
+ "dc2": {
+  "name": "",
+  "nummer": "",
+  "kontakte": [
+   {
+    "id": "",
+    "name": ""
+   }
+  ],
+  "chats": [],
+  "anrufe": []
+ },
+ "geloescht_archiv": [
+  {
+   "geraet": "",
+   "mit": "",
+   "von": "",
+   "datum": "",
+   "uhrzeit": "",
+   "text": "",
+   "gelesen": false,
+   "geloescht_auf": [],
+   "geloescht_am": ""
+  }
+ ]
+}
