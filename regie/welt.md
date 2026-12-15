@@ -94,6 +94,7 @@ Was nur die Spielleitung wissen darf (wer lügt, wer zur Gegenseite gehört, was
 - **Den Wolf unterdrücken:** Ein innerer Wolf lässt sich eine Zeit lang unterdrücken (vielleicht auch mit Medikamenten, OFFEN), in der Pubertät bricht er sich aber zwangsläufig Bahn.
 - **Wölfe riechen Wölfe:** Rudelmitglieder jedes Rudels riechen den Wolf in einem anderen, ausser er ist als Mensch getarnt (Mimik).
 - **Rudelmarke:** Jedes Rudel hat eine eigene Marke, eigene Pheromone. Wölfe riechen, ob jemand zu ihnen gehört; mit Erfahrung erkennt man auch, zu welchem fremden Rudel jemand gehört. Wölfe können der Fährte eines einzelnen Wolfs folgen, wenn sie seinen Geruch haben.
+- **Vielfalt** (Spielerfestlegung 15.12.2026): Die Blutlinie steckt im Wolf, nicht in der Herkunft des Menschen. Die Rudel sind uralt und über die ganze Welt verteilt; ihre Mitglieder sind so vielfältig wie die Menschen: alle Hautfarben und Herkünfte, in jedem Rudel, auch bei den Blacks. Für Wölfe zählen Rudelgeruch und Rang, nicht das Aussehen; Hautfarbe spielt unter ihnen keine Rolle. Der Rassismus der Wölfe ist Rudelrassismus (gegen fremde Rudel, Blutlinien, tiefen Rang). Die Spielleitung besetzt Figuren in Rudeln, Akademie und Stadt bewusst divers.
 
 ### Blutlinie Black (Rudel von Magnus Black; Spielerfestlegung 15.12.2026)
 - **Offizielle Gabe: Mondmacht.** Die Blacks beziehen ihre Energie aus dem Mond.
