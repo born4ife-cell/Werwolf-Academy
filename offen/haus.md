@@ -7,6 +7,14 @@ Grundriss und feste Einrichtung, **verbindlich**. William kennt davon zu Beginn 
 - **Privatgemächer** (Magnus, später William) und **allgemeine Räume** sind getrennt.
 - Dort arbeiten (wohnen aber nicht): menschliche Diener (putzen, kochen, Wäsche), die alte Haushälterin Agata, Magnus' rechte Hand Dario (Beta), der Trainer und Leibwächter Kaspar. Nachts ist Magnus allein im Haus.
 
+## Räume, wie sie im Spiel beschrieben wurden (verbindlich)
+**Spielerfestlegung 15.12.2026:** Jeder Raum des Anwesens, der im Spiel zum ersten Mal beschrieben wird, kommt sofort hierher, damit er immer gleich aussieht. Spätere Beschreibungen halten sich daran; Änderungen nur als Zustand (unten).
+
+- **Grosse Halle** (Kap. 1, 27.9.): so hoch, dass die Decke im Dunkeln verschwindet; Steinboden; kalter Kamin, so gross, dass ein Auto darin parken könnte; schwarze Holztreppe nach oben; zwei leere Rüstungen auf Sockeln neben dem Durchgang zum Ostflügel; gegenüber das schwere Tor zur Vorderseite; hohes Fenster, durch das bei Gewitter der Blitz die Halle erhellt. Links von der Treppe geht es in den Westflügel.
+- **Gang Ostflügel** (Kap. 1): lang, Steinboden, Bilder an den Wänden; verbindet Arbeitszimmer und Halle.
+- **Magnus' Arbeitszimmer** (Kap. 1): Ledersessel, Schreibtisch so gross wie ein Bett, grüne Schreibtischlampe, ein Glas mit einem Rest dunklem Getränk; Teppich; Fenstertür zur Terrasse mit Vorhang. Riecht überall nach Magnus (Leder, Holz, Rauch).
+- **Küche** (Westflügel, Kap. 1): gross wie eine Restaurantküche; Kupfertöpfe hängen an einem Balken unter der Decke; Arbeitsfläche aus Marmor in der Mitte, davor Holzhocker; gewaltiger Gasherd; grosser Kühlschrank und Vorratskammer; Lichtschalter an der Wand neben der Tür; hinten die Tür nach draussen zu den Kräuterbeeten, Fenster zum Kräutergarten. Peinlich aufgeräumt, jeder Lappen gefaltet: Agatas Reich.
+
 ## Lage und Gelände (Festlegung der Spielleitung, 15.12.2026)
 - Auf dem Hügel nördlich über der Stadt. Zufahrt von der Stadt her: Serpentinen, schwarzes Eisentor mit Kamera, Kiesallee mit Zypressen (ca. 300 m).
 - Rückseite: Felsen und Klippe zum Meer (ca. 40 m Absturz). Ein schmaler Pfad von der Bucht unten führt an der Klippe entlang bis zur **alten Gartenmauer** (Bruchstein, ca. 4 m hoch, Efeu, oben rostige Eisenspitzen). Dahinter der verwilderte alte Garten (Steineichen, ein trockener Brunnen, Rosmarin, Statuen ohne Köpfe).
@@ -32,4 +40,5 @@ Grundriss und feste Einrichtung, **verbindlich**. William kennt davon zu Beginn 
 - WLAN im ganzen Haupthaus («ANW-BLK», Passwort nur Magnus und Dario). Mobilfunk gut, ausser im Keller.
 
 ## Aktueller Zustand, verbindlich
-- Sa 27.9., 23:35: Gewitter, Regen. Haus dunkel, nur das Arbeitszimmer im Ostflügel ist erleuchtet, die Fenstertür zur Terrasse steht offen. Alle Angestellten sind nach Hause gegangen.
+- Sa 27.9., ca. 23:55: Magnus und William in der Küche, Licht an. Auf dem Herd wärmt ein Eintopf (Fleisch und Bohnen, von Agata). Auf der Arbeitsfläche: Brett mit Brot, Käse, Schinken, Oliven, Krug Wasser, Glas Milch. Der Kasten (offen) und der Ring sind bei Magnus. Fenstertür des Arbeitszimmers steht noch offen, Lampe brennt; nasse Spuren auf Teppich und Steinboden vom Arbeitszimmer bis zur Halle.
+- *(überholt)* - Sa 27.9., 23:35: Gewitter, Regen. Haus dunkel, nur das Arbeitszimmer im Ostflügel ist erleuchtet, die Fenstertür zur Terrasse steht offen. Alle Angestellten sind nach Hause gegangen.
