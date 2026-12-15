@@ -25,6 +25,8 @@ Spielerlesbar. Kanon der Akademie. **OFFEN** wird beim «Welt bauen» mit Raffae
 - Sitzen die Rudel getrennt oder gemischt? Gelten Ränge auch im Klassenzimmer (Alpha-Kinder, Welpen, Jungwölfe)? Rivalität zwischen den Rudeln?
 - Sind Spielfigur und zweite Hauptfigur in derselben Klasse? (In Criminal Minds getrennt; das schafft eigene Welten und Begegnungen in den Wahlfächern.)
 
+**Die verfeindeten Rudel am ersten Tag** (Spielerfestlegung 15.12.2026): Mindestens eines ist **wild und gewalttätig**, setzt offen auf Gewalt und liebt den Kampf. Namen, Gaben, Moral und alles Weitere legt die Spielleitung fest.
+
 ## A3. Fächer und Unterricht
 **Festgelegt (Spielerfestlegung 15.12.2026):** Der Tag besteht aus vier Teilen:
 - **Normale Fächer** wie an einer Eliteschule (Mathe, Sprachen, Geschichte, Naturwissenschaften), nach aussen glaubwürdig.
