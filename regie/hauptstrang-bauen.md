@@ -12,7 +12,7 @@ Vor dem Entwurf liest die Spielleitung: `regie/erzaehlstruktur.md` (Abschnitt 5)
 | **A. Wahrheit** | Was wirklich geschehen ist und geschieht, vollständig, ohne Rücksicht darauf, was jemand weiss. |
 | **B. Gegenseite** | Wer, warum (starke Gründe, eigene Wunden, viel zu verlieren), Mittel, Grenzen, Schwächen, Fehler, die sie machen wird. Was sie über die Spielfigur und ihre Familie weiss. |
 | **C. Ablauf** | Was die Gegenseite von sich aus tut, in Stufen, mit Ursache und Wirkung. Jede Stufe näher, persönlicher, schwerer abzustreiten. Kein starrer Tag-für-Tag-Fahrplan; Reihenfolge der Ursachen, nicht Uhrzeiten. |
-| **D. Fixpunkte** | Wenige Ereignisse, die geschehen, egal was die Spielfigur tut (Wann genau, legt die Spielleitung im Spiel fest und schreibt es ins Logbuch). |
+| **D. Fixpunkte** | *(Werwolf-Academy, Staffel 1: Williams Herkunft wird im ersten Viertel bekannt, `regie/welt.md` W10.)*  Wenige Ereignisse, die geschehen, egal was die Spielfigur tut (Wann genau, legt die Spielleitung im Spiel fest und schreibt es ins Logbuch). |
 | **E. Wege zur Spielfigur** | Mehrere Wege, wie der Hauptstrang zu ihr kommt oder sie zu ihm; jede Woche mehrere offen, mindestens einer erreicht sie dort, wo sie ohnehin ist (Akademie, Zuhause, Rituale, Handy). Nie ein Zufall. |
 | **F. Hinweise und Fairness** | Welche Spuren es gibt, wo, für wen lesbar. Welche nur die Spielfigur deuten kann (ihr Denken, ihre Sinne, ihre Fähigkeit). Falsche Fährten. Was die Gegenseite nicht weiss. |
 | **G. Grenzen** | Die Grenzen aus `regie/welt.md` W9 und D11, konkret für diesen Hauptstrang: wer verletzt werden darf, wer sterben darf, was nie gezeigt wird. |

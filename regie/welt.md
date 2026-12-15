@@ -196,6 +196,7 @@ Je eine Stammakte pro Figur mit Gewicht.
 - **Immer gelten die Grenzen der Spielleitung** (`regie/regie.md` D11): keine sexuellen Inhalte mit Minderjährigen, keine sexuelle Gewalt an Kindern; Gewalt direkt und unbequem, aber nicht genüsslich ausgemalt; keine echten Anleitungen.
 
 ## W10. Staffel
+**Festgelegt (Spielerfestlegung 15.12.2026): Williams Herkunft wird bekannt**, eher früher als später, irgendwo im **ersten Viertel** der Staffel (etwa bis Kapitel 7 oder 8). Ob Magnus es bewusst offenlegt, ob William sich verrät oder ob das Rudel seiner Mutter ihn findet, entscheidet die Spielleitung geheim (Fixpunkt in `geheim/hauptstrang.md`, D). Die Tarnung als Neffe trägt also nur den Anfang.
 **Festgelegt (Spielerfestlegung 15.12.2026): Erste Szene.** William klettert ins Anwesen von Magnus Black. Er trägt die Kleidung mit den magischen Fasern, die seinen Wolfsgeruch unterdrücken; Magnus hält ihn im ersten Moment für einen Menschen. Magnus stellt ihn. Dass jemand in dieses Anwesen eindringt, ist wahrscheinlich noch nie vorgekommen. William hat nur seinen Rucksack dabei.
 **Festgelegt (Spielerfestlegung 15.12.2026): Umfang.** Etwa **30 Kapitel**. Jedes Kapitel ist eine Sitzung und darf das Kontextfenster von etwa 1 Million Tokens ausschöpfen (`.claude/settings.json`; nie über eine Verdichtung hinweg spielen). Davon ist nur ein Teil Spieltext; der Rest sind Regie, Dateien und Agents. Richtwert für den Spieltext: etwa 10'000 bis 15'000 Wörter pro Kapitel, also rund 300'000 bis 450'000 Wörter für die Staffel.
 **OFFEN**
