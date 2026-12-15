@@ -69,6 +69,13 @@ Je Lehrkraft mit Gewicht eine Stammakte oder ein Abschnitt in `regie/figuren/aka
 - Wortgenau im Live-Speicher (`lernjournal`) und in `offen/kalender.md`.
 - **Abendritual** (optional, aus Criminal Minds): Nach dem Abendessen bespricht die Familie kurz Lernjournal, Aufgaben, Abgaben. Wenn nichts ist, zwei Minuten. Fehlende Einträge und Konflikte sind Zündstoff.
 
+### Lernjournal bei William (Spielerfestlegung 15.12.2026)
+- **Magnus liest jeden Eintrag sofort.** Ein schlechter kommt am selben Abend auf den Tisch.
+- **Auch der Beta liest mit** und meldet, wenn Magnus unterwegs ist.
+- **Jeder negative Eintrag hat zu Hause Folgen**, nach Magnus' Kodex.
+- **Lehrkräfte schreiben vorsichtig:** Sie wissen, dass der «Neffe» zu Magnus gehört. Manche schreiben darum besonders vorsichtig, manche gerade nicht.
+- Auf der Handy-Seite heissen die Lesebestätigungen technisch `mom` und `dad`; bei der Vorbereitung auf «Magnus» und «Beta» (bzw. seinen Namen) umbenennen.
+
 ## A8. Abgaben, Prüfungen, Noten
 - Ablauf fest (CLAUDE.md 6b, Laptop): Raffael entscheidet, wann gearbeitet wird; die Spielleitung, wie viel und wie gut; die Lehrkraft korrigiert fair in ihrem Charakter; kein Zufall.
 - **Kompensationsaufgaben:** Fehlt die Spielfigur (krank, beurlaubt), lädt jede Lehrkraft für jede verpasste Lektion eine Aufgabe ins Portal, Frist mindestens eine Woche. *(aus Criminal Minds übernommen; Raffael kann streichen)*
