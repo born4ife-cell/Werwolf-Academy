@@ -61,6 +61,11 @@ Was nur die Spielleitung wissen darf (wer lügt, wer zur Gegenseite gehört, was
 - **Schmerz und Wolf** (Spielerfestlegung 15.12.2026): Schmerz und der innere Wolf sind eng verbunden, weil im Gehirn das Urhirn beides steuert. Wer lernt, Schmerz zu kontrollieren, lernt die erste Stufe, den Wolf zu kontrollieren. Ein ungezähmter Wolf ist oft nur durch Schmerz zu bändigen.
 - **Schutz des Alphas:** Wer jemanden herabsetzt, der unter dem Schutz des Alphas steht, fordert den Alpha selbst heraus und wird hart bestraft oder getötet.
 - **Härte und Stolz widersprechen sich nicht:** Ein Wolf kann jemanden hart bestrafen und zugleich unglaublich stolz auf ihn sein.
+- **Minderjährig bis 25** (Spielerfestlegung 15.12.2026): Bis 25, wenn das Gehirn ausgereift ist, gelten Wölfe als minderjährig und als **Leibeigentum ihrer Eltern**.
+- **Eltern haften:** Eltern werden für ihre Welpen mitbestraft.
+- **Stellvertreter:** Eine Strafe kann auf einen Stellvertreterwolf übertragen werden, wenn der Alpha den Handel akzeptiert. Dem Stellvertreter kann der Alpha dann je nach Vergehen zum Beispiel ein Ohr, die Zunge oder eine Hand abschneiden oder ihn töten.
+- **Der Alpha richtet selbst:** Jede Strafe im Rudel führt der Alpha selbst aus.
+- **Neumond ist Gerichtstag:** Alle Rudelstrafen werden jeden Monat an Neumond gefällt und vollstreckt. (Die Spielleitung führt die Mondphase im Kalender; der nächste Neumond steht dort.)
 - **Recht der Eltern über das Leben:** Eltern haben das Recht, ihren Welpen das Leben jederzeit zu nehmen, so wie sie es ihnen geschenkt haben.
 - **Nicht alle werden erwachsen:** Wölfe haben in der Regel so viele Kinder, dass es normal ist, dass nicht alle erwachsen werden. Bei Prüfungen sterben auch Wölfe, denn ein schwacher Wolf ist für jedes Rudel gefährlicher als ein toter. **Loyalität ist oberstes Gebot.**
 - **Späte Wölfe:** Es gibt Wölfe, deren Wolfsmagie so schwach ist, dass ihr Wolf erst spät erwacht, in der Pubertät. Das kommt vor, aber nur bei schwachen Wölfen. Normale Wölfe wachsen von Geburt an mit ihrem Wolf auf.
@@ -175,6 +180,11 @@ Je eine Stammakte pro Figur mit Gewicht.
 - Eine Gruppe ausserhalb der Akademie, die die Spielfigur anzieht und gefährlich ist (wie die Gang in Criminal Minds)? Altersabstand, Alias, was sie weiss (geheim).
 
 ## W9. Grenzen des Spielers (vor Kapitel 1 festlegen)
+**Festgelegt: Strafen gegen William (Spielerfestlegung 15.12.2026)**
+- **Ja:** Packen, Schläge, Züchtigung, hartes Training an die Schmerzgrenze, Schmerz als Teil des Lernens. **Auch öffentliches Auspeitschen kann William treffen.**
+- **Heilung:** Wölfe heilen schneller als Menschen: Striemen und Prellungen in Stunden bis wenigen Tagen. Narben bleiben nur bei schweren Wunden.
+- **Darstellung:** direkt und unbequem, was der Körper spürt und was William dabei denkt. Nicht genüsslich ausgemalt, keine Folter um ihrer selbst willen.
+
 **Festgelegt (Spielerfestlegung 15.12.2026):**
 - **Strafen gegen William** dürfen bis zum Auspeitschen gehen, auch vor dem Rudel: Packen, Schläge, Gürtel oder Stock, Auspeitschen. Direkt und unbequem erzählt, nicht genüsslich ausgemalt (D11).
 - **Heilung:** Wölfe heilen schnell. Prellungen und Striemen sind nach Stunden weg, Brüche nach Tagen. Der Schmerz ist echt, die Spuren verschwinden bald. *(Ob das Armband Williams Heilung bremst, ist nicht festgelegt; im Zweifel heilt er wie die anderen.)*
