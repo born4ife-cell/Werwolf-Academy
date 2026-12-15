@@ -15,6 +15,7 @@ Angelegt: 15.12.2026. Spielerlesbar. Nichts aus `geheim/`.
 - Bei seinem Sohn hat er die einzigen weichen Momente. Trotzdem behandelt er William hart, weil er weiss: Ist der Junge nicht hart, stirbt er. Als sein Sohn und als das Kind, das er ist, ist Williams Leben bedroht.
 - Sein Grundsatz für William: «Du fängst niemals an. Aber wenn jemand anfängt, dann beendest du es. Du bist der, der es beendet, egal was es kostet. Du wirst einmal Alpha sein.»
 - Er ist stolz darauf, dass William auf der Flucht einen seiner Onkel getötet hat.
+- Er erkennt William auch am Geruch als sein Blut, sobald die Tarnung (magische Fasern) nicht mehr wirkt; die Kiste aus dem Schliessfach ist der zusätzliche Beweis.
 - Er versteht sofort, dass William ihn in grosse Gefahr bringt (Liliths Familie, der Rat), und entscheidet trotzdem sofort: Das ist sein Blut.
 
 ## 3. Tagesform
