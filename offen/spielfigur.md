@@ -1,6 +1,6 @@
 # Was die Spielfigur weiss und hat
 
-Deutsch, nur was William weiss. Stand: Samstag, 27. September, 23:35 (Beginn Kapitel 1).
+Deutsch, nur was William weiss. Stand: Sonntag, 28. September, ca. 01:38 (Ende Kapitel 1). Älteres, das nicht mehr gilt, ist mit «(überholt)» markiert.
 
 ## Wer ich bin (Kurzfassung)
 - William, etwa 15. Bis vor wenigen Wochen dachte ich, ich sei ein Mensch. Ich bin mit Mama alle paar Monate umgezogen, falsche Namen, neue Schulen, nie lange irgendwo. Zuletzt in **Varnholm**, einer Hafenstadt im Norden.
@@ -9,20 +9,20 @@ Deutsch, nur was William weiss. Stand: Samstag, 27. September, 23:35 (Beginn Kap
 - Mamas Nachname, den ich nie wissen durfte: **Morvan**. Ich habe ihn gehört, als ihre Brüder sie so nannten.
 
 ## Was ich besitze
-- **Rucksack** (alles, was ich habe): der Kasten (in ein Tuch gewickelt), Mamas Brief, Magnus' Pullover im Vakuumbeutel (einmal geöffnet, mit Klebeband wieder zu), Bargeld 4'850 € (unter dem Innenfutter), zwei Karten auf falsche Namen (im Portemonnaie), eine halbe Flasche Wasser, ein Schokoriegel, ein Ersatz-T-Shirt.
-- **Handy:** keins. *(Spielerfestlegung 15.12.2026: Mama hat mein Prepaid-Handy am 24.9. in der Wohnung zerstört, als sie das Rudel spürte, damit niemand gefunden wird, der uns je geholfen hat.)*
-- **Kleidung:** was ich trage, alles von Mama: schwarzer Hoodie, dunkelblaue Hose, alte Turnschuhe. Mama sagte, die Fasern verstecken meinen Geruch.
-- **Zweiter Brief von Mama, für Magnus** (Spielerfestlegung 15.12.2026): eigener Umschlag im Rucksack, mit Blutsmagie verschlossen, ich durfte ihn nicht öffnen. Mama: Darin steht alles, was er «dringend über meine Erziehung» wissen muss.
+- **Rucksack** (steht seit So 28.9. in der Küche; *Kasten und zweiter Brief sind nicht mehr drin, sie sind bei Magnus*): ursprünglich der Kasten (in ein Tuch gewickelt), Mamas Brief, Magnus' Pullover im Vakuumbeutel (einmal geöffnet, mit Klebeband wieder zu), Bargeld 4'850 € (unter dem Innenfutter), zwei Karten auf falsche Namen (im Portemonnaie), eine halbe Flasche Wasser, ein Schokoriegel, ein Ersatz-T-Shirt.
+- **Handy:** keins. *(Spielerfestlegung 15.12.2026: Als ich am 24.9. nach Hause kam, kurz bevor ihre Brüder mich überwältigten, hat Mama mir in der Wohnung das Handy aus der Hand genommen und auf den Boden geschmettert, damit niemand gefunden wird, der uns je geholfen hat.)*
+- *(überholt, Kleidung ist bei Magnus zur Wäsche)* **Kleidung:** was ich trage, alles von Mama: schwarzer Hoodie, dunkelblaue Hose, alte Turnschuhe. Mama sagte, die Fasern verstecken meinen Geruch.
+- *(überholt: habe ich Magnus gegeben, er hat ihn gelesen)* **Zweiter Brief von Mama, für Magnus** (Spielerfestlegung 15.12.2026): eigener Umschlag im Rucksack, mit Blutsmagie verschlossen, ich durfte ihn nicht öffnen. Mama: Darin steht alles, was er «dringend über meine Erziehung» wissen muss.
 - **Kette mit Stein** von Mama (versteckt, wer oder was ich bin). *Seit So 28.9., 00:58, bei Magnus.*
 - Kein Messer mehr (auf der Flucht weggeworfen).
 - Karte und Konto: `offen/aufzeichnungen/konto.md`.
 
 ## Was ich weiss
 ### Über meine Familie
-- **Magnus Black** ist mein Vater. Er wohnt im grossen Haus über Porto Scuro. Er weiss nicht, dass es mich gibt (Brief).
+- **Magnus Black** ist mein Vater. Er wohnt im grossen Haus über Porto Scuro. *(überholt: «Er weiss nicht, dass es mich gibt»; er weiss es seit So 28.9.)*
 - Mama hat mich seit ich klein war darauf vorbereitet, ihn zu finden, wenn sie nicht mehr da ist.
 - Der Schwur, den Mama mir beigebracht hat: «Blut von meinem Blut, Knochen von meinem Knochen, Wolf von meinem Wolf.» Laut Brief weiss Magnus, von wem ich ihn habe.
-- **Mamas Familie (Morvan)** wird mich nicht in Ruhe lassen (Brief). Warum, soll Magnus erklären.
+- **Mamas Familie (Morvan)** wird mich nicht in Ruhe lassen (Brief). Warum, soll Magnus erklären. *(zum Teil überholt: Magnus hat die Grundlagen erklärt, siehe unten)*
 - Mamas Brüder: Ich kenne drei Gesichter und Stimmen. Der Älteste (gross, ruhig, graue Schläfen, sehr höflich) hat sie getötet. Den zweiten habe ich auf der Flucht getötet (Treppe in einem Lagerhaus). Der Jüngste hat mich auf der Flucht eingeholt und nichts getan; ich glaube, er war zu langsam. Ihre Namen habe ich nicht sicher behalten.
 - Mama hat mir regelmässig eine Spritze gegeben, «gegen das Fieber». Jetzt weiss ich, dass sie den Wolf unterdrückt hat. Zuletzt wirkte sie nicht mehr.
 - Mamas Brüder nannten sie «Schwesterherz» und mich «Bastard» und «verbotene Kreuzung». Was das heisst, weiss ich nicht. Sie wollten herausfinden, welche Kräfte in mir stecken.
@@ -39,7 +39,7 @@ Deutsch, nur was William weiss. Stand: Samstag, 27. September, 23:35 (Beginn Kap
 - Wenn ich die Kraft benutze (das Licht), passiert etwas Schlimmes: Danach haben sie uns gefunden. Ich glaube, sie haben uns deswegen gefunden.
 ### Über das, was gerade vorgeht
 - Ich bin seit Mittwochnacht unterwegs, kaum geschlafen.
-- Der Kasten öffnet sich nur mit meinem und Magnus' Blut. Ich weiss nicht, was drin ist.
+- *(überholt)* Der Kasten öffnet sich nur mit meinem und Magnus' Blut. Ich weiss nicht, was drin ist. *(Jetzt: geöffnet; ich habe oben einen Siegelring und ein gefaltetes Blatt gesehen.)*
 - Die Karten laufen auf Namen, «die man kennt, wenn man mich kennt» (Brief).
 
 ## Was ich glaube oder vermute (darf falsch sein)
@@ -48,8 +48,8 @@ Deutsch, nur was William weiss. Stand: Samstag, 27. September, 23:35 (Beginn Kap
 - Wölfe sind Leute, die schneller und stärker sind und sich für etwas Besseres halten.
 
 ## Aktueller Zustand, verbindlich
-- So 28.9., ca. 01:38: schlafe in meinem Zimmer neben Magnus (Bett schräg, Tür offen), im grauen T-Shirt von Magnus; die Hose liegt unter der Decke.
-- Sa 27.9., ca. 23:45: in der grossen Halle des Anwesens, vor Magnus. Rucksack hat Magnus abgenommen. Kasten (kleiner Holzkasten, Wolfskopf auf dem Deckel mit einer Nadel daran, dünnes Loch im Deckel; so hat Mama es mir einmal erklärt, als sie mir den Schlüssel gab) mit meinem und Magnus' Blut geöffnet; oben ein alter Siegelring (hat Magnus genommen), darunter ein gefaltetes Blatt. Kleiner Stich im linken Daumen.
+- So 28.9., ca. 01:38: schlafe in meinem Zimmer neben Magnus (Bett schräg, Tür offen), im grauen T-Shirt von Magnus; die Hose liegt unter der Decke. Meine Schuhe liegen im Bad auf dem Boden (nass, voller Schlamm). Meine Kleider hat Magnus mitgenommen, Agata wäscht sie morgen.
+- *(überholt)* Sa 27.9., ca. 23:45: in der grossen Halle des Anwesens, vor Magnus. Rucksack hat Magnus abgenommen. Kasten (kleiner Holzkasten, Wolfskopf auf dem Deckel mit einer Nadel daran, dünnes Loch im Deckel; so hat Mama es mir einmal erklärt, als sie mir den Schlüssel gab) mit meinem und Magnus' Blut geöffnet; oben ein alter Siegelring (hat Magnus genommen), darunter ein gefaltetes Blatt. Kleiner Stich im linken Daumen.
 - So 28.9., ca. 00:58: In der Badewanne im Bad neben Magnus' Schlafzimmer. Magnus hat meine Kleider mitgenommen (Agata wäscht sie morgen). Die **Kette mit dem Stein hat er genommen** (Brusttasche). Zum Anziehen: altes graues T-Shirt von ihm, Hose mit Kordel, Handtuch. Rucksack: in der Küche.
 - So 28.9., ca. 00:54: zweite Ohrfeige, rechte Wange (härter als die erste). Linkes Handgelenk unter dem Armband aufgescheuert vom Reissen.
 - So 28.9., ca. 00:52, Magnus' Schlafzimmer: **Armband** am linken Handgelenk, von Magnus mit seinem Blut geschlossen, gegen meinen Willen. Ohne Naht, geht nur mit seinem Blut auf. Schwerer, als es aussieht. Der Wolf ist seitdem wie hinter einer dicken Wand, gedämpft, aber da.

@@ -25,11 +25,12 @@ Spielzeit ohne Jahreszahl. Herbstsemester der Akademie Monteluna (läuft schon s
 | 14:45–16:15 | Lernzeit | Wahlfach | Lernzeit | Wahlfach | Lernzeit |
 
 ## 2. Feste Termine (Woche)
-- Mo–Fr 07:30 Appell; Magnus bringt William und holt ihn ab (sobald er zur Akademie geht).
+- Mo–Fr 07:30 Appell; *(Wer mich bringt und holt, hat Magnus noch nicht gesagt.)*
 
 ## 3. Termine
-- So 28.9.: Kleider zurück und ein altes Handy (laut Magnus).
-- Mo 29.9.: erster Tag an der Akademie Monteluna (laut Magnus; er bringt mich).
+- So 28.9.: neue Kleider und ein altes Handy (laut Magnus).
+- So 28.9.: meine eigenen Kleider gewaschen (Agata, laut Magnus).
+- Ab Mo 29.9.: Akademie Monteluna (laut Magnus: «ab Montag Akademie»; Laptop kommt von dort).
 
 ## 4. Hausaufgaben und Abgaben
 

@@ -1,6 +1,6 @@
 # SMS mit «Mama» (Prepaid-Handy von William)
 
-**Das Handy gibt es nicht mehr** (Spielerfestlegung 15.12.2026): Als Mama am Mi 24.9. das Rudel in der Wohnung spürte, hat sie Williams Handy zerstört, damit niemand gefunden wird, der ihnen je geholfen hat. Die Nachrichten unten sind nur noch Erinnerung (Wortlaut, wie William sie gelesen hat).
+**Das Handy gibt es nicht mehr** (Spielerfestlegung 15.12.2026): Am Mi 24.9., als ich nach Hause kam und kurz bevor ihre Brüder mich überwältigten, hat Mama mir in der Wohnung das Handy aus der Hand genommen und auf den Boden geschmettert, damit niemand gefunden wird, der uns je geholfen hat. Die Nachrichten unten sind nur noch Erinnerung (Wortlaut, wie William sie gelesen hat).
 
 Exakter Wortlaut, wie auf dem alten Klapphandy gespeichert. Ältere Nachrichten hat das Handy automatisch gelöscht (Speicher voll).
 
