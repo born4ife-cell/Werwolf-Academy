@@ -122,6 +122,10 @@ Spielerfestlegung 15.12.2026:
 
 - **Das Armband, wie es aussieht** (Kap. 1, 28.9.): etwa fingerbreit, altes, dunkel angelaufenes Metall (kein Silber), aussen ein feines eingraviertes Band der Mondphasen, einmal rundherum (Neumond, Vollmond, Neumond). Kein Verschluss, keine Naht. Innen ein paar flache, ältere Kratzer: von Magnus' Fingernägeln, der es als Jungwolf zwei Jahre lang trug und abzukriegen versuchte; vor ihm trug es sein Grossvater. Es dämpft das Licht nach aussen (kein Leuchtfeuer) und stoppt den Wolf, bevor er ganz durchbricht; der Wolf schläft dabei nicht. Schliesst und öffnet sich nur mit Magnus' Blut.
 
+- **Körper und Können** (Spielerfestlegung 15.12.2026, im Spiel): schlank, kaum Fett, sichtbare Muskeln, trainiert fast jeden Tag. Von Mama: schnell, wendig, sehr guter Kletterer (Halle und Fels), schwimmt, Bogenschiessen, Umgang mit Schusswaffen, verschiedene Kampfkünste. Er begreift in der Badewanne (28.9.), dass sie ihn sein Leben lang auf den Tag vorbereitet hat, an dem man sie findet.
+- **Schule und Kopf** (Spielerfestlegung 15.12.2026): selbst unterrichtet; ist im Stoff der 12. Klasse. IQ-Test bei einem Psychiater: IQ 133, Diagnose ADHS (unter falschem Namen, kein Papier dabei).
+- **Wünsche** (28.9.): eigene Kleider, Handy, Laptop zum Lernen («nicht dumm sterben»), eigenes Geld.
+
 ## 9. Gewachsen in Staffel 1
 
 ## 10. Quellen

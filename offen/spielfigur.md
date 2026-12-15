@@ -13,7 +13,7 @@ Deutsch, nur was William weiss. Stand: Samstag, 27. September, 23:35 (Beginn Kap
 - **Handy:** altes Prepaid-Klapphandy, einziger Kontakt «Mama». Akku 9 %, kein passendes Ladekabel. Vibration.
 - **Kleidung:** was ich trage, alles von Mama: schwarzer Hoodie, dunkelblaue Hose, alte Turnschuhe. Mama sagte, die Fasern verstecken meinen Geruch.
 - **Zweiter Brief von Mama, für Magnus** (Spielerfestlegung 15.12.2026): eigener Umschlag im Rucksack, mit Blutsmagie verschlossen, ich durfte ihn nicht öffnen. Mama: Darin steht alles, was er «dringend über meine Erziehung» wissen muss.
-- **Kette mit Stein** von Mama (versteckt, wer oder was ich bin; erst ablegen, wenn mein Vater den Kasten geöffnet hat). Seit Sa 27.9., 23:47, in der Hosentasche.
+- **Kette mit Stein** von Mama (versteckt, wer oder was ich bin). *Seit So 28.9., 00:58, bei Magnus.*
 - Kein Messer mehr (auf der Flucht weggeworfen).
 - Karte und Konto: `offen/aufzeichnungen/konto.md`.
 
@@ -49,6 +49,7 @@ Deutsch, nur was William weiss. Stand: Samstag, 27. September, 23:35 (Beginn Kap
 
 ## Aktueller Zustand, verbindlich
 - Sa 27.9., ca. 23:45: in der grossen Halle des Anwesens, vor Magnus. Rucksack hat Magnus abgenommen. Kasten (kleiner Holzkasten, Wolfskopf auf dem Deckel mit einer Nadel daran, dünnes Loch im Deckel; so hat Mama es mir einmal erklärt, als sie mir den Schlüssel gab) mit meinem und Magnus' Blut geöffnet; oben ein alter Siegelring (hat Magnus genommen), darunter ein gefaltetes Blatt. Kleiner Stich im linken Daumen.
+- So 28.9., ca. 00:58: In der Badewanne im Bad neben Magnus' Schlafzimmer. Magnus hat meine Kleider mitgenommen (Agata wäscht sie morgen). Die **Kette mit dem Stein hat er genommen** (Brusttasche). Mein **Handy** steckte in der anderen Hosentasche, also ist es jetzt auch bei ihm. Zum Anziehen: altes graues T-Shirt von ihm, Hose mit Kordel, Handtuch. Rucksack: in der Küche.
 - So 28.9., ca. 00:54: zweite Ohrfeige, rechte Wange (härter als die erste). Linkes Handgelenk unter dem Armband aufgescheuert vom Reissen.
 - So 28.9., ca. 00:52, Magnus' Schlafzimmer: **Armband** am linken Handgelenk, von Magnus mit seinem Blut geschlossen, gegen meinen Willen. Ohne Naht, geht nur mit seinem Blut auf. Schwerer, als es aussieht. Der Wolf ist seitdem wie hinter einer dicken Wand, gedämpft, aber da.
 - So 28.9., ca. 00:41, Trainingsplatz: Kampf mit Magnus. Hintern brennt (über zehn Schläge mit der flachen Hand auf dieselbe Stelle), Nacken und linkes Handgelenk tun weh (nichts gebrochen), Kinn aufgeschürft, voller Schlamm, nass bis auf die Haut. Habe zum ersten Mal den Wolf im Schmerz gepackt und zurückgedrückt.
