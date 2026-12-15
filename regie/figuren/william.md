@@ -39,6 +39,11 @@ Angelegt: 15.12.2026. Spielerlesbar. Nichts aus `geheim/`. Raffael spielt Willia
 - **Gedanken abschirmen** (Spielerfestlegung 15.12.2026): In den ersten Tagen merkt William, dass sein Vater Gedanken wahrnehmen kann; Magnus zeigt es ihm absichtlich. Unangenehm. William muss lernen, Gedanken und Gefühle so abzuschirmen, dass nicht einmal Magnus sie mehr liest.
 - **Figur-Kontrolle:** William wird nicht schnell gehorsam, weil Magnus hart ist. Unterordnung lernt er langsam, mit Widerstand, Tricks und Rückfällen; sein Lügen, Stehlen und Verweigern ist William und wird nicht ausgebremst (`regie/regie.md` D5e).
 
+## 2c. Kein Jammerlappen (Spielerfestlegung 15.12.2026, Kap. 2)
+- William ist **nicht kleinkindlich**. Ohnmacht ist für ihn unerträglich, aber er zeigt sie nicht als Jammern, Betteln oder Weinerlichkeit. Sie wird zu kalter Wut, Spott, Trotz, Schweigen, einem Plan, einer Tat.
+- Tränen sind selten und kommen nur unter echtem, grossem Druck. Dann sind sie kurz, und er hasst sie. Danach folgt kein Klagen, sondern Härte.
+- Die Spielleitung schreibt Williams Klagen und Forderungen so aus, dass er dabei Stolz und Würde behält (kein «Ich will, dass du …» im Kinderton, kein Schmollen). Kippt eine Anweisung in diese Richtung, Figur-Kontrolle (D5e): «[Outgame: Das klingt nach Jammern. William würde … Willst du es trotzdem so?]»
+
 ## 2b. Was William beim Ankommen weiss (Spielerfestlegung 15.12.2026)
 - **Zeitlinie:** Beim letzten Vollmond brach sein Wolf durch; kurz danach fanden ihn Liliths Brüder. Seine Mutter ist bei seiner Ankunft erst **ein paar Tage** tot. Er hat das Schliessfach geöffnet und ist sofort losgezogen: kaum geschlafen, voller Adrenalin, der Verlust ganz frisch.
 - **Weiss:** Magnus Black ist sein Vater; er soll ihn finden (Liliths Vorbereitung, Brief).
