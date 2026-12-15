@@ -24,9 +24,14 @@ Deutsch, nur was William weiss. Stand: Samstag, 27. September, 23:35 (Beginn Kap
 - **Mamas Familie (Morvan)** wird mich nicht in Ruhe lassen (Brief). Warum, soll Magnus erklären.
 - Mamas Brüder: Ich kenne drei Gesichter und Stimmen. Der Älteste (gross, ruhig, graue Schläfen, sehr höflich) hat sie getötet. Den zweiten habe ich auf der Flucht getötet (Treppe in einem Lagerhaus). Der Jüngste hat mich auf der Flucht eingeholt und nichts getan; ich glaube, er war zu langsam. Ihre Namen habe ich nicht sicher behalten.
 - Mama hat mir regelmässig eine Spritze gegeben, «gegen das Fieber». Jetzt weiss ich, dass sie den Wolf unterdrückt hat. Zuletzt wirkte sie nicht mehr.
+- Mamas Brüder nannten sie «Schwesterherz» und mich «Bastard» und «verbotene Kreuzung». Was das heisst, weiss ich nicht. Sie wollten herausfinden, welche Kräfte in mir stecken.
+- Schule: Mama hat mich selbst unterrichtet. In echten Schulen war ich zusammengerechnet nur ein paar Monate (eine Woche hier, zwei Wochen da). *(Spielerfestlegung 15.12.2026)*
+
 ### Über Porto Scuro
 - Hafenstadt, Altstadt, oben auf dem Hügel das Haus. Der Barmann am Hafen hat mir den Weg gezeigt und sofort weggeschaut, als ich «Black» sagte. Die Leute hier haben Angst vor dem Namen.
 ### Über die Werwölfe und die Regeln
+- Von Magnus (So 28.9., ca. 00:03, Küche): Wir sind Wölfe, leben unter Menschen, sehen aus wie Menschen und sitzen in der Menschenwelt ganz oben. Wölfe leben in Rudeln; das Oberhaupt heisst Alpha. Magnus ist der Alpha der Blacks hier. Mama war eine Tochter der Morvan (alt, reich, stark). Zwischen Black und Morvan hat «der Rat» verboten, Kinder zu bekommen, weil ein Kind aus beiden Blutlinien zu stark wäre. Mutter und Kind, die gegen das Verbot verstossen, werden beseitigt; das ist das Gesetz. Darum haben ihre Brüder sie getötet.
+- Magnus: «Du bist kein Bastard. Du bist mein Sohn.» Wer mich so nennt, dem holt er die Zunge.
 - Fast nichts. Es gibt Wölfe, die aussehen wie Menschen. Sie riechen andere Wölfe. Silber hält sie fest. Mama konnte sich als Mensch tarnen, ich auch.
 - Wenn ich die Kraft benutze (das Licht), passiert etwas Schlimmes: Danach haben sie uns gefunden. Ich glaube, sie haben uns deswegen gefunden.
 ### Über das, was gerade vorgeht
