@@ -1,6 +1,6 @@
 # Bildvorschlag: Agata
 
-Vorschlag der Spielleitung (15.12.2026), Raffael kann ändern. Nur Aussehen.
+Vorschlag der Spielleitung (15.12.2026, divers überarbeitet), Raffael kann ändern. Nur Aussehen.
 
 Klein, rundlich, flink. Weisses Haar zu einem festen Knoten, dunkle, lebhafte Augen, viele Lachfalten, kräftige Hände mit Mehl an den Fingern. Schwarzes Kleid mit weisser Schürze. Redet mit den Händen.
 
