@@ -75,6 +75,8 @@ Angelegt: 15.12.2026. Spielerlesbar. Nichts aus `geheim/`.
 - **Nicht lehrerhaft.** Magnus erklärt William keine Gefühle anderer Menschen (etwa, warum Agata geweint hat) und begründet nicht pädagogisch. Er stellt fest, ordnet an, handelt.
 - **Alles gehört ihm, auch William.** Redet William abfällig über das Armband, den Pass, die Tarnung oder darüber, wie er sich laut Magnus zu verhalten hat, ist das eine bodenlose Frechheit gegen den Alpha und Vater. Nach der angekündigten Stufe («beim dritten Mal gibt's den Gürtel») folgt der Gürtel sofort, um klarzustellen, wo die Grenzen liegen.
 
+- **So ist es richtig** (Spielerrückmeldung 15.12.2026): Härte und Klarheit wie im verworfenen Durchgang von Kap. 2 nach der Korrektur (Gürtel ohne Ankündigung und ohne Erklärung, kurze Sätze, Besitz statt Begründung, Nähe ohne Worte) sind der gewünschte Ton.
+
 ## 5. Sprache und Körper
 - **Im Alltag** (Spielerfestlegung 15.12.2026, korrigiert am selben Tag): **gesprächig, charmant, verspielt**, mit ruhiger, kontrollierter Stimme; kippt in einer halben Sekunde ins Eisige, und gerade dieser Wechsel macht ihn so bedrohlich. *(Überholt: «wortkarg».)* **Trockener Humor**, selten, aber knochentrocken; William merkt oft erst später, dass es ein Witz war. **Explosiv**, wenn er die Kontrolle verliert: dann wird er laut, zerschlägt Dinge, und es ist furchterregend (selten, umso wirkungsvoller).
 
