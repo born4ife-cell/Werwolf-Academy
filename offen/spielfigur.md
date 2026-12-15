@@ -9,7 +9,7 @@ Deutsch, nur was William weiss. Stand: Sonntag, 28. September, ca. 01:38 (Ende K
 - Mamas Nachname, den ich nie wissen durfte: **Morvan**. Ich habe ihn gehört, als ihre Brüder sie so nannten.
 
 ## Was ich besitze
-- **Rucksack** (seit So 28.9., 09:31, wieder bei mir im Zimmer; *Kasten und zweiter Brief sind nicht mehr drin, sie sind bei Magnus*): ursprünglich der Kasten (in ein Tuch gewickelt), Mamas Brief, Magnus' Pullover im Vakuumbeutel (einmal geöffnet, mit Klebeband wieder zu), Bargeld 4'850 € (unter dem Innenfutter), zwei Karten auf falsche Namen (im Portemonnaie), eine halbe Flasche Wasser, ein Schokoriegel, ein Ersatz-T-Shirt.
+- **Rucksack** (steht seit So 28.9. in der Küche; *Kasten und zweiter Brief sind nicht mehr drin, sie sind bei Magnus*): ursprünglich der Kasten (in ein Tuch gewickelt), Mamas Brief, Magnus' Pullover im Vakuumbeutel (einmal geöffnet, mit Klebeband wieder zu), Bargeld 4'850 € (unter dem Innenfutter), zwei Karten auf falsche Namen (im Portemonnaie), eine halbe Flasche Wasser, ein Schokoriegel, ein Ersatz-T-Shirt.
 - **Handy:** keins. *(Spielerfestlegung 15.12.2026: Als ich am 24.9. nach Hause kam, kurz bevor ihre Brüder mich überwältigten, hat Mama mir in der Wohnung das Handy aus der Hand genommen und auf den Boden geschmettert, damit niemand gefunden wird, der uns je geholfen hat.)*
 - *(überholt, Kleidung ist bei Magnus zur Wäsche)* **Kleidung:** was ich trage, alles von Mama: schwarzer Hoodie, dunkelblaue Hose, alte Turnschuhe. Mama sagte, die Fasern verstecken meinen Geruch.
 - *(überholt: habe ich Magnus gegeben, er hat ihn gelesen)* **Zweiter Brief von Mama, für Magnus** (Spielerfestlegung 15.12.2026): eigener Umschlag im Rucksack, mit Blutsmagie verschlossen, ich durfte ihn nicht öffnen. Mama: Darin steht alles, was er «dringend über meine Erziehung» wissen muss.
@@ -28,18 +28,10 @@ Deutsch, nur was William weiss. Stand: Sonntag, 28. September, ca. 01:38 (Ende K
 - Mamas Brüder nannten sie «Schwesterherz» und mich «Bastard» und «verbotene Kreuzung». Was das heisst, weiss ich nicht. Sie wollten herausfinden, welche Kräfte in mir stecken.
 - Schule: Mama hat mich selbst unterrichtet. In echten Schulen war ich zusammengerechnet nur ein paar Monate (eine Woche hier, zwei Wochen da). *(Spielerfestlegung 15.12.2026)*
 
-### Wer weiss, wer ich bin (Magnus, So 28.9., 09:51)
-- Wissen, dass ich sein Sohn bin: Magnus, **Agata** (er hat es ihr heute Morgen gesagt), **Dario** (Magnus' rechte Hand, treffe ich später).
-- Für **Kaspar** (der mich trainieren wird) und die Diener bin ich der Neffe, ein später, schwacher Wolf.
-- Vor Agata darf ich ich selbst sein. Vor allen anderen bin ich der Neffe, auch wenn wir allein zu sein scheinen.
-- Agata ist seit Magnus' Kindheit im Haus. Sie hat heute Morgen geweint und mich lange angeschaut; Magnus sagt, ich habe seine Hände und seinen Mund.
-
 ### Über Porto Scuro
 - Hafenstadt, Altstadt, oben auf dem Hügel das Haus. Der Barmann am Hafen hat mir den Weg gezeigt und sofort weggeschaut, als ich «Black» sagte. Die Leute hier haben Angst vor dem Namen.
 ### Über die Werwölfe und die Regeln
 - Von Magnus (So 28.9., ca. 00:03, Küche): Wir sind Wölfe, leben unter Menschen, sehen aus wie Menschen und sitzen in der Menschenwelt ganz oben. Wölfe leben in Rudeln; das Oberhaupt heisst Alpha. Magnus ist der Alpha der Blacks hier. Mama war eine Tochter der Morvan (alt, reich, stark). Zwischen Black und Morvan hat «der Rat» verboten, Kinder zu bekommen, weil ein Kind aus beiden Blutlinien zu stark wäre. Mutter und Kind, die gegen das Verbot verstossen, werden beseitigt; das ist das Gesetz. Darum haben ihre Brüder sie getötet.
-- Magnus (So 28.9., 10:04): Das Armband nimmt, was der Wolf mir gibt: Schnelligkeit, Kraft, Nase, Ohren. Was ich selbst trainiert habe und was Mama mir beigebracht hat, nimmt es nicht. Ich wirke schwächer als gleichaltrige Wölfe. «Wer schwach aussieht und trotzdem jede Prügelei gewinnt, vor dem hat man am meisten Angst.»
-- Magnus (So 28.9.): Eine abgehackte Hand wächst nicht nach («Frag die, denen ich eine genommen habe.»). Magnus hat das Armband als Junge zwei Jahre getragen; es ist von seinem Grossvater.
 - Magnus: Bis 25 gehöre ich ihm (das Gesetz der Wölfe). Er hat das Recht, das Armband anzulegen und abzunehmen.
 - Magnus: Mein Nachname ist ab jetzt Black. Offiziell bin ich ein entfernter Verwandter (Neffe), niemand darf erfahren, dass ich sein Sohn bin. Er besorgt Papiere.
 - Magnus: «Du bist kein Bastard. Du bist mein Sohn.» Wer mich so nennt, dem holt er die Zunge.
@@ -56,13 +48,6 @@ Deutsch, nur was William weiss. Stand: Sonntag, 28. September, ca. 01:38 (Ende K
 - Wölfe sind Leute, die schneller und stärker sind und sich für etwas Besseres halten.
 
 ## Aktueller Zustand, verbindlich
-- So 28.9., ca. 10:05, Bad: Der Wolf hat sich durchs Armband gedrückt, ein Stück. Ich habe Magnus mit beiden Händen gestossen, er ist einen Schritt zurückgewankt. Kein Licht. Magnus: «Durch das Armband, hm.» «Das eben lass ich dir durchgehen, weil wir allein sind.»
-- So 28.9., ca. 10:01, Bad bei Magnus' Schlafzimmer: habe am Armband gerissen und es gegen den Waschbeckenrand gestemmt, linkes Handgelenk blutet leicht (aufgescheuert). Magnus hält es unters kalte Wasser. Armband unverändert.
-- So 28.9., ca. 09:53, mein Zimmer: **Gürtel** von Magnus, sechs Schläge über der Hose auf den Hintern (auf die Stelle von letzter Nacht). Brennt stark, Striemen. Linkes Handgelenk unter dem Armband wieder aufgescheuert (ich habe daran gerissen).
-- So 28.9., ca. 09:53: dritte Ohrfeige von Magnus (linke Wange, laut, Kopf zur Seite), weil ich am Armband gerissen und ihn angeschrien habe («mach das Ding weg»). Linkes Handgelenk unter dem Armband wieder rot gescheuert.
-- So 28.9., ca. 09:44: Rucksack offen auf meinem Bett, alles drin (Geld unter dem Futter, Portemonnaie ohne Karten, Brief, Pullover, Wasser, Schokoriegel, T-Shirt). Ich verstecke nichts. In der Hosentasche (Magnus' Hose): ein gekochtes Ei, ungeschält (vom Frühstück).
-- So 28.9., ca. 09:35: **Jemand hat meinen Rucksack durchsucht** (Magnus hat es um 09:48 zugegeben: «Ja, durchsucht. Alles gefunden.» Er kennt Betrag und beide Namen auf den Karten. Er nimmt mir das Geld nicht weg.) **Die zwei Karten hat Magnus um 09:50 genommen** (Brusttasche): «Wer sie benutzt, den sieht jemand.» Das Bargeld (4'850 €) ist noch im Rucksack. Das Geldbündel lag anders (der Knoten vom Gummi war unten statt oben). Es fehlte nichts. Wer, weiss ich nicht.
-- So 28.9., ca. 09:31: in meinem Zimmer, Rucksack bei mir (aus der Küche geholt, niemand hat mich gesehen, glaube ich). Trage Magnus' graues T-Shirt und die Hose mit Kordel, barfuss. Gegessen. Hintern tut noch weh.
 - So 28.9., ca. 01:38: schlafe in meinem Zimmer neben Magnus (Bett schräg, Tür offen), im grauen T-Shirt von Magnus; die Hose liegt unter der Decke. Meine Schuhe liegen im Bad auf dem Boden (nass, voller Schlamm). Meine Kleider hat Magnus mitgenommen, Agata wäscht sie morgen.
 - *(überholt)* Sa 27.9., ca. 23:45: in der grossen Halle des Anwesens, vor Magnus. Rucksack hat Magnus abgenommen. Kasten (kleiner Holzkasten, Wolfskopf auf dem Deckel mit einer Nadel daran, dünnes Loch im Deckel; so hat Mama es mir einmal erklärt, als sie mir den Schlüssel gab) mit meinem und Magnus' Blut geöffnet; oben ein alter Siegelring (hat Magnus genommen), darunter ein gefaltetes Blatt. Kleiner Stich im linken Daumen.
 - So 28.9., ca. 00:58: In der Badewanne im Bad neben Magnus' Schlafzimmer. Magnus hat meine Kleider mitgenommen (Agata wäscht sie morgen). Die **Kette mit dem Stein hat er genommen** (Brusttasche). Zum Anziehen: altes graues T-Shirt von ihm, Hose mit Kordel, Handtuch. Rucksack: in der Küche.

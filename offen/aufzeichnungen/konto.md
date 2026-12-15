@@ -23,7 +23,6 @@ Versteck: Rucksack, unter dem Innenfutter am Boden, mit Gummiband gebündelt.
 ## Karten (heimlich, von Mama, noch nie benutzt)
 - Karte auf **Elena Varga** (Mamas Name auf der Flucht).
 - Karte auf **Daniel Varga** (ein Name, den Mama für William benutzt hat).
-- *Seit So 28.9., 09:50: beide Karten bei Magnus (er hat sie genommen).*
 - Ob sie funktionieren und wer sie sieht: unbekannt. Mama schrieb: «nur, wenn du keine andere Wahl mehr hast».
 
 | Datum | Uhrzeit | Karte | Ort / Text | Betrag |
