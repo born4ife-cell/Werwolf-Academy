@@ -15,6 +15,8 @@ Grundriss und feste Einrichtung, **verbindlich**. William kennt davon zu Beginn 
 - **Magnus' Arbeitszimmer** (Kap. 1): Ledersessel, Schreibtisch so gross wie ein Bett, grüne Schreibtischlampe, ein Glas mit einem Rest dunklem Getränk; Teppich; Fenstertür zur Terrasse mit Vorhang. Riecht überall nach Magnus (Leder, Holz, Rauch).
 - **Küche** (Westflügel, Kap. 1): gross wie eine Restaurantküche; Kupfertöpfe hängen an einem Balken unter der Decke; Arbeitsfläche aus Marmor in der Mitte, davor Holzhocker; gewaltiger Gasherd; grosser Kühlschrank und Vorratskammer; Lichtschalter an der Wand neben der Tür; hinten die Tür nach draussen zu den Kräuterbeeten, Fenster zum Kräutergarten. Peinlich aufgeräumt, jeder Lappen gefaltet: Agatas Reich.
 
+- **Trainingsplatz** (hinter den Stallungen, Kap. 1): ein Rechteck aus festgestampfter Erde, etwa so gross wie ein halbes Fussballfeld, bei Regen schlammig; am Rand eine Reihe Holzpfähle, manche zersplittert und mit Kerben; an einer Seite ein niedriges Steinhaus (Kaspars Raum), Tür zu; eine einzelne Lampe an der Stallmauer, die einen gelben Kreis auf den Platz wirft; dahinter Olivenbäume und Dunkelheit.
+
 ## Lage und Gelände (Festlegung der Spielleitung, 15.12.2026)
 - Auf dem Hügel nördlich über der Stadt. Zufahrt von der Stadt her: Serpentinen, schwarzes Eisentor mit Kamera, Kiesallee mit Zypressen (ca. 300 m).
 - Rückseite: Felsen und Klippe zum Meer (ca. 40 m Absturz). Ein schmaler Pfad von der Bucht unten führt an der Klippe entlang bis zur **alten Gartenmauer** (Bruchstein, ca. 4 m hoch, Efeu, oben rostige Eisenspitzen). Dahinter der verwilderte alte Garten (Steineichen, ein trockener Brunnen, Rosmarin, Statuen ohne Köpfe).
