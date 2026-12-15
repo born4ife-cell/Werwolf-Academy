@@ -23,3 +23,4 @@ Was ich auf keinen Fall vergessen will. Nur, was ich selbst weiss. Erledigtes wi
 - So 28.9., Bad, Magnus: Ich bekomme kein Geld von ihm; was ich brauche, bezahlt er.
 - So 28.9., Küche, Magnus: Rache an den Männern, die Mama getötet haben, nicht allein und nicht jetzt, sondern mit ihm.
 - So 28.9., Bad, Magnus: Am Sonntag bekomme ich Kleider und ein altes Handy (nur er kann mich anrufen); Laptop von der Akademie, ab Montag Akademie.
+- So 28.9., ca. 09:20, über Agata, Magnus: Ich soll oben bleiben, bis er mich holt. (Ich bin trotzdem runter; er hat es gemerkt.)
