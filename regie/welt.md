@@ -36,18 +36,25 @@ Was nur die Spielleitung wissen darf (wer lügt, wer zur Gegenseite gehört, was
 - **Geheimhaltung:** Menschen wissen nichts davon.
 - **Der innere Wolf** (Spielerfestlegung 15.12.2026): Wölfe haben etwas stärkere Sinne und Kräfte als Menschen und spüren den Rang anderer Wölfe. Die Kontrolle kostet Kraft: Jungwölfe haben ihren Wolf noch schlecht im Griff, und wenn er durchbricht, hat das Folgen.
 - **Rudel** (Spielerfestlegung 15.12.2026): Einige grosse Rudel und viele kleine, die sich an sie anlehnen oder sich gegen sie wehren.
+- **Blutlinien** (Spielerfestlegung 15.12.2026): Jedes Rudel ist eine Blutlinie mit eigenen Stärken und Schwächen und eigenen **magischen Fähigkeiten**.
+- **Seit Urzeiten aufgeteilt:** Die Blutlinien haben die Welt seit Urzeiten unter sich aufgeteilt. Zwischen den Rudeln gibt es immer wieder Konflikte.
+- **Der Hohe Rat** wacht über die Ordnung zwischen den Blutlinien.
+- **Kreuzungsverbote:** Der Rat kann verbieten, dass sich bestimmte Blutlinien kreuzen. Wölfe aus Blutlinie A und Blutlinie B dürfen dann keine Welpen miteinander zeugen, weil diese zu mächtig wären und das Machtgefüge gefährden würden.
+- **Strafe:** Kommt heraus, dass aus einer verbotenen Verbindung eine Schwangerschaft entstanden ist, werden die Mutter und das Kind beseitigt, also ermordet. Meist trifft es auch den Vater: Ist keiner der Eltern für die Weltordnung unverzichtbar mächtig, werden alle drei getötet.
 
 **OFFEN**
 - **Der innere Wolf:** Was ist er genau? Was spürt man von ihm, was kann er (Sinne, Kraft, Schnelligkeit, Heilung, Instinkt, Ausstrahlung von Rang)? Was kann er nicht? Wie zeigt er sich von aussen (Augen, Stimme, Haltung, nichts Sichtbares)? (Wichtig für «Wissen prüfen»: Was ein Wolf wahrnehmen kann, steht hier, mehr nicht.)
 - **Gefühl und Wolf:** Was passiert, wenn der innere Wolf durchbricht (Wut, Angst, Gefahr)? Was ist Kontrollverlust, und welche Folgen hat er für andere? Ab welchem Alter erwacht der Wolf, und wie unkontrolliert ist er bei Welpen und Jungwölfen?
 - **Rang spüren:** Spüren Wölfe den Rang des anderen? Können Alphas einem Wolf ihres Rudels etwas befehlen, dem er sich kaum widersetzen kann? Gilt das auch für fremde Rudel?
 - **Woher:** Ist man Wolf nur durch Geburt? Gibt es Kinder von Wolf und Mensch? Kann ein Mensch zum Wolf werden?
-- **Schwächen:** gibt es welche?
+- **Magische Fähigkeiten:** Welche Blutlinie kann was? Wo liegen ihre Schwächen? Wie zeigt sich Magie, und was kostet sie? Ab welchem Alter erwacht sie?
+- **Der Hohe Rat:** Wer sitzt darin (die Alphas der grossen Rudel, Älteste, eine eigene Blutlinie)? Wie setzt er Urteile durch? Wer führt die «Beseitigungen» aus? Welche Kreuzungsverbote kennt jeder, welche sind geheim?
+- **Schwächen:** gibt es welche ausser denen der Blutlinien?
 - **Ab wann ist man was:** Welpe bis wann, Jungwolf bis wann, wann gilt man als erwachsen? Gibt es ein Ritual dazwischen?
 - **Wie wird man Alpha?** Geburt, Kampf, Wahl, Nachfolge?
 - **Aufnahme und Ausstoss:** Kann man das Rudel wechseln? Was heisst es, ohne Rudel zu sein?
 - **Die Rudel:** Wie viele (grob), wie heissen sie, wofür steht jedes (Moral, Stil, Gebiet, Branche, Macht in der Menschenwelt)? Welche sind verbündet, welche verfeindet? (Raffael legt fest, was er festlegen will; Geheimnisse der Rudel entscheidet die Spielleitung.)
-- **Gesetz zwischen den Rudeln:** Gibt es Abmachungen, einen Rat, Territorien, Strafen für Grenzverletzungen? Was ist das schlimmste Verbrechen unter Wölfen (z. B. Verrat der Geheimhaltung)?
+- **Gesetz zwischen den Rudeln:** Welche Abmachungen gelten ausser den Kreuzungsverboten? Territorien, Strafen für Grenzverletzungen? Was ist das schlimmste Verbrechen unter Wölfen (z. B. Verrat der Geheimhaltung)?
 - **Geheimhaltung:** Was droht bei Entdeckung, wer wacht darüber? Gibt es Menschen, die es wissen (Partner, Angestellte, Feinde)?
 - Gibt es andere Wesen oder nur Werwölfe und Menschen?
 
