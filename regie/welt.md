@@ -199,7 +199,7 @@ Je eine Stammakte pro Figur mit Gewicht.
 **Festgelegt (Spielerfestlegung 15.12.2026): Erste Szene.** William klettert ins Anwesen von Magnus Black. Er trägt die Kleidung mit den magischen Fasern, die seinen Wolfsgeruch unterdrücken; Magnus hält ihn im ersten Moment für einen Menschen. Magnus stellt ihn. Dass jemand in dieses Anwesen eindringt, ist wahrscheinlich noch nie vorgekommen. William hat nur seinen Rucksack dabei.
 **Festgelegt (Spielerfestlegung 15.12.2026): Umfang.** Etwa **30 Kapitel**. Jedes Kapitel ist eine Sitzung und darf das Kontextfenster von etwa 1 Million Tokens ausschöpfen (`.claude/settings.json`; nie über eine Verdichtung hinweg spielen). Davon ist nur ein Teil Spieltext; der Rest sind Regie, Dateien und Agents. Richtwert für den Spieltext: etwa 10'000 bis 15'000 Wörter pro Kapitel, also rund 300'000 bis 450'000 Wörter für die Staffel.
 **OFFEN**
-- Art des Endes (gelöst, bittersüss, offen mit Übergang zu Staffel 2).
+- Art des Endes: **entscheidet die Spielleitung** (Spielerfestlegung 15.12.2026), geheim in `geheim/hauptstrang.md`, Abschnitt J.
 - Beginnt der Hauptstrang zwischen Tag 1 und Tag 7? Davor Alltag kennenlernen?
 - Langsamer oder schneller spielen als in Criminal Minds?
 
