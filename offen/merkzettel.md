@@ -24,5 +24,7 @@ Was ich auf keinen Fall vergessen will. Nur, was ich selbst weiss. Erledigtes wi
 - So 28.9., Küche, Magnus: Rache an den Männern, die Mama getötet haben, nicht allein und nicht jetzt, sondern mit ihm.
 - So 28.9., Bad, Magnus: Am Sonntag bekomme ich Kleider und ein altes Handy (nur er kann mich anrufen); Laptop von der Akademie, ab Montag Akademie.
 - So 28.9., ca. 09:20, über Agata, Magnus: Ich soll oben bleiben, bis er mich holt. (Ich bin trotzdem runter; er hat es gemerkt.)
-- So 28.9., ca. 09:58, alter Garten, Magnus: «Dritte Mal» eingelöst: zehn mit dem Gürtel (nachdem ich ihn «blödes Arschloch» genannt habe; vorher schon: oben bleiben gebrochen, Wolf durchs Armband gerufen, über das Armband geredet). Er hat dazu nur «Zum dritten Mal» gesagt.
+- So 28.9., ca. 09:58, alter Garten, Magnus: «Beim dritten Mal gibt's den Gürtel» eingelöst: zehn mit dem Gürtel (nachdem ich ihn «blödes Arschloch» genannt habe; vorher schon: oben bleiben gebrochen, Wolf durchs Armband gerufen, über das Armband geredet). Er hat dazu nur «Zum dritten Mal» gesagt.
 - So 28.9., Magnus: «Deine Kraft gehört mir. Du auch.»
+- So 28.9., ca. 10:01, alter Garten, Magnus: «Du fängst nie an. Aber wenn einer die Hand gegen dich hebt, dann beendest du es. Ganz.» Nicht mit Blicken prügeln.
+- So 28.9., ca. 10:01, Magnus: Das Wort «kastriert» (für das Armband) nie wieder benutzen. Wer mich auslacht, lacht über ihn; darum kümmert er sich, nicht ich.
