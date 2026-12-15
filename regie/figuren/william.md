@@ -9,7 +9,7 @@ Angelegt: 15.12.2026. Spielerlesbar. Nichts aus `geheim/`. Raffael spielt Willia
 - Rudel, Rang: Jungwolf der Blacks, Sohn des Alphas.
 - Gaben: hat die **Mondmacht** der Blacks entwickelt (wie stark, wie kontrolliert: OFFEN); kann sich wie seine Mutter **als Mensch mimiken** (kein Wolf riecht ihn dann; magisches Silber fesselt ihn dann nicht). Weitere Gaben: OFFEN.
 - Herkunft: Kind einer **verbotenen Kreuzung** zwischen der Blutlinie Black (Mondmacht; geheime Gedankenwahrnehmung der Alpha-Linie) und der Blutlinie seiner Mutter (Mimik). Siehe `regie/welt.md`, W3.
-- Aussehen: vorläufig wie Kyle (Bild `bilder/figuren/william.webp`, übernommen 15.12.2026): dunkelbraunes, zerzaustes Haar, braune Augen, schmales Gesicht, ernster, misstrauischer Blick. Raffael kann ein eigenes Bild bringen; dann gilt das Bild.
+- Aussehen (Kanon nach Bild `bilder/figuren/william.webp`): zerzaustes dunkelbraunes Haar, dunkle Augenbrauen, helle Haut. **Augen grau wie bei Magnus** (Spielerfestlegung 15.12.2026; neues Bild: `bildauftraege/william.md`).
 
 ## 2. Wesen und Muster
 - **Als Mensch aufgewachsen, nicht als Wolf.** Bis vor etwa einem halben Jahr wusste er nicht, dass es Wölfe gibt, geschweige denn, dass er einer ist. Er weiss praktisch nichts über die Wölfe, ihre Ränge, ihre Regeln. Menschenwelt, Tarnung und Umziehen sind ihm vertraut.
