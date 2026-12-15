@@ -15,7 +15,7 @@ Was nur die Spielleitung wissen darf (wer lügt, wer zur Gegenseite gehört, was
 
 **OFFEN**
 - Ein Satz: Worum geht es in der ersten Staffel für die Spielfigur (nur die Richtung, die Raffael will; den Hauptstrang entwirft die Spielleitung geheim)?
-- Ton: dunkel mit Witz? Mehr Intrige und Machtspiel? Mehr Coming-of-Age mit Gefahr?
+- **Ton** (festgelegt, Spielerfestlegung 15.12.2026): **dunkel und brutal** (die Welt ist gnadenlos, Gewalt hat Gewicht, niemand ist sicher); **Witz in den Figuren** (Williams Sarkasmus, Rileys Sprüche, Magnus' trockener Humor; Lachen mitten im Dunkel); **Intrige und Machtspiel** (Rudelpolitik, Verrat, Bündnisse, wer weiss was, wer lügt); **Vater und Sohn** als Herz der Geschichte: die Beziehung zwischen William und Magnus.
 - Vorbilder, die Raffael mag (nur als Gefühl, nichts nachbauen).
 - Was diese Welt ausdrücklich **nicht** sein soll.
 
