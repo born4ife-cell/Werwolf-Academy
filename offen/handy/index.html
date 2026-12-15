@@ -1,5 +1,7 @@
+<!DOCTYPE html>
 <meta charset="utf-8">
-<title>Kyles Handy</title>
+<title>Williams Handy</title>
+<meta name="claude:search" content="Ein Spielhandy für einen interaktiven Roman: altes Klapphandy mit Nachrichten, Anrufen und Einstellungen, dazu Laptop mit Schulportal und ein Planer. Dunkler, schlichter Look mit grünlicher Retro-Anzeige. Ähnlich einem Messenger oder Handy-Simulator.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <style>
 /* Layout: ein Handy-Rahmen, darin Startbildschirm und App-Ansichten; dunkler, ruhiger Messenger-Look */
@@ -112,6 +114,9 @@ body{flex-direction:column;align-items:center}
 .devsw button[aria-pressed="true"]{background:var(--accent);color:#04261f}
 .laptop{display:none;width:100%;max-width:1440px}
 body.lap-on{height:100vh;height:100dvh;overflow:hidden}
+.phone.retro{--screen:#1d2a1f;--panel:#243326;--panel2:#2c3d2e;--fg:#c9e6b8;--muted:#86a77a;--line:#3d5640;--accent:#9fd07f;--out:#3d5a37;--font:"Courier New",ui-monospace,monospace;font-family:var(--font);border-radius:18px}
+.phone.retro .app i{border-radius:3px;filter:grayscale(.7)}
+.phone.retro .msg{border-radius:3px}
 .lap-on .phone{display:none}.lap-on .laptop{display:block}
 .lid{background:#1b1f23;border:1px solid #2e353b;border-radius:16px 16px 6px 6px;padding:10px}
 .base{height:14px;margin:0 -2%;background:linear-gradient(#3a4046,#24292e);border-radius:0 0 14px 14px}
@@ -176,7 +181,7 @@ body.lap-on{height:100vh;height:100dvh;overflow:hidden}
 @media (prefers-reduced-motion:no-preference){.view{animation:fade .18s ease-out}@keyframes fade{from{opacity:.6}to{opacity:1}}}
 </style>
 
-<div class="devsw" role="group" aria-label="Gerät"><button id="sw-handy" aria-pressed="true" onclick="setLap(false);if(jk)setDev('normal')">Kyles Handy</button><button id="sw-jack" aria-pressed="false" onclick="setLap(false);setDev('jack')">Jacks Handy</button><button id="sw-lap" aria-pressed="false" onclick="setLap(true)">Laptop</button><button id="sw-plan" aria-pressed="false" onclick="setLap(true,'',true)">Planer</button></div>
+<div class="devsw" role="group" aria-label="Gerät"><button id="sw-handy" aria-pressed="true" onclick="setLap(false);if(jk)setDev('normal')">Williams Handy</button><button id="sw-jack" aria-pressed="false" onclick="setLap(false);setDev('jack')">Rileys Handy</button><button id="sw-lap" aria-pressed="false" onclick="setLap(true)">Laptop</button><button id="sw-plan" aria-pressed="false" onclick="setLap(true,'',true)">Planer</button></div>
 <div class="laptop" id="laptop"><div class="lid"><div class="lscreen" id="lscreen"><div class="lock">Laptop startet …</div></div></div><div class="base"></div></div>
 <div class="phone" id="phone">
   <div class="status"><span id="st-time">--:--</span><span class="r"><span id="st-mode"></span><button class="batt" id="st-ton" onclick="tonWechsel()" aria-label="Ton umschalten" style="border:0">🔔</button><span id="st-netz">▂▄▆</span><button class="batt" id="st-batt" onclick="laden()" aria-label="Akku: zum Laden antippen">--</button></span></div>
@@ -191,10 +196,10 @@ const WTL=["Sonntag","Montag","Dienstag","Mittwoch","Donnerstag","Freitag","Sams
 const MON=["Januar","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"];
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const dt=s=>{const [y,m,d]=s.split("-").map(Number);return new Date(y,m-1,d)};
-const dlabel=s=>{const d=dt(s);return `${WTL[d.getDay()]}, ${d.getDate()}. ${MON[d.getMonth()]} ${d.getFullYear()}`};
+const dlabel=s=>{const d=dt(s);return `${WTL[d.getDay()]}, ${d.getDate()}. ${MON[d.getMonth()]}`};
 const G=()=>jk?"jack":d2?"dc2":dc?"dc":"normal";
-const JN=()=>(D&&D.jack&&D.jack.name)||"Jacks Handy";
-/* Jacks Handy: eigene Daten + gespiegelte Chats mit Kyle und Familie */
+const JN=()=>(D&&D.jack&&D.jack.name)||"Rileys Handy";
+/* Rileys Handy: eigene Daten + gespiegelte Chats mit William und Familie */
 const OWNER={normal:"kyle",jack:"jack"}, PEER={normal:{jack:"kyle",familie:"familie"},jack:{kyle:"jack",familie:"familie"}};
 const swapVon=(von,from,to)=>von==="ich"?OWNER[from]:(von===OWNER[to]?"ich":von);
 let JDc=null;
@@ -285,14 +290,15 @@ function home(){
     ["projekte","Projekte","#8c6a2e","◆",0],
     ["lernjournal","Lernjournal","#6b4fb3","✎",Math.max(0,ljAlle().filter(e=>e.neu).length-(live.gel["lernjournal"]||0))],
     ["mail","E-Mail","#3c5a99","@",(D.mails||[]).filter(m=>m.ungelesen).length],
-    ["konto","Konto","#2d7d4f","$",0],
+    ["konto","Konto","#2d7d4f","€",0],
     ["einstellungen","Einstellungen","#55606a","⚙",0],
   ];
+  const appsF=(!jk&&!dc&&!d2&&Array.isArray(D.apps))?apps.filter(a=>D.apps.includes(a[0])):apps;
   const HG=jk?JD().hintergrund:(!dc&&!d2&&D.hintergrund);const bg=HG?` style="background:linear-gradient(rgba(13,21,26,.45),rgba(13,21,26,.88)),url('bilder/${esc(HG)}') center 20%/cover no-repeat"`:"";
   return `<div class="scroll ${dc||d2?"screen-tint":""}"${bg}>
     <div class="clock"><div class="t">${esc(j.uhrzeit)}</div><div class="d">${esc(dlabel(j.datum))}</div>${jk?`<div style="display:flex;align-items:center;justify-content:center;gap:8px;margin-top:12px;color:var(--muted);font-size:13px"><img class="av" src="bilder/${esc(JD().ich_bild||"jack.webp")}" alt="">${esc(JN())}</div>`:""}${dc&&D.dc.ich_bild?`<div style="display:flex;align-items:center;justify-content:center;gap:8px;margin-top:12px;color:var(--muted);font-size:13px"><img class="av" src="bilder/${esc(D.dc.ich_bild)}" alt="">${esc(D.dc.name||"")}</div>`:""}${d2&&D.dc2.ich_bild?`<div style="display:flex;align-items:center;justify-content:center;gap:8px;margin-top:12px;color:var(--muted);font-size:13px"><img class="av" src="bilder/${esc(D.dc2.ich_bild)}" alt="">${esc(D2N())}</div>`:""}</div>
     ${notes.length?`<div class="notes">${notes.map(n=>`<div class="note"><b>${esc(n.app)} · ${esc(n.uhrzeit)}</b>${esc(n.text)}</div>`).join("")}</div>`:""}
-    <div class="grid">${apps.map(([id,l,c,ic,b])=>`<button class="app" onclick="go('${id}')"><i style="background:${c}">${ic}${b?`<span class="badge">${b}</span>`:""}</i>${l}</button>`).join("")}</div>
+    <div class="grid">${appsF.map(([id,l,c,ic,b])=>`<button class="app" onclick="go('${id}')"><i style="background:${c}">${ic}${b?`<span class="badge">${b}</span>`:""}</i>${l}</button>`).join("")}</div>
     ${jk?`<button class="switch" onclick="setDev('normal')">Zurück zu meinem Handy</button>`:d2?`<button class="switch" onclick="setDev('normal')">Zum normalen Handy</button>`:(dc||gibtDc())?`<button class="switch" onclick="toggleDc()">${dc?"Zum normalen Handy":(DCN()+" hervorholen")}</button>`:""}
     ${!dc&&!jk&&!d2&&gibtDc2()?`<button class="switch" style="margin-top:6px" onclick="setDev('dc2')">${esc(D2N())} hervorholen</button>`:""}
     ${!dc&&!jk&&!d2?`<button class="switch" style="margin-top:6px;opacity:.8" onclick="setDev('jack')">${esc(JN())}</button>`:""}
@@ -417,12 +423,12 @@ function kalender(){
     return `<div class="dayh ${d===today?"today":""}">${esc(dlabel(d))}${d===today?" · heute":""}</div>`+es.map(e=>`<div class="ev ${e.wichtig?"wichtig":""}" style="--c:${COL[e.wer]||"var(--muted)"}"><span class="tm">${esc(e.von||"")}${e.bis?"–"+esc(e.bis):""}</span><span>${esc(e.titel)}</span></div>`).join("");
   }).join("");
   return bar("Kalender")+`<div class="tabs"><button aria-pressed="${calMode==="kyle"}" onclick="calMode='kyle';render()">Mein Kalender</button><button aria-pressed="${calMode==="familie"}" onclick="calMode='familie';render()">Familienkalender</button></div>
-  <div class="legend"><span style="--c:var(--kyle)">Kyle</span><span style="--c:var(--jack)">Jack</span><span style="--c:var(--fam)">Gemeinsam</span><span style="--c:var(--eltern)">Eltern</span></div>
+  <div class="legend"><span style="--c:var(--kyle)">William</span><span style="--c:var(--jack)">Riley</span><span style="--c:var(--fam)">Gemeinsam</span><span style="--c:var(--eltern)">Magnus</span></div>
   <div class="scroll">${body}</div>`;
 }
 function stundenplan(){
   const SP=D.stundenplan||{}; const heute=WTL[dt(jetzt().datum).getDay()];
-  return bar("Stundenplan","Frühlingssemester 2017")+`<div class="scroll">${Object.entries(SP).map(([tag,rows])=>`<div class="dayh ${tag===heute?"today":""}">${esc(tag)}${tag===heute?" · heute":""}</div>`+rows.map(r=>`<div class="ev" style="--c:${/pause/i.test(r[2])?"var(--line)":"var(--kyle)"}"><span class="tm">${esc(r[0])}–${esc(r[1])}</span><span>${esc(r[2])}</span></div>`).join("")).join("")}</div>`;
+  return bar("Stundenplan","Herbstsemester")+`<div class="scroll">${Object.entries(SP).map(([tag,rows])=>`<div class="dayh ${tag===heute?"today":""}">${esc(tag)}${tag===heute?" · heute":""}</div>`+rows.map(r=>`<div class="ev" style="--c:${/pause/i.test(r[2])?"var(--line)":"var(--kyle)"}"><span class="tm">${esc(r[0])}–${esc(r[1])}</span><span>${esc(r[2])}</span></div>`).join("")).join("")}</div>`;
 }
 function projekte(){
   return bar("Projekte")+`<div class="scroll">${(D.projekte||[]).map(p=>`<div class="card"><div class="top"><span>${esc(p.fach)}</span><span>${p.mit?"mit "+esc(p.mit):""}</span></div><div class="ttl">${esc(p.name)}</div><div>${esc(p.stand)}</div>${p.naechstes?`<div class="due soon" style="margin-top:6px">${esc(p.naechstes)}</div>`:""}</div>`).join("")||`<div class="empty">Keine Projekte.</div>`}</div>`;
@@ -430,7 +436,7 @@ function projekte(){
 function ljAlle(){const base=D.lernjournal||[];const seen=new Set(base.map(e=>e.datum+e.uhrzeit+e.fach));return base.concat(live.lj.filter(e=>!seen.has(e.datum+e.uhrzeit+e.fach))).sort((a,b)=>(a.datum+(a.uhrzeit||"")).localeCompare(b.datum+(b.uhrzeit||"")));}
 function lernjournal(){
   markSeen("lernjournal",ljAlle().filter(e=>e.neu).length);
-  return bar("Lernjournal","Kyle Hotchner")+`<div class="scroll">${ljAlle().slice().reverse().map(e=>`<div class="card"><div class="top"><span>${esc(dlabel(e.datum))}${e.uhrzeit?", "+esc(e.uhrzeit):""}</span><span>${esc(e.fach)}</span></div><div class="ttl">${esc(e.lehrkraft)}</div><div>${esc(e.text)}</div><div class="read">Gelesen: Mom ${e.gelesen?.mom?"✓":"–"} · Dad ${e.gelesen?.dad?"✓":"–"}</div></div>`).join("")||`<div class="empty">Keine Einträge.</div>`}</div>`;
+  return bar("Lernjournal","William Black")+`<div class="scroll">${ljAlle().slice().reverse().map(e=>`<div class="card"><div class="top"><span>${esc(dlabel(e.datum))}${e.uhrzeit?", "+esc(e.uhrzeit):""}</span><span>${esc(e.fach)}</span></div><div class="ttl">${esc(e.lehrkraft)}</div><div>${esc(e.text)}</div><div class="read">Gelesen: Magnus ${e.gelesen?.mom?"✓":"–"} · Dario ${e.gelesen?.dad?"✓":"–"}</div></div>`).join("")||`<div class="empty">Keine Einträge.</div>`}</div>`;
 }
 function hausaufgaben(){
   const j=jetzt(), now=`${j.datum} ${j.uhrzeit}`;
@@ -443,11 +449,11 @@ function mail(){
 }
 function mailOne(id){
   const m=(D.mails||[]).find(x=>x.id===id); if(!m) return mail();
-  return bar(m.betreff,"","","mail")+`<div class="scroll"><div class="card"><div class="top"><span>Von: ${esc(m.von)}</span><span>${esc(m.uhrzeit)}</span></div><div class="top"><span>An: ${esc(m.an||"Kyle Hotchner")}</span><span>${esc(dlabel(m.datum))}</span></div><div style="white-space:pre-wrap;margin-top:10px">${esc(m.text)}</div></div></div>`;
+  return bar(m.betreff,"","","mail")+`<div class="scroll"><div class="card"><div class="top"><span>Von: ${esc(m.von)}</span><span>${esc(m.uhrzeit)}</span></div><div class="top"><span>An: ${esc(m.an||"William Black")}</span><span>${esc(dlabel(m.datum))}</span></div><div style="white-space:pre-wrap;margin-top:10px">${esc(m.text)}</div></div></div>`;
 }
 function konto(){
   const k=D.konto;
-  return bar("Konto",k.karte)+`<div class="scroll"><div class="card"><div class="top"><span>Verfügbar</span><span>USD</span></div><div class="money">${Number(k.stand).toFixed(2)}</div></div>
+  return bar("Konto",k.karte)+`<div class="scroll"><div class="card"><div class="top"><span>Verfügbar</span><span>EUR</span></div><div class="money">${Number(k.stand).toFixed(2)}</div></div>
   ${k.buchungen.length?`<table>${k.buchungen.slice().reverse().map(b=>`<tr><td>${esc(b.datum.slice(8,10)+"."+b.datum.slice(5,7)+".")} ${esc(b.uhrzeit)}<br><span style="color:var(--muted)">${esc(b.ort)}</span></td><td class="r">${b.betrag<0?"−":"+"}${Math.abs(b.betrag).toFixed(2)}</td></tr>`).join("")}</table>`:`<div class="empty">Keine Buchungen seit Spielbeginn.</div>`}</div>`;
 }
 
@@ -473,7 +479,7 @@ function btcAlle(){const w=D.dc.wallet||{transaktionen:[]};return w.transaktione
 function btcStand(){const w=D.dc.wallet||{start_btc:0};return Math.round((w.start_btc+btcAlle().reduce((n,t)=>n+Number(t.btc||0),0))*10000)/10000;}
 function wallet(){
   const j=jetzt(),kurs=kursAm(j.datum),b=btcStand(),T=btcAlle().slice().reverse();
-  return bar("Wallet",(D.dc.wallet&&D.dc.wallet.adresse)||"")+`<div class="scroll"><div class="card"><div class="top"><span>Guthaben</span><span>BTC</span></div><div class="money">${b.toFixed(4)}</div><div class="due">${kurs?`≈ ${(b*kurs).toFixed(2)} USD · Kurs ${kurs.toLocaleString("de-CH")} USD`:""}</div></div>
+  return bar("Wallet",(D.dc.wallet&&D.dc.wallet.adresse)||"")+`<div class="scroll"><div class="card"><div class="top"><span>Guthaben</span><span>BTC</span></div><div class="money">${b.toFixed(4)}</div><div class="due">${kurs?`≈ ${(b*kurs).toFixed(2)} EUR · Kurs ${kurs.toLocaleString("de-CH")} EUR`:""}</div></div>
   ${T.length?`<table>${T.map(t=>`<tr><td>${esc(t.datum.slice(8,10)+"."+t.datum.slice(5,7)+".")} ${esc(t.uhrzeit)}<br><span style="color:var(--muted)">${esc(t.typ)} · ${esc(t.text)}${t.gegen?" · "+esc(t.gegen):""}</span></td><td class="r" style="color:${t.btc<0?"var(--fg)":"var(--accent)"}">${t.btc<0?"−":"+"}${Math.abs(t.btc).toFixed(4)}</td></tr>`).join("")}</table>`:`<div class="empty">Keine Transaktionen.</div>`}</div>`;
 }
 function markt(){
@@ -481,7 +487,7 @@ function markt(){
   const kurs=kursAm(jetzt().datum);
   const extra=p=>live.btc.filter(t=>t.typ==="Verkauf"&&String(t.text).startsWith(p)).length;
   return bar(m.plattform,"Verkäufer: "+m.verkaeufer)+`<div class="scroll"><div class="card"><div class="top"><span>Bewertung</span><span>${esc(m.bewertungen)} Bewertungen</span></div><div class="ttl">★ ${esc(m.bewertung)}</div><div class="due">${esc(m.regeln||"")}</div></div>
-  ${m.angebote.map(a=>`<div class="card"><div class="top"><span>${a.aktiv?"aktiv":"pausiert"}</span><span>${a.verkauft+extra(a.produkt)} verkauft</span></div><div class="ttl">${esc(a.produkt)}</div><div>${esc(a.beschreibung)}</div><div class="due" style="margin-top:6px">${a.preis_btc.toFixed(4)} BTC${kurs?` ≈ ${(a.preis_btc*kurs).toFixed(2)} USD`:""}</div></div>`).join("")}
+  ${m.angebote.map(a=>`<div class="card"><div class="top"><span>${a.aktiv?"aktiv":"pausiert"}</span><span>${a.verkauft+extra(a.produkt)} verkauft</span></div><div class="ttl">${esc(a.produkt)}</div><div>${esc(a.beschreibung)}</div><div class="due" style="margin-top:6px">${a.preis_btc.toFixed(4)} BTC${kurs?` ≈ ${(a.preis_btc*kurs).toFixed(2)} EUR`:""}</div></div>`).join("")}
   <button class="switch" onclick="go('chat-markt')">Nachrichten von Käufern</button></div>`;
 }
 function werkzeuge(){return bar("Werkzeuge")+`<div class="scroll"><div class="grid">${(D.dc.werkzeuge||[]).map(w=>`<div class="app" style="cursor:default"><i style="background:var(--panel2);font-size:15px">${esc(w.slice(0,2))}</i>${esc(w)}</div>`).join("")}</div></div>`;}
@@ -501,7 +507,7 @@ const stTag=st=>{const x=ABG_ST[st]||[st||"",""];return `<span class="tag ${x[1]
 const ch=p=>(Math.round((1+5*p/100)*2)/2).toFixed(1);
 const chTag=p=>` <span class="tag" title="Schweizer Note, nur als Lesehilfe">CH ${ch(p)}</span>`;
 const buchst=p=>p>=93?"A":p>=90?"A−":p>=87?"B+":p>=83?"B":p>=80?"B−":p>=77?"C+":p>=73?"C":p>=70?"C−":p>=67?"D+":p>=60?"D":"F";
-const schaetz=x=>x.einschaetzung&&typeof x.einschaetzung.prozent==="number"&&!x.note?`<span style="color:var(--p-muted);font-weight:400" title="Kyles eigene Einschätzung">≈ ${buchst(x.einschaetzung.prozent)} (${x.einschaetzung.prozent} %)</span>${chTag(x.einschaetzung.prozent)}`:"";
+const schaetz=x=>x.einschaetzung&&typeof x.einschaetzung.prozent==="number"&&!x.note?`<span style="color:var(--p-muted);font-weight:400" title="Williams eigene Einschätzung">≈ ${buchst(x.einschaetzung.prozent)} (${x.einschaetzung.prozent} %)</span>${chTag(x.einschaetzung.prozent)}`:"";
 const note=x=>x.note?`${esc(x.note)}${typeof x.prozent==="number"?` <span style="color:var(--p-muted);font-weight:400;font-size:13px">(${x.prozent} %)</span>${chTag(x.prozent)}`:""}`:"";
 const letter=p=>p>=93?"A":p>=90?"A−":p>=87?"B+":p>=83?"B":p>=80?"B−":p>=77?"C+":p>=73?"C":p>=70?"C−":p>=67?"D+":p>=60?"D":"F";
 const abgaben=()=>live.abg.slice().sort((a,b)=>String(a.frist||"").localeCompare(String(b.frist||"")));
@@ -521,10 +527,10 @@ async function hochladen(id){
 function arbeitForm(titel,extraJson){
   const opts=[5,10,15,30,45,60,90,120,180].map(m=>`<option value="${m}" ${m===60?"selected":""}>${m<60?m+" Minuten":m===60?"1 Stunde":(m/60)+" Stunden"}</option>`).join("");
   return `<form class="lform" onsubmit="event.preventDefault();arbeitSenden(this,${esc(extraJson)})"><div class="pc"><div class="ttl">${esc(titel)}</div></div>
-  <label>Wie lange arbeitet Kyle daran?<br><select name="dauer">${opts}</select></label>
-  <label>Wo und wie? (freiwillig)<br><textarea name="notiz" placeholder="z. B. in der Küche, während Mom kocht · in der Mensa mit den Jungs · konzentriert in meinem Zimmer"></textarea></label>
-  <div><button class="lbtn" type="submit">Kyle arbeitet daran</button></div>
-  <div style="color:var(--p-muted);font-size:13px">Wie viel Kyle in der Zeit schafft und wie gut es wird, entscheidet die Spielleitung: nach seinem Zustand, dem Ort und seinem Können im Fach.</div></form>`;
+  <label>Wie lange arbeitet William daran?<br><select name="dauer">${opts}</select></label>
+  <label>Wo und wie? (freiwillig)<br><textarea name="notiz" placeholder="z. B. in der Bibliothek des Anwesens · in der Mensa · in meinem Zimmer, Tür zu"></textarea></label>
+  <div><button class="lbtn" type="submit">William arbeitet daran</button></div>
+  <div style="color:var(--p-muted);font-size:13px">Wie viel William in der Zeit schafft und wie gut es wird, entscheidet die Spielleitung: nach seinem Zustand, dem Ort und seinem Können im Fach.</div></form>`;
 }
 const offeneAufg=()=>{const j=jetzt(),now=`${j.datum} ${j.uhrzeit}`;return (D.hausaufgaben||[]).filter(h=>!h.erledigt).map(h=>({...h,late:h.faellig<now})).sort((a,b)=>a.faellig.localeCompare(b.faellig));};
 const kurzD=d=>{const x=dt(d);return `${WTL[x.getDay()].slice(0,2)} ${x.getDate()}.${x.getMonth()+1}.`};
@@ -533,40 +539,40 @@ function faelligTag(h){const j=jetzt();const [d,t]=h.faellig.split(" ");const ta
 function heuteSP(){const SP=D.stundenplan||{};const j=jetzt();const tag=WTL[dt(j.datum).getDay()];const rows=SP[tag]||[];const n=minNow();
   return rows.length?rows.map(r=>`<div class="lrow ${n>=hm(r[0])&&n<hm(r[1])?"now":""}"><span class="tm">${esc(r[0])}–${esc(r[1])}</span><span>${esc(r[2])}</span></div>`).join(""):`<div class="empty">Heute kein Unterricht.</div>`;}
 function morgenTag(){const d=dt(jetzt().datum);d.setDate(d.getDate()+1);return WTL[d.getDay()];}
-function ljZeile(e){return `<div class="pc"><div class="meta"><span>${esc(kurzD(e.datum))}${e.uhrzeit?", "+esc(e.uhrzeit):""} · ${esc(e.fach)} · ${esc(e.lehrkraft)}</span><span>Eltern: Mom ${e.gelesen?.mom?"✓":"–"} · Dad ${e.gelesen?.dad?"✓":"–"}</span></div><div>${esc(e.text)}</div></div>`;}
+function ljZeile(e){return `<div class="pc"><div class="meta"><span>${esc(kurzD(e.datum))}${e.uhrzeit?", "+esc(e.uhrzeit):""} · ${esc(e.fach)} · ${esc(e.lehrkraft)}</span><span>Gelesen: Magnus ${e.gelesen?.mom?"✓":"–"} · Dario ${e.gelesen?.dad?"✓":"–"}</span></div><div>${esc(e.text)}</div></div>`;}
 const LV={
   uebersicht(){const A=offeneAufg();const j=jetzt();const mt=morgenTag();const SP=D.stundenplan||{};
-    const hh=Math.floor(minNow()/60);return `<h2>${hh<11?"Guten Morgen":hh<18?"Hallo":"Guten Abend"}, Kyle</h2><div class="lgrid"><div><h3>Heute · ${esc(dlabel(j.datum))}</h3><div class="pc">${heuteSP()}</div>${SP[mt]?`<h3>Morgen · ${esc(mt)}</h3><div class="pc">${SP[mt].map(r=>`<div class="lrow"><span class="tm">${esc(r[0])}–${esc(r[1])}</span><span>${esc(r[2])}</span></div>`).join("")}</div>`:""}</div>
+    const hh=Math.floor(minNow()/60);return `<h2>${hh<11?"Guten Morgen":hh<18?"Hallo":"Guten Abend"}, William</h2><div class="lgrid"><div><h3>Heute · ${esc(dlabel(j.datum))}</h3><div class="pc">${heuteSP()}</div>${SP[mt]?`<h3>Morgen · ${esc(mt)}</h3><div class="pc">${SP[mt].map(r=>`<div class="lrow"><span class="tm">${esc(r[0])}–${esc(r[1])}</span><span>${esc(r[2])}</span></div>`).join("")}</div>`:""}</div>
     <div><h3>Nächste Abgaben</h3><div class="pc">${A.slice(0,6).map(h=>`<div class="lrow" style="flex-direction:column;gap:2px"><span><b>${esc(h.fach)}</b> · ${esc(h.aufgabe)}</span><span>${faelligTag(h)}</span></div>`).join("")||'<div class="empty">Nichts offen.</div>'}</div>
     ${live.pr.filter(x=>x.status==="geplant").length?`<h3>Nächste Prüfungen</h3><div class="pc">${pruef().filter(x=>x.status==="geplant").slice(0,3).map(x=>`<div class="lrow"><span class="tm">${esc(kurzD(x.datum))}${x.von?", "+esc(x.von):""}</span><span><b>${esc(x.fach)}</b> · ${esc(x.titel)}</span></div>`).join("")}</div>`:""}${live.abg.concat(live.pr).filter(x=>x.status==="korrigiert").length?`<h3>Neue Korrekturen</h3><div class="pc">${live.abg.concat(live.pr).filter(x=>x.status==="korrigiert").slice(-3).reverse().map(x=>`<div class="lrow"><span><b>${esc(x.fach)}</b> · ${esc(x.titel)}</span><span style="margin-left:auto"><b>${esc(x.note||"")}</b></span></div>`).join("")}</div>`:""}<h3>Lernjournal · neueste Einträge</h3>${ljAlle().slice(-3).reverse().map(ljZeile).join("")||'<div class="empty">Keine Einträge.</div>'}</div></div>`;},
   stundenplan(){const SP=D.stundenplan||{};const heute=WTL[dt(jetzt().datum).getDay()];
-    return `<h2>Stundenplan</h2><div style="color:var(--p-muted);margin:-6px 0 12px">Frühlingssemester 2017 · Kyle Hotchner</div><div class="spw">${Object.entries(SP).map(([t,rows])=>`<div class="col ${t===heute?"today":""}"><div class="lday ${t===heute?"today":""}" style="margin-top:0">${esc(t)}</div>${rows.map(r=>`<div class="l"><span>${esc(r[0])}–${esc(r[1])}</span>${esc(r[2])}</div>`).join("")}</div>`).join("")}</div>`;},
+    return `<h2>Stundenplan</h2><div style="color:var(--p-muted);margin:-6px 0 12px">Herbstsemester · William Black</div><div class="spw">${Object.entries(SP).map(([t,rows])=>`<div class="col ${t===heute?"today":""}"><div class="lday ${t===heute?"today":""}" style="margin-top:0">${esc(t)}</div>${rows.map(r=>`<div class="l"><span>${esc(r[0])}–${esc(r[1])}</span>${esc(r[2])}</div>`).join("")}</div>`).join("")}</div>`;},
   kalender(){const ev=(D.kalender||[]).filter(e=>e.wer==="kyle"||e.wer==="gemeinsam");const days=[...new Set(ev.map(e=>e.datum))].sort();const today=jetzt().datum;
     return `<h2>Kalender</h2>${days.map(d=>`<div class="lday ${d===today?"today":""}">${esc(dlabel(d))}${d===today?" · heute":""}</div><div class="pc">${ev.filter(e=>e.datum===d).sort((a,b)=>(a.von||"").localeCompare(b.von||"")).map(e=>`<div class="lrow"><span class="tm">${esc(e.von||"")}${e.bis?"–"+esc(e.bis):""}</span><span>${esc(e.titel)}${e.wichtig?' <span class="tag bad">wichtig</span>':""}</span></div>`).join("")}</div>`).join("")||'<div class="empty">Keine Termine.</div>'}`;},
   aufgaben(){const j=jetzt(),now=`${j.datum} ${j.uhrzeit}`;const H=(D.hausaufgaben||[]).map(h=>({...h,late:!h.erledigt&&h.faellig<now})).sort((a,b)=>(a.erledigt-b.erledigt)||a.faellig.localeCompare(b.faellig));
     const idx=h=>(D.hausaufgaben||[]).findIndex(x=>x.fach===h.fach&&x.aufgabe===h.aufgabe);
-    return `<h2>Aufgaben</h2><div style="color:var(--p-muted);margin:-6px 0 12px">Wähl eine Aufgabe, an der Kyle jetzt arbeitet.</div><table class="lt"><tr><th>Fach</th><th>Aufgabe</th><th>Fällig</th><th>Status</th><th></th></tr>${H.map(h=>`<tr><td><b>${esc(h.fach)}</b></td><td>${esc(h.aufgabe)}${h.stand?`<br><span style="color:var(--p-muted);font-size:12px">Stand: ${esc(h.stand)}</span>`:""}</td><td style="white-space:nowrap">${h.erledigt?esc(kurzD(h.faellig.split(" ")[0])):faelligTag(h)}</td><td>${h.erledigt?'<span class="tag ok">erledigt</span>':'<span class="tag">offen</span>'}</td><td>${h.erledigt?"":`<button class="lbtn" onclick="lgo('arbeiten-a${idx(h)}')">Daran arbeiten</button>`}</td></tr>`).join("")}</table>`;},
+    return `<h2>Aufgaben</h2><div style="color:var(--p-muted);margin:-6px 0 12px">Wähl eine Aufgabe, an der William jetzt arbeitet.</div><table class="lt"><tr><th>Fach</th><th>Aufgabe</th><th>Fällig</th><th>Status</th><th></th></tr>${H.map(h=>`<tr><td><b>${esc(h.fach)}</b></td><td>${esc(h.aufgabe)}${h.stand?`<br><span style="color:var(--p-muted);font-size:12px">Stand: ${esc(h.stand)}</span>`:""}</td><td style="white-space:nowrap">${h.erledigt?esc(kurzD(h.faellig.split(" ")[0])):faelligTag(h)}</td><td>${h.erledigt?'<span class="tag ok">erledigt</span>':'<span class="tag">offen</span>'}</td><td>${h.erledigt?"":`<button class="lbtn" onclick="lgo('arbeiten-a${idx(h)}')">Daran arbeiten</button>`}</td></tr>`).join("")}</table>`;},
   arbeiten(arg){let titel="",extra={};
     if(arg.startsWith("a")){const h=(D.hausaufgaben||[])[Number(arg.slice(1))];if(!h)return LV.aufgaben();titel=`${h.fach} · ${h.aufgabe}`;extra={typ:"arbeiten",fach:h.fach,aufgabe:h.aufgabe};}
     else if(arg.startsWith("b")){const a=live.abg.find(x=>x.id===arg.slice(1));if(!a)return LV.abgaben();titel=`${a.fach} · ${a.titel}`;extra={typ:"arbeiten",fach:a.fach,aufgabe:a.titel,abgabe_id:a.id};}
     return `<button class="back2" onclick="lgo('aufgaben')">‹ Aufgaben</button><h2>Daran arbeiten</h2>${arbeitForm(titel,JSON.stringify(extra))}`;},
   lernzeit(){const A=live.arbeit.slice().sort((a,b)=>(b.ts||0)-(a.ts||0));
-    return `<h2>Lernzeit</h2>${wartend().length?`<div class="lhint">Schreib im Spielchat «💻», damit die Spielleitung Kyle arbeiten lässt.</div>`:""}${A.map(a=>`<div class="pc"><div class="meta"><span>${esc(kurzD(a.datum))}, ${esc(a.uhrzeit)}${a.dauer_min?" · "+esc(a.dauer_min)+" Min.":""}</span><span>${a.status==="neu"?'<span class="tag warn">wartet</span>':'<span class="tag ok">erledigt</span>'}</span></div><div class="ttl">${a.typ==="abgeben"?"Hochladen: ":""}${esc(a.fach)} · ${esc(a.aufgabe)}</div>${a.notiz?`<div style="color:var(--p-muted)">${esc(a.notiz)}</div>`:""}${a.ergebnis?`<div style="margin-top:6px">${esc(a.ergebnis)}</div>`:""}</div>`).join("")||'<div class="empty">Noch keine Lernzeit eingetragen. Wähl unter «Aufgaben» eine Aufgabe.</div>'}`;},
+    return `<h2>Lernzeit</h2>${wartend().length?`<div class="lhint">Schreib im Spielchat «💻», damit die Spielleitung William arbeiten lässt.</div>`:""}${A.map(a=>`<div class="pc"><div class="meta"><span>${esc(kurzD(a.datum))}, ${esc(a.uhrzeit)}${a.dauer_min?" · "+esc(a.dauer_min)+" Min.":""}</span><span>${a.status==="neu"?'<span class="tag warn">wartet</span>':'<span class="tag ok">erledigt</span>'}</span></div><div class="ttl">${a.typ==="abgeben"?"Hochladen: ":""}${esc(a.fach)} · ${esc(a.aufgabe)}</div>${a.notiz?`<div style="color:var(--p-muted)">${esc(a.notiz)}</div>`:""}${a.ergebnis?`<div style="margin-top:6px">${esc(a.ergebnis)}</div>`:""}</div>`).join("")||'<div class="empty">Noch keine Lernzeit eingetragen. Wähl unter «Aufgaben» eine Aufgabe.</div>'}`;},
   projekte(){return `<h2>Projekte</h2>${(D.projekte||[]).map(p=>`<div class="pc"><div class="meta"><span>${esc(p.fach)}</span><span>${p.mit?"mit "+esc(p.mit):""}</span></div><div class="ttl">${esc(p.name)}</div><div>${esc(p.stand)}</div>${p.naechstes?`<div style="margin-top:6px;color:var(--p-warn)">${esc(p.naechstes)}</div>`:""}</div>`).join("")||'<div class="empty">Keine Projekte.</div>'}`;},
-  lernjournal(){return `<h2>Lernjournal</h2><div style="color:var(--p-muted);margin:-6px 0 12px">Einträge der Lehrkräfte. Deine Eltern bekommen jeden Eintrag als Mitteilung.</div>${ljAlle().slice().reverse().map(ljZeile).join("")||'<div class="empty">Keine Einträge.</div>'}`;},
+  lernjournal(){return `<h2>Lernjournal</h2><div style="color:var(--p-muted);margin:-6px 0 12px">Einträge der Lehrkräfte. Magnus und Dario bekommen jeden Eintrag als Mitteilung.</div>${ljAlle().slice().reverse().map(ljZeile).join("")||'<div class="empty">Keine Einträge.</div>'}`;},
   dokumente(){const Dk=L().dokumente||[];return `<h2>Dokumente</h2><table class="lt"><tr><th>Name</th><th>Fach</th><th>Stand</th><th>Geändert</th></tr>${Dk.map(d=>`<tr><td><b>${esc(d.name)}</b>${d.geteilt?`<br><span style="color:var(--p-muted);font-size:12px">geteilt mit ${esc(d.geteilt)}</span>`:""}</td><td>${esc(d.fach||"")}</td><td>${esc(d.stand||"")}</td><td style="white-space:nowrap">${esc(d.geaendert||"")}</td></tr>`).join("")||'<tr><td colspan="4" class="empty">Keine Dokumente.</td></tr>'}</table>`;},
   abgaben(){const A=abgaben();
-    return `<h2>Abgaben</h2><div style="color:var(--p-muted);margin:-6px 0 12px">Hochgeladene Arbeiten, Korrekturen und Noten. Deine Eltern sehen Noten und Rückmeldungen.</div>${A.length?`<table class="lt"><tr><th>Fach</th><th>Arbeit</th><th>Frist</th><th>Status</th><th>Note</th></tr>${A.map(a=>`<tr style="cursor:pointer" onclick="lgo('abgabe-${esc(a.id)}')"><td><b>${esc(a.fach)}</b></td><td>${esc(a.titel)}<br><span style="color:var(--p-muted);font-size:12px">${esc(a.lehrkraft||"")}</span></td><td style="white-space:nowrap">${a.frist?esc(kurzD(a.frist.split(" ")[0]))+", "+esc(a.frist.split(" ")[1]||""):""}</td><td>${stTag(a.status)}</td><td style="white-space:nowrap"><b>${note(a)}</b>${schaetz(a)}</td></tr>`).join("")}</table>`:'<div class="empty">Noch keine Abgaben.</div>'}`;},
+    return `<h2>Abgaben</h2><div style="color:var(--p-muted);margin:-6px 0 12px">Hochgeladene Arbeiten, Korrekturen und Noten. Magnus sieht Noten und Rückmeldungen.</div>${A.length?`<table class="lt"><tr><th>Fach</th><th>Arbeit</th><th>Frist</th><th>Status</th><th>Note</th></tr>${A.map(a=>`<tr style="cursor:pointer" onclick="lgo('abgabe-${esc(a.id)}')"><td><b>${esc(a.fach)}</b></td><td>${esc(a.titel)}<br><span style="color:var(--p-muted);font-size:12px">${esc(a.lehrkraft||"")}</span></td><td style="white-space:nowrap">${a.frist?esc(kurzD(a.frist.split(" ")[0]))+", "+esc(a.frist.split(" ")[1]||""):""}</td><td>${stTag(a.status)}</td><td style="white-space:nowrap"><b>${note(a)}</b>${schaetz(a)}</td></tr>`).join("")}</table>`:'<div class="empty">Noch keine Abgaben.</div>'}`;},
   abgabe(id){const a=live.abg.find(x=>x.id===id);if(!a)return LV.abgaben();
     return `<button class="back2" onclick="lgo('abgaben')">‹ Alle Abgaben</button><h2>${esc(a.titel)}</h2><div class="meta" style="color:var(--p-muted);margin:-6px 0 12px">${esc(a.fach)} · ${esc(a.lehrkraft||"")} · Frist ${esc(a.frist||"")}</div>
-    <div class="pc"><div class="meta"><span>${stTag(a.status)}${a.abgegeben_am?" · hochgeladen "+esc(a.abgegeben_am):""}${a.woerter?" · "+esc(a.woerter)+" Wörter":""}</span><span>${a.eltern_gesehen?`Eltern: Mom ${a.eltern_gesehen.mom?"✓":"–"} · Dad ${a.eltern_gesehen.dad?"✓":"–"}`:""}</span></div></div>
+    <div class="pc"><div class="meta"><span>${stTag(a.status)}${a.abgegeben_am?" · hochgeladen "+esc(a.abgegeben_am):""}${a.woerter?" · "+esc(a.woerter)+" Wörter":""}</span><span>${a.eltern_gesehen?`Gelesen: Magnus ${a.eltern_gesehen.mom?"✓":"–"} · Dario ${a.eltern_gesehen.dad?"✓":"–"}`:""}</span></div></div>
     ${a.note?`<h3>Korrektur${a.korrigiert_am?" · "+esc(a.korrigiert_am):""}</h3><div class="pc"><div class="grade">${note(a)}</div>${a.kommentar?`<div style="margin-top:6px">${esc(a.kommentar)}</div>`:""}${(a.anmerkungen||[]).map(n=>`<div class="anm"><i>${esc(n.stelle||"")}</i>${esc(n.text)}</div>`).join("")}</div>`:""}
     ${["offen","entwurf"].includes(a.status)?`<div style="display:flex;gap:8px;margin:6px 0 12px"><button class="lbtn" onclick="lgo('arbeiten-b${esc(a.id)}')">Daran arbeiten</button>${a.text?`<button class="lbtn sec" onclick="hochladen('${esc(a.id)}')">Hochladen und abgeben</button>`:""}</div>`:""}
     ${typeof a.fortschritt==="number"&&!["abgegeben","verspaetet","korrigiert"].includes(a.status)?`<div class="pc">Fortschritt: <b>${a.fortschritt} %</b></div>`:""}
-    ${schaetz(a)?`<div class="pc">Kyles Einschätzung, so wie es jetzt ist: <b>${schaetz(a)}</b>${a.einschaetzung.text?`<div style="margin-top:6px">${esc(a.einschaetzung.text)}</div>`:""}</div>`:""}
+    ${schaetz(a)?`<div class="pc">Williams Einschätzung, so wie es jetzt ist: <b>${schaetz(a)}</b>${a.einschaetzung.text?`<div style="margin-top:6px">${esc(a.einschaetzung.text)}</div>`:""}</div>`:""}
     ${a.text?`<h3>${["offen","entwurf"].includes(a.status)?"Entwurf":"Deine Abgabe"}</h3><div class="paper">${esc(a.text)}</div>`:""}`;},
   pruefungen(){const P=pruef();
-    return `<h2>Prüfungen</h2><div style="color:var(--p-muted);margin:-6px 0 12px">Digitale Prüfungen laufen im Safe Exam Browser. Ergebnisse sehen auch deine Eltern.</div>${P.length?`<table class="lt"><tr><th>Datum</th><th>Fach</th><th>Prüfung</th><th>Status</th><th>Note</th></tr>${P.map(x=>`<tr style="cursor:pointer" onclick="lgo('pruefung-${esc(x.id)}')"><td style="white-space:nowrap">${esc(kurzD(x.datum))}${x.von?", "+esc(x.von):""}</td><td><b>${esc(x.fach)}</b></td><td>${esc(x.titel)}</td><td>${stTag({geplant:"offen",laeuft:"entwurf",abgegeben:"abgegeben",korrigiert:"korrigiert"}[x.status]||x.status).replace("Entwurf","läuft").replace(">offen<",">geplant<")}</td><td style="white-space:nowrap"><b>${note(x)}</b></td></tr>`).join("")}</table>`:'<div class="empty">Keine Prüfungen eingetragen.</div>'}`;},
+    return `<h2>Prüfungen</h2><div style="color:var(--p-muted);margin:-6px 0 12px">Digitale Prüfungen laufen im Safe Exam Browser. Ergebnisse sieht auch Magnus.</div>${P.length?`<table class="lt"><tr><th>Datum</th><th>Fach</th><th>Prüfung</th><th>Status</th><th>Note</th></tr>${P.map(x=>`<tr style="cursor:pointer" onclick="lgo('pruefung-${esc(x.id)}')"><td style="white-space:nowrap">${esc(kurzD(x.datum))}${x.von?", "+esc(x.von):""}</td><td><b>${esc(x.fach)}</b></td><td>${esc(x.titel)}</td><td>${stTag({geplant:"offen",laeuft:"entwurf",abgegeben:"abgegeben",korrigiert:"korrigiert"}[x.status]||x.status).replace("Entwurf","läuft").replace(">offen<",">geplant<")}</td><td style="white-space:nowrap"><b>${note(x)}</b></td></tr>`).join("")}</table>`:'<div class="empty">Keine Prüfungen eingetragen.</div>'}`;},
   pruefung(id){const x=live.pr.find(y=>y.id===id);if(!x)return LV.pruefungen();const F=x.fragen||[];const zeig=x.status==="abgegeben"||x.status==="korrigiert";
     return `<button class="back2" onclick="lgo('pruefungen')">‹ Alle Prüfungen</button><h2>${esc(x.titel)}</h2><div style="color:var(--p-muted);margin:-6px 0 12px">${esc(x.fach)} · ${esc(x.lehrkraft||"")} · ${esc(dlabel(x.datum))}${x.von?", "+esc(x.von):""}${x.dauer_min?" · "+esc(x.dauer_min)+" Min.":""}</div>
     ${x.note?`<div class="pc"><div class="grade">${note(x)}</div>${typeof x.punkte==="number"?`<div>${x.punkte} von ${esc(x.max)} Punkten</div>`:""}${x.kommentar?`<div style="margin-top:6px">${esc(x.kommentar)}</div>`:""}</div>`:""}
@@ -575,14 +581,14 @@ const LV={
     const pend=[...live.abg.filter(a=>["abgegeben","verspaetet"].includes(a.status)&&typeof a.prozent!=="number"&&a.fach!=="Lernjournal").map(a=>({fach:a.fach,titel:a.titel,art:"Abgabe",wann:a.abgegeben_am||"",x:a})),...live.pr.filter(a=>a.status==="abgegeben").map(a=>({fach:a.fach,titel:a.titel,art:"Prüfung",wann:a.datum||"",x:a}))];
     const F=[...new Set(all.map(a=>a.fach).concat(pend.map(a=>a.fach)))].sort();
     const dk=a=>String(a.datum||"");
-    return `<h2>Noten</h2><div style="color:var(--p-muted);margin:-6px 0 12px">Frühlingssemester 2017 · für Eltern sichtbar</div>${F.length?`<table class="lt"><tr><th>Fach</th><th>Einzelnoten</th><th>Schnitt</th></tr>${F.map(f=>{const N=all.filter(a=>a.fach===f).sort((a,b)=>dk(a).localeCompare(dk(b)));const P=pend.filter(a=>a.fach===f);const avg=N.length?Math.round(N.reduce((n,a)=>n+a.prozent,0)/N.length):null;return `<tr><td><b>${esc(f)}</b></td><td>${N.map(a=>`${a.datum?`<span style="color:var(--p-muted);font-size:12px">${esc(kurzD(String(a.datum).slice(0,10)))}</span> `:""}${esc(a.art)} «${esc(a.titel)}»: <b>${esc(a.note||letter(a.prozent))}</b> (${a.prozent} %)${chTag(a.prozent)}${a.hinweis?`<br><span style="color:var(--p-muted);font-size:12px">${esc(a.hinweis)}</span>`:""}`).join("<br>")}${P.map(a=>`${N.length?"<br>":""}${esc(a.art)} «${esc(a.titel)}»: <span class="tag">abgegeben, noch nicht bewertet</span>${schaetz(a.x)?` <span style="font-size:12px">${schaetz(a.x)}</span>`:""}`).join("")}</td><td style="white-space:nowrap">${avg!=null?`<b>${letter(avg)}</b> (${avg} %)${chTag(avg)}`:"–"}</td></tr>`}).join("")}</table>`:'<div class="empty">Noch keine Noten in diesem Semester.</div>'}`;},
+    return `<h2>Noten</h2><div style="color:var(--p-muted);margin:-6px 0 12px">Herbstsemester · für Magnus sichtbar</div>${F.length?`<table class="lt"><tr><th>Fach</th><th>Einzelnoten</th><th>Schnitt</th></tr>${F.map(f=>{const N=all.filter(a=>a.fach===f).sort((a,b)=>dk(a).localeCompare(dk(b)));const P=pend.filter(a=>a.fach===f);const avg=N.length?Math.round(N.reduce((n,a)=>n+a.prozent,0)/N.length):null;return `<tr><td><b>${esc(f)}</b></td><td>${N.map(a=>`${a.datum?`<span style="color:var(--p-muted);font-size:12px">${esc(kurzD(String(a.datum).slice(0,10)))}</span> `:""}${esc(a.art)} «${esc(a.titel)}»: <b>${esc(a.note||letter(a.prozent))}</b> (${a.prozent} %)${chTag(a.prozent)}${a.hinweis?`<br><span style="color:var(--p-muted);font-size:12px">${esc(a.hinweis)}</span>`:""}`).join("<br>")}${P.map(a=>`${N.length?"<br>":""}${esc(a.art)} «${esc(a.titel)}»: <span class="tag">abgegeben, noch nicht bewertet</span>${schaetz(a.x)?` <span style="font-size:12px">${schaetz(a.x)}</span>`:""}`).join("")}</td><td style="white-space:nowrap">${avg!=null?`<b>${letter(avg)}</b> (${avg} %)${chTag(avg)}`:"–"}</td></tr>`}).join("")}</table>`:'<div class="empty">Noch keine Noten in diesem Semester.</div>'}`;},
   mail(){const M=L().mails||[];return `<h2>Schul-Mail</h2><div style="color:var(--p-muted);margin:-6px 0 12px">${esc(L().adresse||"")}</div>${M.slice().reverse().map(m=>`<div class="pc"><div class="meta"><span>${m.ungelesen?"● ":""}${esc(m.von)}</span><span>${esc(kurzD(m.datum))}, ${esc(m.uhrzeit)}</span></div><div class="ttl">${esc(m.betreff)}</div><div style="white-space:pre-wrap">${esc(m.text)}</div></div>`).join("")||'<div class="empty">Posteingang leer.</div>'}`;}
 };
 const LNAV=[["uebersicht","Übersicht"],["stundenplan","Stundenplan"],["kalender","Kalender"],["aufgaben","Aufgaben"],["abgaben","Abgaben"],["lernzeit","Lernzeit"],["pruefungen","Prüfungen"],["noten","Noten"],["projekte","Projekte"],["lernjournal","Lernjournal"],["dokumente","Dokumente"],["mail","Schul-Mail"]];
 function renderLaptop(){
   const el=$("#lscreen"), j=jetzt(), b=(live.besitz&&live.besitz.laptop)||{};
   const n=(live.netz&&live.netz.laptop)||{}; const a=live.akku&&live.akku.laptop;
-  const top=`<div class="ltop"><span>${PLAN?"Kyles Planer · was Kyle weiss, immer zugänglich":"Kyles Laptop (privat) · Elternsteuerung im Heimnetz · im Schulnetz protokolliert"}</span><span class="r"><span>${n.wlan===false?"Kein WLAN":esc(n.wlan_name||"WLAN")}</span>${a&&typeof a.prozent==="number"?`<span>${a.laedt?"⚡":""}${a.prozent} %</span>`:""}<span>${esc(kurzD(j.datum))} ${esc(j.uhrzeit)}</span></span></div>`;
+  const top=`<div class="ltop"><span>${PLAN?"Williams Planer · was William weiss, immer zugänglich":"Williams Laptop · im Netz der Akademie protokolliert"}</span><span class="r"><span>${n.wlan===false?"Kein WLAN":esc(n.wlan_name||"WLAN")}</span>${a&&typeof a.prozent==="number"?`<span>${a.laedt?"⚡":""}${a.prozent} %</span>`:""}<span>${esc(kurzD(j.datum))} ${esc(j.uhrzeit)}</span></span></div>`;
   if(!PLAN&&(b.kyle===false||b.zugriff===false)){el.innerHTML=top+`<div class="lock"><b style="font-size:18px;color:var(--p-fg)">Der Laptop ist nicht greifbar.</b><div>${b.kyle===false?"Er ist gerade bei "+esc(b.bei||"jemand anderem")+".":esc(b.ort||"")}</div></div>`;return;}
   if(!PLAN&&a&&a.prozent<=0&&!a.laedt){el.innerHTML=top+`<div class="lock"><b style="font-size:18px;color:var(--p-fg)">Akku leer.</b><div>Der Laptop muss ans Netzteil.</div></div>`;return;}
   const pl=PLAN?null:laeuft();
@@ -590,7 +596,7 @@ function renderLaptop(){
     el.innerHTML=`<div class="seb"><div class="sbar"><b>Safe Exam Browser</b><span>${esc(pl.fach)} · ${esc(pl.titel)}</span><span>${rest!=null?"noch "+rest+" Min.":""} · ${esc(j.uhrzeit)}</span></div><div class="sbody"><div style="color:var(--p-muted);margin-bottom:10px">Gesperrter Prüfungsmodus. Andere Programme, Internet und Chats sind blockiert. Die Arbeit wird bei Zeitablauf automatisch abgegeben.</div>${F.map(q=>`<div class="q"><div class="qh"><span>Aufgabe ${esc(q.nr)}</span><span>${esc(q.punkte)} P.</span></div><div>${esc(q.frage)}</div>${q.antwort!=null?`<div class="ans">${esc(q.antwort)}</div>`:""}</div>`).join("")||'<div class="empty">Die Prüfung wird geladen …</div>'}</div></div>`;return;}
   const [rk,...rp]=lroute.split("-"); const r=LV[rk]?rk:"uebersicht"; const arg=rp.join("-");
   const navr={abgabe:"abgaben",pruefung:"pruefungen",arbeiten:"aufgaben"}[r]||r; const offen=offeneAufg().filter(h=>h.late||Math.round((dt(h.faellig.split(" ")[0])-dt(j.datum))/864e5)<=1).length; const um=(L().mails||[]).filter(m=>m.ungelesen).length; const neuK=live.abg.filter(a=>a.status==="korrigiert"&&!a.gesehen).length+live.pr.filter(a=>a.status==="korrigiert"&&!a.gesehen).length;
-  el.innerHTML=top+`<div class="lhead"><span class="crest">CR</span><div><b>${PLAN?"Planer":"Schulportal"}</b><small>Covenant Ridge Academy · Kyle Hotchner, Klasse ${esc(L().klasse||"8E")}</small></div></div><div class="lbody"><nav class="lnav">${(PLAN?LNAV.filter(([k])=>!["dokumente","mail"].includes(k)):LNAV).map(([k,t])=>`<button aria-current="${k===navr?"page":"false"}" onclick="lgo('${k}')">${t}${k==="aufgaben"&&offen?`<span class="cnt">${offen}</span>`:k==="mail"&&um?`<span class="cnt">${um}</span>`:k==="lernzeit"&&wartend().length?`<span class="cnt">${wartend().length}</span>`:k==="noten"&&neuK?`<span class="cnt">${neuK}</span>`:""}</button>`).join("")}</nav><main class="lmain">${live.warn?`<div class="lhint">${esc(live.warn)}</div>`:""}${LV[r](arg)}</main></div><div class="lnote">${PLAN?"Was Kyle im Kopf hat: unabhängig davon, ob Handy oder Laptop gerade greifbar sind.":"Angemeldet über das Schulnetz. Nur für schulische Zwecke."}</div>`;
+  el.innerHTML=top+`<div class="lhead"><span class="crest">CR</span><div><b>${PLAN?"Planer":"Schulportal"}</b><small>Akademie Monteluna · William Black, Klasse ${esc(L().klasse||"8E")}</small></div></div><div class="lbody"><nav class="lnav">${(PLAN?LNAV.filter(([k])=>!["dokumente","mail"].includes(k)):LNAV).map(([k,t])=>`<button aria-current="${k===navr?"page":"false"}" onclick="lgo('${k}')">${t}${k==="aufgaben"&&offen?`<span class="cnt">${offen}</span>`:k==="mail"&&um?`<span class="cnt">${um}</span>`:k==="lernzeit"&&wartend().length?`<span class="cnt">${wartend().length}</span>`:k==="noten"&&neuK?`<span class="cnt">${neuK}</span>`:""}</button>`).join("")}</nav><main class="lmain">${live.warn?`<div class="lhint">${esc(live.warn)}</div>`:""}${LV[r](arg)}</main></div><div class="lnote">${PLAN?"Was William im Kopf hat: unabhängig davon, ob Handy oder Laptop gerade greifbar sind.":"Angemeldet über das Schulnetz. Nur für schulische Zwecke."}</div>`;
   {const cur=el.querySelector('.lnav [aria-current="page"]');if(cur&&cur.parentElement.scrollWidth>cur.parentElement.clientWidth){const n=cur.parentElement;n.scrollLeft=cur.offsetLeft-n.clientWidth/2+cur.clientWidth/2;}}
 }
 
@@ -621,7 +627,7 @@ async function tonWechsel(){
 const minNow=()=>{const j=jetzt();const [h,m]=j.uhrzeit.split(":").map(Number);return h*60+m};
 const hm=t=>{const [h,m]=(t||"00:00").split(":").map(Number);return h*60+m};
 function gesperrtZeit(g){const s=live.sperre&&live.sperre[g];if(!s||!s.aktiv)return null;const a=hm(s.von),b=hm(s.bis),n=minNow();const drin=a<=b?(n>=a&&n<b):(n>=a||n<b);return drin?s:null;}
-function sperrBild(s){return `<div class="call"><div class="lab">Bildschirmzeit</div><h2 style="font-size:22px">Gesperrt bis ${esc(s.bis)}</h2><div class="due">${esc(s.grund||"Eingestellt von deinen Eltern")}</div><div class="hint">Anrufe an Mom und Dad gehen trotzdem.</div><div class="btns"><button class="cb" style="background:#1e9a52" onclick="anrufen('mom')">Mom anrufen</button><button class="cb" style="background:#1e9a52" onclick="anrufen('dad')">Dad anrufen</button></div></div>`;}
+function sperrBild(s){return `<div class="call"><div class="lab">Bildschirmzeit</div><h2 style="font-size:22px">Gesperrt bis ${esc(s.bis)}</h2><div class="due">${esc(s.grund||"Eingestellt von Magnus")}</div><div class="hint">Anrufe an Magnus gehen trotzdem.</div><div class="btns"><button class="cb" style="background:#1e9a52" onclick="anrufen('mom')">Magnus anrufen</button><button class="cb" style="background:#1e9a52" onclick="anrufen('dad')">Dario anrufen</button></div></div>`;}
 function einstellungen(){
   const g=G(),n=netzOf(g),d=(live.daten&&live.daten[g])||null,s=live.sperre&&live.sperre[g];
   const pct=d&&d.limit_mb?Math.min(100,Math.round(100*d.verbraucht_mb/d.limit_mb)):null;
@@ -629,25 +635,25 @@ function einstellungen(){
   <div class="card"><div class="ttl">Netz</div><div>${n.balken>0?"Mobilfunk "+BAR[n.balken]+" (4G/LTE)":"Kein Mobilfunk"}${n.wlan?" · WLAN verbunden"+(n.wlan_name?" ("+esc(n.wlan_name)+")":""):""}${n.ort?` · ${esc(n.ort)}`:""}</div>${datenLeer(g)&&!n.wlan?`<div class="due soon">Datenvolumen aufgebraucht: mobil keine Daten mehr.</div>`:""}</div>
   ${d?`<div class="card"><div class="ttl">Datenvolumen ${esc(d.monat||"")}</div><div>${(d.verbraucht_mb/1024).toFixed(2)} von ${(d.limit_mb/1024).toFixed(1)} GB</div><div style="height:6px;background:var(--panel2);border-radius:3px;margin-top:6px"><div style="height:6px;width:${pct}%;background:${pct>=90?"var(--bad)":"var(--accent)"};border-radius:3px"></div></div></div>`:""}
   <div class="card"><div class="ttl">Ton</div><div class="tabs" style="padding:6px 0 0">${["laut","vibration","lautlos"].map(m=>`<button aria-pressed="${tonOf(g)===m}" onclick="DB&&DB.doc('status/modus').set({...(live.modus||{}),${JSON.stringify(g)}:'${m}'})">${TON[m]} ${m==="laut"?"Laut":m==="vibration"?"Vibration":"Lautlos"}</button>`).join("")}</div></div>
-  ${g==="normal"?`<div class="card"><div class="ttl">Bildschirmzeit</div><div class="due">${s&&s.aktiv?`Gesperrt ${esc(s.von)}–${esc(s.bis)} · ${esc(s.grund||"eingestellt von deinen Eltern")}`:"Keine Sperrzeit eingestellt."}</div></div>`:""}
+  ${g==="normal"?`<div class="card"><div class="ttl">Bildschirmzeit</div><div class="due">${s&&s.aktiv?`Gesperrt ${esc(s.von)}–${esc(s.bis)} · ${esc(s.grund||"eingestellt von Magnus")}`:"Keine Sperrzeit eingestellt."}</div></div>`:""}
   </div>`;
 }
 const gibtDc=()=>!(live.besitz&&live.besitz.dc&&live.besitz.dc.gibt===false);
 const gibtDc2=()=>!!(D&&D.dc2)&&!(live.besitz&&live.besitz.dc2&&live.besitz.dc2.gibt===false);
 const hat=g=>{if(g==="dc"&&!gibtDc())return false;if(g==="dc2"&&!gibtDc2())return false;const b=live.besitz&&live.besitz[g];if(g==="jack")return !!(b&&b.kyle===true&&b.zugriff!==false);return !(b&&(b.kyle===false||b.zugriff===false))};
 function gesperrt(){
-  if(jk){const b=(live.besitz&&live.besitz.jack)||{};const txt=b.kyle===true?`${esc(JN())} ${b.ort?esc(b.ort):"ist gerade nicht griffbereit"}.`:`Das ist ${esc(JN())}. ${b.bei&&b.bei!=="Jack"?"Gerade hat es "+esc(b.bei)+".":"Jack hat es bei sich."}`;
-    return `<div class="call"><div class="lab">Gesperrt</div><h2 style="font-size:22px">${txt}</h2>${b.seit?`<div class="due">seit ${esc(b.seit)}</div>`:""}<div class="hint">Wenn Jack es dir zeigt oder ausleiht, schreib es im Spielchat.</div><button class="switch" onclick="setDev('normal')">Zurück zu meinem Handy</button></div>`;}
+  if(jk){const b=(live.besitz&&live.besitz.jack)||{};const txt=b.kyle===true?`${esc(JN())} ${b.ort?esc(b.ort):"ist gerade nicht griffbereit"}.`:`Das ist ${esc(JN())}. ${b.bei&&b.bei!=="Riley"?"Gerade hat es "+esc(b.bei)+".":"Riley hat es bei sich."}`;
+    return `<div class="call"><div class="lab">Gesperrt</div><h2 style="font-size:22px">${txt}</h2>${b.seit?`<div class="due">seit ${esc(b.seit)}</div>`:""}<div class="hint">Wenn Riley es dir zeigt oder ausleiht, schreib es im Spielchat.</div><button class="switch" onclick="setDev('normal')">Zurück zu meinem Handy</button></div>`;}
   const g=G(), b=(live.besitz&&live.besitz[g])||{}, other=g==="dc"||g==="dc2"?"normal":"dc";
   const wer=b.bei?esc(b.bei):"jemand anderes";
   const name=GN(g);
   const txt=b.kyle!==false&&b.zugriff===false?`${name} ${b.ort?esc(b.ort):"ist gerade nicht griffbereit"}.`:(g==="dc"||g==="dc2"?`${name} ist gerade nicht bei dir.${b.bei?` (${wer})`:""}`:`Dein Handy hat gerade ${wer}.`);
-  const tip=b.kyle!==false&&b.zugriff===false?`<div class="hint">Wenn Kyle es hervorholt, schreib es im Spielchat.</div>`:"";
+  const tip=b.kyle!==false&&b.zugriff===false?`<div class="hint">Wenn William es hervorholt, schreib es im Spielchat.</div>`:"";
   return `<div class="call"><div class="lab">Kein Zugriff</div><h2 style="font-size:22px">${txt}</h2>${b.seit?`<div class="due">seit ${esc(b.seit)}</div>`:""}${tip}
   ${hat(other)?`<button class="switch" onclick="setDev('${other}')">${other==="dc"?(DCN()+" hervorholen"):"Zum normalen Handy"}</button>`:andersWo(other)}${g==="normal"&&hat("dc2")?`<button class="switch" style="margin-top:6px" onclick="setDev('dc2')">${esc(D2N())} hervorholen</button>`:""}</div>`;
 }
 function andersWo(o){const b=(live.besitz&&live.besitz[o])||{};if(b.gibt===false)return "";const n=o==="dc"?DCN():o==="dc2"?D2N():"Normales Handy";const t=b.kyle===false?`${n}: bei ${esc(b.bei||"jemand anderem")}`:(b.zugriff===false?`${n}: ${esc(b.ort||"nicht griffbereit")}`:"");return t?`<div class="due" style="margin-top:14px">${t}</div>`:"";}
-function setDev(d){dc=d==="dc";jk=d==="jack";d2=d==="dc2"&&!!(D&&D.dc2);const p=document.getElementById("phone");p.classList.toggle("dc",dc||d2);p.classList.toggle("jk",jk);$("#sw-handy").setAttribute("aria-pressed",String(!LAP&&!jk));$("#sw-jack").setAttribute("aria-pressed",String(!LAP&&jk));go("")}
+function setDev(d){dc=d==="dc";jk=d==="jack";d2=d==="dc2"&&!!(D&&D.dc2);const p=document.getElementById("phone");p.classList.toggle("retro",!!(D&&D.retro)&&!dc&&!jk&&!d2);p.classList.toggle("dc",dc||d2);p.classList.toggle("jk",jk);$("#sw-handy").setAttribute("aria-pressed",String(!LAP&&!jk));$("#sw-jack").setAttribute("aria-pressed",String(!LAP&&jk));go("")}
 function toggleDc(){setDev(dc?"normal":"dc")}
 function render(){
   if(!D) return;
@@ -700,7 +706,7 @@ async function startLive(){
   render();
 }
 const fromHash=()=>{const h=(location.hash||"").slice(1);if(h==="planer"||h.startsWith("planer-")){setLap(true,h.slice(7),true);}else if(h==="laptop"||h.startsWith("laptop-")){setLap(true,h.slice(7));}else{route=h;if(LAP)setLap(false);else render();}};
-fetch("daten.json",{cache:"no-store"}).then(r=>r.json()).then(j=>{D=j;fromHash();startLive();})
+fetch("daten.json",{cache:"no-store"}).then(r=>r.json()).then(j=>{D=j;document.getElementById("phone").classList.toggle("retro",!!D.retro);fromHash();startLive();})
   .catch(()=>{$("#view").innerHTML='<div class="empty">Die Handydaten konnten nicht geladen werden.</div>'});
 window.addEventListener("hashchange",fromHash);
 </script>

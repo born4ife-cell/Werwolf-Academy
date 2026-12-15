@@ -1,145 +1,141 @@
 {
- "_hinweis": "Grundgerüst. Jede Liste zeigt ein leeres Beispielelement mit allen Feldern; bei der Vorbereitung durch echte Einträge ersetzen oder leeren. Feldbedeutungen: CLAUDE.md 6b und regie/oberflaechen.md.",
+ "_hinweis": "Datenfelder: CLAUDE.md 6b und regie/oberflaechen.md. Die Jahreszahl in Datumsfeldern ist nur technisch (Wochentage); angezeigt wird sie nie.",
  "jetzt": {
-  "datum": "",
-  "uhrzeit": "",
-  "wochentag": "",
-  "akku": 0
+  "datum": "2025-09-27",
+  "uhrzeit": "23:35",
+  "wochentag": "Samstag",
+  "akku": 9
  },
  "kontakte": [
   {
-   "id": "",
-   "name": "",
+   "id": "mama",
+   "name": "Mama",
    "bild": "",
    "gross": ""
   }
  ],
  "chats": [
   {
-   "mit": "",
+   "mit": "mama",
+   "gruppe": false,
    "nachrichten": [
     {
-     "von": "",
-     "datum": "",
-     "uhrzeit": "",
-     "text": "",
-     "gelesen": false
+     "von": "mama",
+     "datum": "2025-09-20",
+     "uhrzeit": "18:12",
+     "text": "Bin um acht zurück. Iss was. Nicht das Müsli von morgen.",
+     "gelesen": true
+    },
+    {
+     "von": "ich",
+     "datum": "2025-09-20",
+     "uhrzeit": "18:15",
+     "text": "zu spät",
+     "gelesen": true
+    },
+    {
+     "von": "mama",
+     "datum": "2025-09-21",
+     "uhrzeit": "16:40",
+     "text": "Heute Nacht bleibst du drin. Egal was. Ich bin früh zu Hause.",
+     "gelesen": true
+    },
+    {
+     "von": "mama",
+     "datum": "2025-09-21",
+     "uhrzeit": "23:58",
+     "text": "Atme. Ich bin gleich da.",
+     "gelesen": true
+    },
+    {
+     "von": "ich",
+     "datum": "2025-09-22",
+     "uhrzeit": "09:03",
+     "text": "sorry wegen der tür",
+     "gelesen": true
+    },
+    {
+     "von": "mama",
+     "datum": "2025-09-22",
+     "uhrzeit": "09:05",
+     "text": "Die Tür ist mir egal. Du bist mir nicht egal. Wir reden heute Abend.",
+     "gelesen": true
+    },
+    {
+     "von": "mama",
+     "datum": "2025-09-23",
+     "uhrzeit": "14:30",
+     "text": "Pack heute nichts aus. Rucksack bleibt gepackt.",
+     "gelesen": true
+    },
+    {
+     "von": "mama",
+     "datum": "2025-09-24",
+     "uhrzeit": "19:47",
+     "text": "Komm nicht nach Hause. Geh zum Bahnhof. Du weisst, wohin. Ich komme nach.",
+     "gelesen": true
+    },
+    {
+     "von": "ich",
+     "datum": "2025-09-24",
+     "uhrzeit": "19:48",
+     "text": "was ist los",
+     "gelesen": true
+    },
+    {
+     "von": "ich",
+     "datum": "2025-09-24",
+     "uhrzeit": "19:48",
+     "text": "mama",
+     "gelesen": true
+    },
+    {
+     "von": "ich",
+     "datum": "2025-09-24",
+     "uhrzeit": "19:51",
+     "text": "ich komm jetzt",
+     "gelesen": true
     }
-   ],
-   "gruppe": false
+   ]
   }
  ],
- "mails": [
-  {
-   "von": "",
-   "betreff": "",
-   "text": "",
-   "datum": "",
-   "uhrzeit": "",
-   "ungelesen": false,
-   "id": ""
-  }
- ],
- "kalender": [
-  {
-   "datum": "",
-   "von": "",
-   "bis": "",
-   "titel": "",
-   "wer": ""
-  }
- ],
- "hausaufgaben": [
-  {
-   "fach": "",
-   "aufgabe": "",
-   "faellig": "",
-   "erledigt": false,
-   "lehrkraft": ""
-  }
- ],
- "lernjournal": [
-  {
-   "datum": "",
-   "uhrzeit": "",
-   "fach": "",
-   "lehrkraft": "",
-   "text": "",
-   "gelesen": {
-    "mom": false,
-    "dad": false
-   }
-  }
- ],
+ "mails": [],
+ "kalender": [],
+ "hausaufgaben": [],
+ "lernjournal": [],
  "konto": {
-  "karte": "",
+  "karte": "keine Karte",
   "stand": 0,
-  "buchungen": [
-   {
-    "datum": "",
-    "uhrzeit": "",
-    "text": "",
-    "betrag": 0
-   }
-  ]
+  "buchungen": []
  },
  "anrufe": [
   {
-   "mit": "",
-   "datum": "",
-   "uhrzeit": "",
-   "richtung": "",
+   "mit": "mama",
+   "datum": "2025-09-24",
+   "uhrzeit": "19:52",
+   "richtung": "aus",
    "verpasst": false,
-   "dauer": ""
+   "dauer": "0:00"
+  },
+  {
+   "mit": "mama",
+   "datum": "2025-09-24",
+   "uhrzeit": "19:53",
+   "richtung": "aus",
+   "verpasst": false,
+   "dauer": "0:00"
   }
  ],
  "benachrichtigungen": [],
  "dc": {
-  "name": "",
-  "kontakte": [
-   {
-    "id": "",
-    "name": ""
-   }
-  ],
-  "chats": [
-   {
-    "mit": "",
-    "ungelesen": 0,
-    "nachrichten": [
-     {
-      "von": "",
-      "datum": "",
-      "uhrzeit": "",
-      "text": "",
-      "gelesen": false
-     }
-    ]
-   }
-  ],
-  "foren": [
-   {
-    "name": "",
-    "bereich": "",
-    "nick": "",
-    "threads": [
-     {
-      "titel": "",
-      "antworten": 0,
-      "letzte": ""
-     }
-    ]
-   }
-  ],
+  "name": "Zweithandy",
+  "kontakte": [],
+  "chats": [],
+  "foren": [],
   "briefkasten": [],
   "tor": {
    "lesezeichen": [],
-   "verlauf": [
-    {
-     "datum": "",
-     "titel": ""
-    }
-   ]
+   "verlauf": []
   },
   "werkzeuge": [],
   "cloud": {},
@@ -168,137 +164,30 @@
   "nummer": "",
   "_hinweis": "Geheimgerät der Spielfigur (optional). Gibt es keins: status/besitz.dc = {gibt:false}. Name, Währung und Inhalte bei der Vorbereitung festlegen."
  },
- "stundenplan": {
-  "Montag": [
-   [
-    "07:45",
-    "08:35",
-    "Fach (Lehrkraft)"
-   ]
-  ],
-  "Dienstag": [
-   [
-    "07:45",
-    "08:35",
-    "Fach (Lehrkraft)"
-   ]
-  ],
-  "Mittwoch": [
-   [
-    "07:45",
-    "08:35",
-    "Fach (Lehrkraft)"
-   ]
-  ],
-  "Donnerstag": [
-   [
-    "07:45",
-    "08:35",
-    "Fach (Lehrkraft)"
-   ]
-  ],
-  "Freitag": [
-   [
-    "07:45",
-    "08:35",
-    "Fach (Lehrkraft)"
-   ]
-  ]
- },
- "projekte": [
-  {
-   "fach": "",
-   "name": "",
-   "stand": "",
-   "naechstes": ""
-  }
- ],
+ "stundenplan": {},
+ "projekte": [],
  "hintergrund": "",
  "ich_bild": "",
  "laptop": {
   "adresse": "",
-  "dokumente": [
-   {
-    "name": "",
-    "fach": "",
-    "stand": "",
-    "geaendert": "",
-    "geteilt": ""
-   }
-  ],
-  "mails": [
-   {
-    "von": "",
-    "betreff": "",
-    "text": "",
-    "datum": "",
-    "uhrzeit": "",
-    "ungelesen": false
-   }
-  ],
-  "noten": [
-   {
-    "fach": "",
-    "titel": "",
-    "art": "",
-    "note": "",
-    "prozent": 0
-   }
-  ],
-  "klasse": ""
+  "dokumente": [],
+  "mails": [],
+  "noten": [],
+  "klasse": "Fünfter Jahrgang"
  },
  "jack": {
-  "name": "",
+  "name": "Rileys Handy",
   "ich_bild": "",
-  "kontakte": [
-   {
-    "id": "",
-    "name": "",
-    "bild": "",
-    "gross": ""
-   }
-  ],
-  "chats": [
-   {
-    "mit": "",
-    "nachrichten": [
-     {
-      "von": "",
-      "datum": "",
-      "uhrzeit": "",
-      "text": "",
-      "gelesen": false
-     }
-    ]
-   }
-  ],
-  "anrufe": [],
-  "hintergrund": "",
-  "_hinweis": "Zweites Handy (Geschwister/Freund). Feldname 'jack' ist technisch fest in index.html; Anzeigename steht in 'name'."
- },
- "dc2": {
-  "name": "",
-  "nummer": "",
-  "kontakte": [
-   {
-    "id": "",
-    "name": ""
-   }
-  ],
+  "kontakte": [],
   "chats": [],
-  "anrufe": []
+  "anrufe": [],
+  "hintergrund": ""
  },
- "geloescht_archiv": [
-  {
-   "geraet": "",
-   "mit": "",
-   "von": "",
-   "datum": "",
-   "uhrzeit": "",
-   "text": "",
-   "gelesen": false,
-   "geloescht_auf": [],
-   "geloescht_am": ""
-  }
+ "geloescht_archiv": [],
+ "retro": true,
+ "apps": [
+  "chats",
+  "anrufe",
+  "einstellungen"
  ]
 }

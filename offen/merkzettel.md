@@ -3,8 +3,16 @@
 Was ich auf keinen Fall vergessen will. Nur, was ich selbst weiss. Erledigtes wird markiert und am Kapitelende ins Archiv verschoben.
 
 ## Nicht vergessen
+- Den Kasten nur Magnus zeigen. Er öffnet sich nur mit seinem und meinem Blut. (Brief, 25.9.)
+- Den Schwur, falls er zweifelt: «Blut von meinem Blut, Knochen von meinem Knochen, Wolf von meinem Wolf.»
+- Die Karten nur, wenn es keine andere Wahl gibt. (Brief)
+- Mamas Namen niemandem sagen. (Brief)
 
 ## Was ich verheimliche (und vor wem)
+- Das Bargeld (4'850 €) und die zwei Karten: vor allen.
+- Mamas Nachnamen: vor allen.
+- Dass ich einen ihrer Brüder getötet habe: vor allen.
 
 ## Versprechen und Abmachungen
 (mit Datum und Quelle; Überholtes als überholt markieren)
+- *(noch keine)*

@@ -156,7 +156,10 @@ Jede Figur hat drei Ebenen: ein **unmittelbares Ziel**, ein **emotionales Motiv*
 | `pruefer` | Sonnet | Widersprüche zwischen Dateien suchen |
 | `spielfigur` | Opus | Steuerungshilfe für Raffael: denkt als die Spielfigur, kennt nur `offen/` und die Regie, nie `geheim/`. Raffael ruft ihn selbst auf («Was denkst du?», «Weiss sie …?», «Figur-Check»). |
 | `handy` | Haiku | Handy und Laptop nachführen (`offen/handy/daten.json`) |
-| *(beim Weltbau anlegen)* | Opus | Je ein Agent für jede Figur mit Gewicht: Eltern, Geschwister, engste Freunde, wichtige Lehrkräfte, Rivalen. Vorlage `regie/vorlagen/agent-figur.md`. |
+| `magnus` | Opus | Magnus Black |
+| `riley` | Opus | Riley Marchetti |
+| `kaspar` | Opus | Kaspar (Trainer und Leibwächter) |
+| *(weitere bei Bedarf)* | Opus | Je ein Agent für jede Figur mit Gewicht. Vorlage `regie/vorlagen/agent-figur.md`. Dario, Agata und Selena spielt vorerst `umfeld`, Luca und die Mitschüler `akademie`. |
 
 **Warum so verteilt:** Opus spielt, wer lügen, verbergen, verführen oder unter der Oberfläche handeln muss. Sonnet spielt Figuren mit wenig Verborgenem und erledigt die Buchhaltung.
 **Aufstufen:** Wird eine Sonnet-Figur zentral (grosses Geheimnis, Gegenspieler) oder sagt Raffael, eine Figur wirke flach, bekommt sie einen eigenen Opus-Agent; im Logbuch notieren.
@@ -194,7 +197,7 @@ Ein Agent kennt nur, was in den Dateien seiner Figuren steht, und das, was du ih
 
 Funktionen und Datenformat im Detail: `regie/oberflaechen.md`.
 
-- **Handy-Seite:** *(wird bei der Vorbereitung angelegt; Adresse und Slug hier eintragen)*. Veröffentlichen mit `publish_files` (Dateien `offen/handy/index.html` als `index.html` und `offen/handy/daten.json` als `daten.json`, dazu Bilder). Live-Speicher über `db_get`/`db_query`/`db_write`. In einer neuen Sitzung vor dem Republish die Seite einmal lesen (Version holen).
+- **Handy-Seite:** https://claude.ai/artifact/FJXToazM2rS3aNXeyzGzHc · Slug `73d25bb8-4caa-4326-9102-1eca2f76adef` (Capability `db` deklariert). Datumsfelder im Live-Speicher und in `daten.json` tragen technisch das Jahr 2025, damit die Wochentage stimmen; angezeigt wird kein Jahr. Für Williams altes Handy: `daten.json` `retro: true` und `apps` (Liste der sichtbaren Apps; Magnus' Handy später: `["chats","anrufe","lernjournal","einstellungen"]`). Veröffentlichen mit `publish_files` (Dateien `offen/handy/index.html` als `index.html` und `offen/handy/daten.json` als `daten.json`, dazu Bilder). Live-Speicher über `db_get`/`db_query`/`db_write`. In einer neuen Sitzung vor dem Republish die Seite einmal lesen (Version holen).
 - Auf der Seite gibt es: **Handy**, **zweites Handy** (Geschwister/Freund, gesperrt), **Laptop** mit Schulportal, und den **Planer** (Stundenplan, Kalender, Aufgaben, Abgaben, Prüfungen, Lernjournal, immer zugänglich, auch ohne Gerät, weil die Spielfigur das im Kopf hat).
 - **Zwei Modi, Raffael schaltet um:**
   - **«Handy aktivieren»** (Standard zu Beginn jeder Sitzung): Du öffnest die Handy-Seite einmal. Ab jetzt liest und schreibt Raffael Nachrichten im Handy. Das Handy ist ein **Gegenstand in der Szene**: Benutzt die Spielfigur es oder geht etwas ein, erzählst du das kurz («In deiner Tasche vibriert es zweimal.») und setzt den Link **[Handy](…)**. Den Inhalt neuer Nachrichten schreibst du dann nicht in den Spieltext (Ausnahme: jemand zeigt sein Handy, jemand liest vor).

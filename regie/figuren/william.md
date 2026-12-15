@@ -65,6 +65,8 @@ Angelegt: 15.12.2026. Spielerlesbar. Nichts aus `geheim/`. Raffael spielt Willia
 - **Kontrolle:** Seine Magie ist unbändig, aber er hat null Kontrolle darüber; er hat es nie gelernt und den Wolf gerade erst erweckt.
 - **Akademie:** Sie ist ein Internat, aber Magnus' Anwesen liegt so nah, dass Magnus William jeden Morgen hinbringt und abholt. Die anderen sind mit ihrem Wolf aufgewachsen, William nicht.
 
+- **Freunde aus dem eigenen Rudel** (Spielerfestlegung 15.12.2026): Freunde, die William zu Beginn gewinnt und die schwächer sind als er, kommen aus dem Rudel der Blacks. Einen schwachen Welpen aus einem fremden Rudel zu verteidigen, würde Magnus verurteilen und absolut verbieten. Der jüngere Schützling vom ersten Tag ist darum ein Black.
+
 ## 2b. Magnus' Regeln zu Beginn (Spielerfestlegung 15.12.2026)
 - Zu Beginn lässt Magnus William gar nichts: keine Spiele, keinen Spass, keine Freunde. Nur: sich unterordnen, gehorchen, trainieren, Disziplin lernen.
 - Jeder Regelverstoss wird brutal bestraft (siehe Stammakte Magnus).

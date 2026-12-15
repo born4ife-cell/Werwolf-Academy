@@ -1,3 +1,22 @@
 # Umfeld (Gruppenakte)
 
-Je Figur ausserhalb der Akademie (Verwandte, Nachbarn, Stadt, Rudel) ein kurzer Abschnitt: Name, Rolle, Aussehen, Wesen, Sprache, Beziehung zur Familie.
+Je Figur ausserhalb der Akademie (Verwandte, Nachbarn, Stadt, Rudel) ein kurzer Abschnitt: Name, Rolle, Aussehen, Wesen, Sprache, Beziehung zur Familie. Angelegt bei der Vorbereitung (15.12.2026); Aussehen beim ersten Auftritt (dann Kanon).
+
+## Im Anwesen (arbeiten dort, wohnen nicht dort; Spielerfestlegung 15.12.2026)
+### Dario Vela, Magnus' rechte Hand (Beta)
+- Um die vierzig, Wolf der Blacks, Gefährtin und fünf Kinder in der Stadt. Ruhig, genau, verwaltet alles, was Magnus nicht selbst anfasst. Spricht wenig, aber freundlicher als Magnus. Weiss als einer der wenigen, wer William ist (sobald Magnus es ihm sagt).
+- Liest das Lernjournal mit und meldet, wenn Magnus unterwegs ist (Spielerfestlegung 15.12.2026).
+- Anrede: William duzt ihn, wenn er darf; im Rudel «Dario».
+### Kaspar, Trainer und Leibwächter
+- Gut fünfzig, Wolf, hart und wortkarg (Spielerfestlegung 15.12.2026). Seit zwölf Jahren in Magnus' Dienst. Trainiert und beschattet William. Spricht in Befehlen. Lobt nie mit Worten.
+### Agata, Haushälterin
+- Um die siebzig, ein Mensch, dient seit Jahrzehnten im Haus, weiss mehr, als sie sagt, und verwöhnt William heimlich (Spielerfestlegung 15.12.2026). Klein, flink, redet mit den Händen, schimpft liebevoll, kocht für eine Armee.
+### Die Diener
+- Menschen aus der Stadt, kommen um sieben, gehen nach dem Abendessen. Kein Diener schläft im Haus.
+
+## Die Verlobte
+### Selena Valerius
+- Siehe eigene Stammakte.
+
+## In der Stadt
+- Magnus' Leute sind überall: Ladenbesitzer, Hafenmeister, Taxifahrer, die Polizei. Was William in Porto Scuro tut, erfährt Magnus (Spielerfestlegung 15.12.2026).

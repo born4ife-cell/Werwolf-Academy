@@ -9,8 +9,9 @@ Spielerlesbar. Kanon der Akademie. **OFFEN** wird beim «Welt bauen» mit Raffae
 
 **Festgelegt (Spielerfestlegung 15.12.2026):** Auf die Werwolf-Academy geht der Nachwuchs **aller Rudel**. Sie ist neutraler Boden, mit allen Rivalitäten unter einem Dach. Die Menschen halten sie für eine Eliteschule.
 
+**Name** (Spielerfestlegung 15.12.2026): offiziell **Akademie Monteluna** («Mondberg»), auf einem Hügel über dem Meer bei Porto Scuro. «Werwolf-Academy» ist der Spitzname unter den Wölfen.
+
 **OFFEN**
-- Name (gut vorlesbar; «Werwolf-Academy» als Spitzname oder offizieller Name?).
 - Tagesschule oder Internat? Wenn Internat: Zimmer, Wochenenden zu Hause, wer kontrolliert abends?
 - Nur Wölfe oder auch Menschen (die nichts wissen), also Tarnschule? Für alle Rudel (neutraler Boden, Rivalität unter einem Dach) oder für ein Rudel?
 - Lage (Wald, Stadtrand, Berge), Gelände, Gebäude, verbotene Orte → `offen/orte.md`.
@@ -18,7 +19,11 @@ Spielerlesbar. Kanon der Akademie. **OFFEN** wird beim «Welt bauen» mit Raffae
 
 **Festgelegt (Spielerfestlegung 15.12.2026):** Die Akademie ist ein **Internat**. William wohnt aber nicht dort: Das Anwesen von Magnus liegt so nahe, dass Magnus ihn jeden Morgen absetzt und wieder abholt. Eine der grössten Akademien für junge Wölfe liegt im Gebiet der Blacks. Die Akademie ist so brutal wie die Welt: Es gibt **Wettkämpfe**, und zu gewinnen ist das oberste Ziel. Bei manchen Wettkämpfen ist alles erlaubt, es gibt keine Grenzen. **Mobbing** wird nicht verurteilt; es zählt die Macht des Stärkeren. **Rudelrassismus** ist an der Akademie hoch angesagt; die Schüler aus verfeindeten Rudeln begegnen sich hier täglich.
 
+- **Rang an der Akademie** (Spielerfestlegung 15.12.2026): Rang ist auch hier existenziell. Wer tief steht, ist Fussabtreter; von jedem Stärkeren wird erwartet, dass er auf ihm herumtrampelt.
+
 ## A2. Aufbau
+**Festgelegt (Spielerfestlegung 15.12.2026):** Gegliedert nach **Jahrgängen** (nach Alter), gemischt aus allen Rudeln. William kommt in den **fünften Jahrgang** (15/16). Wahlfächer mischen die Jahrgänge.
+
 **OFFEN**
 - Stufen und Alter, Klasse der Spielfigur. Gruppenbezeichnungen so wählen, dass die Sprachausgabe sie richtig vorliest (keine «8 B»).
 - Stammklasse und Wahlmodule? (Absicht aus Criminal Minds: weniger Grundfächer im Klassenverband, mehr Wahlmodule, damit sich Gruppen mischen.)
@@ -92,6 +97,20 @@ Je Lehrkraft mit Gewicht eine Stammakte oder ein Abschnitt in `regie/figuren/aka
 - Jahreskalender: Feste, Rudeltreffen, Prüfungswochen, Ferien.
 
 ---
+
+## Festlegungen der Spielleitung bei der Vorbereitung (15.12.2026; Raffael kann jederzeit ändern)
+- **Lage:** Die Akademie Monteluna liegt auf einem Hügel östlich über Porto Scuro, ein altes Kloster mit Neubauten, Arena, Wald im Hinterland, Klippen zum Meer. Grundriss: `offen/orte.md`. Mit dem Auto zehn Minuten vom Anwesen.
+- **Nach aussen** eine Elite-Privatschule; ein kleiner Teil der Schüler sind Menschen aus reichen Familien, die nichts wissen (Geheimhaltung ist Pflicht). *(Wenn Raffael eine reine Wolfsschule will: streichen.)*
+- **Uniform:** dunkelgraue Hose oder Rock, weisses Hemd, dunkelblauer Pullover mit dem Wappen (Mondsichel über einem Berg). Im Kampftraining schwarze Trainingskleidung.
+- **Tagesablauf:** 07:30 Appell im Kreuzgang (Anwesenheit; Ränge stehen sichtbar: Alpha-Kinder vorne). Lektionen à 45 Minuten, Kampftraining täglich 90 Minuten. Mittag 12:00–13:00 in der Mensa (Refektorium). Schluss 16:15, danach Lernzeit oder freiwilliges Training. Stundenplan: `offen/kalender.md`.
+- **Anrede:** Lehrkräfte werden gesiezt («Herr», «Frau», «Professor»); die Kampflehrer heissen «Meister». Unter Schülern du. Lehrkräfte duzen die Schüler.
+- **Notensystem:** Buchstaben A bis F mit Prozent (A ≥ 90 %, B ≥ 80 %, C ≥ 70 %, D ≥ 60 %, E ≥ 50 %, F darunter). Die Handy-Seite zeigt eine Schweizer Note als Lesehilfe.
+- **Hausordnung (Auszug):** Handys im Unterricht lautlos in der Tasche; wer erwischt wird, gibt es bis Schulschluss ab. Kämpfe ausserhalb von Arena und Training sind verboten, aber die Aufsicht greift erst ein, wenn Blut fliesst oder Menschen in der Nähe sind. Das Gelände verlässt man nur mit Erlaubnis. Geheimhaltung vor menschlichen Mitschülern ist das oberste Gebot; ein Verstoss geht an den Rat.
+- **Sanktionen:** Lernjournal-Eintrag; Nacharbeit (Putzen der Arena, Küchendienst); Strafarbeit; Gespräch bei der Rektorin; Meldung an den Alpha des Rudels (der straft dann selbst); Ausschluss vom Wettkampf; Verweis; Meldung an den Rat.
+- **Kontrollverlust im Unterricht:** Die Lehrkraft bricht den Wolf mit Rang oder Gewalt; der Schüler kommt in die Krankenstation und der Alpha wird benachrichtigt.
+- **Wettkämpfe:** Ende Oktober das Herbstturnier in der Arena (nach dem Vollmond), Mannschaften nach Jahrgängen, bei manchen Disziplinen ohne Regeln.
+- **Lehrkräfte** (Namen und Rolle; Aussehen beim ersten Auftritt): `regie/figuren/akademie.md`.
+- **Laptop:** Jeder Schüler bekommt einen Laptop der Akademie mit dem Schulportal; das Netz protokolliert alles.
 
 ## Spielerfestlegungen (laufend)
 *(mit Datum)*

@@ -1,21 +1,42 @@
 # Was die Spielfigur weiss und hat
 
-Deutsch, nur was die Spielfigur weiss. Wird bei der Vorbereitung gefüllt und im Spiel laufend nachgeführt.
+Deutsch, nur was William weiss. Stand: Samstag, 27. September, 23:35 (Beginn Kapitel 1).
 
 ## Wer ich bin (Kurzfassung)
+- William, etwa 15. Bis vor wenigen Wochen dachte ich, ich sei ein Mensch. Ich bin mit Mama alle paar Monate umgezogen, falsche Namen, neue Schulen, nie lange irgendwo. Zuletzt in **Varnholm**, einer Hafenstadt im Norden.
+- Beim Vollmond am Sonntag, 21. September, ist etwas in mir aufgebrochen. Mama nennt es den Wolf. Ich habe die Wohnungstür aus dem Rahmen gerissen und Licht zwischen den Fingern gehabt.
+- Am Mittwoch, 24. September, abends: Mamas Brüder haben sie in unserer Wohnung umgebracht. Ich habe zugesehen. Mich haben sie mit Silberketten gefesselt. Ich bin rausgekommen, als ich mich in mich zurückgezogen habe wie Mama es mir beigebracht hat («werd zum Menschen»). Auf der Flucht habe ich einen von ihnen getötet.
+- Mamas Nachname, den ich nie wissen durfte: **Morvan**. Ich habe ihn gehört, als ihre Brüder sie so nannten.
 
 ## Was ich besitze
-- Geräte (Handy, Laptop, Geheimgerät?):
-- Karte und Konto: `offen/aufzeichnungen/konto.md`
-- Dinge, die zählen:
+- **Rucksack** (alles, was ich habe): der Kasten (in ein Tuch gewickelt), Mamas Brief, Magnus' Pullover im Vakuumbeutel (einmal geöffnet, mit Klebeband wieder zu), Bargeld 4'850 € (unter dem Innenfutter), zwei Karten auf falsche Namen (im Portemonnaie), eine halbe Flasche Wasser, ein Schokoriegel, ein Ersatz-T-Shirt.
+- **Handy:** altes Prepaid-Klapphandy, einziger Kontakt «Mama». Akku 9 %, kein passendes Ladekabel. Vibration.
+- **Kleidung:** was ich trage, alles von Mama: schwarzer Hoodie, dunkelblaue Hose, alte Turnschuhe. Mama sagte, die Fasern verstecken meinen Geruch.
+- Kein Messer mehr (auf der Flucht weggeworfen).
+- Karte und Konto: `offen/aufzeichnungen/konto.md`.
 
 ## Was ich weiss
 ### Über meine Familie
-### Über die Akademie
+- **Magnus Black** ist mein Vater. Er wohnt im grossen Haus über Porto Scuro. Er weiss nicht, dass es mich gibt (Brief).
+- Mama hat mich seit ich klein war darauf vorbereitet, ihn zu finden, wenn sie nicht mehr da ist.
+- Der Schwur, den Mama mir beigebracht hat: «Blut von meinem Blut, Knochen von meinem Knochen, Wolf von meinem Wolf.» Laut Brief weiss Magnus, von wem ich ihn habe.
+- **Mamas Familie (Morvan)** wird mich nicht in Ruhe lassen (Brief). Warum, soll Magnus erklären.
+- Mamas Brüder: Ich kenne drei Gesichter und Stimmen. Der Älteste (gross, ruhig, graue Schläfen, sehr höflich) hat sie getötet. Den zweiten habe ich auf der Flucht getötet (Treppe in einem Lagerhaus). Der Jüngste hat mich auf der Flucht eingeholt und nichts getan; ich glaube, er war zu langsam. Ihre Namen habe ich nicht sicher behalten.
+- Mama hat mir regelmässig eine Spritze gegeben, «gegen das Fieber». Jetzt weiss ich, dass sie den Wolf unterdrückt hat. Zuletzt wirkte sie nicht mehr.
+### Über Porto Scuro
+- Hafenstadt, Altstadt, oben auf dem Hügel das Haus. Der Barmann am Hafen hat mir den Weg gezeigt und sofort weggeschaut, als ich «Black» sagte. Die Leute hier haben Angst vor dem Namen.
 ### Über die Werwölfe und die Regeln
+- Fast nichts. Es gibt Wölfe, die aussehen wie Menschen. Sie riechen andere Wölfe. Silber hält sie fest. Mama konnte sich als Mensch tarnen, ich auch.
+- Wenn ich die Kraft benutze (das Licht), passiert etwas Schlimmes: Danach haben sie uns gefunden. Ich glaube, sie haben uns deswegen gefunden.
 ### Über das, was gerade vorgeht
+- Ich bin seit Mittwochnacht unterwegs, kaum geschlafen.
+- Der Kasten öffnet sich nur mit meinem und Magnus' Blut. Ich weiss nicht, was drin ist.
+- Die Karten laufen auf Namen, «die man kennt, wenn man mich kennt» (Brief).
 
 ## Was ich glaube oder vermute (darf falsch sein)
+- Es ist meine Schuld, dass sie Mama gefunden haben.
+- Magnus wird mich entweder rauswerfen, umbringen oder irgendwas dazwischen.
+- Wölfe sind Leute, die schneller und stärker sind und sich für etwas Besseres halten.
 
 ## Aktueller Zustand, verbindlich
-(Verletzungen, Müdigkeit, Strafen, wo meine Sachen sind; mit Datum und Spielzeit, Überholtes markieren)
+- Sa 27.9., 23:35: vor der Mauer des Anwesens, Regen, Gewitter über dem Meer. Seit vier Tagen kaum geschlafen, hungrig. Schürfung am rechten Handrücken, heilende Schnittwunde am linken Unterarm (vom Silber).

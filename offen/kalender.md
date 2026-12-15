@@ -1,11 +1,34 @@
 # Kalender
 
-## 1. Stundenplan
-*(aus `regie/akademie.md` A4, bei der Vorbereitung)*
+Spielzeit ohne Jahreszahl. Herbstsemester der Akademie Monteluna (läuft schon seit Anfang September).
+
+## 0. Mond (führt die Spielleitung)
+| Phase | Datum |
+|---|---|
+| Vollmond | So 21.9. (vorbei) |
+| Neumond (Gerichtstag der Rudel) | So 5.10. |
+| Vollmond | Mo 20.10. |
+| Neumond | Di 4.11. |
+| Vollmond | Mi 19.11. |
+
+## 1. Stundenplan (fünfter Jahrgang; William bekommt ihn am ersten Akademietag)
+07:30 Appell im Kreuzgang (täglich). Lektionen à 45 Minuten. Mittag 12:00–13:00.
+
+| Zeit | Montag | Dienstag | Mittwoch | Donnerstag | Freitag |
+|---|---|---|---|---|---|
+| 07:45–09:15 | Kampftraining (Grey) | Kampftraining (Grey) | Kampftraining (Grey) | Kampftraining (Grey) | Kampftraining (Grey) |
+| 09:30–10:15 | Mathematik (Galli) | Sprache und Literatur (Strand) | Mathematik (Galli) | Naturwissenschaften (Ricci) | Mathematik (Galli) |
+| 10:20–11:05 | Sprache und Literatur (Strand) | Wolfskunde (Marchesi) | Geschichte (Nieri) | Wolfskunde (Marchesi) | Sprache und Literatur (Strand) |
+| 11:10–11:55 | Wolfskunde (Marchesi) | Menschenwelt und Macht (Lenz) | Naturwissenschaften (Ricci) | Menschenwelt und Macht (Lenz) | Wolfskunde: Kontrolle (Marchesi) |
+| 13:00–13:45 | Menschenwelt und Macht (Lenz) | Mathematik (Galli) | Wolfskunde: Kontrolle (Marchesi) | Geschichte (Nieri) | Menschenwelt und Macht (Lenz) |
+| 13:50–14:35 | Geschichte (Nieri) | Naturwissenschaften (Ricci) | Sprache und Literatur (Strand) | Mathematik (Galli) | Naturwissenschaften (Ricci) |
+| 14:45–16:15 | Lernzeit | Wahlfach | Lernzeit | Wahlfach | Lernzeit |
 
 ## 2. Feste Termine (Woche)
+- Mo–Fr 07:30 Appell; Magnus bringt William und holt ihn ab (sobald er zur Akademie geht).
 
 ## 3. Termine
+- *(noch keine, die William kennt)*
 
 ## 4. Hausaufgaben und Abgaben
 

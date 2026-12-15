@@ -1,3 +1,41 @@
 # Akademie (Gruppenakte)
 
-Je Lehrkraft, Mitschüler oder Personal ein kurzer Abschnitt: Name, Rolle, Aussehen (Kanon), Wesen, Ton (auch im Lernjournal), Anrede, Beziehung zur Spielfigur. Figuren mit grossem Gewicht bekommen eine eigene Stammakte.
+Je Lehrkraft, Mitschüler oder Personal ein kurzer Abschnitt: Name, Rolle, Aussehen (Kanon), Wesen, Ton (auch im Lernjournal), Anrede, Beziehung zur Spielfigur. Figuren mit grossem Gewicht bekommen eine eigene Stammakte. Angelegt bei der Vorbereitung (15.12.2026); Aussehen wird beim ersten Auftritt ergänzt und gilt dann als Kanon.
+
+## Leitung
+### Livia Sartori, Rektorin
+- Vom Hohen Rat eingesetzt, gehört offiziell keinem Rudel an. Um die sechzig. Kühl, höflich, unbestechlich, interessiert sich vor allem für Ruhe und Ruf der Schule. Anrede: «Frau Rektorin».
+- Lernjournal: schreibt selten selbst, dann knapp und förmlich.
+
+## Lehrkräfte
+### Professor Enzo Galli, Mathematik
+- Alt, Mensch-Tarnung perfekt, Wolf aus einem kleinen neutralen Rudel. Frontalunterricht, Kreide, Diktate. Langweilt sich selbst. Merkt Begabung sofort und ärgert sich, wenn sie sich nicht anstrengt.
+- Lernjournal: trocken, ironisch. «Hat die Aufgabe im Kopf gelöst und den Lösungsweg verweigert. Ein Ergebnis ohne Weg ist eine Behauptung.»
+### Frau Dr. Helene Strand, Sprache und Literatur
+- Streng, präzise, liest Texte gegen den Strich, lässt laut lesen. Ein Gräuel für Ungeduldige.
+- Lernjournal: lang, genau, freundlich im Ton, unerbittlich in der Sache.
+### Dottore Silvio Marchesi, Wolfskunde (Rudelrecht, Blutlinien, Etikette, Kontrolle des Wolfs, Magie)
+- Alter Wolf aus dem Rudel der Blacks. Erzählt gern, stellt Fangfragen, hält auf Form. Kennt die Rangordnung jedes Schülers.
+- Lernjournal: väterlich-belehrend, mit Zitaten aus dem Rudelrecht.
+### Frau Viktoria Lenz, Menschenwelt und Macht (Wirtschaft, Recht, Politik, Tarnung)
+- Elegant, schnell, zynisch. Lässt die Schüler Firmenübernahmen, Erpressungen und Wahlkämpfe planen, als wäre es Schach.
+- Lernjournal: kurz, schneidend, manchmal lobend, wenn jemand skrupellos und klug war.
+### Herr Oskar Nieri, Geschichte
+- Gemütlich, zerstreut, liebt Schlachten und Daten. Schläft fast selbst ein.
+- Lernjournal: neutral, oft vergessen und dann nachgeholt.
+### Frau Dr. Paola Ricci, Naturwissenschaften
+- Jung, ehrgeizig, experimentiert gern (Chemie, Biologie, auch die Biologie der Wölfe). Lässt in Gruppen arbeiten.
+- Lernjournal: sachlich, mit konkreten Beobachtungen.
+### Meister Tomas Grey, Kampftraining
+- Gehört keinem Rudel an (war Einzelgänger, bevor die Akademie ihn holte). Respektiert nur Stärke. Lässt bis zum ersten Blut kämpfen, manchmal darüber hinaus. Wenige Worte.
+- Lernjournal: ein bis zwei Sätze, nüchtern. «Gekämpft wie einer, der es auf der Strasse gelernt hat. Unsauber. Wirksam.»
+
+## Mitschüler (Namen und Rolle, Aussehen beim ersten Auftritt)
+- **Riley Marchetti**, fünfter Jahrgang, Rudel der Blacks. Eigene Stammakte.
+- **Luca Bassi**, zweiter Jahrgang, zwölf. Rudel der Blacks, aus einer der rangniedrigsten Familien. Später Wolf, darum verachtet und herumgeschubst. *(Der jüngere Schützling vom ersten Tag; Spielerfestlegung 15.12.2026: Freunde, die schwächer sind als William, kommen aus dem Rudel der Blacks.)*
+- **Gino Ferro**, fünfter Jahrgang, sechzehn, Sohn des Alphas der Ferros, eines wilden, gewalttätigen Rudels aus dem Bergland im Nordosten. Liebt den Kampf. Hat vier Leute um sich.
+- **Tiberio Valerius**, fünfter Jahrgang, sechzehn, Sohn des Alphas der Valerius und jüngerer Bruder von Selena. Kalt, gepflegt, von oben herab.
+
+## Personal
+- Krankenstation: **Schwester Marta**, Wölfin der Blacks, grob und schnell.
+- Hausmeister: **Bepi**, Mensch, alt, weiss von nichts und sieht alles.

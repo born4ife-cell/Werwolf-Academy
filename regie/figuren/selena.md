@@ -5,4 +5,6 @@ Angelegt: 15.12.2026. Spielerlesbar.
 - Aus einer sehr mächtigen, wichtigen Blutlinie mit vielen Geschwistern.
 - Der Hohe Rat will sie mit Magnus Black vermählen, damit er Nachkommen zeugt. Alles ist geregelt, die Vermählung steht kurz bevor.
 - Selena und Magnus leben nicht zusammen; eine Beziehung im eigentlichen Sinn gibt es zwischen ihnen nicht (Spielerfestlegung 15.12.2026).
-- **OFFEN:** Blutlinie, Gaben, Alter, Aussehen, Wesen, was sie selbst von der Ehe will.
+- **Festlegung der Spielleitung (15.12.2026):** Selena Valerius, 29, Tochter von Aldric Valerius, dem Alpha der Valerius (Sitz im Hohen Rat). Vierzehn Geschwister; ihr jüngerer Bruder Tiberio ist an der Akademie. Gabe der Valerius: die **Bannstimme** (ein Valerius kann einen rangniedrigeren Wolf mit der Stimme für einen Moment zum Gehorchen zwingen).
+- **Verlobungsfest:** Samstag, 11. Oktober, im Anwesen (Vertreter des Rates anwesend).
+- **OFFEN:** Aussehen (beim ersten Auftritt), Wesen, was sie selbst von der Ehe will.

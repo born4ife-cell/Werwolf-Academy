@@ -34,6 +34,8 @@ Angelegt: 15.12.2026. Spielerlesbar. Nichts aus `geheim/`.
 - Er erkennt William auch am Geruch als sein Blut, sobald die Tarnung (magische Fasern) nicht mehr wirkt; die Kiste aus dem Schliessfach ist der zusätzliche Beweis.
 - Er versteht sofort, dass William ihn in grosse Gefahr bringt (Liliths Familie, der Rat), und entscheidet trotzdem sofort: Das ist sein Blut.
 
+- **Dominanz als Schutzschild** (Spielerfestlegung 15.12.2026): Der Hohe Rat, Selenas Familie und Liliths Familie haben ein grosses Problem mit Williams blosser Existenz. Nur weil Magnus einer der mächtigsten, wenn nicht der mächtigste lebende Alpha ist, lebt William. Darum muss Magnus mit diesem Sohn mehr denn je absolute Dominanz und Stärke ausstrahlen, nach aussen und vor dem Rudel; jede Schwäche gefährdet William.
+
 ## 3. Tagesform
 OFFEN
 

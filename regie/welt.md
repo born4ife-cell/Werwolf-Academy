@@ -24,6 +24,8 @@ Was nur die Spielleitung wissen darf (wer lügt, wer zur Gegenseite gehört, was
 - Eine **Kleinstadt an einer warmen Küste am Meer**, etwa wie in der Toskana (fiktiv).
 - **Zeit: zeitlos, ohne Jahreszahl** (Spielerfestlegung 15.12.2026): moderne Gegenwart mit Smartphones, aber ohne genaues Jahr und ohne echte Ereignisse. Im Spiel gibt es Wochentage und Daten, aber keine Jahreszahl.
 - **Jahreszeit zu Beginn: Herbst** (Spielerfestlegung 15.12.2026): Weinlese, Gewitter über dem Meer. Das Semester an der Akademie läuft schon; William kommt mitten hinein.
+- **Die Stadt heisst Porto Scuro** (Spielerfestlegung 15.12.2026): Hafenstadt mit Altstadt, Fischmarkt, Weinbergen dahinter.
+- **Währung: Euro** (Spielerfestlegung 15.12.2026), Preisniveau wie in Italien.
 - **Das Anwesen von Magnus** thront oberhalb der Stadt: dunkel, düster, mächtig, gigantisch, alt.
 - **Magnus gehört (fast) alles in der Stadt**, jeder Laden. Jeder kennt ihn und fürchtet ihn; andere Rudel haben grossen Respekt vor ihm. Er hat überall seine Leute: William kann keinen Schritt in der Stadt machen, ohne dass Magnus es erfährt. Alle wissen, dass auf den Welpen aufgepasst werden muss, den er bei sich hat, ohne zu wissen, dass es sein Sohn ist.
 
@@ -49,6 +51,9 @@ Was nur die Spielleitung wissen darf (wer lügt, wer zur Gegenseite gehört, was
 - **Der Mond zählt** (Spielerfestlegung 15.12.2026): Bei manchen Blutlinien hängen die Kräfte am Mondkalender (siehe Blutlinie Black). Die Spielleitung führt die Mondphase darum im Kalender mit (`offen/kalender.md`).
 
 ### Allgemeine Regeln (Spielerfestlegung 15.12.2026)
+- **Wolfstypisch ohne Wolfsgestalt** (Spielerfestlegung 15.12.2026): Optisch haben die Wölfe nichts mehr mit Wölfen gemein, aber sie zeigen sehr wolftypische Züge: Man sieht das Animalische in ihren Bewegungen, im Lauern, im Riechen (Witterung aufnehmen, Kopf heben, jemanden umkreisen).
+- **Rang ist existenziell** (Spielerfestlegung 15.12.2026), im Rudel und an der Akademie. Ein tiefer Rang macht dich zum Fussabtreter; es wird erwartet, dass jeder, der stärker ist, auf dir herumtrampelt.
+- **Schwarz-weiss, brachial, gewaltvoll, mit Lust** (Spielerfestlegung 15.12.2026): Die Welt der Wölfe ist sehr schwarz-weiss, brachial und gewaltvoll. Gewalt bereitet den Wölfen leider auch viel Freude und Lust: Kämpfen, Jagen, Dominieren macht ihnen Spass. Darstellung nach `regie/regie.md` D11.
 - **Eine brutale, animalische Welt** (Spielerfestlegung 15.12.2026): Der Wolf in den Wölfen ist sehr dominant. Es gilt das Recht des Stärkeren; Schwache werden verstossen. Einen Wolf zu töten, der dich herausfordert, ist normal. Wer zu schwach ist, hat es in den Augen der Wölfe verdient.
 - **Übermenschliche Kräfte** (Spielerfestlegung 15.12.2026): Wölfe sind deutlich stärker und gewandter als Menschen. William kann zum Beispiel ohne Probleme vier Meter in die Tiefe springen und kontrolliert landen. Die Kraft sitzt im Körper der Wölfe.
 - **Der Mond ruft alle Wölfe:** Bei Vollmond ist hormonell viel los, es geht wild zu und her, die Aggressionsbereitschaft steigt (bei allen Wölfen, unabhängig von der Mondmacht der Blacks).
@@ -153,6 +158,7 @@ Fest (übernommen aus der Spielform): Die Spielfigur hat ein **Handy** mit Abo, 
 - Alter: etwa 15 oder 16.
 - **Bis vor wenigen Wochen** glaubte William, ein Mensch zu sein (Zeitlinie korrigiert, Spielerfestlegung 15.12.2026). Er wusste nicht, dass es Wölfe gibt. Beim letzten Vollmond brach sein Wolf durch, kurz danach wurden sie gefunden, und er verlor seine Mutter. Bei seiner Ankunft bei Magnus ist ihr Tod erst **ein paar Tage** her. Er hat die **Mondmacht** entwickelt; weil er sie benutzte, leuchtete er wie ein Leuchtfeuer, und Liliths Familie, die sie seit ihrem Verschwinden jeden Tag mit Spürern auf der ganzen Welt gesucht hatte, fand sie.
 - Auf der Flucht hat William **einen seiner Onkel getötet**.
+- **Williams Existenz ist das Problem** (Spielerfestlegung 15.12.2026): Der Hohe Rat, die Familie von Selena und die Familie von Lilith haben ein grosses Problem mit der blossen Existenz von William. Wäre Magnus nicht einer der mächtigsten, wenn nicht der mächtigste lebende Alpha, wäre William dem Tode geweiht. Darum ist es für Magnus mit diesem Sohn wichtiger denn je, absolute Dominanz und Stärke auszustrahlen.
 - **Anfang der Geschichte:** William klettert ins Anwesen von Magnus Black, und Magnus stellt ihn (siehe W10).
 - **OFFEN:** Welche weiteren Gaben zeigen sich bei William (Gedankenwahrnehmung, Mimik von Fähigkeiten)? Geschwister: keine bekannten (Magnus hat keine weiteren Kinder).
 
