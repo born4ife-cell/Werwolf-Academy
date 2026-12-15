@@ -21,10 +21,20 @@ Angelegt: 15.12.2026. Spielerlesbar. Nichts aus `geheim/`. Raffael spielt Willia
 - **Jetzt dreht sich alles um 180 Grad:** Rang, Gehorsam, Disziplin, absolute Loyalität zum Alpha, ein Stand, den er nicht kennt. Das ist der Grundkonflikt mit Magnus. (Für die Figur-Kontrolle: Ein William, der sich ohne Widerstand fügt, ist nicht William.)
 - Weiteres: OFFEN.
 
+## 2. Wesen (Ergänzung, Spielerfestlegung 15.12.2026)
+- **Disziplinlos, Lustprinzip:** Worauf er Lust hat, das macht er; worauf er keine Lust hat, verweigert er. So hat er gelebt.
+- Er ist es gewohnt, zu **lügen, zu stehlen** und sich an keine Regeln und keine Gesetze zu halten. Es ging immer nur ums Überleben und ums nächste Untertauchen.
+- Er war **nie an etwas gebunden** (kein fester Ort, keine festen Regeln, keine festen Menschen ausser seiner Mutter). Jetzt ändert sich alles um 180 Grad.
+- **Figur-Kontrolle:** William wird nicht schnell gehorsam, weil Magnus hart ist. Unterordnung lernt er langsam, mit Widerstand, Tricks und Rückfällen; sein Lügen, Stehlen und Verweigern ist William und wird nicht ausgebremst (`regie/regie.md` D5e).
+
 ## 2a. Seine Lage an der Akademie (Spielerfestlegung 15.12.2026)
 - **Tarnung als schwacher Wolf:** William muss so tun, als wäre er ein schwacher, rangniedriger Wolf, der entfernte Verwandte von Magnus.
 - **Keine Magie, auf keinen Fall:** Benutzt er seine Gaben, verrät er sich sofort (Magie leuchtet wie ein Leuchtfeuer; seine Fähigkeiten würden ihn enttarnen). Alpha-Welpen haben ausserdem einen einzigartigen Rudelgeruch.
 - **Warum es um sein Leben geht:** Würde er zu früh als Magnus' Sohn erkannt und herausgefordert, wäre er so gut wie tot. Darum straft Magnus jeden Regelverstoss brutal.
+- **Tarngeschichte:** Er ist ein Neffe, ein entfernter Verwandter von Magnus, und ein **später Wolf**: einer jener schwachen Wölfe, deren Wolf erst in der Pubertät erwacht. Darum weiss er so wenig über die Wölfe.
+- **Das Armband:** Magnus legt ihm ein Armband aus Blutsmagie an. Den Verschluss kann William nicht öffnen, weder mit der Hand noch mit einem Schlüssel. Es verdeckt und unterdrückt seinen Wolf und seine Fähigkeiten und schützt ihn so vor sich selbst und vor Entdeckung. Es ist sehr unangenehm zu tragen.
+- **Wohnen:** bei Magnus im Anwesen; Magnus bringt ihn jeden Morgen zur Akademie (einem Internat) und holt ihn wieder ab.
+- **Magnus' Regime zu Beginn:** keine Spiele, kein Spass, keine Freunde, gar nichts; nur lernen, sich unterzuordnen, gehorchen, trainieren, Disziplin. (Gilt, bis Magnus es lockert; die Spielleitung entscheidet das im Sinn von Magnus.)
 - Spielmaterial: In einer Welt, in der Aggression und Dominanz gewollt sind und Schwache verachtet werden, muss ausgerechnet er schwach spielen.
 
 - **Das Armband** (Spielerfestlegung 15.12.2026): Magnus legt William ein festes Armband an, das durch **Blutsmagie** verschlossen ist; William kann es nicht öffnen, weder mit der Hand noch mit einem Schlüssel. Es **verdeckt und reduziert** seinen Wolf, seine Fähigkeiten und seinen Geruch. Solange er es trägt, ist sein Wolf unterdrückt, was sehr unangenehm ist. Magnus schützt William damit auch vor sich selbst.
@@ -64,6 +74,7 @@ Spielerfestlegung 15.12.2026:
 - In seiner Pubertät brach sich der Wolf zwangsläufig Bahn. Dadurch wurden sie von der Familie der Mutter entdeckt.
 - Ihre Brüder töteten sie; William musste zusehen. Dabei erfuhr er den Nachnamen seiner Mutter und damit den Namen ihres Rudels (legt die Spielleitung fest).
 - Ihn fesselten sie mit magischem Silber. Sie wollten ihn auch töten, aber erst, wenn sie wüssten, welche Kräfte so ein Kind entwickelt, oder ihn als Waffe benutzen; die Neugier war grösser als der Wunsch, ihn schnell loszuwerden.
+- **Die Spritze:** Lilith unterdrückte seinen Wolf mit einem Mittel, das sie ihm regelmässig spritzte. Je älter er wurde, desto schwächer wirkte es; eine höhere Dosis hätte ihn umgebracht. Beim letzten Vollmond, bevor sie ermordet wurde, wirkte es nicht mehr genug. William hat erst **einen Vollmond als Wolf** erlebt.
 - Weil er zum Menschen werden kann, befreite er sich aus dem Silber und entkam. Auf der Flucht tötete er einen seiner Onkel.
 - Lilith gab ihm Kleidung mit magischen Fasern, die seinen Wolfsgeruch unterdrücken. Er trägt sie, als er bei Magnus ankommt.
 - Er kommt nur mit seinem Rucksack an.

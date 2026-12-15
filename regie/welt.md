@@ -48,6 +48,8 @@ Was nur die Spielleitung wissen darf (wer lügt, wer zur Gegenseite gehört, was
 - **Aggression und Dominanz sind gewollt.** Dem Alpha aber gilt **absolute, bedingungslose Loyalität**, ebenso den Welpen des eigenen Alphas.
 - **Wer Alpha wird:** Nicht der Erstgeborene, sondern der **stärkste Welpe**. Ein Alpha kann jederzeit zum **Blutkampf** herausgefordert werden; er muss annehmen und vor dem ganzen Rudel auf Leben und Tod kämpfen.
 - **Alpha-Welpen haben einen einzigartigen Rudelgeruch**, an dem man sie erkennt.
+- **Späte Wölfe:** Es gibt Wölfe, deren Wolfsmagie so schwach ist, dass ihr Wolf erst spät erwacht, in der Pubertät. Das kommt vor, aber nur bei schwachen Wölfen. Normale Wölfe wachsen von Geburt an mit ihrem Wolf auf.
+- **Blutsmagie** kann Gegenstände so binden, dass weder Hand noch Schlüssel sie öffnen (z. B. Williams Armband).
 - **Spätes Erwachen** (Spielerfestlegung 15.12.2026): Normalerweise wachsen Wölfe von Geburt an mit ihrem Wolf auf. Bei Wölfen mit sehr schwacher Wolfsmagie erwacht der Wolf manchmal erst spät, in der Pubertät; das kommt vor, aber nur bei schwachen Wölfen.
 - **Blutsmagie** kann Gegenstände so binden, dass sie sich weder mit der Hand noch mit einem Schlüssel öffnen lassen.
 - **Einmal im Leben:** Wölfe sind sehr loyal und paaren sich in der Regel einmal im Leben. Zerbricht die Partnerschaft, bleiben sie allein; für Alphas ist das normal. Der Partner heisst **Gefährte / Gefährtin**.

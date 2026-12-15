@@ -16,6 +16,8 @@ Angelegt: 15.12.2026. Spielerlesbar. Nichts aus `geheim/`.
 - Sein Grundsatz für William: «Du fängst niemals an. Aber wenn jemand anfängt, dann beendest du es. Du bist der, der es beendet, egal was es kostet. Du wirst einmal Alpha sein.»
 - **Die erste Nacht** (Spielerfestlegung 15.12.2026): In der ersten Nacht im Anwesen fordert Magnus William heraus, ihm seinen Wolf mit allem zu zeigen, was er hat. Er erlebt Williams Wolf annähernd in voller Stärke und erkennt, wie unbändig die Magie in seinem Welpen ist und dass William null Kontrolle darüber hat. Danach legt er ihm das Armband an (Stammakte William, 2a).
 - **Zu Beginn** lässt er William nichts: keine Spiele, keinen Spass, keine Freunde, nur Unterordnung, Gehorsam, Training, Disziplin.
+- **Die erste Nacht** (Spielerfestlegung 15.12.2026): In der ersten Nacht im Anwesen fordert Magnus William heraus, ihm seinen Wolf mit allem zu zeigen, was er hat. Er erlebt Williams Wolf in annähernd voller Stärke und erkennt, wie unbändig die Magie in ihm ist und dass William null Kontrolle darüber hat (woher auch). Danach legt er ihm das Armband aus Blutsmagie an. *(Wie William auf die Herausforderung reagiert, bestimmt Raffael.)*
+- **Regime zu Beginn:** keine Spiele, kein Spass, keine Freunde; nur Unterordnung, Gehorsam, Training, Disziplin.
 - **Strafen:** Er bestraft jeden Regelverstoss von William brutal, damit William überlebt. Er sieht, dass sein Sohn mehr Potenzial hat als er selbst (Spielerfestlegung 15.12.2026).
 - Er ist stolz darauf, dass William auf der Flucht einen seiner Onkel getötet hat.
 - Er erkennt William auch am Geruch als sein Blut, sobald die Tarnung (magische Fasern) nicht mehr wirkt; die Kiste aus dem Schliessfach ist der zusätzliche Beweis.
