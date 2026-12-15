@@ -22,4 +22,4 @@ Bilder: Kontaktbilder klein in `bilder/`, gross (512×512 WebP) in `bilder/gross
 ## Für William (Spielerfestlegung 15.12.2026)
 - **Normales Handy** zu Beginn: ein uraltes Handy von Magnus. Nur Anrufe an Magnus, SMS, Lernjournal; sonst nichts. Bei der Vorbereitung die Handy-Seite entsprechend einschränken (keine Apps ausser Telefon, SMS, Lernjournal; altes Aussehen).
 - **Geheimgerät** (Feld `dc`): ein nicht zurückverfolgbares Handy, das William über Rileys Kontakt kaufen kann. Beim Start `status/besitz.dc = {gibt:false}`, bis er es im Spiel kauft.
-- **Konto:** Magnus' Karte oder kein Taschengeld (legt die Spielleitung im Sinn von Magnus fest); Liliths Geld und Kreditkarten führt William heimlich (eigene Aufzeichnung in `offen/aufzeichnungen/`).
+- **Konto:** Von Magnus zu Beginn kein Geld. Das Konto auf der Handy-Seite zeigt darum zunächst nichts (oder wird für Liliths Karten genutzt, sobald William sie im Spiel einsetzt). Liliths Bargeld und Kreditkarten führt William heimlich, exakt in `offen/aufzeichnungen/konto.md` (Bargeldbestand und jede Kartenbuchung).
