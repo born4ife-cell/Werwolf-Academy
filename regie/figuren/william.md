@@ -120,6 +120,8 @@ Spielerfestlegung 15.12.2026:
 - **Die Kette mit dem Stein** (Spielerfestlegung 15.12.2026, im Spiel): Von Mama. Eine dünne Kette mit einem Stein, unter dem Hoodie getragen. Solange William den Stein trägt (berührt), erkennt niemand, wer oder was er wirklich ist; stärker als die magischen Fasern. Mama: «Zieh sie erst aus, wenn dein Vater das Kästchen geöffnet hat.» Seit Sa 27.9., ca. 23:47, in Williams Hosentasche.
 - **Der Kasten** (Spielerfestlegung 15.12.2026, im Spiel): kleiner Holzkasten, Wolfskopf auf dem Deckel mit einer Nadel im Maul, dünnes Loch im Deckel. Mama hat William erklärt, wie er sich öffnet (Nadel, Blutstropfen, dann der Vater dasselbe).
 
+- **Das Armband, wie es aussieht** (Kap. 1, 28.9.): etwa fingerbreit, altes, dunkel angelaufenes Metall (kein Silber), aussen ein feines eingraviertes Band der Mondphasen, einmal rundherum (Neumond, Vollmond, Neumond). Kein Verschluss, keine Naht. Innen ein paar flache, ältere Kratzer: von Magnus' Fingernägeln, der es als Jungwolf zwei Jahre lang trug und abzukriegen versuchte; vor ihm trug es sein Grossvater. Es dämpft das Licht nach aussen (kein Leuchtfeuer) und stoppt den Wolf, bevor er ganz durchbricht; der Wolf schläft dabei nicht. Schliesst und öffnet sich nur mit Magnus' Blut.
+
 ## 9. Gewachsen in Staffel 1
 
 ## 10. Quellen

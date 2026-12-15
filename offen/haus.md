@@ -17,6 +17,8 @@ Grundriss und feste Einrichtung, **verbindlich**. William kennt davon zu Beginn 
 
 - **Trainingsplatz** (hinter den Stallungen, Kap. 1): ein Rechteck aus festgestampfter Erde, etwa so gross wie ein halbes Fussballfeld, bei Regen schlammig; am Rand eine Reihe Holzpfähle, manche zersplittert und mit Kerben; an einer Seite ein niedriges Steinhaus (Kaspars Raum), Tür zu; eine einzelne Lampe an der Stallmauer, die einen gelben Kreis auf den Platz wirft; dahinter Olivenbäume und Dunkelheit.
 
+- **Magnus' Schlafzimmer** (Ostflügel OG, Kap. 1): gross, dunkles Holz, ein breites altes Bett mit vier Pfosten, schwere Vorhänge vor hohen Fenstern zum Meer, ein Sessel mit einem Hemd über der Lehne; eine einzelne Leselampe. Dahinter die **Ankleide** mit einem alten, in die Wand eingelassenen Tresor (öffnet sich unter Magnus' Hand, ohne Schlüssel).
+
 ## Lage und Gelände (Festlegung der Spielleitung, 15.12.2026)
 - Auf dem Hügel nördlich über der Stadt. Zufahrt von der Stadt her: Serpentinen, schwarzes Eisentor mit Kamera, Kiesallee mit Zypressen (ca. 300 m).
 - Rückseite: Felsen und Klippe zum Meer (ca. 40 m Absturz). Ein schmaler Pfad von der Bucht unten führt an der Klippe entlang bis zur **alten Gartenmauer** (Bruchstein, ca. 4 m hoch, Efeu, oben rostige Eisenspitzen). Dahinter der verwilderte alte Garten (Steineichen, ein trockener Brunnen, Rosmarin, Statuen ohne Köpfe).
