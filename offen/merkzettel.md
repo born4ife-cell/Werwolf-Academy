@@ -9,8 +9,8 @@ Was ich auf keinen Fall vergessen will. Nur, was ich selbst weiss. Erledigtes wi
 - Mamas Namen niemandem sagen. (Brief)
 
 ## Was ich verheimliche (und vor wem)
-- Das Bargeld (4'850 €) und die zwei Karten: vor allen.
-- Jemand hat am So 28.9. vor 09:30 meinen Rucksack in der Küche durchsucht. Wer?
+- Das Bargeld (4'850 €) und die zwei Karten: vor allen ausser Magnus (er weiss es seit So 28.9.; «Ich nehm dir das Geld nicht weg.» «Was ich nicht finden soll, tust du nicht in deine eigene Tasche.»).
+- Magnus hat (oder hat lassen) am So 28.9. vor 09:30 meinen Rucksack durchsucht.
 - Mamas Nachnamen: vor allen ausser Magnus (er kennt ihn seit So 28.9.).
 - Dass ich einen ihrer Brüder getötet habe: vor allen.
 
