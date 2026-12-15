@@ -39,6 +39,24 @@ Was nur die Spielleitung wissen darf (wer lügt, wer zur Gegenseite gehört, was
 - **Blutlinien** (Spielerfestlegung 15.12.2026): Jedes Rudel ist eine Blutlinie mit eigenen Stärken und Schwächen und eigenen **magischen Fähigkeiten**.
 - **Seit Urzeiten aufgeteilt:** Die Blutlinien haben die Welt seit Urzeiten unter sich aufgeteilt. Zwischen den Rudeln gibt es immer wieder Konflikte.
 - **Der Hohe Rat** wacht über die Ordnung zwischen den Blutlinien.
+- **Der Mond zählt** (Spielerfestlegung 15.12.2026): Bei manchen Blutlinien hängen die Kräfte am Mondkalender (siehe Blutlinie Black). Die Spielleitung führt die Mondphase darum im Kalender mit (`offen/kalender.md`).
+
+### Blutlinie Black (Rudel von Magnus Black; Spielerfestlegung 15.12.2026)
+- **Offizielle Gabe: Mondmacht.** Die Blacks beziehen ihre Energie aus dem Mond.
+  - **Vollmond:** verstärkt magische Kräfte und macht sie sichtbar: Energie lodert zwischen den Fingern oder überzieht die Haut.
+  - **Neumond:** entziehende Kraft. Berühren sie jemanden, der gerade eine aktive Kraft ausübt, entziehen sie ihm diese Kraft. Sie können Lebewesen Kraft entziehen und auch Magie.
+- **Geheime Gabe der Alpha-Linie: Gedankenwahrnehmung.** Sehr selten, nur in der Alpha-Blutlinie der Blacks.
+  - Den ganzen Mondkalender über: **Gedanken wahrnehmen.**
+  - **Vollmond:** Gedanken **einflössen.**
+  - **Neumond:** Gedanken **aufnehmen**, also anderen abziehen.
+  - **Geheim:** Davon weiss nur der Hohe Rat. Die gewöhnlichen Wölfe wissen es nicht, weil es zu beängstigend wäre. *(Raffael sagte «die normalen Menschen»; da Menschen ohnehin nichts von den Wölfen wissen, ist hier wohl gemeint: niemand ausserhalb des Rates. Bei Bedarf korrigieren.)*
+- Die Blacks herrschen dort, wo eine der grössten Akademien für junge Wölfe liegt.
+- **OFFEN:** Wie stark ist die Mondmacht zwischen Neumond und Vollmond (zunehmend, abnehmend)? Was kostet sie? Ab welchem Alter erwacht sie, und wie unkontrolliert ist sie bei Jungwölfen?
+
+### Blutlinie der Mutter (Name OFFEN; Spielerfestlegung 15.12.2026)
+- **Gabe: Mimik.** Sie können jede beliebige Fähigkeit kopieren, der sie begegnen; dazu müssen sie nur die Person berühren, die diese Fähigkeit gerade ausübt. Danach gehört ihnen die Fähigkeit.
+- **Kreuzungsverbot:** Zwischen der Blutlinie Black und dieser Blutlinie gilt ein Kreuzungsverbot des Hohen Rates.
+- **OFFEN:** *(Raffaels Nachricht brach hier ab: «Und dann können sie diese Fähigkeit …»)* Behalten sie die Fähigkeit für immer, oder nur eine Zeit lang? Wie viele können sie gleichzeitig halten? Was kostet das Kopieren? Wie heisst die Blutlinie, und gibt es sie noch?
 - **Kreuzungsverbote:** Der Rat kann verbieten, dass sich bestimmte Blutlinien kreuzen. Wölfe aus Blutlinie A und Blutlinie B dürfen dann keine Welpen miteinander zeugen, weil diese zu mächtig wären und das Machtgefüge gefährden würden.
 - **Strafe:** Kommt heraus, dass aus einer verbotenen Verbindung eine Schwangerschaft entstanden ist, werden die Mutter und das Kind beseitigt, also ermordet. Meist trifft es auch den Vater: Ist keiner der Eltern für die Weltordnung unverzichtbar mächtig, werden alle drei getötet.
 
@@ -78,7 +96,11 @@ Fest (übernommen aus der Spielform): Die Spielfigur hat ein **Handy** mit Abo, 
 - Andere Geräte (Konsole, PC) und wer darüber bestimmt.
 
 ## W6. Die Spielfigur
-**Festgelegt (Spielerfestlegung 15.12.2026):** Die Spielfigur ist Jungwolf und **Kind des Alphas** eines mächtigen Rudels. Viel Erwartung, viel Kontrolle, alle schauen hin.
+**Festgelegt (Spielerfestlegung 15.12.2026):**
+- Die Spielfigur heisst **William**. Er ist Jungwolf und **Sohn von Magnus Black**, dem Alpha der Blacks, einem der mächtigsten und gefürchtetsten Alphas des Kontinents. Viel Erwartung, viel Kontrolle, alle schauen hin.
+- William ist das Kind einer **verbotenen Kreuzung**: Seine Mutter stammt aus der Blutlinie mit der Gabe der Mimik, für die mit den Blacks ein Kreuzungsverbot gilt. Nach dem Gesetz des Rates hätte er nie geboren werden dürfen.
+- Stammakte: `regie/figuren/william.md`.
+- **OFFEN:** Weiss William selbst, dass er aus einer verbotenen Kreuzung stammt? Wer weiss es sonst (Magnus, die Mutter, der Rat, sonst niemand)? Lebt die Mutter, und wo ist sie? Welche Gaben zeigen sich bei William schon (Mondmacht, Gedankenwahrnehmung, Mimik)? Alter, Klasse, Geschwister?
 
 Stammakte: `regie/figuren/<name>.md` (aus `_vorlage.md`). Hier nur der Kern:
 **OFFEN**
