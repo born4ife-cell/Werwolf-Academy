@@ -30,6 +30,12 @@ Angelegt: 15.12.2026. Spielerlesbar. Nichts aus `geheim/`. Raffael spielt Willia
 - Er war **nie an etwas gebunden** (kein fester Ort, keine festen Regeln, keine festen Menschen ausser seiner Mutter). Jetzt ändert sich alles um 180 Grad.
 - **Figur-Kontrolle:** William wird nicht schnell gehorsam, weil Magnus hart ist. Unterordnung lernt er langsam, mit Widerstand, Tricks und Rückfällen; sein Lügen, Stehlen und Verweigern ist William und wird nicht ausgebremst (`regie/regie.md` D5e).
 
+## 2b. Was William beim Ankommen weiss (Spielerfestlegung 15.12.2026)
+- **Weiss:** Magnus Black ist sein Vater; er soll ihn finden (Liliths Vorbereitung, Brief).
+- **Weiss praktisch nichts** über Wölfe: Rudel, Alphas, Ränge, Regeln. Nur, was er in einem halben Jahr auf der Flucht selbst erlebt hat.
+- **Weiss nicht**, dass seine Eltern aus Blutlinien mit Kreuzungsverbot stammen, und nicht, dass der Hohe Rat Kinder aus verbotenen Kreuzungen beseitigen lässt. Warum Liliths Familie sie getötet hat, versteht er also nicht wirklich.
+- (Raffael weiss mehr als William; die Spielleitung achtet darauf, dass William nicht nach diesem Wissen handelt.)
+
 ## 2a. Seine Lage an der Akademie (Spielerfestlegung 15.12.2026)
 - **Tarnung als schwacher Wolf:** William muss so tun, als wäre er ein schwacher, rangniedriger Wolf, der entfernte Verwandte von Magnus.
 - **Keine Magie, auf keinen Fall:** Benutzt er seine Gaben, verrät er sich sofort (Magie leuchtet wie ein Leuchtfeuer; seine Fähigkeiten würden ihn enttarnen). Alpha-Welpen haben ausserdem einen einzigartigen Rudelgeruch.
