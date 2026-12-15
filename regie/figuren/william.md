@@ -22,6 +22,9 @@ Angelegt: 15.12.2026. Spielerlesbar. Nichts aus `geheim/`. Raffael spielt Willia
 - Weiteres: OFFEN.
 
 ## 2. Wesen (Ergänzung, Spielerfestlegung 15.12.2026)
+- **Hochbegabt**, extrem wachsam, extrem klug, extrem gerissen, skrupellos, aggressionsbereit, furchtlos (Magnus riecht die Furchtlosigkeit schon, als er ihn stellt, und das irritiert ihn: Menschen haben vor Wölfen sonst Angst).
+- Er **unterschätzt** zu Beginn fast alles, vor allem, wie mächtig Magnus ist, und läuft darum zuerst voll ins offene Messer.
+- **Steht für Schwächere ein:** Am ersten Tag an der Akademie beschützt er einen jüngeren, kleineren Schüler.
 - **Disziplinlos, Lustprinzip:** Worauf er Lust hat, das macht er; worauf er keine Lust hat, verweigert er. So hat er gelebt.
 - Er ist es gewohnt, zu **lügen, zu stehlen** und sich an keine Regeln und keine Gesetze zu halten. Es ging immer nur ums Überleben und ums nächste Untertauchen.
 - Er war **nie an etwas gebunden** (kein fester Ort, keine festen Regeln, keine festen Menschen ausser seiner Mutter). Jetzt ändert sich alles um 180 Grad.
@@ -35,6 +38,8 @@ Angelegt: 15.12.2026. Spielerlesbar. Nichts aus `geheim/`. Raffael spielt Willia
 - **Das Armband:** Magnus legt ihm ein Armband aus Blutsmagie an. Den Verschluss kann William nicht öffnen, weder mit der Hand noch mit einem Schlüssel. Es verdeckt und unterdrückt seinen Wolf und seine Fähigkeiten und schützt ihn so vor sich selbst und vor Entdeckung. Es ist sehr unangenehm zu tragen.
 - **Wohnen:** bei Magnus im Anwesen; Magnus bringt ihn jeden Morgen zur Akademie (einem Internat) und holt ihn wieder ab.
 - **Magnus' Regime zu Beginn:** keine Spiele, kein Spass, keine Freunde, gar nichts; nur lernen, sich unterzuordnen, gehorchen, trainieren, Disziplin. (Gilt, bis Magnus es lockert; die Spielleitung entscheidet das im Sinn von Magnus.)
+- **Erster Tag an der Akademie** (Spielerfestlegung 15.12.2026): William legt sich direkt mit mindestens einem von zwei verfeindeten Rudeln an, beschützt einen jüngeren, kleineren Schüler und findet Freunde. Einer davon ist **Riley** aus seinem Jahrgang. *(Wie es im Einzelnen abläuft, spielt Raffael.)*
+- **Geräte und Geld:** Magnus nimmt ihm alles weg und gibt ihm ein uraltes Handy, mit dem er nur Magnus anrufen, SMS schreiben und das Lernjournal öffnen kann, sonst nichts. Riley kennt jemanden, der Handys verkauft, die man nicht zurückverfolgen kann; darauf wird William sich einlassen. William hat heimlich **Geld und Kreditkarten von seiner Mutter** dabei. Ob Magnus davon weiss (und es zulässt, um zu sehen, wozu William bereit ist), entscheidet die Spielleitung geheim; William weiss es nicht.
 - Spielmaterial: In einer Welt, in der Aggression und Dominanz gewollt sind und Schwache verachtet werden, muss ausgerechnet er schwach spielen.
 
 - **Das Armband** (Spielerfestlegung 15.12.2026): Magnus legt William ein festes Armband an, das durch **Blutsmagie** verschlossen ist; William kann es nicht öffnen, weder mit der Hand noch mit einem Schlüssel. Es **verdeckt und reduziert** seinen Wolf, seine Fähigkeiten und seinen Geruch. Solange er es trägt, ist sein Wolf unterdrückt, was sehr unangenehm ist. Magnus schützt William damit auch vor sich selbst.

@@ -20,6 +20,11 @@ Was nur die Spielleitung wissen darf (wer lügt, wer zur Gegenseite gehört, was
 - Was diese Welt ausdrücklich **nicht** sein soll.
 
 ## W2. Zeit und Ort
+**Festgelegt (Spielerfestlegung 15.12.2026):**
+- Eine **Kleinstadt an einer warmen Küste am Meer**, etwa wie in der Toskana (fiktiv).
+- **Das Anwesen von Magnus** thront oberhalb der Stadt: dunkel, düster, mächtig, gigantisch, alt.
+- **Magnus gehört (fast) alles in der Stadt**, jeder Laden. Jeder kennt ihn und fürchtet ihn; andere Rudel haben grossen Respekt vor ihm. Er hat überall seine Leute: William kann keinen Schritt in der Stadt machen, ohne dass Magnus es erfährt. Alle wissen, dass auf den Welpen aufgepasst werden muss, den er bei sich hat, ohne zu wissen, dass es sein Sohn ist.
+
 **OFFEN**
 - Gegenwart, nahe Zukunft, eigene Zeitrechnung? Jahreszeit beim Start?
 - Echte Gegend als Rahmen oder vollständig erfundene Region/Stadt? (Alles Konkrete, Namen von Städten, Schulen, Firmen, ist fiktiv.)
@@ -48,6 +53,9 @@ Was nur die Spielleitung wissen darf (wer lügt, wer zur Gegenseite gehört, was
 - **Aggression und Dominanz sind gewollt.** Dem Alpha aber gilt **absolute, bedingungslose Loyalität**, ebenso den Welpen des eigenen Alphas.
 - **Wer Alpha wird:** Nicht der Erstgeborene, sondern der **stärkste Welpe**. Ein Alpha kann jederzeit zum **Blutkampf** herausgefordert werden; er muss annehmen und vor dem ganzen Rudel auf Leben und Tod kämpfen.
 - **Alpha-Welpen haben einen einzigartigen Rudelgeruch**, an dem man sie erkennt.
+- **Angst verbreiten:** Wölfe können Botenstoffe ausschütten, die Menschen unbewusst riechen und die sie in Angst und Schrecken versetzen. Wölfe sind darum normalerweise extrem einschüchternd.
+- **Künftige Alphas in der Pubertät** eskalieren komplett: Sie stellen alles und jeden in Frage, fordern alles heraus, halten sich an keine Regeln und machen ihre eigenen. Das ist einerseits gewollt (Stärke, Dominanz, Durchsetzung, die Rebellion des Sohnes gegen den Vater). Andererseits ist es der Lauf der Dinge, dass irgendwann eines der Kinder den Vater im Kampf auf Leben und Tod tötet und seine Alpha-Stellung übernimmt.
+- **Rudel gegen Rudel:** Zwischen Rudeln gibt es diplomatischen Frieden oder Krieg auf Leben und Tod, dazwischen wenig. Jedes fremde Rudel ist ein möglicher Todfeind; echte Freundschaft gibt es fast nur im eigenen Rudel. Bündnisse halten, solange sie nützen: Alphas können zwanzig Jahre befreundet sein und sich im einundzwanzigsten töten. Das gilt nicht als schlimm, sondern als Lauf der Dinge. **Rudelrassismus** ist verbreitet und hoch angesagt.
 - **Späte Wölfe:** Es gibt Wölfe, deren Wolfsmagie so schwach ist, dass ihr Wolf erst spät erwacht, in der Pubertät. Das kommt vor, aber nur bei schwachen Wölfen. Normale Wölfe wachsen von Geburt an mit ihrem Wolf auf.
 - **Blutsmagie** kann Gegenstände so binden, dass weder Hand noch Schlüssel sie öffnen (z. B. Williams Armband).
 - **Spätes Erwachen** (Spielerfestlegung 15.12.2026): Normalerweise wachsen Wölfe von Geburt an mit ihrem Wolf auf. Bei Wölfen mit sehr schwacher Wolfsmagie erwacht der Wolf manchmal erst spät, in der Pubertät; das kommt vor, aber nur bei schwachen Wölfen.

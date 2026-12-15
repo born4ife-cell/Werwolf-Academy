@@ -21,6 +21,9 @@ Raffael darf die Stammakten lesen. Sie enthalten nichts aus `geheim/`. Was eine 
 - **Nullzustand:** wie die Figur ist, bevor ein Hauptstrang beginnt (Abschnitte 1 bis 8).
 - **Entwicklung:** was die Figur während einer Staffel erkennt und verändert (Abschnitt 9). Bei einer neuen Staffel entscheidet Raffael je Punkt: übernehmen oder zurücksetzen.
 
+## Bekannte Figuren
+- William (Spielfigur), Magnus Black, Lilith (tot), Selena, Riley (Freund an der Akademie, Jahrgang von William; Stammakte beim ersten Auftritt anlegen).
+
 ## Regeln
 - Neue Spielerfestlegungen zu einer Figur werden hier mit Datum eingetragen.
 - Ein Figuren-Agent liest zuerst die Stammakte, dann seine Spielstand-Datei.
