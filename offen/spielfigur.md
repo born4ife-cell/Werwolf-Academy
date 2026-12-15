@@ -12,6 +12,7 @@ Deutsch, nur was William weiss. Stand: Samstag, 27. September, 23:35 (Beginn Kap
 - **Rucksack** (alles, was ich habe): der Kasten (in ein Tuch gewickelt), Mamas Brief, Magnus' Pullover im Vakuumbeutel (einmal geöffnet, mit Klebeband wieder zu), Bargeld 4'850 € (unter dem Innenfutter), zwei Karten auf falsche Namen (im Portemonnaie), eine halbe Flasche Wasser, ein Schokoriegel, ein Ersatz-T-Shirt.
 - **Handy:** altes Prepaid-Klapphandy, einziger Kontakt «Mama». Akku 9 %, kein passendes Ladekabel. Vibration.
 - **Kleidung:** was ich trage, alles von Mama: schwarzer Hoodie, dunkelblaue Hose, alte Turnschuhe. Mama sagte, die Fasern verstecken meinen Geruch.
+- **Zweiter Brief von Mama, für Magnus** (Spielerfestlegung 15.12.2026): eigener Umschlag im Rucksack, mit Blutsmagie verschlossen, ich durfte ihn nicht öffnen. Mama: Darin steht alles, was er «dringend über meine Erziehung» wissen muss.
 - **Kette mit Stein** von Mama (versteckt, wer oder was ich bin; erst ablegen, wenn mein Vater den Kasten geöffnet hat). Seit Sa 27.9., 23:47, in der Hosentasche.
 - Kein Messer mehr (auf der Flucht weggeworfen).
 - Karte und Konto: `offen/aufzeichnungen/konto.md`.
