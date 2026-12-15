@@ -38,6 +38,7 @@ Deutsch, nur was William weiss. Stand: Sonntag, 28. September, ca. 01:38 (Ende K
 - Fast nichts. Es gibt Wölfe, die aussehen wie Menschen. Sie riechen andere Wölfe. Silber hält sie fest. Mama konnte sich als Mensch tarnen, ich auch.
 - Wenn ich die Kraft benutze (das Licht), passiert etwas Schlimmes: Danach haben sie uns gefunden. Ich glaube, sie haben uns deswegen gefunden.
 ### Über das, was gerade vorgeht
+- So 28.9., ca. 10:10, Küche: Magnus hat meinen Rucksack durchsuchen und das Geld zählen lassen («Ich hab's zählen lassen. Viertausendachthundertfünfzig.»). Gezählt hat ein Wolf, der nach Tabak und Zedernrasierwasser riecht (vermutlich die leise, sorgfältige Stimme aus dem Arbeitszimmer). Der Rucksack ist zu, obwohl ich ihn offen gelassen habe.
 - Ich bin seit Mittwochnacht unterwegs, kaum geschlafen.
 - *(überholt)* Der Kasten öffnet sich nur mit meinem und Magnus' Blut. Ich weiss nicht, was drin ist. *(Jetzt: geöffnet; ich habe oben einen Siegelring und ein gefaltetes Blatt gesehen.)*
 - Die Karten laufen auf Namen, «die man kennt, wenn man mich kennt» (Brief).

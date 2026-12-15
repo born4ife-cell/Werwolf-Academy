@@ -9,7 +9,7 @@ Was ich auf keinen Fall vergessen will. Nur, was ich selbst weiss. Erledigtes wi
 - Mamas Namen niemandem sagen. (Brief)
 
 ## Was ich verheimliche (und vor wem)
-- Das Bargeld (4'850 €) und die zwei Karten: vor allen.
+- Das Bargeld (4'850 €) und die zwei Karten: vor allen. *(Magnus weiss seit So 28.9. vom Geld: «Ich hab's zählen lassen. Viertausendachthundertfünfzig.» Ob er die Karten kennt, weiss ich nicht.)*
 - Mamas Nachnamen: vor allen ausser Magnus (er kennt ihn seit So 28.9.).
 - Dass ich einen ihrer Brüder getötet habe: vor allen.
 
