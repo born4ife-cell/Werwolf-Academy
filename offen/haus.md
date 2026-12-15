@@ -40,7 +40,7 @@ Grundriss und feste Einrichtung, **verbindlich**. William kennt davon zu Beginn 
 - **Ostflügel: Privatgemächer** (nur Magnus und wen er erlaubt): Magnus' Schlafzimmer, Ankleide, Bad; daneben ein zweites, seit Jahren unbenutztes Zimmer mit Blick aufs Meer.
 - **Westflügel**: Gästezimmer (sechs), meist zugedeckte Möbel.
 - Die Treppe ist aus Stein; es gibt keine knarrende Stufe (Spielerfestlegung 15.12.2026). Das Haus ist ein altes Steinhaus.
-- **Galerie und Balken über der Halle** (Spielerfestlegung 15.12.2026, Kap. 2): Oben läuft ein Gang mit Geländer um die Halle. Auf Höhe des Geländers spannen sich grosse Holzbalken quer über die Halle, mit anderen Balken verbunden; der nächste etwa einen Meter vom Geländer entfernt. Darunter fünf bis sechs Meter bis zum Steinboden. Durch Dachfenster fällt Sonne auf die Balken.
+- **Galerie und Balken über der Halle** (Spielerfestlegung 15.12.2026, Kap. 2): Oben läuft ein Gang mit Geländer um die Halle. Auf Höhe des Geländers spannen sich grosse Holzbalken quer über die Halle, mit anderen Balken verbunden; der nächste etwa einen Meter vom Geländer entfernt. Darunter fünf bis sechs Meter bis zum Steinboden. Durch Dachfenster fällt Sonne auf die Balken. Das andere Ende eines Balkens reicht bis über den grossen Kamin; dessen massiger steinerner Kaminsims liegt etwa drei Meter unter dem Balken und gut zwei Meter über dem Boden (Spielerfestlegung 15.12.2026).
 ### Nebengebäude
 - Stallungen (keine Pferde mehr; Garage mit Magnus' Autos), Werkstatt, Kaspars Raum am Trainingsplatz.
 

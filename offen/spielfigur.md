@@ -50,6 +50,7 @@ Deutsch, nur was William weiss. Stand: Sonntag, 28. September, ca. 01:38 (Ende K
 - Wölfe sind Leute, die schneller und stärker sind und sich für etwas Besseres halten.
 
 ## Aktueller Zustand, verbindlich
+- So 28.9., ca. 10:32: unten in der grossen Halle vor dem Kamin, über Balken und Kaminsims runtergesprungen. Brief in der Hand bzw. im Hosenbund. Kaspar oben auf der Galerie.
 - So 28.9., ca. 10:29: liege auf dem Balken mitten über der Halle in der Sonne, Mamas zweiten Brief in der Hand. Füsse gewaschen. Eigentlich soll ich bis elf in meinem Zimmer sein.
 - So 28.9., ca. 10:16: im Bad bei Magnus' Schlafzimmer, Wanne mit lauwarmem Wasser für die Füsse. Agata hat meine Schuhe mitgenommen (wäscht sie). Rucksack steht noch unten in der Küche.
 - So 28.9., ca. 10:11: Küche, Hocker, rechte Hand in einer Schüssel mit kaltem Wasser und Eis, Agata kühlt. Riegel der Fassrampe wieder vorgelegt. Rucksack steht zu beim Hocker. Agata hat gesagt, er sei offen gewesen und sie habe ihn zugemacht. Magnus ist ins Arbeitszimmer zurück.
