@@ -117,6 +117,9 @@ Spielerfestlegung 15.12.2026:
   - ein **Brief** an William: was er tun soll, wenn sie nicht mehr da ist (Wortlaut: OFFEN; liest William ihn im Spiel oder kennt er ihn schon, kommt er wortgenau nach `offen/aufzeichnungen/`);
   - ein **Pullover von Magnus**, luftdicht versiegelt, damit William die Fährte seines Vaters aufnehmen kann.
 
+- **Die Kette mit dem Stein** (Spielerfestlegung 15.12.2026, im Spiel): Von Mama. Eine dünne Kette mit einem Stein, unter dem Hoodie getragen. Solange William den Stein trägt (berührt), erkennt niemand, wer oder was er wirklich ist; stärker als die magischen Fasern. Mama: «Zieh sie erst aus, wenn dein Vater das Kästchen geöffnet hat.» Seit Sa 27.9., ca. 23:47, in Williams Hosentasche.
+- **Der Kasten** (Spielerfestlegung 15.12.2026, im Spiel): kleiner Holzkasten, Wolfskopf auf dem Deckel mit einer Nadel im Maul, dünnes Loch im Deckel. Mama hat William erklärt, wie er sich öffnet (Nadel, Blutstropfen, dann der Vater dasselbe).
+
 ## 9. Gewachsen in Staffel 1
 
 ## 10. Quellen
