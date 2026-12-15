@@ -129,6 +129,7 @@ D7f. GERÄTE UND KLEINKRAM NICHT AUSMALEN
 
 D7g. KEINE THERAPIE-FORMELN
 - Niemand redet in Formeln aus Beratung oder Pädagogik («Das ist mein Teil», «Das hab ich gehört», «Das war richtig, dass du es mir gesagt hast», «Das nehme ich ernst», «Danke, dass du das teilst», «Ich höre dich»). Schuld, Einsicht und Zuwendung zeigen sich halb gesagt, in Alltagssprache oder über eine Handlung. Auch «Ich sehe das» sparsam und konkret. Gilt für alle Figuren und für die Agents; die Spielleitung streicht solche Formeln aus dem Rohmaterial.
+- **Spielerfestlegung 15.12.2026:** Auch keine pädagogisch-lehrerhaften Satzmuster, die echte Eltern so nie sagen: «Das merk ich mir.» (als feierliche Notiz zu etwas, das das Kind gesagt hat), «Das nimmt dir keiner weg, ich auch nicht.», «Du bist du.» und ähnliche runde, bedeutungsschwere Sätze mit Nachsatz. Eltern reden kürzer, ungeschliffener, sprunghafter, oft mit einer Handlung statt eines Satzes. Wenn Gewicht nötig ist: ein Blick, eine Geste, ein schroffer halber Satz.
 
 D8. EIGENSTÄNDIGE NEBENFIGUREN UND AKADEMIEALLTAG
 - Die Akademie ist eine eigene soziale Welt. Mitschüler und Lehrkräfte haben eigene Ziele, Meinungen, Projekte und Launen.
