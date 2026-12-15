@@ -48,7 +48,7 @@ Deutsch, nur was William weiss. Stand: Sonntag, 28. September, ca. 01:38 (Ende K
 - Wölfe sind Leute, die schneller und stärker sind und sich für etwas Besseres halten.
 
 ## Aktueller Zustand, verbindlich
-- So 28.9., ca. 09:44: Rucksack offen auf meinem Bett, alles drin (Geld unter dem Futter, Karten im Portemonnaie, Brief, Pullover, Wasser, Schokoriegel, T-Shirt). Ich verstecke nichts.
+- So 28.9., ca. 09:44: Rucksack offen auf meinem Bett, alles drin (Geld unter dem Futter, Karten im Portemonnaie, Brief, Pullover, Wasser, Schokoriegel, T-Shirt). Ich verstecke nichts. In der Hosentasche (Magnus' Hose): ein gekochtes Ei, ungeschält (vom Frühstück).
 - So 28.9., ca. 09:35: **Jemand hat meinen Rucksack durchsucht** (ich denke: Magnus oder einer in seinem Auftrag). Das Geldbündel lag anders (der Knoten vom Gummi war unten statt oben). Es fehlte nichts. Wer, weiss ich nicht.
 - So 28.9., ca. 09:31: in meinem Zimmer, Rucksack bei mir (aus der Küche geholt, niemand hat mich gesehen, glaube ich). Trage Magnus' graues T-Shirt und die Hose mit Kordel, barfuss. Gegessen. Hintern tut noch weh.
 - So 28.9., ca. 01:38: schlafe in meinem Zimmer neben Magnus (Bett schräg, Tür offen), im grauen T-Shirt von Magnus; die Hose liegt unter der Decke. Meine Schuhe liegen im Bad auf dem Boden (nass, voller Schlamm). Meine Kleider hat Magnus mitgenommen, Agata wäscht sie morgen.
