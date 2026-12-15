@@ -48,6 +48,7 @@ Deutsch, nur was William weiss. Stand: Sonntag, 28. September, ca. 01:38 (Ende K
 - Wölfe sind Leute, die schneller und stärker sind und sich für etwas Besseres halten.
 
 ## Aktueller Zustand, verbindlich
+- So 28.9., ca. 10:00: unten im alten Garten bei der gespaltenen Eiche. Magnus hat mir zehn mit dem Gürtel gegeben (über der Hose, nur auf den Hintern, auf die Stellen von letzter Nacht). Das erste Mal mit dem Gürtel. Er hält mich fest und will die rechte Hand sehen.
 - So 28.9., ca. 09:52: unten im alten Garten an der Mauer. Rechte Hand: Knöchel aufgeplatzt, blutet, schwillt an, Schmerz bis in den Ellbogen (ob etwas gebrochen ist, weiss ich nicht). Fusssohlen wund von den Steinen. Linkes Handgelenk heiss und gereizt unter dem Armband. Habe den Wolf durch das Armband gerufen; die Hälfte kam durch.
 - So 28.9., ca. 09:38: draussen auf der unteren Terrasse unter dem Haus (Weinberg, Ende des alten Gartens), durch die Fassrampe im Keller. Barfuss, T-Shirt und Hose von Magnus, nichts dabei. Rucksack offen in der Küche zurückgelassen (Geld wieder unters Futter geschoben). Tür der Fassrampe steht einen Spalt offen.
 - So 28.9., ca. 09:31: barfuss in der Küche, graues T-Shirt und Hose mit Kordel von Magnus. Habe gegessen (Brot, Feigen, ein Ei, Milch). Rucksack in der Hand: Jemand hat ihn durchsucht und das Geld gezählt (Gummiband andersrum, fremder Wolfsgeruch: Tabak, Zedernrasierwasser). Alles ist noch da. Magnus hat (über Agata) gesagt, ich soll oben bleiben, bis er mich holt; ich bin trotzdem runter.
