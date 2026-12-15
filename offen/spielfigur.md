@@ -32,6 +32,7 @@ Deutsch, nur was William weiss. Stand: Samstag, 27. September, 23:35 (Beginn Kap
 - Hafenstadt, Altstadt, oben auf dem Hügel das Haus. Der Barmann am Hafen hat mir den Weg gezeigt und sofort weggeschaut, als ich «Black» sagte. Die Leute hier haben Angst vor dem Namen.
 ### Über die Werwölfe und die Regeln
 - Von Magnus (So 28.9., ca. 00:03, Küche): Wir sind Wölfe, leben unter Menschen, sehen aus wie Menschen und sitzen in der Menschenwelt ganz oben. Wölfe leben in Rudeln; das Oberhaupt heisst Alpha. Magnus ist der Alpha der Blacks hier. Mama war eine Tochter der Morvan (alt, reich, stark). Zwischen Black und Morvan hat «der Rat» verboten, Kinder zu bekommen, weil ein Kind aus beiden Blutlinien zu stark wäre. Mutter und Kind, die gegen das Verbot verstossen, werden beseitigt; das ist das Gesetz. Darum haben ihre Brüder sie getötet.
+- Magnus: Bis 25 gehöre ich ihm (das Gesetz der Wölfe). Er hat das Recht, das Armband anzulegen und abzunehmen.
 - Magnus: Mein Nachname ist ab jetzt Black. Offiziell bin ich ein entfernter Verwandter (Neffe), niemand darf erfahren, dass ich sein Sohn bin. Er besorgt Papiere.
 - Magnus: «Du bist kein Bastard. Du bist mein Sohn.» Wer mich so nennt, dem holt er die Zunge.
 - Fast nichts. Es gibt Wölfe, die aussehen wie Menschen. Sie riechen andere Wölfe. Silber hält sie fest. Mama konnte sich als Mensch tarnen, ich auch.
@@ -48,6 +49,7 @@ Deutsch, nur was William weiss. Stand: Samstag, 27. September, 23:35 (Beginn Kap
 
 ## Aktueller Zustand, verbindlich
 - Sa 27.9., ca. 23:45: in der grossen Halle des Anwesens, vor Magnus. Rucksack hat Magnus abgenommen. Kasten (kleiner Holzkasten, Wolfskopf auf dem Deckel mit einer Nadel daran, dünnes Loch im Deckel; so hat Mama es mir einmal erklärt, als sie mir den Schlüssel gab) mit meinem und Magnus' Blut geöffnet; oben ein alter Siegelring (hat Magnus genommen), darunter ein gefaltetes Blatt. Kleiner Stich im linken Daumen.
+- So 28.9., ca. 00:52, Magnus' Schlafzimmer: **Armband** am linken Handgelenk, von Magnus mit seinem Blut geschlossen, gegen meinen Willen. Ohne Naht, geht nur mit seinem Blut auf. Schwerer, als es aussieht. Der Wolf ist seitdem wie hinter einer dicken Wand, gedämpft, aber da.
 - So 28.9., ca. 00:41, Trainingsplatz: Kampf mit Magnus. Hintern brennt (über zehn Schläge mit der flachen Hand auf dieselbe Stelle), Nacken und linkes Handgelenk tun weh (nichts gebrochen), Kinn aufgeschürft, voller Schlamm, nass bis auf die Haut. Habe zum ersten Mal den Wolf im Schmerz gepackt und zurückgedrückt.
 - So 28.9., 00:06: Ohrfeige von Magnus, linke Wange, roter Handabdruck.
 - *(überholt)* - Sa 27.9., 23:35: vor der Mauer des Anwesens, Regen, Gewitter über dem Meer. Seit vier Tagen kaum geschlafen, hungrig. Schürfung am rechten Handrücken, heilende Schnittwunde am linken Unterarm (vom Silber).
