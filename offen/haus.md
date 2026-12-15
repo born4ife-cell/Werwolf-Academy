@@ -28,6 +28,8 @@ Grundriss und feste Einrichtung, **verbindlich**. William kennt davon zu Beginn 
 - Rückseite: Felsen und Klippe zum Meer (ca. 40 m Absturz). Ein schmaler Pfad von der Bucht unten führt an der Klippe entlang bis zur **alten Gartenmauer** (Bruchstein, ca. 4 m hoch, Efeu, oben rostige Eisenspitzen). Dahinter der verwilderte alte Garten (Steineichen, ein trockener Brunnen, Rosmarin, Statuen ohne Köpfe).
 - Weinberg am Osthang, Olivenhain im Westen, Trainingsplatz (gestampfte Erde, Pfähle) hinter den Stallungen.
 
+- **Bibliothek** (Ostflügel EG, Kap. 2, 28.9.): Tür aus dunklem Holz im Gang zum Arbeitszimmer, zwei Türen vor dem Arbeitszimmer. Zwei Stockwerke hoch, rundum Regale bis unter die Decke, eine Galerie mit schmiedeeisernem Geländer auf halber Höhe, eine Rollleiter an einer Messingschiene. Riecht nach Papier, Leder, Staub und Bienenwachs. Lange Fenstertüren zur Terrasse, halb mit schweren grünen Vorhängen verhängt. In der Mitte ein grosser Lesetisch mit Lampe, zwei abgewetzte Ledersessel am kalten Kamin, ein alter Globus. Bücher in vielen Sprachen; eine Wand mit in Leder gebundenen Bänden ohne Titel auf dem Rücken, nur mit eingeprägten Zeichen; ein Regal mit handschriftlich beschrifteten Kassetten.
+
 ## Grundriss
 ### Erdgeschoss (allgemeine Räume)
 - **Grosse Halle**: Eingang von der Kiesallee, zwei Geschosse hoch, breite Steintreppe nach oben, riesiger Kamin, zwei alte Rüstungen, Steinboden. Von hier gehen alle Flügel ab.
