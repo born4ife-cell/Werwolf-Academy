@@ -54,6 +54,7 @@ Deutsch, nur was William weiss. Stand: Sonntag, 28. September, ca. 01:38 (Ende K
 - Wölfe sind Leute, die schneller und stärker sind und sich für etwas Besseres halten.
 
 ## Aktueller Zustand, verbindlich
+- So 28.9., ca. 09:53: dritte Ohrfeige von Magnus (linke Wange, laut, Kopf zur Seite), weil ich am Armband gerissen und ihn angeschrien habe («mach das Ding weg»). Linkes Handgelenk unter dem Armband wieder rot gescheuert.
 - So 28.9., ca. 09:44: Rucksack offen auf meinem Bett, alles drin (Geld unter dem Futter, Portemonnaie ohne Karten, Brief, Pullover, Wasser, Schokoriegel, T-Shirt). Ich verstecke nichts. In der Hosentasche (Magnus' Hose): ein gekochtes Ei, ungeschält (vom Frühstück).
 - So 28.9., ca. 09:35: **Jemand hat meinen Rucksack durchsucht** (Magnus hat es um 09:48 zugegeben: «Ja, durchsucht. Alles gefunden.» Er kennt Betrag und beide Namen auf den Karten. Er nimmt mir das Geld nicht weg.) **Die zwei Karten hat Magnus um 09:50 genommen** (Brusttasche): «Wer sie benutzt, den sieht jemand.» Das Bargeld (4'850 €) ist noch im Rucksack. Das Geldbündel lag anders (der Knoten vom Gummi war unten statt oben). Es fehlte nichts. Wer, weiss ich nicht.
 - So 28.9., ca. 09:31: in meinem Zimmer, Rucksack bei mir (aus der Küche geholt, niemand hat mich gesehen, glaube ich). Trage Magnus' graues T-Shirt und die Hose mit Kordel, barfuss. Gegessen. Hintern tut noch weh.
