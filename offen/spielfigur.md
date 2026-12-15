@@ -28,6 +28,12 @@ Deutsch, nur was William weiss. Stand: Sonntag, 28. September, ca. 01:38 (Ende K
 - Mamas Brüder nannten sie «Schwesterherz» und mich «Bastard» und «verbotene Kreuzung». Was das heisst, weiss ich nicht. Sie wollten herausfinden, welche Kräfte in mir stecken.
 - Schule: Mama hat mich selbst unterrichtet. In echten Schulen war ich zusammengerechnet nur ein paar Monate (eine Woche hier, zwei Wochen da). *(Spielerfestlegung 15.12.2026)*
 
+### Wer weiss, wer ich bin (Magnus, So 28.9., 09:51)
+- Wissen, dass ich sein Sohn bin: Magnus, **Agata** (er hat es ihr heute Morgen gesagt), **Dario** (Magnus' rechte Hand, treffe ich später).
+- Für **Kaspar** (der mich trainieren wird) und die Diener bin ich der Neffe, ein später, schwacher Wolf.
+- Vor Agata darf ich ich selbst sein. Vor allen anderen bin ich der Neffe, auch wenn wir allein zu sein scheinen.
+- Agata ist seit Magnus' Kindheit im Haus. Sie hat heute Morgen geweint und mich lange angeschaut; Magnus sagt, ich habe seine Hände und seinen Mund.
+
 ### Über Porto Scuro
 - Hafenstadt, Altstadt, oben auf dem Hügel das Haus. Der Barmann am Hafen hat mir den Weg gezeigt und sofort weggeschaut, als ich «Black» sagte. Die Leute hier haben Angst vor dem Namen.
 ### Über die Werwölfe und die Regeln
