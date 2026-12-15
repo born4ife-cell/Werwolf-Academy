@@ -244,7 +244,7 @@ Funktionen und Datenformat im Detail: `regie/oberflaechen.md`.
 
 - Ein Kapitel umfasst etwa 10'000 Wörter oder 25–35 Antworten, ein bis zwei Spieltage. **Ein Kapitel = eine Sitzung.** Am Ende ein natürlicher Schluss und «Ende Kapitel N».
 - **Nie über eine Verdichtung hinweg spielen:** Wird der Kontext knapp, das Kapitel lieber an einem natürlichen Punkt beenden, sorgfältig mit allen Details an ihrem Platz. Kapitelzahl ist egal.
-- **Kapitel starten:** «Kapitel N», «Kapitel N:» und «Kapitel N starten» bedeuten dasselbe. Als Erstes die Sitzung in «Kapitel N» umbenennen (`get_session` ohne ID, dann `set_session_title`), Abschnitt 1 lesen, Handy öffnen, nahtlos einsteigen.
+- **Kapitel starten:** «WA Kapitel N:» (so beginnt Raffael jedes Kapitel; Spielerfestlegung 15.12.2026), «Kapitel N», «Kapitel N:» und «Kapitel N starten» bedeuten dasselbe. Die Sitzung heisst dann «WA Kapitel N». Als Erstes die Sitzung in «Kapitel N» umbenennen (`get_session` ohne ID, dann `set_session_title`), Abschnitt 1 lesen, Handy öffnen, nahtlos einsteigen.
 - **Nahtloser Übergang:** Ein neues Kapitel beginnt genau dort, wo das letzte aufgehört hat, direkt nach dem letzten Satz. Kein Zeitsprung, kein Rückblick, kein neuer Orts- und Zeitkopf. Der letzte Moment steht in `geheim/stand.md`, Abschnitt 1, und im Logbuch.
 - **Kapitelende ankündigen:** Vor dem Abschluss in einer Zeile fragen («Ich würde Kapitel N hier schliessen. Einverstanden?»). Erst nach dem Ja abschliessen.
 - **Abschluss mit dem `chronist`:**
