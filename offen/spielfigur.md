@@ -48,6 +48,7 @@ Deutsch, nur was William weiss. Stand: Samstag, 27. September, 23:35 (Beginn Kap
 - Wölfe sind Leute, die schneller und stärker sind und sich für etwas Besseres halten.
 
 ## Aktueller Zustand, verbindlich
+- So 28.9., ca. 01:38: schlafe in meinem Zimmer neben Magnus (Bett schräg, Tür offen), im grauen T-Shirt von Magnus; die Hose liegt unter der Decke.
 - Sa 27.9., ca. 23:45: in der grossen Halle des Anwesens, vor Magnus. Rucksack hat Magnus abgenommen. Kasten (kleiner Holzkasten, Wolfskopf auf dem Deckel mit einer Nadel daran, dünnes Loch im Deckel; so hat Mama es mir einmal erklärt, als sie mir den Schlüssel gab) mit meinem und Magnus' Blut geöffnet; oben ein alter Siegelring (hat Magnus genommen), darunter ein gefaltetes Blatt. Kleiner Stich im linken Daumen.
 - So 28.9., ca. 00:58: In der Badewanne im Bad neben Magnus' Schlafzimmer. Magnus hat meine Kleider mitgenommen (Agata wäscht sie morgen). Die **Kette mit dem Stein hat er genommen** (Brusttasche). Zum Anziehen: altes graues T-Shirt von ihm, Hose mit Kordel, Handtuch. Rucksack: in der Küche.
 - So 28.9., ca. 00:54: zweite Ohrfeige, rechte Wange (härter als die erste). Linkes Handgelenk unter dem Armband aufgescheuert vom Reissen.
