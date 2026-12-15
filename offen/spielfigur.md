@@ -9,7 +9,7 @@ Deutsch, nur was William weiss. Stand: Sonntag, 28. September, ca. 01:38 (Ende K
 - Mamas Nachname, den ich nie wissen durfte: **Morvan**. Ich habe ihn gehört, als ihre Brüder sie so nannten.
 
 ## Was ich besitze
-- **Rucksack** (steht seit So 28.9. in der Küche; *Kasten und zweiter Brief sind nicht mehr drin, sie sind bei Magnus*): ursprünglich der Kasten (in ein Tuch gewickelt), Mamas Brief, Magnus' Pullover im Vakuumbeutel (einmal geöffnet, mit Klebeband wieder zu), Bargeld 4'850 € (unter dem Innenfutter), zwei Karten auf falsche Namen (im Portemonnaie), eine halbe Flasche Wasser, ein Schokoriegel, ein Ersatz-T-Shirt.
+- **Rucksack** (seit So 28.9., 09:31, wieder bei mir im Zimmer; *Kasten und zweiter Brief sind nicht mehr drin, sie sind bei Magnus*): ursprünglich der Kasten (in ein Tuch gewickelt), Mamas Brief, Magnus' Pullover im Vakuumbeutel (einmal geöffnet, mit Klebeband wieder zu), Bargeld 4'850 € (unter dem Innenfutter), zwei Karten auf falsche Namen (im Portemonnaie), eine halbe Flasche Wasser, ein Schokoriegel, ein Ersatz-T-Shirt.
 - **Handy:** keins. *(Spielerfestlegung 15.12.2026: Als ich am 24.9. nach Hause kam, kurz bevor ihre Brüder mich überwältigten, hat Mama mir in der Wohnung das Handy aus der Hand genommen und auf den Boden geschmettert, damit niemand gefunden wird, der uns je geholfen hat.)*
 - *(überholt, Kleidung ist bei Magnus zur Wäsche)* **Kleidung:** was ich trage, alles von Mama: schwarzer Hoodie, dunkelblaue Hose, alte Turnschuhe. Mama sagte, die Fasern verstecken meinen Geruch.
 - *(überholt: habe ich Magnus gegeben, er hat ihn gelesen)* **Zweiter Brief von Mama, für Magnus** (Spielerfestlegung 15.12.2026): eigener Umschlag im Rucksack, mit Blutsmagie verschlossen, ich durfte ihn nicht öffnen. Mama: Darin steht alles, was er «dringend über meine Erziehung» wissen muss.
@@ -48,6 +48,7 @@ Deutsch, nur was William weiss. Stand: Sonntag, 28. September, ca. 01:38 (Ende K
 - Wölfe sind Leute, die schneller und stärker sind und sich für etwas Besseres halten.
 
 ## Aktueller Zustand, verbindlich
+- So 28.9., ca. 09:31: in meinem Zimmer, Rucksack bei mir (aus der Küche geholt, niemand hat mich gesehen, glaube ich). Trage Magnus' graues T-Shirt und die Hose mit Kordel, barfuss. Gegessen. Hintern tut noch weh.
 - So 28.9., ca. 01:38: schlafe in meinem Zimmer neben Magnus (Bett schräg, Tür offen), im grauen T-Shirt von Magnus; die Hose liegt unter der Decke. Meine Schuhe liegen im Bad auf dem Boden (nass, voller Schlamm). Meine Kleider hat Magnus mitgenommen, Agata wäscht sie morgen.
 - *(überholt)* Sa 27.9., ca. 23:45: in der grossen Halle des Anwesens, vor Magnus. Rucksack hat Magnus abgenommen. Kasten (kleiner Holzkasten, Wolfskopf auf dem Deckel mit einer Nadel daran, dünnes Loch im Deckel; so hat Mama es mir einmal erklärt, als sie mir den Schlüssel gab) mit meinem und Magnus' Blut geöffnet; oben ein alter Siegelring (hat Magnus genommen), darunter ein gefaltetes Blatt. Kleiner Stich im linken Daumen.
 - So 28.9., ca. 00:58: In der Badewanne im Bad neben Magnus' Schlafzimmer. Magnus hat meine Kleider mitgenommen (Agata wäscht sie morgen). Die **Kette mit dem Stein hat er genommen** (Brusttasche). Zum Anziehen: altes graues T-Shirt von ihm, Hose mit Kordel, Handtuch. Rucksack: in der Küche.
