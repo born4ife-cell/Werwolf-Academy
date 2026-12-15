@@ -32,6 +32,7 @@ Deutsch, nur was William weiss. Stand: Sonntag, 28. September, ca. 01:38 (Ende K
 ### Über Porto Scuro
 - Hafenstadt, Altstadt, oben auf dem Hügel das Haus. Der Barmann am Hafen hat mir den Weg gezeigt und sofort weggeschaut, als ich «Black» sagte. Die Leute hier haben Angst vor dem Namen.
 ### Über die Werwölfe und die Regeln
+- Aus dem Gerichtsbuch in der Bibliothek (So 28.9.): An jedem Neumond wird im Rudel gerichtet. Hiebe vor dem Rudel, Verstossen; wer den Alpha vor Zeugen beleidigt, wird noch am selben Abend bestraft. Für einen Sohn kann ein anderer als Stellvertreter einspringen (einer gab dafür seine linke Hand). Unter allem steht «M. B.».
 - Von Magnus (So 28.9., ca. 00:03, Küche): Wir sind Wölfe, leben unter Menschen, sehen aus wie Menschen und sitzen in der Menschenwelt ganz oben. Wölfe leben in Rudeln; das Oberhaupt heisst Alpha. Magnus ist der Alpha der Blacks hier. Mama war eine Tochter der Morvan (alt, reich, stark). Zwischen Black und Morvan hat «der Rat» verboten, Kinder zu bekommen, weil ein Kind aus beiden Blutlinien zu stark wäre. Mutter und Kind, die gegen das Verbot verstossen, werden beseitigt; das ist das Gesetz. Darum haben ihre Brüder sie getötet.
 - Magnus: Bis 25 gehöre ich ihm (das Gesetz der Wölfe). Er hat das Recht, das Armband anzulegen und abzunehmen.
 - Magnus: Mein Nachname ist ab jetzt Black. Offiziell bin ich ein entfernter Verwandter (Neffe), niemand darf erfahren, dass ich sein Sohn bin. Er besorgt Papiere.
@@ -50,6 +51,7 @@ Deutsch, nur was William weiss. Stand: Sonntag, 28. September, ca. 01:38 (Ende K
 - Wölfe sind Leute, die schneller und stärker sind und sich für etwas Besseres halten.
 
 ## Aktueller Zustand, verbindlich
+- So 28.9., ca. 10:52: in meinem Zimmer. Habe in der Bibliothek ein Gerichtsbuch des Rudels gelesen und zurückgestellt (Wortlaut `offen/aufzeichnungen/rudelbuch-auszug.md`).
 - So 28.9., ca. 10:32: unten in der grossen Halle vor dem Kamin, über Balken und Kaminsims runtergesprungen. Brief in der Hand bzw. im Hosenbund. Kaspar oben auf der Galerie.
 - So 28.9., ca. 10:29: liege auf dem Balken mitten über der Halle in der Sonne, Mamas zweiten Brief in der Hand. Füsse gewaschen. Eigentlich soll ich bis elf in meinem Zimmer sein.
 - So 28.9., ca. 10:16: im Bad bei Magnus' Schlafzimmer, Wanne mit lauwarmem Wasser für die Füsse. Agata hat meine Schuhe mitgenommen (wäscht sie). Rucksack steht noch unten in der Küche.
