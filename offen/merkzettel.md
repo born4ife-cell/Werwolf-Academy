@@ -8,6 +8,8 @@ Was ich auf keinen Fall vergessen will. Nur, was ich selbst weiss. Erledigtes wi
 - Die Karten nur, wenn es keine andere Wahl gibt. (Brief) *(Seit So 28.9., 09:50 hat Magnus die Karten.)*
 - Mamas Namen niemandem sagen. (Brief)
 
+- Einen Weg finden, das Armband loszuwerden. (Magnus ahnt es: «Du suchst, wie man es abkriegt. Such.»)
+
 ## Was ich verheimliche (und vor wem)
 - Das Bargeld (4'850 €) und die zwei Karten: vor allen ausser Magnus (er weiss es seit So 28.9.; «Ich nehm dir das Geld nicht weg.» «Was ich nicht finden soll, tust du nicht in deine eigene Tasche.»).
 - Magnus hat (oder hat lassen) am So 28.9. vor 09:30 meinen Rucksack durchsucht.
