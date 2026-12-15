@@ -19,6 +19,8 @@ Grundriss und feste Einrichtung, **verbindlich**. William kennt davon zu Beginn 
 
 - **Magnus' Schlafzimmer** (Ostflügel OG, Kap. 1): mit eigenem **Bad** hinter einer Tür im hinteren Teil des Zimmers; gross, dunkles Holz, ein breites altes Bett mit vier Pfosten, schwere Vorhänge vor hohen Fenstern zum Meer, ein Sessel mit einem Hemd über der Lehne; eine einzelne Leselampe. Dahinter die **Ankleide** mit einem alten, in die Wand eingelassenen Tresor (öffnet sich unter Magnus' Hand, ohne Schlüssel).
 
+- **Bad bei Magnus' Schlafzimmer** (Kap. 1): weisse Fliesen, freistehende Wanne auf Füssen, grosser Spiegel über einem Steinwaschbecken, ein Holzhocker, Handtücher auf einer Stange.
+
 ## Lage und Gelände (Festlegung der Spielleitung, 15.12.2026)
 - Auf dem Hügel nördlich über der Stadt. Zufahrt von der Stadt her: Serpentinen, schwarzes Eisentor mit Kamera, Kiesallee mit Zypressen (ca. 300 m).
 - Rückseite: Felsen und Klippe zum Meer (ca. 40 m Absturz). Ein schmaler Pfad von der Bucht unten führt an der Klippe entlang bis zur **alten Gartenmauer** (Bruchstein, ca. 4 m hoch, Efeu, oben rostige Eisenspitzen). Dahinter der verwilderte alte Garten (Steineichen, ein trockener Brunnen, Rosmarin, Statuen ohne Köpfe).
