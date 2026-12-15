@@ -14,6 +14,8 @@ Spielerlesbar. Kanon der Akademie. **OFFEN** wird beim «Welt bauen» mit Raffae
 - Lage (Wald, Stadtrand, Berge), Gelände, Gebäude, verbotene Orte → `offen/orte.md`.
 - Träger (ein Rudel, mehrere Rudel, ein Rat, nach aussen eine Elite-Privatschule?), Ruf, Geld, Einfluss der mächtigen Familien.
 
+**Festgelegt (Spielerfestlegung 15.12.2026):** Eine der grössten Akademien für junge Wölfe liegt im Gebiet der Blacks. Die Akademie ist so brutal wie die Welt: Es gibt **Wettkämpfe**, und zu gewinnen ist das oberste Ziel. Bei manchen Wettkämpfen ist alles erlaubt, es gibt keine Grenzen. **Mobbing** wird nicht verurteilt; es zählt die Macht des Stärkeren.
+
 ## A2. Aufbau
 **OFFEN**
 - Stufen und Alter, Klasse der Spielfigur. Gruppenbezeichnungen so wählen, dass die Sprachausgabe sie richtig vorliest (keine «8 B»).

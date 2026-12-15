@@ -42,6 +42,10 @@ Was nur die Spielleitung wissen darf (wer lügt, wer zur Gegenseite gehört, was
 - **Der Mond zählt** (Spielerfestlegung 15.12.2026): Bei manchen Blutlinien hängen die Kräfte am Mondkalender (siehe Blutlinie Black). Die Spielleitung führt die Mondphase darum im Kalender mit (`offen/kalender.md`).
 
 ### Allgemeine Regeln (Spielerfestlegung 15.12.2026)
+- **Eine brutale, animalische Welt** (Spielerfestlegung 15.12.2026): Der Wolf in den Wölfen ist sehr dominant. Es gilt das Recht des Stärkeren; Schwache werden verstossen. Einen Wolf zu töten, der dich herausfordert, ist normal. Wer zu schwach ist, hat es in den Augen der Wölfe verdient.
+- **Einmal im Leben:** Wölfe sind sehr loyal und paaren sich in der Regel einmal im Leben. Zerbricht die Partnerschaft, bleiben sie allein; für Alphas ist das normal. Der Partner heisst **Gefährte / Gefährtin**.
+- **Magie verrät:** Wer seine magische Gabe benutzt, leuchtet in der Welt der Wölfe wie ein Leuchtfeuer und kann gerochen und gefunden werden (auch durch Tarnung hindurch, wie bei William).
+- **Magische Fasern:** Kleidung mit eingewobenen magischen Fasern kann den Wolfsgeruch unterdrücken.
 - **Grosse Familien:** In einem Rudel kann ein Elternpaar locker 13 oder 14 Kinder haben. Mehrlinge sind nicht ungewöhnlich.
 - **Magisches Silber** fesselt auch die stärksten Wölfe. Es fesselt nur den Wolf: Wer zum Menschen werden kann (seltene Mimik, siehe unten), kann sich daraus befreien. Normale Wölfe haben diese Chance nicht.
 - **Den Wolf unterdrücken:** Ein innerer Wolf lässt sich eine Zeit lang unterdrücken (vielleicht auch mit Medikamenten, OFFEN), in der Pubertät bricht er sich aber zwangsläufig Bahn.
@@ -64,6 +68,7 @@ Was nur die Spielleitung wissen darf (wer lügt, wer zur Gegenseite gehört, was
 - **Gabe: Mimik.** Sie können jede beliebige Fähigkeit kopieren, der sie begegnen; dazu müssen sie nur die Person berühren, die diese Fähigkeit gerade ausübt. Danach gehört ihnen die Fähigkeit.
 - **Kreuzungsverbot:** Zwischen der Blutlinie Black und dieser Blutlinie gilt ein Kreuzungsverbot des Hohen Rates.
 - **Seltene Gabe: Menschen mimiken** (Spielerfestlegung 15.12.2026). Wer sie hat, kann sich als Mensch tarnen, so dass kein Rudelmitglied, egal welchen Rudels, den Wolf in ihm riecht. In dieser Tarnung fesselt magisches Silber ihn nicht. Williams Mutter hatte diese Gabe, William hat sie auch.
+- **Ein alter Schwur:** «Blut von meinem Blut, Knochen von meinem Knochen, Wolf von meinem Wolf» (Wortlaut ungefähr; genaue Fassung legt die Spielleitung fest). Lilith hat ihn William beigebracht; es ist ein alter Schwur zwischen ihr und Magnus. *(Ob er nur zwischen Lilith und Magnus galt oder allgemein unter Wölfen bekannt ist: OFFEN.)*
 - **Die Familie der Mutter** gehört zu den reichsten Rudeln, die es gibt, zur Elite. Name der Blutlinie und des Rudels = Liliths Nachname: legt die Spielleitung bei der Vorbereitung fest; William kennt ihn seit dem Tod seiner Mutter.
 - Sie vollstreckt das Kreuzungsverbot selbst: Die Mutter hat mehrere Brüder (Anzahl OFFEN); sie haben sie getötet.
 - **OFFEN:** *(Raffaels Nachricht brach hier ab: «Und dann können sie diese Fähigkeit …»)* Behalten sie die Fähigkeit für immer, oder nur eine Zeit lang? Wie viele können sie gleichzeitig halten? Was kostet das Kopieren? Wie heisst die Blutlinie, und gibt es sie noch?
@@ -112,7 +117,10 @@ Fest (übernommen aus der Spielform): Die Spielfigur hat ein **Handy** mit Abo, 
 - Stammakte: `regie/figuren/william.md`.
 - **Vorgeschichte:** Siehe `regie/figuren/william.md`, Abschnitt 8. Die Mutter floh schwanger vor ihrer eigenen Familie, zog mit William alle paar Monate um und zog ihn als Menschen auf. In seiner Pubertät brach sein Wolf durch, sie wurden entdeckt, ihre Brüder töteten sie vor seinen Augen. William befreite sich aus magischem Silber, weil er zum Menschen werden kann.
 - Alter: etwa 15 oder 16.
-- **OFFEN:** Weiss William, wer sein Vater ist, und weiss Magnus von ihm? Wie kommt William zu Magnus und an die Akademie, und wie lange nach dem Tod der Mutter beginnt die Geschichte? Weiss William, dass er aus einer verbotenen Kreuzung stammt und was der Rat damit macht? Wer weiss es sonst? Welche Gaben zeigen sich bei ihm schon (Mondmacht, Gedankenwahrnehmung, Mimik)? Geschwister?
+- **Bis vor etwa einem halben Jahr** glaubte William, ein Mensch zu sein. Er wusste nicht, dass es Wölfe gibt. Er erfuhr es, als er seine Mutter verlor. Er hat die **Mondmacht** entwickelt; weil er sie benutzte, leuchtete er wie ein Leuchtfeuer, und Liliths Familie, die sie seit ihrem Verschwinden jeden Tag mit Spürern auf der ganzen Welt gesucht hatte, fand sie.
+- Auf der Flucht hat William **einen seiner Onkel getötet**.
+- **Anfang der Geschichte:** William klettert ins Anwesen von Magnus Black, und Magnus stellt ihn (siehe W10).
+- **OFFEN:** Welche weiteren Gaben zeigen sich bei William (Gedankenwahrnehmung, Mimik von Fähigkeiten)? Geschwister: keine bekannten (Magnus hat keine weiteren Kinder).
 
 Stammakte: `regie/figuren/<name>.md` (aus `_vorlage.md`). Hier nur der Kern:
 **OFFEN**
@@ -153,6 +161,7 @@ Je eine Stammakte pro Figur mit Gewicht.
 - Darf eine Ehe/Beziehung der Eltern in eine Krise geraten?
 
 ## W10. Staffel
+**Festgelegt (Spielerfestlegung 15.12.2026): Erste Szene.** William klettert ins Anwesen von Magnus Black. Er trägt die Kleidung mit den magischen Fasern, die seinen Wolfsgeruch unterdrücken; Magnus hält ihn im ersten Moment für einen Menschen. Magnus stellt ihn. Dass jemand in dieses Anwesen eindringt, ist wahrscheinlich noch nie vorgekommen. William hat nur seinen Rucksack dabei.
 **OFFEN**
 - Umfang (z. B. 10–15 Kapitel) und Art des Endes (gelöst, bittersüss, offen mit Übergang).
 - Beginnt der Hauptstrang zwischen Tag 1 und Tag 7? Davor Alltag kennenlernen?

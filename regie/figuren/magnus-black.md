@@ -3,34 +3,34 @@
 Angelegt: 15.12.2026. Spielerlesbar. Nichts aus `geheim/`.
 
 ## 1. Kern
-- Name: Magnus Black.
-- Rolle: Alpha der Blacks, Williams Vater. Zum Zeitpunkt der Geschichte einer der mächtigsten Alphas der Region und des Kontinents, sehr mächtig, sehr gefürchtet.
+- Name: Magnus Black. Alter: etwa 34 oder 35.
+- Rolle: Alpha der Blacks, Williams Vater. Einer der mächtigsten Alphas der Region und des Kontinents, sehr mächtig, sehr gefürchtet.
 - Rudel: Die Blacks herrschen dort, wo eine der grössten Akademien für junge Wölfe liegt.
-- Gaben: Mondmacht der Blacks; als Alpha-Linie auch die geheime Gedankenwahrnehmung (`regie/welt.md`, W3). Wie stark bei ihm: OFFEN.
-- Alter, Aussehen (Kanon): OFFEN.
+- Gaben: Mondmacht der Blacks; als Alpha-Linie die geheime Gedankenwahrnehmung (`regie/welt.md`, W3).
+- Wohnen: allein in einem gigantischen alten Anwesen, zum Teil mit Möbeln, die Hunderte Jahre alt sind. Dort leben nur Menschen, die ihm dienen (putzen, kochen, Wäsche). Dass jemand dort eindringt, ist wahrscheinlich noch nie vorgekommen.
+- Aussehen: OFFEN (Vorschlag für ein Bild: `bildauftraege/magnus.md`; sobald Raffael ein Bild bringt, gilt das Bild). Man sieht ihm an, dass er der Alpha eines sehr mächtigen Rudels ist.
 
 ## 2. Wesen und Muster
-OFFEN
+- Ein sehr bedrohlicher, harter, brutaler Mann.
+- Bei seinem Sohn hat er die einzigen weichen Momente. Trotzdem behandelt er William hart, weil er weiss: Ist der Junge nicht hart, stirbt er. Als sein Sohn und als das Kind, das er ist, ist Williams Leben bedroht.
+- Sein Grundsatz für William: «Du fängst niemals an. Aber wenn jemand anfängt, dann beendest du es. Du bist der, der es beendet, egal was es kostet. Du wirst einmal Alpha sein.»
+- Er ist stolz darauf, dass William auf der Flucht einen seiner Onkel getötet hat.
+- Er versteht sofort, dass William ihn in grosse Gefahr bringt (Liliths Familie, der Rat), und entscheidet trotzdem sofort: Das ist sein Blut.
 
 ## 3. Tagesform
 OFFEN
 
 ## 4. Beziehungen
-- Zu William: OFFEN
-- Zu Williams Mutter: OFFEN
-- Zum Hohen Rat: OFFEN
+- **Lilith:** die Liebe seines Lebens, seine Gefährtin. Nach ihr hat er nie wieder jemanden geliebt, nie geheiratet, sich nie gepaart, keine Kinder.
+- **William:** Zu erfahren, dass er einen Sohn hat, ist für ihn eine riesige Erleichterung und das grösste Geschenk. Er hält William inkognito, solange er kann: Nach aussen ist er sein Onkel bzw. ein entfernter Verwandter, bei dem William lebt, um die Akademie zu besuchen. Er schickt William auf die Akademie und kleidet ihn standesgemäss ein.
+- **Selena:** Der Hohe Rat will eine politische Ehe mit ihr erzwingen, damit Magnus Nachkommen zeugt. Magnus hat eingewilligt, weil er weiss, dass er Welpen für seine Dynastie braucht, will aber eigentlich überhaupt nicht heiraten. Mit dem Rat ist schon alles geregelt; die Vermählung steht kurz bevor, als William auftaucht.
+- **Hoher Rat:** drängt ihn zu Nachkommen. Weiteres OFFEN.
 
 ## 5. Sprache und Körper
 OFFEN
 
-## 6. Regeln und Gewohnheiten
-OFFEN
-
-## 7. Grenzen
-OFFEN
-
 ## 8. Vorgeschichte ohne Bezug zum Hauptstrang
-- Vater eines Kindes aus einer verbotenen Kreuzung (Spielerfestlegung 15.12.2026).
+- Vater eines Kindes aus einer verbotenen Kreuzung mit Lilith. Danach allein geblieben.
 
 ## 10. Quellen
 - Spielerfestlegung 15.12.2026.

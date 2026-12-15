@@ -4,15 +4,17 @@ Angelegt: 15.12.2026. Spielerlesbar. Nichts aus `geheim/`. Raffael spielt Willia
 
 ## 1. Kern
 - Name: William. Nachname vermutlich Black (OFFEN). Spitzname: OFFEN.
-- Alter: etwa 15 oder 16 (Jungwolf). Geburtstag: OFFEN.
+- Alter: etwa 15 (Jungwolf). Geburtstag: OFFEN.
 - Rolle: Sohn von Magnus Black, dem Alpha der Blacks.
 - Rudel, Rang: Jungwolf der Blacks, Sohn des Alphas.
-- Gaben: kann sich wie seine Mutter **als Mensch mimiken** (kein Wolf riecht ihn dann; magisches Silber fesselt ihn dann nicht). Weitere Gaben: OFFEN.
+- Gaben: hat die **Mondmacht** der Blacks entwickelt (wie stark, wie kontrolliert: OFFEN); kann sich wie seine Mutter **als Mensch mimiken** (kein Wolf riecht ihn dann; magisches Silber fesselt ihn dann nicht). Weitere Gaben: OFFEN.
 - Herkunft: Kind einer **verbotenen Kreuzung** zwischen der Blutlinie Black (Mondmacht; geheime Gedankenwahrnehmung der Alpha-Linie) und der Blutlinie seiner Mutter (Mimik). Siehe `regie/welt.md`, W3.
-- Aussehen (Kanon): OFFEN.
+- Aussehen: vorläufig wie Kyle (Bild `bilder/figuren/william.webp`, übernommen 15.12.2026): dunkelbraunes, zerzaustes Haar, braune Augen, schmales Gesicht, ernster, misstrauischer Blick. Raffael kann ein eigenes Bild bringen; dann gilt das Bild.
 
 ## 2. Wesen und Muster
-- **Als Mensch aufgewachsen, nicht als Wolf.** Rudel, Ränge, Etikette der Wölfe sind ihm fremd; Menschenwelt, Tarnung und Umziehen sind ihm vertraut.
+- **Als Mensch aufgewachsen, nicht als Wolf.** Bis vor etwa einem halben Jahr wusste er nicht, dass es Wölfe gibt, geschweige denn, dass er einer ist. Er weiss praktisch nichts über die Wölfe, ihre Ränge, ihre Regeln. Menschenwelt, Tarnung und Umziehen sind ihm vertraut.
+- **Plötzlich ganz oben:** Bei Magnus wird er in einen extrem hohen Stand gehoben, mit dem er sich überhaupt nicht auskennt. Magnus kleidet ihn neu ein, nicht wie es William gefällt, sondern wie es seinem Stand gebührt.
+- Er hat auf der Flucht einen seiner Onkel getötet.
 - **Gewicht:** Er hat zugesehen, wie seine Mutter getötet wurde. Das ist für ihn wirklich schwer und wird nicht verharmlost; es wirkt nach (Schlaf, Erinnerungen, Misstrauen, Wut), ohne dass er es benennt.
 - Weiteres: OFFEN.
 
@@ -20,7 +22,8 @@ Angelegt: 15.12.2026. Spielerlesbar. Nichts aus `geheim/`. Raffael spielt Willia
 OFFEN
 
 ## 4. Beziehungen
-- Zu Magnus Black (Vater): OFFEN
+- Zu Magnus Black (Vater): Lilith hat William schon sehr jung darauf vorbereitet, ihn zu finden. Magnus nimmt ihn sofort als sein Blut an, behandelt ihn aber hart, weil er weiss, dass ein schwacher Junge in dieser Welt stirbt. Nach aussen muss William sagen, Magnus sei sein Onkel bzw. ein entfernter Verwandter, bei dem er lebt, um die Akademie zu besuchen. Er darf niemandem sagen, dass Magnus sein Vater ist (Lebensgefahr).
+- Schwur, den Lilith ihn gelehrt hat: «Blut von meinem Blut, Knochen von meinem Knochen, Wolf von meinem Wolf.»
 - Zur Mutter **Lilith** (getötet von ihren Brüdern; ihren Nachnamen hat sie ihm nie gesagt, er erfuhr ihn erst bei ihrem Tod): Sie hat ihm sehr viel beigebracht, vor allem das Tarnen als Mensch. Weiteres OFFEN.
 - Zu den Brüdern der Mutter (seinen Onkeln): Sie haben seine Mutter vor seinen Augen getötet und wollten ihn erst erforschen oder als Waffe benutzen, dann töten.
 
@@ -42,10 +45,12 @@ Spielerfestlegung 15.12.2026:
 - In seiner Pubertät brach sich der Wolf zwangsläufig Bahn. Dadurch wurden sie von der Familie der Mutter entdeckt.
 - Ihre Brüder töteten sie; William musste zusehen. Dabei erfuhr er den Nachnamen seiner Mutter und damit den Namen ihres Rudels (legt die Spielleitung fest).
 - Ihn fesselten sie mit magischem Silber. Sie wollten ihn auch töten, aber erst, wenn sie wüssten, welche Kräfte so ein Kind entwickelt, oder ihn als Waffe benutzen; die Neugier war grösser als der Wunsch, ihn schnell loszuwerden.
-- Weil er zum Menschen werden kann, befreite er sich aus dem Silber und entkam.
+- Weil er zum Menschen werden kann, befreite er sich aus dem Silber und entkam. Auf der Flucht tötete er einen seiner Onkel.
+- Lilith gab ihm Kleidung mit magischen Fasern, die seinen Wolfsgeruch unterdrücken. Er trägt sie, als er bei Magnus ankommt.
+- Er kommt nur mit seinem Rucksack an.
 - Seine Mutter hat ihn perfekt vorbereitet, schon sehr jung, seinen Vater zu finden, wenn sie nicht mehr ist.
 - **Der Schlüssel:** Sie schenkte ihm irgendwann einen Schlüssel zu einem Schliessfach (Postfach); er weiss, wo es ist. Darin:
-  - eine **Kiste**, magisch versiegelt, die sich nur mit dem Blut von William **und** seinem Vater öffnen lässt, sonst gar nicht (Inhalt: OFFEN; entscheidet die Spielleitung geheim, ausser Raffael will ihn festlegen);
+  - eine **Kiste**, magisch versiegelt, die sich nur mit dem Blut von William **und** seinem Vater öffnen lässt, sonst gar nicht. Sie enthält einen **Beweis, dass William Magnus' Sohn ist**; alles Weitere entscheidet die Spielleitung geheim. William weiss nicht, was darin ist, Raffael auch nicht;
   - ein **Brief** an William: was er tun soll, wenn sie nicht mehr da ist (Wortlaut: OFFEN; liest William ihn im Spiel oder kennt er ihn schon, kommt er wortgenau nach `offen/aufzeichnungen/`);
   - ein **Pullover von Magnus**, luftdicht versiegelt, damit William die Fährte seines Vaters aufnehmen kann.
 
