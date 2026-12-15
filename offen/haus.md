@@ -49,6 +49,7 @@ Grundriss und feste Einrichtung, **verbindlich**. William kennt davon zu Beginn 
 - WLAN im ganzen Haupthaus («ANW-BLK», Passwort nur Magnus und Dario). Mobilfunk gut, ausser im Keller.
 
 ## Aktueller Zustand, verbindlich
+- So 28.9., ca. 10:16: **Bad bei Magnus' Schlafzimmer:** Wanne halb voll, lauwarm; Seife und Tuch auf dem Hocker. Williams Schuhe nicht mehr da (Agata). **Küche:** Rucksack beim Hocker, zu.
 - So 28.9., ca. 09:52: **Alter Garten, ganz unten an der alten Gartenmauer** (Wiese, flach, vom Haus aus durch Steineichen verdeckt): eine alte, knorrige Steineiche mit aufgeplatzter Rinde und einem Längsriss im Stamm (gut einen Meter), Blut von Williams Knöcheln an der Rinde. Der Baum steht.
 - So 28.9., ca. 09:38: **Fassrampe im Keller:** Doppeltür einen Spalt offen, Riegelbalken liegt auf dem Boden. **Küche:** Rucksack steht beim Hocker (Agata hat ihn zugemacht).
 - So 28.9., ca. 09:31: **Küche:** leer, Hintertür zum Kräutergarten offen (Agata hängt draussen Wäsche auf). William mit dem Rucksack beim Hocker. **Williams Zimmer:** Tablett halb leer gegessen (ein Ei übrig, Milch ausgetrunken).

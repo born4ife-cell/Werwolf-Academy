@@ -49,6 +49,7 @@ Deutsch, nur was William weiss. Stand: Sonntag, 28. September, ca. 01:38 (Ende K
 - Wölfe sind Leute, die schneller und stärker sind und sich für etwas Besseres halten.
 
 ## Aktueller Zustand, verbindlich
+- So 28.9., ca. 10:16: im Bad bei Magnus' Schlafzimmer, Wanne mit lauwarmem Wasser für die Füsse. Agata hat meine Schuhe mitgenommen (wäscht sie). Rucksack steht noch unten in der Küche.
 - So 28.9., ca. 10:11: Küche, Hocker, rechte Hand in einer Schüssel mit kaltem Wasser und Eis, Agata kühlt. Riegel der Fassrampe wieder vorgelegt. Rucksack steht zu beim Hocker. Agata hat gesagt, er sei offen gewesen und sie habe ihn zugemacht. Magnus ist ins Arbeitszimmer zurück.
 - So 28.9., ca. 10:03: sitze im Gras bei der Eiche. Rechte Hand: Magnus hat ein Stück Holz von der Eiche als Schiene an den Knochen hinter dem Ringfinger gelegt und Ring- und kleinen Finger mit Streifen von seinem Hemd zusammengebunden.
 - So 28.9., ca. 10:00: unten im alten Garten bei der gespaltenen Eiche. Magnus hat mir zehn mit dem Gürtel gegeben (über der Hose, nur auf den Hintern, auf die Stellen von letzter Nacht). Das erste Mal mit dem Gürtel. Er hält mich fest und will die rechte Hand sehen.
