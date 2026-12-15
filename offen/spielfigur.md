@@ -31,6 +31,7 @@ Deutsch, nur was William weiss. Stand: Samstag, 27. September, 23:35 (Beginn Kap
 - Hafenstadt, Altstadt, oben auf dem Hügel das Haus. Der Barmann am Hafen hat mir den Weg gezeigt und sofort weggeschaut, als ich «Black» sagte. Die Leute hier haben Angst vor dem Namen.
 ### Über die Werwölfe und die Regeln
 - Von Magnus (So 28.9., ca. 00:03, Küche): Wir sind Wölfe, leben unter Menschen, sehen aus wie Menschen und sitzen in der Menschenwelt ganz oben. Wölfe leben in Rudeln; das Oberhaupt heisst Alpha. Magnus ist der Alpha der Blacks hier. Mama war eine Tochter der Morvan (alt, reich, stark). Zwischen Black und Morvan hat «der Rat» verboten, Kinder zu bekommen, weil ein Kind aus beiden Blutlinien zu stark wäre. Mutter und Kind, die gegen das Verbot verstossen, werden beseitigt; das ist das Gesetz. Darum haben ihre Brüder sie getötet.
+- Magnus: Mein Nachname ist ab jetzt Black. Offiziell bin ich ein entfernter Verwandter (Neffe), niemand darf erfahren, dass ich sein Sohn bin. Er besorgt Papiere.
 - Magnus: «Du bist kein Bastard. Du bist mein Sohn.» Wer mich so nennt, dem holt er die Zunge.
 - Fast nichts. Es gibt Wölfe, die aussehen wie Menschen. Sie riechen andere Wölfe. Silber hält sie fest. Mama konnte sich als Mensch tarnen, ich auch.
 - Wenn ich die Kraft benutze (das Licht), passiert etwas Schlimmes: Danach haben sie uns gefunden. Ich glaube, sie haben uns deswegen gefunden.
