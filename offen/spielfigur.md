@@ -9,6 +9,7 @@ Deutsch, nur was William weiss. Stand: Sonntag, 28. September, ca. 01:38 (Ende K
 - Mamas Nachname, den ich nie wissen durfte: **Morvan**. Ich habe ihn gehört, als ihre Brüder sie so nannten.
 
 ## Was ich besitze
+- **Zweiter Brief von Mama an mich** (Spielerfestlegung 15.12.2026): Umschlag «Wenn du denkst, dass du deinen Vater hasst, dann lies das hier.» Seit So 28.9., 10:15, im Hosenbund (aus dem Rucksack geholt), um 10:26 gelesen. Wortlaut: `offen/aufzeichnungen/brief-mama-2.md`.
 - **Rucksack** (steht seit So 28.9. in der Küche; *Kasten und zweiter Brief sind nicht mehr drin, sie sind bei Magnus*): ursprünglich der Kasten (in ein Tuch gewickelt), Mamas Brief, Magnus' Pullover im Vakuumbeutel (einmal geöffnet, mit Klebeband wieder zu), Bargeld 4'850 € (unter dem Innenfutter), zwei Karten auf falsche Namen (im Portemonnaie), eine halbe Flasche Wasser, ein Schokoriegel, ein Ersatz-T-Shirt.
 - **Handy:** keins. *(Spielerfestlegung 15.12.2026: Als ich am 24.9. nach Hause kam, kurz bevor ihre Brüder mich überwältigten, hat Mama mir in der Wohnung das Handy aus der Hand genommen und auf den Boden geschmettert, damit niemand gefunden wird, der uns je geholfen hat.)*
 - *(überholt, Kleidung ist bei Magnus zur Wäsche)* **Kleidung:** was ich trage, alles von Mama: schwarzer Hoodie, dunkelblaue Hose, alte Turnschuhe. Mama sagte, die Fasern verstecken meinen Geruch.
@@ -49,6 +50,7 @@ Deutsch, nur was William weiss. Stand: Sonntag, 28. September, ca. 01:38 (Ende K
 - Wölfe sind Leute, die schneller und stärker sind und sich für etwas Besseres halten.
 
 ## Aktueller Zustand, verbindlich
+- So 28.9., ca. 10:29: liege auf dem Balken mitten über der Halle in der Sonne, Mamas zweiten Brief in der Hand. Füsse gewaschen. Eigentlich soll ich bis elf in meinem Zimmer sein.
 - So 28.9., ca. 10:16: im Bad bei Magnus' Schlafzimmer, Wanne mit lauwarmem Wasser für die Füsse. Agata hat meine Schuhe mitgenommen (wäscht sie). Rucksack steht noch unten in der Küche.
 - So 28.9., ca. 10:11: Küche, Hocker, rechte Hand in einer Schüssel mit kaltem Wasser und Eis, Agata kühlt. Riegel der Fassrampe wieder vorgelegt. Rucksack steht zu beim Hocker. Agata hat gesagt, er sei offen gewesen und sie habe ihn zugemacht. Magnus ist ins Arbeitszimmer zurück.
 - So 28.9., ca. 10:03: sitze im Gras bei der Eiche. Rechte Hand: Magnus hat ein Stück Holz von der Eiche als Schiene an den Knochen hinter dem Ringfinger gelegt und Ring- und kleinen Finger mit Streifen von seinem Hemd zusammengebunden.
