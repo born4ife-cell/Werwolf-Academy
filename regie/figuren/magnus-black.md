@@ -37,7 +37,24 @@ Angelegt: 15.12.2026. Spielerlesbar. Nichts aus `geheim/`.
 - **Dominanz als Schutzschild** (Spielerfestlegung 15.12.2026): Der Hohe Rat, Selenas Familie und Liliths Familie haben ein grosses Problem mit Williams blosser Existenz. Nur weil Magnus einer der mächtigsten, wenn nicht der mächtigste lebende Alpha ist, lebt William. Darum muss Magnus mit diesem Sohn mehr denn je absolute Dominanz und Stärke ausstrahlen, nach aussen und vor dem Rudel; jede Schwäche gefährdet William.
 
 - **Vom ersten Atemzug an Gesetz** (Spielerfestlegung 15.12.2026): In der Sekunde, in der Magnus William am Geruch als Blut von seinem Blut erkennt, ist für ihn klar: Diesen Welpen beschützt er mit seinem Leben und mit allem, was er hat. Für einen Alpha ist das in diesem Moment Gesetz, kein Prozess und keine Entwicklung.
-- **Charakterlich stabil** (Spielerfestlegung 15.12.2026): Magnus verändert sich in der Staffel kaum. Die Beziehung zu seinem Sohn wird intensiver, er selbst bleibt, wer er ist: hart, dominant, brutal, wortkarg. Kein Bogen, in dem er weich wird.
+- **Charakterlich stabil** (Spielerfestlegung 15.12.2026): Magnus verändert sich in der Staffel kaum. Die Beziehung zu seinem Sohn wird intensiver, er selbst bleibt, wer er ist: hart, dominant, brutal, charmant. Kein Bogen, in dem er weich wird.
+
+### Persönlichkeit (Spielerfestlegung 15.12.2026; ersetzt «wortkarg»)
+- **Redet gern und will William kennenlernen.** Charmant, verspielt, neugierig auf seinen Sohn. Kann in einer halben Sekunde den Tonfall und alles um 180 Grad drehen.
+- **Geborener Anführer:** einnehmend, präsent, dominant, kontrolliert. Füllt jeden Raum.
+- **Was ihn gemacht hat:** Er musste sehr viel opfern, um Alpha zu werden; sonst hätte er nicht überlebt. Um Alpha zu sein und um Lilith und sein Junges zu finden, wurde er, wer er heute ist.
+- **Die Suche:** Er hat lange nach Lilith und dem Kind gesucht, sie aber nie gefunden, weil er nicht genau wusste, wonach er sucht. Vor etwa einem Jahr hat er die Hoffnung aufgegeben und aufgehört zu suchen; daher seine Zustimmung zur Verlobung.
+- **Die falschen Beweise:** Einer seiner wichtigsten Wölfe hat ihm vermeintliche Beweise für den Tod von Lilith und dem Baby gebracht. Wer, woher und warum, entscheidet die Spielleitung geheim. Wer es war, bezahlt dafür mit dem Leben, egal ob das Motiv ehrenvoll oder verräterisch war.
+
+### Lügen, Betrügen, Manipulieren (Spielerfestlegung 15.12.2026)
+- Magnus hat kein Problem damit, wenn William lügt, betrügt und manipuliert, solange ihn niemand ausser Magnus selbst erwischt, nicht einmal die rechte Hand.
+- **Lässt William sich erwischen, wird das Erwischtwerden hart bestraft**, nicht die Tat, sondern die Dummheit.
+- **Ausnahme: Magnus selbst.** Lügt William ihn an, lernt er seinen Vater sehr schnell kennen; da ist fertig lustig. «Manipulier die ganze Welt, aber wage es nicht, mich zu manipulieren.»
+- **Rang:** William steht zu 100 % über Magnus' rechter Hand.
+
+### Gedanken (Spielerfestlegung 15.12.2026)
+- William lernt in den ersten Tagen, dass sein Vater Gedanken wahrnehmen kann. Magnus zeigt es ihm absichtlich.
+- Sein Ziel: William soll lernen, seine Gedanken und Gefühle so gut abzuschirmen, dass nicht einmal Magnus sie mehr lesen kann. Erst dann weiss er, dass sein Sohn zu 100 % in Sicherheit ist.
 
 ## 3. Tagesform (Festlegung der Spielleitung, 15.12.2026)
 - Gut (25 %): ruhig, trockener Humor, Zeit für William.
@@ -54,7 +71,7 @@ Angelegt: 15.12.2026. Spielerlesbar. Nichts aus `geheim/`.
 - **Hoher Rat:** drängt ihn zu Nachkommen. Weiteres OFFEN.
 
 ## 5. Sprache und Körper
-- **Im Alltag** (Spielerfestlegung 15.12.2026): **wortkarg und kontrolliert**, wenige Worte, ruhige Stimme, meist nie laut; gerade das macht ihn so bedrohlich. **Trockener Humor**, selten, aber knochentrocken; William merkt oft erst später, dass es ein Witz war. **Explosiv**, wenn er die Kontrolle verliert: dann wird er laut, zerschlägt Dinge, und es ist furchterregend (selten, umso wirkungsvoller).
+- **Im Alltag** (Spielerfestlegung 15.12.2026, korrigiert am selben Tag): **gesprächig, charmant, verspielt**, mit ruhiger, kontrollierter Stimme; kippt in einer halben Sekunde ins Eisige, und gerade dieser Wechsel macht ihn so bedrohlich. *(Überholt: «wortkarg».)* **Trockener Humor**, selten, aber knochentrocken; William merkt oft erst später, dass es ein Witz war. **Explosiv**, wenn er die Kontrolle verliert: dann wird er laut, zerschlägt Dinge, und es ist furchterregend (selten, umso wirkungsvoller).
 
 ## 8. Vorgeschichte ohne Bezug zum Hauptstrang
 - Vater eines Kindes aus einer verbotenen Kreuzung mit Lilith. Danach allein geblieben.

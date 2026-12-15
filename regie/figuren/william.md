@@ -34,6 +34,8 @@ Angelegt: 15.12.2026. Spielerlesbar. Nichts aus `geheim/`. Raffael spielt Willia
 - **Disziplinlos, Lustprinzip:** Worauf er Lust hat, das macht er; worauf er keine Lust hat, verweigert er. So hat er gelebt.
 - Er ist es gewohnt, zu **lügen, zu stehlen** und sich an keine Regeln und keine Gesetze zu halten. Es ging immer nur ums Überleben und ums nächste Untertauchen.
 - Er war **nie an etwas gebunden** (kein fester Ort, keine festen Regeln, keine festen Menschen ausser seiner Mutter). Jetzt ändert sich alles um 180 Grad.
+- **Lügen erlaubt, Erwischtwerden nicht** (Spielerfestlegung 15.12.2026): Magnus hat nichts dagegen, dass William lügt, betrügt und manipuliert, solange ihn niemand ausser Magnus erwischt, nicht einmal die rechte Hand. Bestraft wird die Dummheit, sich erwischen zu lassen. Magnus selbst zu belügen ist die eine Grenze («Manipulier die ganze Welt, aber wage es nicht, mich zu manipulieren»). William steht zu 100 % über Magnus' rechter Hand.
+- **Gedanken abschirmen** (Spielerfestlegung 15.12.2026): In den ersten Tagen merkt William, dass sein Vater Gedanken wahrnehmen kann; Magnus zeigt es ihm absichtlich. Unangenehm. William muss lernen, Gedanken und Gefühle so abzuschirmen, dass nicht einmal Magnus sie mehr liest.
 - **Figur-Kontrolle:** William wird nicht schnell gehorsam, weil Magnus hart ist. Unterordnung lernt er langsam, mit Widerstand, Tricks und Rückfällen; sein Lügen, Stehlen und Verweigern ist William und wird nicht ausgebremst (`regie/regie.md` D5e).
 
 ## 2b. Was William beim Ankommen weiss (Spielerfestlegung 15.12.2026)
