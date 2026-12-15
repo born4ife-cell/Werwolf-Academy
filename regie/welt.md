@@ -149,7 +149,7 @@ Fest (übernommen aus der Spielform): Die Spielfigur hat ein **Handy** mit Abo, 
 - Stammakte: `regie/figuren/william.md`.
 - **Vorgeschichte:** Siehe `regie/figuren/william.md`, Abschnitt 8. Die Mutter floh schwanger vor ihrer eigenen Familie, zog mit William alle paar Monate um und zog ihn als Menschen auf. In seiner Pubertät brach sein Wolf durch, sie wurden entdeckt, ihre Brüder töteten sie vor seinen Augen. William befreite sich aus magischem Silber, weil er zum Menschen werden kann.
 - Alter: etwa 15 oder 16.
-- **Bis vor etwa einem halben Jahr** glaubte William, ein Mensch zu sein. Er wusste nicht, dass es Wölfe gibt. Er erfuhr es, als er seine Mutter verlor. Er hat die **Mondmacht** entwickelt; weil er sie benutzte, leuchtete er wie ein Leuchtfeuer, und Liliths Familie, die sie seit ihrem Verschwinden jeden Tag mit Spürern auf der ganzen Welt gesucht hatte, fand sie.
+- **Bis vor wenigen Wochen** glaubte William, ein Mensch zu sein (Zeitlinie korrigiert, Spielerfestlegung 15.12.2026). Er wusste nicht, dass es Wölfe gibt. Beim letzten Vollmond brach sein Wolf durch, kurz danach wurden sie gefunden, und er verlor seine Mutter. Bei seiner Ankunft bei Magnus ist ihr Tod erst **ein paar Tage** her. Er hat die **Mondmacht** entwickelt; weil er sie benutzte, leuchtete er wie ein Leuchtfeuer, und Liliths Familie, die sie seit ihrem Verschwinden jeden Tag mit Spürern auf der ganzen Welt gesucht hatte, fand sie.
 - Auf der Flucht hat William **einen seiner Onkel getötet**.
 - **Anfang der Geschichte:** William klettert ins Anwesen von Magnus Black, und Magnus stellt ihn (siehe W10).
 - **OFFEN:** Welche weiteren Gaben zeigen sich bei William (Gedankenwahrnehmung, Mimik von Fähigkeiten)? Geschwister: keine bekannten (Magnus hat keine weiteren Kinder).

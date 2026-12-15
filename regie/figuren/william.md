@@ -12,7 +12,7 @@ Angelegt: 15.12.2026. Spielerlesbar. Nichts aus `geheim/`. Raffael spielt Willia
 - Aussehen (Kanon nach Bild `bilder/figuren/william.webp`): zerzaustes dunkelbraunes Haar, dunkle Augenbrauen, helle Haut. **Augen grau wie bei Magnus** (Spielerfestlegung 15.12.2026; neues Bild: `bildauftraege/william.md`).
 
 ## 2. Wesen und Muster
-- **Als Mensch aufgewachsen, nicht als Wolf.** Bis vor etwa einem halben Jahr wusste er nicht, dass es Wölfe gibt, geschweige denn, dass er einer ist. Er weiss praktisch nichts über die Wölfe, ihre Ränge, ihre Regeln. Menschenwelt, Tarnung und Umziehen sind ihm vertraut.
+- **Als Mensch aufgewachsen, nicht als Wolf.** Bis vor wenigen Wochen wusste er nicht, dass es Wölfe gibt, geschweige denn, dass er einer ist. Er weiss praktisch nichts über die Wölfe, ihre Ränge, ihre Regeln. Menschenwelt, Tarnung und Umziehen sind ihm vertraut.
 - **Plötzlich ganz oben:** Bei Magnus wird er in einen extrem hohen Stand gehoben, mit dem er sich überhaupt nicht auskennt. Magnus kleidet ihn neu ein, nicht wie es William gefällt, sondern wie es seinem Stand gebührt.
 - Er hat auf der Flucht einen seiner Onkel getötet.
 - **Gewicht:** Er hat zugesehen, wie seine Mutter getötet wurde. Das ist für ihn wirklich schwer und wird nicht verharmlost; es wirkt nach (Schlaf, Erinnerungen, Misstrauen, Wut), ohne dass er es benennt.
@@ -31,8 +31,9 @@ Angelegt: 15.12.2026. Spielerlesbar. Nichts aus `geheim/`. Raffael spielt Willia
 - **Figur-Kontrolle:** William wird nicht schnell gehorsam, weil Magnus hart ist. Unterordnung lernt er langsam, mit Widerstand, Tricks und Rückfällen; sein Lügen, Stehlen und Verweigern ist William und wird nicht ausgebremst (`regie/regie.md` D5e).
 
 ## 2b. Was William beim Ankommen weiss (Spielerfestlegung 15.12.2026)
+- **Zeitlinie:** Beim letzten Vollmond brach sein Wolf durch; kurz danach fanden ihn Liliths Brüder. Seine Mutter ist bei seiner Ankunft erst **ein paar Tage** tot. Er hat das Schliessfach geöffnet und ist sofort losgezogen: kaum geschlafen, voller Adrenalin, der Verlust ganz frisch.
 - **Weiss:** Magnus Black ist sein Vater; er soll ihn finden (Liliths Vorbereitung, Brief).
-- **Weiss praktisch nichts** über Wölfe: Rudel, Alphas, Ränge, Regeln. Nur, was er in einem halben Jahr auf der Flucht selbst erlebt hat.
+- **Weiss praktisch nichts** über Wölfe: Rudel, Alphas, Ränge, Regeln. Nur, was er in den letzten Wochen selbst erlebt hat.
 - **Weiss nicht**, dass seine Eltern aus Blutlinien mit Kreuzungsverbot stammen, und nicht, dass der Hohe Rat Kinder aus verbotenen Kreuzungen beseitigen lässt. Warum Liliths Familie sie getötet hat, versteht er also nicht wirklich.
 - (Raffael weiss mehr als William; die Spielleitung achtet darauf, dass William nicht nach diesem Wissen handelt.)
 
