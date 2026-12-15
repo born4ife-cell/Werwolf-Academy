@@ -39,4 +39,5 @@ Deutsch, nur was William weiss. Stand: Samstag, 27. September, 23:35 (Beginn Kap
 - Wölfe sind Leute, die schneller und stärker sind und sich für etwas Besseres halten.
 
 ## Aktueller Zustand, verbindlich
-- Sa 27.9., 23:35: vor der Mauer des Anwesens, Regen, Gewitter über dem Meer. Seit vier Tagen kaum geschlafen, hungrig. Schürfung am rechten Handrücken, heilende Schnittwunde am linken Unterarm (vom Silber).
+- Sa 27.9., ca. 23:45: in der grossen Halle des Anwesens, vor Magnus. Rucksack hat Magnus abgenommen. Kasten (kleiner Holzkasten, Wolfskopf auf dem Deckel mit einer Nadel daran, dünnes Loch im Deckel; so hat Mama es mir einmal erklärt, als sie mir den Schlüssel gab) mit meinem und Magnus' Blut geöffnet; oben ein alter Siegelring (hat Magnus genommen), darunter ein gefaltetes Blatt. Kleiner Stich im linken Daumen.
+- *(überholt)* - Sa 27.9., 23:35: vor der Mauer des Anwesens, Regen, Gewitter über dem Meer. Seit vier Tagen kaum geschlafen, hungrig. Schürfung am rechten Handrücken, heilende Schnittwunde am linken Unterarm (vom Silber).
