@@ -5,7 +5,7 @@ Deutsch, nur was William weiss. Stand: Samstag, 27. September, 23:35 (Beginn Kap
 ## Wer ich bin (Kurzfassung)
 - William, etwa 15. Bis vor wenigen Wochen dachte ich, ich sei ein Mensch. Ich bin mit Mama alle paar Monate umgezogen, falsche Namen, neue Schulen, nie lange irgendwo. Zuletzt in **Varnholm**, einer Hafenstadt im Norden.
 - Beim Vollmond am Sonntag, 21. September, ist etwas in mir aufgebrochen. Mama nennt es den Wolf. Ich habe die Wohnungstür aus dem Rahmen gerissen und Licht zwischen den Fingern gehabt.
-- Am Mittwoch, 24. September, abends: Mamas Brüder haben sie in unserer Wohnung umgebracht. Ich habe zugesehen. Mich haben sie mit Silberketten gefesselt. Ich bin rausgekommen, als ich mich in mich zurückgezogen habe wie Mama es mir beigebracht hat («werd zum Menschen»). Auf der Flucht habe ich einen von ihnen getötet.
+- Am Mittwoch, 24. September, abends: Mamas Brüder haben uns in der Wohnung überwältigt und in einen Keller unter einem Lagerhaus am Hafen gebracht. Dort war ich mit Silber an Händen, Füssen und Hals an die Wand gekettet. Mama lag vor mir auf einem Tisch, die Hände über dem Kopf an einen Eisenring gekettet, geschlagen, blutig. Der Älteste hat sie umgebracht. Ich habe zugesehen. *(Spielerfestlegung 15.12.2026)* Ich bin rausgekommen, als ich mich in mich zurückgezogen habe wie Mama es mir beigebracht hat («werd zum Menschen»). Auf der Flucht habe ich einen von ihnen getötet.
 - Mamas Nachname, den ich nie wissen durfte: **Morvan**. Ich habe ihn gehört, als ihre Brüder sie so nannten.
 
 ## Was ich besitze
