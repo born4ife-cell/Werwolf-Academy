@@ -5,7 +5,7 @@ Was ich auf keinen Fall vergessen will. Nur, was ich selbst weiss. Erledigtes wi
 ## Nicht vergessen
 - *(erledigt, So 28.9.)* Den Kasten nur Magnus zeigen. Er öffnet sich nur mit seinem und meinem Blut. (Brief, 25.9.)
 - Den Schwur, falls er zweifelt: «Blut von meinem Blut, Knochen von meinem Knochen, Wolf von meinem Wolf.»
-- Die Karten nur, wenn es keine andere Wahl gibt. (Brief)
+- Die Karten nur, wenn es keine andere Wahl gibt. (Brief) *(Seit So 28.9., 09:50 hat Magnus die Karten.)*
 - Mamas Namen niemandem sagen. (Brief)
 
 ## Was ich verheimliche (und vor wem)
@@ -21,6 +21,7 @@ Was ich auf keinen Fall vergessen will. Nur, was ich selbst weiss. Erledigtes wi
 - So 28.9., ca. 00:54, Schlafzimmer, Magnus (nach der zweiten Ohrfeige, wegen des Tritts gegen sein Schienbein und weil ich ihn «mieses Arschloch» genannt habe): «Zum zweiten Mal. Beim dritten Mal gibt's den Gürtel.»
 - So 28.9., Nacht, Schlafzimmer, Magnus: Bis 25 gehöre ich ihm. Er hat das Recht, das Armband anzulegen und abzunehmen.
 - So 28.9., Trainingsplatz, Magnus: Eine List im Kampf ist keine Lüge, ich darf sie wieder einsetzen, auch gegen ihn.
+- So 28.9., 09:50, mein Zimmer, Magnus: Die Karten behält er. Das Bargeld gehört mir: «Wie du es versteckst, ist deine Sache. Diesmal lass es mich nicht finden.» Draussen bin ich sein Neffe, Black. «Varga ist ab heute vorbei.» 11:00 kommt ein Schneider.
 - So 28.9., Bad, Magnus: Ich bekomme kein Geld von ihm; was ich brauche, bezahlt er.
 - So 28.9., Küche, Magnus: Rache an den Männern, die Mama getötet haben, nicht allein und nicht jetzt, sondern mit ihm.
 - So 28.9., Bad, Magnus: Am Sonntag bekomme ich Kleider und ein altes Handy (nur er kann mich anrufen); Laptop von der Akademie, ab Montag Akademie.
