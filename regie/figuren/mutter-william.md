@@ -1,8 +1,10 @@
 # Williams Mutter (Stammakte)
 
-Angelegt: 15.12.2026. Spielerlesbar. Name: OFFEN.
+Angelegt: 15.12.2026. Spielerlesbar. Name: **Lilith**. Nachnamen kennen weder William noch Raffael: Sie wollte nie, dass William suchen kann.
 
 ## 1. Kern
+- Herkunft: Elite; ihr Rudel gehört zu den reichsten, die es gibt.
+- Können: hervorragende Kämpferin, dazu viele andere Fähigkeiten.
 - Blutlinie: die Linie der Mimik (Name OFFEN); Kreuzungsverbot mit den Blacks.
 - Gaben: Mimik; dazu die seltene Gabe, **Menschen zu mimiken** (Tarnung als Mensch, kein Wolf riecht sie).
 - Familie: mehrere Brüder (Anzahl OFFEN; grosse Familien und Mehrlinge sind bei Wölfen normal).
@@ -13,7 +15,9 @@ Angelegt: 15.12.2026. Spielerlesbar. Name: OFFEN.
 - Floh schwanger vor ihrer eigenen Familie, tauchte unter, zog mit William alle paar Monate um und zog ihn als Menschen auf.
 - Unterdrückte seinen Wolf so lange wie möglich, vielleicht mit Medikamenten.
 - Brachte ihm bei, sich als Mensch zu tarnen.
+- Bereitete William schon sehr jung darauf vor, seinen Vater zu finden, wenn sie nicht mehr ist.
+- Schenkte ihm den Schlüssel zu einem Schliessfach (siehe `regie/figuren/william.md`).
 - Wurde entdeckt, als sein Wolf in der Pubertät durchbrach.
 
 ## OFFEN
-Name, Aussehen, Wesen, wie sie zu Magnus stand, was sie William über seinen Vater erzählt hat.
+Aussehen, Wesen, wie sie zu Magnus stand, was sie William über seinen Vater erzählt hat.

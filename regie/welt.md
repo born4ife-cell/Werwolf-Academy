@@ -46,6 +46,7 @@ Was nur die Spielleitung wissen darf (wer lügt, wer zur Gegenseite gehört, was
 - **Magisches Silber** fesselt auch die stärksten Wölfe. Es fesselt nur den Wolf: Wer zum Menschen werden kann (seltene Mimik, siehe unten), kann sich daraus befreien. Normale Wölfe haben diese Chance nicht.
 - **Den Wolf unterdrücken:** Ein innerer Wolf lässt sich eine Zeit lang unterdrücken (vielleicht auch mit Medikamenten, OFFEN), in der Pubertät bricht er sich aber zwangsläufig Bahn.
 - **Wölfe riechen Wölfe:** Rudelmitglieder jedes Rudels riechen den Wolf in einem anderen, ausser er ist als Mensch getarnt (Mimik).
+- **Rudelmarke:** Jedes Rudel hat eine eigene Marke, eigene Pheromone. Wölfe riechen, ob jemand zu ihnen gehört; mit Erfahrung erkennt man auch, zu welchem fremden Rudel jemand gehört. Wölfe können der Fährte eines einzelnen Wolfs folgen, wenn sie seinen Geruch haben.
 
 ### Blutlinie Black (Rudel von Magnus Black; Spielerfestlegung 15.12.2026)
 - **Offizielle Gabe: Mondmacht.** Die Blacks beziehen ihre Energie aus dem Mond.
@@ -63,7 +64,8 @@ Was nur die Spielleitung wissen darf (wer lügt, wer zur Gegenseite gehört, was
 - **Gabe: Mimik.** Sie können jede beliebige Fähigkeit kopieren, der sie begegnen; dazu müssen sie nur die Person berühren, die diese Fähigkeit gerade ausübt. Danach gehört ihnen die Fähigkeit.
 - **Kreuzungsverbot:** Zwischen der Blutlinie Black und dieser Blutlinie gilt ein Kreuzungsverbot des Hohen Rates.
 - **Seltene Gabe: Menschen mimiken** (Spielerfestlegung 15.12.2026). Wer sie hat, kann sich als Mensch tarnen, so dass kein Rudelmitglied, egal welchen Rudels, den Wolf in ihm riecht. In dieser Tarnung fesselt magisches Silber ihn nicht. Williams Mutter hatte diese Gabe, William hat sie auch.
-- **Die Familie der Mutter** vollstreckt das Kreuzungsverbot selbst: Die Mutter hat mehrere Brüder (Anzahl OFFEN); sie haben sie getötet.
+- **Die Familie der Mutter** gehört zu den reichsten Rudeln, die es gibt, zur Elite. Name der Blutlinie: OFFEN (William kennt ihn nicht).
+- Sie vollstreckt das Kreuzungsverbot selbst: Die Mutter hat mehrere Brüder (Anzahl OFFEN); sie haben sie getötet.
 - **OFFEN:** *(Raffaels Nachricht brach hier ab: «Und dann können sie diese Fähigkeit …»)* Behalten sie die Fähigkeit für immer, oder nur eine Zeit lang? Wie viele können sie gleichzeitig halten? Was kostet das Kopieren? Wie heisst die Blutlinie, und gibt es sie noch?
 - **Kreuzungsverbote:** Der Rat kann verbieten, dass sich bestimmte Blutlinien kreuzen. Wölfe aus Blutlinie A und Blutlinie B dürfen dann keine Welpen miteinander zeugen, weil diese zu mächtig wären und das Machtgefüge gefährden würden.
 - **Strafe:** Kommt heraus, dass aus einer verbotenen Verbindung eine Schwangerschaft entstanden ist, werden die Mutter und das Kind beseitigt, also ermordet. Meist trifft es auch den Vater: Ist keiner der Eltern für die Weltordnung unverzichtbar mächtig, werden alle drei getötet.

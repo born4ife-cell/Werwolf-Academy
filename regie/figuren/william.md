@@ -21,7 +21,7 @@ OFFEN
 
 ## 4. Beziehungen
 - Zu Magnus Black (Vater): OFFEN
-- Zur Mutter (getötet von ihren Brüdern): Sie hat ihm sehr viel beigebracht, vor allem das Tarnen als Mensch. Weiteres OFFEN.
+- Zur Mutter **Lilith** (getötet von ihren Brüdern; ihren Nachnamen kennt er nicht): Sie hat ihm sehr viel beigebracht, vor allem das Tarnen als Mensch. Weiteres OFFEN.
 - Zu den Brüdern der Mutter (seinen Onkeln): Sie haben seine Mutter vor seinen Augen getötet und wollten ihn erst erforschen oder als Waffe benutzen, dann töten.
 
 ## 5. Sprache und Körper
@@ -43,6 +43,11 @@ Spielerfestlegung 15.12.2026:
 - Ihre Brüder töteten sie; William musste zusehen.
 - Ihn fesselten sie mit magischem Silber. Sie wollten ihn auch töten, aber erst, wenn sie wüssten, welche Kräfte so ein Kind entwickelt, oder ihn als Waffe benutzen; die Neugier war grösser als der Wunsch, ihn schnell loszuwerden.
 - Weil er zum Menschen werden kann, befreite er sich aus dem Silber und entkam.
+- Seine Mutter hat ihn perfekt vorbereitet, schon sehr jung, seinen Vater zu finden, wenn sie nicht mehr ist.
+- **Der Schlüssel:** Sie schenkte ihm irgendwann einen Schlüssel zu einem Schliessfach (Postfach); er weiss, wo es ist. Darin:
+  - eine **Kiste**, magisch versiegelt, die sich nur mit dem Blut von William **und** seinem Vater öffnen lässt, sonst gar nicht (Inhalt: OFFEN; entscheidet die Spielleitung geheim, ausser Raffael will ihn festlegen);
+  - ein **Brief** an William: was er tun soll, wenn sie nicht mehr da ist (Wortlaut: OFFEN; liest William ihn im Spiel oder kennt er ihn schon, kommt er wortgenau nach `offen/aufzeichnungen/`);
+  - ein **Pullover von Magnus**, luftdicht versiegelt, damit William die Fährte seines Vaters aufnehmen kann.
 
 ## 9. Gewachsen in Staffel 1
 
