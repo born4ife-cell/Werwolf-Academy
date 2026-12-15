@@ -188,14 +188,12 @@ Je eine Stammakte pro Figur mit Gewicht.
 - **Heilung:** Wölfe heilen schneller als Menschen: Prellungen und Striemen in Stunden bis wenigen Tagen, Brüche in Tagen. Der Schmerz ist echt, die Spuren verschwinden bald; Narben bleiben nur bei schweren Wunden. *(Ob das Armband Williams Heilung bremst, ist nicht festgelegt; im Zweifel heilt er wie die anderen.)*
 - **Darstellung:** direkt und unbequem, was der Körper spürt und was William dabei denkt. Nicht genüsslich ausgemalt, keine Folter um ihrer selbst willen (D11).
 
-**OFFEN**
-- **Zielbereich:** wie viel echte, sichtbare Gefahr, Verletzungen, Tote?
-- **Obergrenze:** die härtesten Momente, die gerade noch gehen (Beispiele aus Filmen/Serien helfen).
-- **Darüber nicht:** was es nie gibt.
-- **Wer darf in Gefahr geraten, verletzt werden, sterben?** (Spielfigur, zweite Hauptfigur, Eltern, kleine Geschwister, Freunde, Nebenfiguren.)
-- Sexuelle Gewalt: Was ist möglich (nur ausserhalb des Bildes, nie an Kindern), was nie? Die Grenzen der Spielleitung (D11) gelten immer.
-- Wie hart dürfen Folgen ausserhalb der Familie sein (Akademie, Freundschaften, Arbeit der Eltern, Rudel und Alphas)?
-- Darf eine Ehe/Beziehung der Eltern in eine Krise geraten?
+**Festgelegt: Allgemeine Grenzen (Spielerfestlegung 15.12.2026)**
+- **Es gibt quasi keine Grenzen**, ausser:
+  - **Weder Magnus noch William sterben.**
+  - **In der ersten Staffel bleibt Magnus allmächtig**, einer der mächtigsten Wölfe. Das heisst nicht, dass es für ihn nicht lebensbedrohlich werden kann.
+- Alle anderen Figuren dürfen in Gefahr geraten, verletzt werden und sterben.
+- **Immer gelten die Grenzen der Spielleitung** (`regie/regie.md` D11): keine sexuellen Inhalte mit Minderjährigen, keine sexuelle Gewalt an Kindern; Gewalt direkt und unbequem, aber nicht genüsslich ausgemalt; keine echten Anleitungen.
 
 ## W10. Staffel
 **Festgelegt (Spielerfestlegung 15.12.2026): Erste Szene.** William klettert ins Anwesen von Magnus Black. Er trägt die Kleidung mit den magischen Fasern, die seinen Wolfsgeruch unterdrücken; Magnus hält ihn im ersten Moment für einen Menschen. Magnus stellt ihn. Dass jemand in dieses Anwesen eindringt, ist wahrscheinlich noch nie vorgekommen. William hat nur seinen Rucksack dabei.
