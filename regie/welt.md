@@ -181,13 +181,9 @@ Je eine Stammakte pro Figur mit Gewicht.
 
 ## W9. Grenzen des Spielers (vor Kapitel 1 festlegen)
 **Festgelegt: Strafen gegen William (Spielerfestlegung 15.12.2026)**
-- **Ja:** Packen, Schläge, Züchtigung, hartes Training an die Schmerzgrenze, Schmerz als Teil des Lernens. **Auch öffentliches Auspeitschen kann William treffen.**
-- **Heilung:** Wölfe heilen schneller als Menschen: Striemen und Prellungen in Stunden bis wenigen Tagen. Narben bleiben nur bei schweren Wunden.
-- **Darstellung:** direkt und unbequem, was der Körper spürt und was William dabei denkt. Nicht genüsslich ausgemalt, keine Folter um ihrer selbst willen.
-
-**Festgelegt (Spielerfestlegung 15.12.2026):**
-- **Strafen gegen William** dürfen bis zum Auspeitschen gehen, auch vor dem Rudel: Packen, Schläge, Gürtel oder Stock, Auspeitschen. Direkt und unbequem erzählt, nicht genüsslich ausgemalt (D11).
-- **Heilung:** Wölfe heilen schnell. Prellungen und Striemen sind nach Stunden weg, Brüche nach Tagen. Der Schmerz ist echt, die Spuren verschwinden bald. *(Ob das Armband Williams Heilung bremst, ist nicht festgelegt; im Zweifel heilt er wie die anderen.)*
+- **Ja:** Packen, Schläge, Gürtel oder Stock, Züchtigung, hartes Training an die Schmerzgrenze, Schmerz als Teil des Lernens. **Auch öffentliches Auspeitschen vor dem Rudel kann William treffen.**
+- **Heilung:** Wölfe heilen schneller als Menschen: Prellungen und Striemen in Stunden bis wenigen Tagen, Brüche in Tagen. Der Schmerz ist echt, die Spuren verschwinden bald; Narben bleiben nur bei schweren Wunden. *(Ob das Armband Williams Heilung bremst, ist nicht festgelegt; im Zweifel heilt er wie die anderen.)*
+- **Darstellung:** direkt und unbequem, was der Körper spürt und was William dabei denkt. Nicht genüsslich ausgemalt, keine Folter um ihrer selbst willen (D11).
 
 **OFFEN**
 - **Zielbereich:** wie viel echte, sichtbare Gefahr, Verletzungen, Tote?
