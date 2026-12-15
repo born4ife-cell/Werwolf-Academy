@@ -18,3 +18,8 @@
 Danach: `daten.json` füllen (Agent `handy`; Grundgerüst mit allen Feldern liegt bereit), Seite mit `publish_files` veröffentlichen, Adresse in CLAUDE.md 6b eintragen, Live-Speicher setzen.
 
 Bilder: Kontaktbilder klein in `bilder/`, gross (512×512 WebP) in `bilder/gross/`, Felder `bild` und `gross` im Kontakt.
+
+## Für William (Spielerfestlegung 15.12.2026)
+- **Normales Handy** zu Beginn: ein uraltes Handy von Magnus. Nur Anrufe an Magnus, SMS, Lernjournal; sonst nichts. Bei der Vorbereitung die Handy-Seite entsprechend einschränken (keine Apps ausser Telefon, SMS, Lernjournal; altes Aussehen).
+- **Geheimgerät** (Feld `dc`): ein nicht zurückverfolgbares Handy, das William über Rileys Kontakt kaufen kann. Beim Start `status/besitz.dc = {gibt:false}`, bis er es im Spiel kauft.
+- **Konto:** Magnus' Karte oder kein Taschengeld (legt die Spielleitung im Sinn von Magnus fest); Liliths Geld und Kreditkarten führt William heimlich (eigene Aufzeichnung in `offen/aufzeichnungen/`).
