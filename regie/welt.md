@@ -64,7 +64,7 @@ Was nur die Spielleitung wissen darf (wer lügt, wer zur Gegenseite gehört, was
 - **Gabe: Mimik.** Sie können jede beliebige Fähigkeit kopieren, der sie begegnen; dazu müssen sie nur die Person berühren, die diese Fähigkeit gerade ausübt. Danach gehört ihnen die Fähigkeit.
 - **Kreuzungsverbot:** Zwischen der Blutlinie Black und dieser Blutlinie gilt ein Kreuzungsverbot des Hohen Rates.
 - **Seltene Gabe: Menschen mimiken** (Spielerfestlegung 15.12.2026). Wer sie hat, kann sich als Mensch tarnen, so dass kein Rudelmitglied, egal welchen Rudels, den Wolf in ihm riecht. In dieser Tarnung fesselt magisches Silber ihn nicht. Williams Mutter hatte diese Gabe, William hat sie auch.
-- **Die Familie der Mutter** gehört zu den reichsten Rudeln, die es gibt, zur Elite. Name der Blutlinie: OFFEN (William kennt ihn nicht).
+- **Die Familie der Mutter** gehört zu den reichsten Rudeln, die es gibt, zur Elite. Name der Blutlinie und des Rudels = Liliths Nachname: legt die Spielleitung bei der Vorbereitung fest; William kennt ihn seit dem Tod seiner Mutter.
 - Sie vollstreckt das Kreuzungsverbot selbst: Die Mutter hat mehrere Brüder (Anzahl OFFEN); sie haben sie getötet.
 - **OFFEN:** *(Raffaels Nachricht brach hier ab: «Und dann können sie diese Fähigkeit …»)* Behalten sie die Fähigkeit für immer, oder nur eine Zeit lang? Wie viele können sie gleichzeitig halten? Was kostet das Kopieren? Wie heisst die Blutlinie, und gibt es sie noch?
 - **Kreuzungsverbote:** Der Rat kann verbieten, dass sich bestimmte Blutlinien kreuzen. Wölfe aus Blutlinie A und Blutlinie B dürfen dann keine Welpen miteinander zeugen, weil diese zu mächtig wären und das Machtgefüge gefährden würden.

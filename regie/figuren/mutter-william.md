@@ -1,6 +1,6 @@
 # Williams Mutter (Stammakte)
 
-Angelegt: 15.12.2026. Spielerlesbar. Name: **Lilith**. Nachnamen kennen weder William noch Raffael: Sie wollte nie, dass William suchen kann.
+Angelegt: 15.12.2026. Spielerlesbar. Name: **Lilith**. Den Nachnamen hat sie William nie gesagt, damit er nicht suchen kann. Magnus kennt ihn. **William erfährt ihn, als seine Mutter getötet wird**; zu Beginn der Geschichte weiss er ihn also (Spielerfestlegung 15.12.2026). Die Spielleitung legt den Nachnamen (zugleich Name ihres Rudels und ihrer Blutlinie) bei der Vorbereitung fest und trägt ihn in `offen/spielfigur.md` ein; Raffael erfährt ihn spätestens zum Spielstart.
 
 ## 1. Kern
 - Herkunft: Elite; ihr Rudel gehört zu den reichsten, die es gibt.

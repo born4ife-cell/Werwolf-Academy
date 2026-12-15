@@ -21,7 +21,7 @@ OFFEN
 
 ## 4. Beziehungen
 - Zu Magnus Black (Vater): OFFEN
-- Zur Mutter **Lilith** (getötet von ihren Brüdern; ihren Nachnamen kennt er nicht): Sie hat ihm sehr viel beigebracht, vor allem das Tarnen als Mensch. Weiteres OFFEN.
+- Zur Mutter **Lilith** (getötet von ihren Brüdern; ihren Nachnamen hat sie ihm nie gesagt, er erfuhr ihn erst bei ihrem Tod): Sie hat ihm sehr viel beigebracht, vor allem das Tarnen als Mensch. Weiteres OFFEN.
 - Zu den Brüdern der Mutter (seinen Onkeln): Sie haben seine Mutter vor seinen Augen getötet und wollten ihn erst erforschen oder als Waffe benutzen, dann töten.
 
 ## 5. Sprache und Körper
@@ -40,7 +40,7 @@ Spielerfestlegung 15.12.2026:
 - Sie zogen alle paar Monate um. William wuchs als Mensch auf. Seine Mutter brachte ihm bei, sich als Mensch zu tarnen.
 - Sie unterdrückte den Wolf in ihm so lange wie möglich, vielleicht auch mit Medikamenten.
 - In seiner Pubertät brach sich der Wolf zwangsläufig Bahn. Dadurch wurden sie von der Familie der Mutter entdeckt.
-- Ihre Brüder töteten sie; William musste zusehen.
+- Ihre Brüder töteten sie; William musste zusehen. Dabei erfuhr er den Nachnamen seiner Mutter und damit den Namen ihres Rudels (legt die Spielleitung fest).
 - Ihn fesselten sie mit magischem Silber. Sie wollten ihn auch töten, aber erst, wenn sie wüssten, welche Kräfte so ein Kind entwickelt, oder ihn als Waffe benutzen; die Neugier war grösser als der Wunsch, ihn schnell loszuwerden.
 - Weil er zum Menschen werden kann, befreite er sich aus dem Silber und entkam.
 - Seine Mutter hat ihn perfekt vorbereitet, schon sehr jung, seinen Vater zu finden, wenn sie nicht mehr ist.
