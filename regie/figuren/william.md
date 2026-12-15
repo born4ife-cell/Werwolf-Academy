@@ -8,6 +8,7 @@ Angelegt: 15.12.2026. Spielerlesbar. Nichts aus `geheim/`. Raffael spielt Willia
 - Rolle: Sohn von Magnus Black, dem Alpha der Blacks.
 - Rudel, Rang: Jungwolf der Blacks, Sohn des Alphas.
 - Gaben: hat die **Mondmacht** der Blacks entwickelt (wie stark, wie kontrolliert: OFFEN); kann sich wie seine Mutter **als Mensch mimiken** (kein Wolf riecht ihn dann; magisches Silber fesselt ihn dann nicht). Weitere Gaben: OFFEN.
+- **Weitere Gaben** (Spielerfestlegung 15.12.2026): William trägt **beide Linien voll** in sich, genau das, wovor der Rat Angst hat: die **Gedankenwahrnehmung** der Alpha-Linie der Blacks und die **Mimik von Fähigkeiten** aus Liliths Linie. Beim Ankommen weiss er davon nichts. Wann und wie sie sich zeigen, wie stark und wie unkontrolliert, entscheidet die Spielleitung geheim; Raffael will es im Spiel herausfinden.
 - Herkunft: Kind einer **verbotenen Kreuzung** zwischen der Blutlinie Black (Mondmacht; geheime Gedankenwahrnehmung der Alpha-Linie) und der Blutlinie seiner Mutter (Mimik). Siehe `regie/welt.md`, W3.
 - Aussehen (Kanon nach Bild `bilder/figuren/william.webp`): zerzaustes dunkelbraunes Haar, dunkle Augenbrauen, helle Haut. **Augen grau wie bei Magnus** (Spielerfestlegung 15.12.2026; neues Bild: `bildauftraege/william.md`).
 
