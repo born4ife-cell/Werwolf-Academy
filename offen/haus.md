@@ -35,6 +35,7 @@ Grundriss und feste Einrichtung, **verbindlich**. William kennt davon zu Beginn 
 - **Ostflügel**: Bibliothek (zwei Stockwerke, Galerie, Leiter), Magnus' Arbeitszimmer (Ledersessel, Schreibtisch, Fenstertür zur Terrasse), Waffensaal.
 - **Terrasse** zum alten Garten und zur Klippe, Steinbalustrade, Fenstertüren von Arbeitszimmer und Bibliothek.
 - **Keller**: Weinkeller, alte Gewölbe, ein Raum mit Eisentür (verschlossen). Kein Handyempfang.
+  - Zugang (Kap. 2, 28.9.): Holztür hinten in der Vorratskammer der Küche, steile Steintreppe. Gewölbe aus Backstein, Weinregale bis unter die Decke, Fässer, kühl, riecht nach Wein, Erde und Schimmel; einzelne Glühbirnen an Kabeln. Am Ostende eine **Fassrampe** (Steinrampe, hölzerne Doppeltür, innen mit Holzbalken verriegelt, kein Schloss) zur **unteren Terrasse** unterhalb des Hauses, wo der Weinberg beginnt und der alte Garten endet.
 ### Obergeschoss
 - **Ostflügel: Privatgemächer** (nur Magnus und wen er erlaubt): Magnus' Schlafzimmer, Ankleide, Bad; daneben ein zweites, seit Jahren unbenutztes Zimmer mit Blick aufs Meer.
 - **Westflügel**: Gästezimmer (sechs), meist zugedeckte Möbel.
@@ -48,6 +49,7 @@ Grundriss und feste Einrichtung, **verbindlich**. William kennt davon zu Beginn 
 - WLAN im ganzen Haupthaus («ANW-BLK», Passwort nur Magnus und Dario). Mobilfunk gut, ausser im Keller.
 
 ## Aktueller Zustand, verbindlich
+- So 28.9., ca. 09:38: **Fassrampe im Keller:** Doppeltür einen Spalt offen, Riegelbalken liegt auf dem Boden. **Küche:** Rucksack steht beim Hocker (Agata hat ihn zugemacht).
 - So 28.9., ca. 09:31: **Küche:** leer, Hintertür zum Kräutergarten offen (Agata hängt draussen Wäsche auf). William mit dem Rucksack beim Hocker. **Williams Zimmer:** Tablett halb leer gegessen (ein Ei übrig, Milch ausgetrunken).
 - So 28.9., ca. 09:20: **Williams Zimmer:** Agata hat ein Tablett auf die Kommode gestellt (warme Milch, Brot mit Honig, Feigen, zwei gekochte Eier). Sonne durch die Fensterwand. Tür offen.
 - So 28.9., ca. 01:45: **Arbeitszimmer:** Fenstertür zur Terrasse ist zu, Lampe aus. **Bad bei Magnus' Schlafzimmer:** Williams schlammige Schuhe liegen auf dem Boden. Kasten, Ring, Kette und Brief hat Magnus (bei ihm). Schmutzige Kleider von William: in der Wäscherei (Westflügel), Agata wäscht sie morgen. Williams Hoodie liegt noch in der Küche.
