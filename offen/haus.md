@@ -48,7 +48,7 @@ Grundriss und feste Einrichtung, **verbindlich**. William kennt davon zu Beginn 
 - WLAN im ganzen Haupthaus («ANW-BLK», Passwort nur Magnus und Dario). Mobilfunk gut, ausser im Keller.
 
 ## Aktueller Zustand, verbindlich
-- So 28.9., ca. 09:44: **Williams Zimmer:** Rucksack auf dem Bett (offen). Unterste Kommodenschublade wieder eingesetzt. Tablett leer, ein Ei drauf.
+- So 28.9., ca. 09:44: **Williams Zimmer:** Rucksack offen auf dem Bett, alles drin. Tablett leer.
 - So 28.9., ca. 09:31: **Rucksack** ist nicht mehr in der Küche, sondern in Williams Zimmer (William hat ihn geholt). Honigspuren am Griff der Küchentür. Tablett in Williams Zimmer fast leer gegessen. *(überholt: Rucksack in der Küche)*
 - So 28.9., ca. 09:20: **Williams Zimmer:** Agata stellt ein Tablett auf die Kommode (warme Milch, Brot mit Honig, Feigen, zwei gekochte Eier). Sonne durch die Fensterwand. Tür offen.
 - So 28.9., ca. 01:45: **Arbeitszimmer:** Fenstertür zur Terrasse ist zu, Lampe aus. **Bad bei Magnus' Schlafzimmer:** Williams schlammige Schuhe liegen auf dem Boden. Kasten, Ring, Kette und Brief hat Magnus (bei ihm). Schmutzige Kleider von William: in der Wäscherei (Westflügel), Agata wäscht sie morgen. Williams Hoodie liegt noch in der Küche.
