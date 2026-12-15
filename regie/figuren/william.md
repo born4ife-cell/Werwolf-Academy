@@ -16,6 +16,9 @@ Angelegt: 15.12.2026. Spielerlesbar. Nichts aus `geheim/`. Raffael spielt Willia
 - **Plötzlich ganz oben:** Bei Magnus wird er in einen extrem hohen Stand gehoben, mit dem er sich überhaupt nicht auskennt. Magnus kleidet ihn neu ein, nicht wie es William gefällt, sondern wie es seinem Stand gebührt.
 - Er hat auf der Flucht einen seiner Onkel getötet.
 - **Gewicht:** Er hat zugesehen, wie seine Mutter getötet wurde. Das ist für ihn wirklich schwer und wird nicht verharmlost; es wirkt nach (Schlaf, Erinnerungen, Misstrauen, Wut), ohne dass er es benennt.
+- **Lustprinzip:** Er macht, worauf er Lust hat, und verweigert, worauf er keine Lust hat. So hat er gelebt; für seine Mutter auf der Flucht war das schwierig.
+- **Ohne Regeln aufgewachsen:** Es ging immer nur ums Überleben. Er ist es gewohnt zu lügen, zu stehlen und sich an keine Regeln oder Gesetze zu halten. An etwas gebunden war er nie.
+- **Jetzt dreht sich alles um 180 Grad:** Rang, Gehorsam, Disziplin, absolute Loyalität zum Alpha, ein Stand, den er nicht kennt. Das ist der Grundkonflikt mit Magnus. (Für die Figur-Kontrolle: Ein William, der sich ohne Widerstand fügt, ist nicht William.)
 - Weiteres: OFFEN.
 
 ## 2a. Seine Lage an der Akademie (Spielerfestlegung 15.12.2026)
@@ -23,6 +26,16 @@ Angelegt: 15.12.2026. Spielerlesbar. Nichts aus `geheim/`. Raffael spielt Willia
 - **Keine Magie, auf keinen Fall:** Benutzt er seine Gaben, verrät er sich sofort (Magie leuchtet wie ein Leuchtfeuer; seine Fähigkeiten würden ihn enttarnen). Alpha-Welpen haben ausserdem einen einzigartigen Rudelgeruch.
 - **Warum es um sein Leben geht:** Würde er zu früh als Magnus' Sohn erkannt und herausgefordert, wäre er so gut wie tot. Darum straft Magnus jeden Regelverstoss brutal.
 - Spielmaterial: In einer Welt, in der Aggression und Dominanz gewollt sind und Schwache verachtet werden, muss ausgerechnet er schwach spielen.
+
+- **Das Armband** (Spielerfestlegung 15.12.2026): Magnus legt William ein festes Armband an, das durch **Blutsmagie** verschlossen ist; William kann es nicht öffnen, weder mit der Hand noch mit einem Schlüssel. Es **verdeckt und reduziert** seinen Wolf, seine Fähigkeiten und seinen Geruch. Solange er es trägt, ist sein Wolf unterdrückt, was sehr unangenehm ist. Magnus schützt William damit auch vor sich selbst.
+- **Die Tarnung:** William ist offiziell Magnus' Neffe, ein entfernter Verwandter, ein schwacher Wolf, dessen Wolf erst spät, in der Pubertät, erwacht ist (das kommt bei schwachen Wölfen vor).
+- **Kontrolle:** Seine Magie ist unbändig, aber er hat null Kontrolle darüber; er hat es nie gelernt und den Wolf gerade erst erweckt.
+- **Akademie:** Sie ist ein Internat, aber Magnus' Anwesen liegt so nah, dass Magnus William jeden Morgen hinbringt und abholt. Die anderen sind mit ihrem Wolf aufgewachsen, William nicht.
+
+## 2b. Magnus' Regeln zu Beginn (Spielerfestlegung 15.12.2026)
+- Zu Beginn lässt Magnus William gar nichts: keine Spiele, keinen Spass, keine Freunde. Nur: sich unterordnen, gehorchen, trainieren, Disziplin lernen.
+- Jeder Regelverstoss wird brutal bestraft (siehe Stammakte Magnus).
+- Das ist der Ausgangszustand. Ob und wann Magnus lockert, entsteht im Spiel (Regeln prüfen, CLAUDE.md 5).
 
 ## 3. Tagesform
 OFFEN
@@ -47,7 +60,7 @@ Spielerfestlegung 15.12.2026:
 - Sohn aus einer verbotenen Kreuzung. Was William davon weiss: OFFEN.
 - Seine Mutter floh schwanger vor ihrer eigenen Familie, weil sie wusste, dass man sie umbringen würde. Sie tauchte unter.
 - Sie zogen alle paar Monate um. William wuchs als Mensch auf. Seine Mutter brachte ihm bei, sich als Mensch zu tarnen.
-- Sie unterdrückte den Wolf in ihm so lange wie möglich, vielleicht auch mit Medikamenten.
+- Sie unterdrückte den Wolf in ihm mit einer **Spritze**, die sie ihm regelmässig gab. Je älter er wurde, desto weniger wirkte das Mittel; eine höhere Dosis hätte ihn umgebracht. Beim letzten Vollmond vor ihrem Tod wirkte es nicht mehr genug. William hat darum erst **einen** Vollmond als Wolf erlebt.
 - In seiner Pubertät brach sich der Wolf zwangsläufig Bahn. Dadurch wurden sie von der Familie der Mutter entdeckt.
 - Ihre Brüder töteten sie; William musste zusehen. Dabei erfuhr er den Nachnamen seiner Mutter und damit den Namen ihres Rudels (legt die Spielleitung fest).
 - Ihn fesselten sie mit magischem Silber. Sie wollten ihn auch töten, aber erst, wenn sie wüssten, welche Kräfte so ein Kind entwickelt, oder ihn als Waffe benutzen; die Neugier war grösser als der Wunsch, ihn schnell loszuwerden.
