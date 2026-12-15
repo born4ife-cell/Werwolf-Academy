@@ -4,12 +4,15 @@ Je Figur ausserhalb der Akademie (Verwandte, Nachbarn, Stadt, Rudel) ein kurzer 
 
 ## Im Anwesen (arbeiten dort, wohnen nicht dort; Spielerfestlegung 15.12.2026)
 ### Dario Vela, Magnus' rechte Hand (Beta)
+- Aussehen (Spielerfestlegung 15.12.2026; gilt, bis ein Bild kommt): nordafrikanischer Herkunft, olivbraune Haut, schlank, gepflegt, schwarzes Haar mit grauen Schläfen, kurzer Bart, dunkelbraune Augen, dünne Brille, dunkelgrauer Anzug ohne Krawatte.
 - Um die vierzig, Wolf der Blacks, Gefährtin und fünf Kinder in der Stadt. Ruhig, genau, verwaltet alles, was Magnus nicht selbst anfasst. Spricht wenig, aber freundlicher als Magnus. Weiss als einer der wenigen, wer William ist (sobald Magnus es ihm sagt).
 - Liest das Lernjournal mit und meldet, wenn Magnus unterwegs ist (Spielerfestlegung 15.12.2026).
 - Anrede: William duzt ihn, wenn er darf; im Rudel «Dario».
 ### Kaspar, Trainer und Leibwächter
+- Aussehen (Spielerfestlegung 15.12.2026; gilt, bis ein Bild kommt): Schwarz, dunkle Haut, gross und schwer, kahl rasierter Kopf, grauer Stoppelbart, helle, fast eisgraue Augen, gebrochene Nase, Narben an den Knöcheln, schwarzes T-Shirt, Trainingshose.
 - Gut fünfzig, Wolf, hart und wortkarg (Spielerfestlegung 15.12.2026). Seit zwölf Jahren in Magnus' Dienst. Trainiert und beschattet William. Spricht in Befehlen. Lobt nie mit Worten.
 ### Agata, Haushälterin
+- Aussehen (Spielerfestlegung 15.12.2026; gilt, bis ein Bild kommt): Einheimische aus Porto Scuro, klein, rundlich, weisser Haarknoten, dunkle lebhafte Augen, Lachfalten, schwarzes Kleid mit weisser Schürze.
 - Um die siebzig, ein Mensch, dient seit Jahrzehnten im Haus, weiss mehr, als sie sagt, und verwöhnt William heimlich (Spielerfestlegung 15.12.2026). Klein, flink, redet mit den Händen, schimpft liebevoll, kocht für eine Armee.
 ### Die Diener
 - Menschen aus der Stadt, kommen um sieben, gehen nach dem Abendessen. Kein Diener schläft im Haus.

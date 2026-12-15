@@ -4,6 +4,7 @@ Je Lehrkraft, Mitschüler oder Personal ein kurzer Abschnitt: Name, Rolle, Ausse
 
 ## Leitung
 ### Livia Sartori, Rektorin
+- Aussehen (Spielerfestlegung 15.12.2026; gilt, bis ein Bild kommt): ostasiatischer Herkunft, schmal, sehr aufrecht, kurzes silbergraues Haar, scharfe Wangenknochen, Lesebrille an einer Kette, dunkelblaues Kostüm.
 - Vom Hohen Rat eingesetzt, gehört offiziell keinem Rudel an. Um die sechzig. Kühl, höflich, unbestechlich, interessiert sich vor allem für Ruhe und Ruf der Schule. Anrede: «Frau Rektorin».
 - Lernjournal: schreibt selten selbst, dann knapp und förmlich.
 
@@ -27,14 +28,15 @@ Je Lehrkraft, Mitschüler oder Personal ein kurzer Abschnitt: Name, Rolle, Ausse
 - Jung, ehrgeizig, experimentiert gern (Chemie, Biologie, auch die Biologie der Wölfe). Lässt in Gruppen arbeiten.
 - Lernjournal: sachlich, mit konkreten Beobachtungen.
 ### Meister Tomas Grey, Kampftraining
+- Aussehen (Spielerfestlegung 15.12.2026; gilt, bis ein Bild kommt): lateinamerikanischer Herkunft, bronzene Haut, sehnig, schwarzes Haar im Nacken gebunden, Dreitagebart, hellbraune, fast gelbe Augen, Narbe quer über dem Hals, schwarze Trainingskleidung, barfuss.
 - Gehört keinem Rudel an (war Einzelgänger, bevor die Akademie ihn holte). Respektiert nur Stärke. Lässt bis zum ersten Blut kämpfen, manchmal darüber hinaus. Wenige Worte.
 - Lernjournal: ein bis zwei Sätze, nüchtern. «Gekämpft wie einer, der es auf der Strasse gelernt hat. Unsauber. Wirksam.»
 
 ## Mitschüler (Namen und Rolle, Aussehen beim ersten Auftritt)
 - **Riley Marchetti**, fünfter Jahrgang, Rudel der Blacks. Eigene Stammakte.
 - **Luca Bassi**, zweiter Jahrgang, zwölf. Rudel der Blacks, aus einer der rangniedrigsten Familien. Später Wolf, darum verachtet und herumgeschubst. Aussehen (Kanon nach Bild `bilder/figuren/luca.webp`, 15.12.2026): zerzaustes hellbraunes bis dunkelblondes Haar, braune Augen, Sommersprossen, viel zu grosser dunkelblauer Uniformpullover, eingezogene Schultern, ängstlicher Blick. *(Der jüngere Schützling vom ersten Tag; Spielerfestlegung 15.12.2026: Freunde, die schwächer sind als William, kommen aus dem Rudel der Blacks.)*
-- **Gino Ferro**, fünfter Jahrgang, sechzehn, Sohn des Alphas der Ferros, eines wilden, gewalttätigen Rudels aus dem Bergland im Nordosten. Liebt den Kampf. Hat vier Leute um sich.
-- **Tiberio Valerius**, fünfter Jahrgang, sechzehn, Sohn des Alphas der Valerius und jüngerer Bruder von Selena. Kalt, gepflegt, von oben herab.
+- **Gino Ferro**, fünfter Jahrgang, sechzehn, Sohn des Alphas der Ferros, eines wilden, gewalttätigen Rudels aus dem Bergland im Nordosten. Liebt den Kampf. Hat vier Leute um sich. Aussehen (Spielerfestlegung 15.12.2026; gilt, bis ein Bild kommt): südasiatischer Herkunft, braune Haut, breit und muskulös, schwarzes, seitlich kurz rasiertes Haar, dunkle Augen, dichte Brauen.
+- **Tiberio Valerius**, fünfter Jahrgang, sechzehn, Sohn des Alphas der Valerius und jüngerer Bruder von Selena. Kalt, gepflegt, von oben herab. Aussehen (Spielerfestlegung 15.12.2026; gilt, bis ein Bild kommt): Schwarz, dunkle Haut, schlank, gross, kurzes Haar mit kupferrotem Schimmer, bernsteinfarbene Augen (Erkennungszeichen der Valerius), Uniform tadellos, Siegelring.
 
 ## Personal
 - Krankenstation: **Schwester Marta**, Wölfin der Blacks, grob und schnell.

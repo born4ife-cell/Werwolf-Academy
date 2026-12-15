@@ -7,4 +7,5 @@ Angelegt: 15.12.2026. Spielerlesbar.
 - Selena und Magnus leben nicht zusammen; eine Beziehung im eigentlichen Sinn gibt es zwischen ihnen nicht (Spielerfestlegung 15.12.2026).
 - **Festlegung der Spielleitung (15.12.2026):** Selena Valerius, 29, Tochter von Aldric Valerius, dem Alpha der Valerius (Sitz im Hohen Rat). Vierzehn Geschwister; ihr jüngerer Bruder Tiberio ist an der Akademie. Gabe der Valerius: die **Bannstimme** (ein Valerius kann einen rangniedrigeren Wolf mit der Stimme für einen Moment zum Gehorchen zwingen).
 - **Verlobungsfest:** Samstag, 11. Oktober, im Anwesen (Vertreter des Rates anwesend).
-- **OFFEN:** Aussehen (beim ersten Auftritt), Wesen, was sie selbst von der Ehe will.
+- **Aussehen** (Spielerfestlegung 15.12.2026; gilt, bis ein Bild kommt): Schwarz, dunkle Haut, gross und elegant, natürliches Haar in tiefem Kupferrot, hochgesteckt, bernsteinfarbene Augen (Erkennungszeichen der Valerius), kühler, kontrollierter Blick.
+- **OFFEN:** Wesen, was sie selbst von der Ehe will.
