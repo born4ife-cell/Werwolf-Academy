@@ -16,3 +16,4 @@ Was ich auf keinen Fall vergessen will. Nur, was ich selbst weiss. Erledigtes wi
 ## Versprechen und Abmachungen
 (mit Datum und Quelle; Überholtes als überholt markieren)
 - So 28.9., ca. 00:05, Küche, Magnus: Nachname Black. Auf dem Papier bin ich ein entfernter Verwandter (Neffe oder so). Nach aussen sagt niemand, dass ich sein Sohn bin, ich auch nicht. Papiere: Versicherungskarte in einem Tag, Pass in drei Tagen.
+- So 28.9., ca. 00:06, Küche, Magnus (nach einer Ohrfeige): «Dieses Mundwerk richtest du nicht gegen mich. Auch nicht, wenn wir allein sind.» «Sohn» kommt in den Pass erst an dem Tag, den er bestimmt, wenn mir niemand mehr etwas anhaben kann. Bis dahin draussen: Neffe.
