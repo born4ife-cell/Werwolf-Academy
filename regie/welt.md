@@ -34,6 +34,8 @@ Was nur die Spielleitung wissen darf (wer lügt, wer zur Gegenseite gehört, was
 - **Der Alpha** eines Rudels hat einen extrem hohen Stellenwert.
 - **Viele Rudel, verschiedene Moral:** Die Rudel unterscheiden sich in ihren Werten und haben die Welt unter sich aufgeteilt.
 - **Geheimhaltung:** Menschen wissen nichts davon.
+- **Der innere Wolf** (Spielerfestlegung 15.12.2026): Wölfe haben etwas stärkere Sinne und Kräfte als Menschen und spüren den Rang anderer Wölfe. Die Kontrolle kostet Kraft: Jungwölfe haben ihren Wolf noch schlecht im Griff, und wenn er durchbricht, hat das Folgen.
+- **Rudel** (Spielerfestlegung 15.12.2026): Einige grosse Rudel und viele kleine, die sich an sie anlehnen oder sich gegen sie wehren.
 
 **OFFEN**
 - **Der innere Wolf:** Was ist er genau? Was spürt man von ihm, was kann er (Sinne, Kraft, Schnelligkeit, Heilung, Instinkt, Ausstrahlung von Rang)? Was kann er nicht? Wie zeigt er sich von aussen (Augen, Stimme, Haltung, nichts Sichtbares)? (Wichtig für «Wissen prüfen»: Was ein Wolf wahrnehmen kann, steht hier, mehr nicht.)
@@ -69,6 +71,8 @@ Fest (übernommen aus der Spielform): Die Spielfigur hat ein **Handy** mit Abo, 
 - Andere Geräte (Konsole, PC) und wer darüber bestimmt.
 
 ## W6. Die Spielfigur
+**Festgelegt (Spielerfestlegung 15.12.2026):** Die Spielfigur ist Jungwolf und **Kind des Alphas** eines mächtigen Rudels. Viel Erwartung, viel Kontrolle, alle schauen hin.
+
 Stammakte: `regie/figuren/<name>.md` (aus `_vorlage.md`). Hier nur der Kern:
 **OFFEN**
 - Name (gut diktierbar), Spitzname, Alter, Geburtstag, Klasse/Stufe.

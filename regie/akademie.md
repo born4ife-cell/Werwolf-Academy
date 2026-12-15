@@ -5,6 +5,8 @@ Spielerlesbar. Kanon der Akademie. **OFFEN** wird beim «Welt bauen» mit Raffae
 ---
 
 ## A1. Art und Lage
+**Festgelegt (Spielerfestlegung 15.12.2026):** Auf die Werwolf-Academy geht der Nachwuchs **aller Rudel**. Sie ist neutraler Boden, mit allen Rivalitäten unter einem Dach. Die Menschen halten sie für eine Eliteschule.
+
 **OFFEN**
 - Name (gut vorlesbar; «Werwolf-Academy» als Spitzname oder offizieller Name?).
 - Tagesschule oder Internat? Wenn Internat: Zimmer, Wochenenden zu Hause, wer kontrolliert abends?
