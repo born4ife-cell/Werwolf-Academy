@@ -22,6 +22,7 @@ Was nur die Spielleitung wissen darf (wer lügt, wer zur Gegenseite gehört, was
 ## W2. Zeit und Ort
 **Festgelegt (Spielerfestlegung 15.12.2026):**
 - Eine **Kleinstadt an einer warmen Küste am Meer**, etwa wie in der Toskana (fiktiv).
+- **Jahreszeit zu Beginn: Herbst** (Spielerfestlegung 15.12.2026): Weinlese, Gewitter über dem Meer. Das Semester an der Akademie läuft schon; William kommt mitten hinein.
 - **Das Anwesen von Magnus** thront oberhalb der Stadt: dunkel, düster, mächtig, gigantisch, alt.
 - **Magnus gehört (fast) alles in der Stadt**, jeder Laden. Jeder kennt ihn und fürchtet ihn; andere Rudel haben grossen Respekt vor ihm. Er hat überall seine Leute: William kann keinen Schritt in der Stadt machen, ohne dass Magnus es erfährt. Alle wissen, dass auf den Welpen aufgepasst werden muss, den er bei sich hat, ohne zu wissen, dass es sein Sohn ist.
 
