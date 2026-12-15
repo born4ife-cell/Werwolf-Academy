@@ -21,6 +21,8 @@ Grundriss und feste Einrichtung, **verbindlich**. William kennt davon zu Beginn 
 
 - **Bad bei Magnus' Schlafzimmer** (Kap. 1): weisse Fliesen, freistehende Wanne auf Füssen, grosser Spiegel über einem Steinwaschbecken, ein Holzhocker, Handtücher auf einer Stange.
 
+- **Williams Zimmer** (Ostflügel OG, neben Magnus' Schlafzimmer, früher unbenutzt; Kap. 1): roch nach langer Zeit geschlossen (Staub, altes Holz, Meer). Grosses Bett aus dunklem Holz mit vier Pfosten; ein Ohrensessel und eine Kommode (Tücher abgenommen, liegen auf dem Boden). Eine ganze Wand Fenster aufs Meer, kein Ausgang nach draussen. Einzige Tür: zum Gang. Die Bettwäsche ist frisch (jemand hat sie all die Jahre gewechselt).
+
 ## Lage und Gelände (Festlegung der Spielleitung, 15.12.2026)
 - Auf dem Hügel nördlich über der Stadt. Zufahrt von der Stadt her: Serpentinen, schwarzes Eisentor mit Kamera, Kiesallee mit Zypressen (ca. 300 m).
 - Rückseite: Felsen und Klippe zum Meer (ca. 40 m Absturz). Ein schmaler Pfad von der Bucht unten führt an der Klippe entlang bis zur **alten Gartenmauer** (Bruchstein, ca. 4 m hoch, Efeu, oben rostige Eisenspitzen). Dahinter der verwilderte alte Garten (Steineichen, ein trockener Brunnen, Rosmarin, Statuen ohne Köpfe).
@@ -46,6 +48,7 @@ Grundriss und feste Einrichtung, **verbindlich**. William kennt davon zu Beginn 
 - WLAN im ganzen Haupthaus («ANW-BLK», Passwort nur Magnus und Dario). Mobilfunk gut, ausser im Keller.
 
 ## Aktueller Zustand, verbindlich
+- So 28.9., ca. 01:35: **Williams Zimmer:** Bett von Magnus schräg gestellt (Kopfende in der Ecke an der Fensterwand), so dass man vom Bett aus Tür und Fenster sieht. Tür zum Gang offen. Magnus nebenan. Badewanne leer. Schmutzige Kleider bei Magnus (für die Wäsche). **Rucksack noch in der Küche** (mit Bargeld und Karten im Futter/Portemonnaie, Pullover, Brief von Mama an William).
 - Sa 27.9., ca. 23:59: **Küche: feiner Riss in der Kante der Marmorarbeitsfläche** (wo William sie gepackt hat, vor dem Hocker). Hocker ein Stück nach hinten gerutscht. Williams nasser schwarzer Hoodie liegt über dem Hocker (ab 00:10).
 - Sa 27.9., ca. 23:55: Magnus und William in der Küche, Licht an. Auf dem Herd wärmt ein Eintopf (Fleisch und Bohnen, von Agata). Auf der Arbeitsfläche: Brett mit Brot, Käse, Schinken, Oliven, Krug Wasser, Glas Milch. Der Kasten (offen) und der Ring sind bei Magnus. Fenstertür des Arbeitszimmers steht noch offen, Lampe brennt; nasse Spuren auf Teppich und Steinboden vom Arbeitszimmer bis zur Halle.
 - *(überholt)* - Sa 27.9., 23:35: Gewitter, Regen. Haus dunkel, nur das Arbeitszimmer im Ostflügel ist erleuchtet, die Fenstertür zur Terrasse steht offen. Alle Angestellten sind nach Hause gegangen.
