@@ -9,7 +9,7 @@ Angelegt: 15.12.2026. Spielerlesbar. Nichts aus `geheim/`.
 - Gaben: Mondmacht der Blacks; als Alpha-Linie die geheime Gedankenwahrnehmung (`regie/welt.md`, W3).
 - Wohnen: allein in einem gigantischen alten Anwesen, zum Teil mit Möbeln, die Hunderte Jahre alt sind. Dort leben nur Menschen, die ihm dienen (putzen, kochen, Wäsche). Dass jemand dort eindringt, ist wahrscheinlich noch nie vorgekommen.
 - **Wer im Anwesen arbeitet** (Spielerfestlegung 15.12.2026): neben den menschlichen Dienern seine **rechte Hand (Beta)**, sein engster Vertrauter und Stellvertreter, der von William weiss; ein **Trainer und Leibwächter**, ein Wolf, der William trainiert und beschattet, hart und wortkarg; eine **alte Haushälterin**, ein Mensch, die seit Jahrzehnten im Haus dient, mehr weiss, als sie sagt, und William heimlich verwöhnt. Alle **arbeiten** dort, **wohnen** aber nicht im Anwesen. **Privatgemächer und allgemeine Räume sind getrennt.** Namen beim ersten Auftritt; wer vertrauenswürdig ist und wer nicht, entscheidet die Spielleitung geheim.
-- Aussehen: OFFEN (Vorschlag für ein Bild: `bildauftraege/magnus.md`; sobald Raffael ein Bild bringt, gilt das Bild). Man sieht ihm an, dass er der Alpha eines sehr mächtigen Rudels ist.
+- Aussehen (Kanon nach Bild `bilder/figuren/magnus.webp`, 15.12.2026): gross, breit, sehr muskulös; kurzes schwarzes Haar, dunkler kurzer Vollbart, hellblaugraue Augen mit durchdringendem Blick; schwarzes Hemd mit hochgekrempelten Ärmeln. Man sieht ihm an, dass er der Alpha eines sehr mächtigen Rudels ist.
 
 ## 2. Wesen und Muster
 - Ein sehr bedrohlicher, harter, brutaler Mann.

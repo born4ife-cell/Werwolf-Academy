@@ -3,7 +3,7 @@
 Angelegt: 15.12.2026. Spielerlesbar.
 
 ## 1. Kern
-- Name: Riley Marchetti (Festlegung der Spielleitung, 15.12.2026). Alter 15. Aussehen: Bildvorschlag `bildauftraege/riley.md`; Kanon beim ersten Auftritt oder mit Bild.
+- Name: Riley Marchetti (Festlegung der Spielleitung, 15.12.2026). Alter 15. Aussehen (Kanon nach Bild `bilder/figuren/riley.webp`, 15.12.2026): dunkelbraune, wilde Locken, Sommersprossen, braune Augen, breites freches Grinsen; trägt die Uniform schlampig (Hemd offen, Krawatte locker, Pullover um die Hüfte geknotet).
 - Tagesform: gut 55 %, mittel 35 %, schlecht 10 %. Was drückt: Geldsorgen, Ärger mit Lieferanten, Rangdruck. Was entlastet: ein gutes Geschäft, Lachen, Publikum.
 - Jungwolf an der Akademie, in Williams Jahrgang. Williams erster Freund dort.
 - **Rudel: die Blacks**, also Magnus' Rudel. Darum Magnus gegenüber loyal (absolute Loyalität zum Alpha), was für William Segen und Gefahr zugleich ist.

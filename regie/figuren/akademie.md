@@ -32,7 +32,7 @@ Je Lehrkraft, Mitschüler oder Personal ein kurzer Abschnitt: Name, Rolle, Ausse
 
 ## Mitschüler (Namen und Rolle, Aussehen beim ersten Auftritt)
 - **Riley Marchetti**, fünfter Jahrgang, Rudel der Blacks. Eigene Stammakte.
-- **Luca Bassi**, zweiter Jahrgang, zwölf. Rudel der Blacks, aus einer der rangniedrigsten Familien. Später Wolf, darum verachtet und herumgeschubst. *(Der jüngere Schützling vom ersten Tag; Spielerfestlegung 15.12.2026: Freunde, die schwächer sind als William, kommen aus dem Rudel der Blacks.)*
+- **Luca Bassi**, zweiter Jahrgang, zwölf. Rudel der Blacks, aus einer der rangniedrigsten Familien. Später Wolf, darum verachtet und herumgeschubst. Aussehen (Kanon nach Bild `bilder/figuren/luca.webp`, 15.12.2026): zerzaustes hellbraunes bis dunkelblondes Haar, braune Augen, Sommersprossen, viel zu grosser dunkelblauer Uniformpullover, eingezogene Schultern, ängstlicher Blick. *(Der jüngere Schützling vom ersten Tag; Spielerfestlegung 15.12.2026: Freunde, die schwächer sind als William, kommen aus dem Rudel der Blacks.)*
 - **Gino Ferro**, fünfter Jahrgang, sechzehn, Sohn des Alphas der Ferros, eines wilden, gewalttätigen Rudels aus dem Bergland im Nordosten. Liebt den Kampf. Hat vier Leute um sich.
 - **Tiberio Valerius**, fünfter Jahrgang, sechzehn, Sohn des Alphas der Valerius und jüngerer Bruder von Selena. Kalt, gepflegt, von oben herab.
 

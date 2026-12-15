@@ -25,6 +25,8 @@ Was nur die Spielleitung wissen darf (wer lügt, wer zur Gegenseite gehört, was
 - **Zeit: zeitlos, ohne Jahreszahl** (Spielerfestlegung 15.12.2026): moderne Gegenwart mit Smartphones, aber ohne genaues Jahr und ohne echte Ereignisse. Im Spiel gibt es Wochentage und Daten, aber keine Jahreszahl.
 - **Jahreszeit zu Beginn: Herbst** (Spielerfestlegung 15.12.2026): Weinlese, Gewitter über dem Meer. Das Semester an der Akademie läuft schon; William kommt mitten hinein.
 - **Die Stadt heisst Porto Scuro** (Spielerfestlegung 15.12.2026): Hafenstadt mit Altstadt, Fischmarkt, Weinbergen dahinter.
+- **Eine Stadt der Wölfe** (Spielerfestlegung 15.12.2026): Porto Scuro besteht zu etwa **80 % aus Werwölfen**. Nur wenige Einheimische sind Menschen; sie dienen den Wölfen (und haben ihren Nutzen davon). Dazu kommen viele **Touristen**, die keine Ahnung haben und Geld in die Stadt bringen.
+- **Beliebter Ferienort** (Spielerfestlegung 15.12.2026): sehr alt, hübsch, gut besucht. Viele Hotels, Bars, Strände, Museen.
 - **Währung: Euro** (Spielerfestlegung 15.12.2026), Preisniveau wie in Italien.
 - **Das Anwesen von Magnus** thront oberhalb der Stadt: dunkel, düster, mächtig, gigantisch, alt.
 - **Magnus gehört (fast) alles in der Stadt**, jeder Laden. Jeder kennt ihn und fürchtet ihn; andere Rudel haben grossen Respekt vor ihm. Er hat überall seine Leute: William kann keinen Schritt in der Stadt machen, ohne dass Magnus es erfährt. Alle wissen, dass auf den Welpen aufgepasst werden muss, den er bei sich hat, ohne zu wissen, dass es sein Sohn ist.

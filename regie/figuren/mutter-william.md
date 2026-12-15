@@ -20,5 +20,8 @@ Angelegt: 15.12.2026. Spielerlesbar. Name: **Lilith**. Den Nachnamen hat sie Wil
 - Schenkte ihm den Schlüssel zu einem Schliessfach (siehe `regie/figuren/william.md`).
 - Wurde entdeckt, als sein Wolf in der Pubertät durchbrach.
 
+## Aussehen (Kanon nach Bild `bilder/figuren/lilith.webp`, 15.12.2026)
+- Dunkle, fast schwarze Haare, locker zurückgebunden, Strähnen im Gesicht; graugrüne Augen, ein paar Sommersprossen, wacher, prüfender Blick mit einem Mundwinkel, der fast lächelt; schwarze Jacke.
+
 ## OFFEN
-Aussehen, Wesen, wie sie zu Magnus stand, was sie William über seinen Vater erzählt hat.
+Wesen, wie sie zu Magnus stand, was sie William über seinen Vater erzählt hat.

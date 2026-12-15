@@ -15,6 +15,8 @@ Feste Orte der Welt, **verbindlich** (Festlegung der Spielleitung bei der Vorber
 
 ## Porto Scuro
 - Kleinstadt an einer warmen Küste, wie in der Toskana (Spielerfestlegung 15.12.2026). Fast alles gehört Magnus.
+- Etwa 80 % der Einwohner sind Werwölfe; die wenigen menschlichen Einheimischen dienen ihnen. Viele Touristen, die nichts wissen (Spielerfestlegung 15.12.2026).
+- Sehr alter, hübscher, beliebter Ferienort: viele Hotels, Bars, Strände, Museen; im Herbst noch gut besucht.
 - **Hafen**: Fischmarkt am Morgen, Bars, Lagerhäuser, Fähre zu den Inseln. Netz gut.
 - **Altstadt**: enge Gassen, Treppen, Kirche San Rocco, Piazza mit Brunnen, Läden. Netz gut, in manchen Gassen schwach.
 - **Bucht unter dem Anwesen**: kleiner Kiesstrand, Pfad die Klippe hinauf.
