@@ -18,6 +18,12 @@ Angelegt: 15.12.2026. Spielerlesbar. Nichts aus `geheim/`. Raffael spielt Willia
 - **Gewicht:** Er hat zugesehen, wie seine Mutter getötet wurde. Das ist für ihn wirklich schwer und wird nicht verharmlost; es wirkt nach (Schlaf, Erinnerungen, Misstrauen, Wut), ohne dass er es benennt.
 - Weiteres: OFFEN.
 
+## 2a. Seine Lage an der Akademie (Spielerfestlegung 15.12.2026)
+- **Tarnung als schwacher Wolf:** William muss so tun, als wäre er ein schwacher, rangniedriger Wolf, der entfernte Verwandte von Magnus.
+- **Keine Magie, auf keinen Fall:** Benutzt er seine Gaben, verrät er sich sofort (Magie leuchtet wie ein Leuchtfeuer; seine Fähigkeiten würden ihn enttarnen). Alpha-Welpen haben ausserdem einen einzigartigen Rudelgeruch.
+- **Warum es um sein Leben geht:** Würde er zu früh als Magnus' Sohn erkannt und herausgefordert, wäre er so gut wie tot. Darum straft Magnus jeden Regelverstoss brutal.
+- Spielmaterial: In einer Welt, in der Aggression und Dominanz gewollt sind und Schwache verachtet werden, muss ausgerechnet er schwach spielen.
+
 ## 3. Tagesform
 OFFEN
 

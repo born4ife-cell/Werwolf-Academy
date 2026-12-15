@@ -14,6 +14,7 @@ Angelegt: 15.12.2026. Spielerlesbar. Nichts aus `geheim/`.
 - Ein sehr bedrohlicher, harter, brutaler Mann.
 - Bei seinem Sohn hat er die einzigen weichen Momente. Trotzdem behandelt er William hart, weil er weiss: Ist der Junge nicht hart, stirbt er. Als sein Sohn und als das Kind, das er ist, ist Williams Leben bedroht.
 - Sein Grundsatz für William: «Du fängst niemals an. Aber wenn jemand anfängt, dann beendest du es. Du bist der, der es beendet, egal was es kostet. Du wirst einmal Alpha sein.»
+- **Strafen:** Er bestraft jeden Regelverstoss von William brutal, damit William überlebt. Er sieht, dass sein Sohn mehr Potenzial hat als er selbst (Spielerfestlegung 15.12.2026).
 - Er ist stolz darauf, dass William auf der Flucht einen seiner Onkel getötet hat.
 - Er erkennt William auch am Geruch als sein Blut, sobald die Tarnung (magische Fasern) nicht mehr wirkt; die Kiste aus dem Schliessfach ist der zusätzliche Beweis.
 - Er versteht sofort, dass William ihn in grosse Gefahr bringt (Liliths Familie, der Rat), und entscheidet trotzdem sofort: Das ist sein Blut.
@@ -24,7 +25,7 @@ OFFEN
 ## 4. Beziehungen
 - **Lilith:** die Liebe seines Lebens, seine Gefährtin. Nach ihr hat er nie wieder jemanden geliebt, nie geheiratet, sich nie gepaart, keine Kinder.
 - **William:** Zu erfahren, dass er einen Sohn hat, ist für ihn eine riesige Erleichterung und das grösste Geschenk. Er hält William inkognito, solange er kann: Nach aussen ist er sein Onkel bzw. ein entfernter Verwandter, bei dem William lebt, um die Akademie zu besuchen. Er schickt William auf die Akademie und kleidet ihn standesgemäss ein.
-- **Selena:** Der Hohe Rat will eine politische Ehe mit ihr erzwingen, damit Magnus Nachkommen zeugt. Magnus hat eingewilligt, weil er weiss, dass er Welpen für seine Dynastie braucht, will aber eigentlich überhaupt nicht heiraten. Mit dem Rat ist schon alles geregelt; die Vermählung steht kurz bevor, als William auftaucht.
+- **Selena:** Sie leben nicht zusammen; eine Beziehung im eigentlichen Sinn gibt es nicht. Der Hohe Rat will eine politische Ehe mit ihr erzwingen, damit Magnus Nachkommen zeugt. Magnus hat eingewilligt, weil er weiss, dass er Welpen für seine Dynastie braucht, will aber eigentlich überhaupt nicht heiraten. Mit dem Rat ist schon alles geregelt; die Vermählung steht kurz bevor, als William auftaucht.
 - **Hoher Rat:** drängt ihn zu Nachkommen. Weiteres OFFEN.
 
 ## 5. Sprache und Körper

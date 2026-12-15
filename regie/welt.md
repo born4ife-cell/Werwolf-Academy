@@ -43,6 +43,11 @@ Was nur die Spielleitung wissen darf (wer lügt, wer zur Gegenseite gehört, was
 
 ### Allgemeine Regeln (Spielerfestlegung 15.12.2026)
 - **Eine brutale, animalische Welt** (Spielerfestlegung 15.12.2026): Der Wolf in den Wölfen ist sehr dominant. Es gilt das Recht des Stärkeren; Schwache werden verstossen. Einen Wolf zu töten, der dich herausfordert, ist normal. Wer zu schwach ist, hat es in den Augen der Wölfe verdient.
+- **Übermenschliche Kräfte** (Spielerfestlegung 15.12.2026): Wölfe sind deutlich stärker und gewandter als Menschen. William kann zum Beispiel ohne Probleme vier Meter in die Tiefe springen und kontrolliert landen. Die Kraft sitzt im Körper der Wölfe.
+- **Der Mond ruft alle Wölfe:** Bei Vollmond ist hormonell viel los, es geht wild zu und her, die Aggressionsbereitschaft steigt (bei allen Wölfen, unabhängig von der Mondmacht der Blacks).
+- **Aggression und Dominanz sind gewollt.** Dem Alpha aber gilt **absolute, bedingungslose Loyalität**, ebenso den Welpen des eigenen Alphas.
+- **Wer Alpha wird:** Nicht der Erstgeborene, sondern der **stärkste Welpe**. Ein Alpha kann jederzeit zum **Blutkampf** herausgefordert werden; er muss annehmen und vor dem ganzen Rudel auf Leben und Tod kämpfen.
+- **Alpha-Welpen haben einen einzigartigen Rudelgeruch**, an dem man sie erkennt.
 - **Einmal im Leben:** Wölfe sind sehr loyal und paaren sich in der Regel einmal im Leben. Zerbricht die Partnerschaft, bleiben sie allein; für Alphas ist das normal. Der Partner heisst **Gefährte / Gefährtin**.
 - **Magie verrät:** Wer seine magische Gabe benutzt, leuchtet in der Welt der Wölfe wie ein Leuchtfeuer und kann gerochen und gefunden werden (auch durch Tarnung hindurch, wie bei William).
 - **Magische Fasern:** Kleidung mit eingewobenen magischen Fasern kann den Wolfsgeruch unterdrücken.
