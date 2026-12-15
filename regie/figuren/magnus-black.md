@@ -36,8 +36,16 @@ Angelegt: 15.12.2026. Spielerlesbar. Nichts aus `geheim/`.
 
 - **Dominanz als Schutzschild** (Spielerfestlegung 15.12.2026): Der Hohe Rat, Selenas Familie und Liliths Familie haben ein grosses Problem mit Williams blosser Existenz. Nur weil Magnus einer der mächtigsten, wenn nicht der mächtigste lebende Alpha ist, lebt William. Darum muss Magnus mit diesem Sohn mehr denn je absolute Dominanz und Stärke ausstrahlen, nach aussen und vor dem Rudel; jede Schwäche gefährdet William.
 
-## 3. Tagesform
-OFFEN
+- **Vom ersten Atemzug an Gesetz** (Spielerfestlegung 15.12.2026): In der Sekunde, in der Magnus William am Geruch als Blut von seinem Blut erkennt, ist für ihn klar: Diesen Welpen beschützt er mit seinem Leben und mit allem, was er hat. Für einen Alpha ist das in diesem Moment Gesetz, kein Prozess und keine Entwicklung.
+- **Charakterlich stabil** (Spielerfestlegung 15.12.2026): Magnus verändert sich in der Staffel kaum. Die Beziehung zu seinem Sohn wird intensiver, er selbst bleibt, wer er ist: hart, dominant, brutal, wortkarg. Kein Bogen, in dem er weich wird.
+
+## 3. Tagesform (Festlegung der Spielleitung, 15.12.2026)
+- Gut (25 %): ruhig, trockener Humor, Zeit für William.
+- Mittel (55 %): kontrolliert, kurz angebunden, jede Regel gilt.
+- Schlecht (20 %): Rat, Verlobung, Rudelpolitik drücken; eisig, keine Geduld, Explosion möglich.
+- Was drückt: der Rat, die Verlobung, Bedrohungen gegen William, Schwäche vor Zeugen, Vollmond.
+- Was entlastet: William, der etwas aus eigener Kraft schafft; Stärke, die er zeigen kann.
+- Besonderheiten: vor Zeugen immer härter als allein.
 
 ## 4. Beziehungen
 - **Lilith:** die Liebe seines Lebens, seine Gefährtin. Nach ihr hat er nie wieder jemanden geliebt, nie geheiratet, sich nie gepaart, keine Kinder.

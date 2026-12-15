@@ -3,7 +3,8 @@
 Angelegt: 15.12.2026. Spielerlesbar.
 
 ## 1. Kern
-- Name: Riley. Nachname, Alter, Aussehen: beim ersten Auftritt (Kanon).
+- Name: Riley Marchetti (Festlegung der Spielleitung, 15.12.2026). Alter 15. Aussehen: Bildvorschlag `bildauftraege/riley.md`; Kanon beim ersten Auftritt oder mit Bild.
+- Tagesform: gut 55 %, mittel 35 %, schlecht 10 %. Was drückt: Geldsorgen, Ärger mit Lieferanten, Rangdruck. Was entlastet: ein gutes Geschäft, Lachen, Publikum.
 - Jungwolf an der Akademie, in Williams Jahrgang. Williams erster Freund dort.
 - **Rudel: die Blacks**, also Magnus' Rudel. Darum Magnus gegenüber loyal (absolute Loyalität zum Alpha), was für William Segen und Gefahr zugleich ist.
 

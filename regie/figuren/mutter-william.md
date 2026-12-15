@@ -5,7 +5,8 @@ Angelegt: 15.12.2026. Spielerlesbar. Name: **Lilith**. Den Nachnamen hat sie Wil
 ## 1. Kern
 - Herkunft: Elite; ihr Rudel gehört zu den reichsten, die es gibt.
 - Können: hervorragende Kämpferin, dazu viele andere Fähigkeiten.
-- Blutlinie: die Linie der Mimik (Name OFFEN); Kreuzungsverbot mit den Blacks.
+- **Nachname, Rudel und Blutlinie: Morvan** (Festlegung der Spielleitung, 15.12.2026). Vollständiger Name: Lilith Morvan.
+- Blutlinie: die Linie der Mimik (Morvan); Kreuzungsverbot mit den Blacks.
 - Gaben: Mimik; dazu die seltene Gabe, **Menschen zu mimiken** (Tarnung als Mensch, kein Wolf riecht sie).
 - Familie: mehrere Brüder (Anzahl OFFEN; grosse Familien und Mehrlinge sind bei Wölfen normal).
 - **Tot.** Von ihren Brüdern getötet, als William etwa 15 oder 16 war; William sah es.

@@ -103,7 +103,7 @@ Was nur die Spielleitung wissen darf (wer lügt, wer zur Gegenseite gehört, was
 - Die Blacks herrschen dort, wo eine der grössten Akademien für junge Wölfe liegt.
 - **OFFEN:** Wie stark ist die Mondmacht zwischen Neumond und Vollmond (zunehmend, abnehmend)? Was kostet sie? Ab welchem Alter erwacht sie, und wie unkontrolliert ist sie bei Jungwölfen?
 
-### Blutlinie der Mutter (Name OFFEN; Spielerfestlegung 15.12.2026)
+### Blutlinie der Mutter: Morvan (Name von der Spielleitung festgelegt, 15.12.2026; Gaben: Spielerfestlegung 15.12.2026)
 - **Gabe: Mimik.** Sie können jede beliebige Fähigkeit kopieren, der sie begegnen; dazu müssen sie nur die Person berühren, die diese Fähigkeit gerade ausübt. Danach gehört ihnen die Fähigkeit.
 - **Kreuzungsverbot:** Zwischen der Blutlinie Black und dieser Blutlinie gilt ein Kreuzungsverbot des Hohen Rates.
 - **Seltene Gabe: Menschen mimiken** (Spielerfestlegung 15.12.2026). Wer sie hat, kann sich als Mensch tarnen, so dass kein Rudelmitglied, egal welchen Rudels, den Wolf in ihm riecht. In dieser Tarnung fesselt magisches Silber ihn nicht. Williams Mutter hatte diese Gabe, William hat sie auch.
@@ -206,6 +206,7 @@ Je eine Stammakte pro Figur mit Gewicht.
 - **Immer gelten die Grenzen der Spielleitung** (`regie/regie.md` D11): keine sexuellen Inhalte mit Minderjährigen, keine sexuelle Gewalt an Kindern; Gewalt direkt und unbequem, aber nicht genüsslich ausgemalt; keine echten Anleitungen.
 
 ## W10. Staffel
+**Festgelegt (Spielerfestlegung 15.12.2026): Plotgetrieben.** Das Spiel ist stark vom Plot getrieben. Im Kern geht es darum, wie William sich in der neuen Welt behauptet, sich positioniert und wachsen muss. Die Vater-Sohn-Beziehung ist das Herz, aber nicht der Motor: Magnus steht vom ersten Moment an fest zu seinem Welpen (Stammakte Magnus); die Spannung kommt aus der Welt, den Rudeln, dem Rat, der Akademie und daraus, was William aus sich macht.
 **Festgelegt (Spielerfestlegung 15.12.2026): Williams Herkunft wird bekannt**, eher früher als später, irgendwo im **ersten Viertel** der Staffel (etwa bis Kapitel 7 oder 8). Ob Magnus es bewusst offenlegt, ob William sich verrät oder ob das Rudel seiner Mutter ihn findet, entscheidet die Spielleitung geheim (Fixpunkt in `geheim/hauptstrang.md`, D). Die Tarnung als Neffe trägt also nur den Anfang.
 **Festgelegt (Spielerfestlegung 15.12.2026): Erste Szene.** William klettert ins Anwesen von Magnus Black. Er trägt die Kleidung mit den magischen Fasern, die seinen Wolfsgeruch unterdrücken; Magnus hält ihn im ersten Moment für einen Menschen. Magnus stellt ihn. Dass jemand in dieses Anwesen eindringt, ist wahrscheinlich noch nie vorgekommen. William hat nur seinen Rucksack dabei.
 **Festgelegt (Spielerfestlegung 15.12.2026): Umfang.** Etwa **30 Kapitel**. Jedes Kapitel ist eine Sitzung und darf das Kontextfenster von etwa 1 Million Tokens ausschöpfen (`.claude/settings.json`; nie über eine Verdichtung hinweg spielen). Davon ist nur ein Teil Spieltext; der Rest sind Regie, Dateien und Agents. Richtwert für den Spieltext: etwa 10'000 bis 15'000 Wörter pro Kapitel, also rund 300'000 bis 450'000 Wörter für die Staffel.

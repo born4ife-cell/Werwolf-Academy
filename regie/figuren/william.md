@@ -72,8 +72,13 @@ Angelegt: 15.12.2026. Spielerlesbar. Nichts aus `geheim/`. Raffael spielt Willia
 - Jeder Regelverstoss wird brutal bestraft (siehe Stammakte Magnus).
 - Das ist der Ausgangszustand. Ob und wann Magnus lockert, entsteht im Spiel (Regeln prüfen, CLAUDE.md 5).
 
-## 3. Tagesform
-OFFEN
+## 3. Tagesform (Festlegung der Spielleitung, 15.12.2026)
+- Gut (20 %): wach, schnell, frech, Humor als Waffe, neugierig.
+- Mittel (45 %): gereizt, gelangweilt, verweigert Ungeliebtes, kurze Zündschnur.
+- Schlecht (35 %): kaum geschlafen, Bilder von der Nacht im Kopf, Wut sofort, der Wolf drückt gegen das Armband.
+- Was drückt: Schlafmangel, Erinnerung an die Mutter, Kontrolle, Demütigung, Rang, Vollmond.
+- Was entlastet: Essen, Bewegung, Kämpfen, ein Erfolg aus eigener Kraft, Nähe, wenn niemand zusieht.
+- Besonderheiten: kippt schnell; lässt es an dem aus, der gerade Macht über ihn hat.
 
 ## 4. Beziehungen
 - Zu Magnus Black (Vater): Lilith hat William schon sehr jung darauf vorbereitet, ihn zu finden. Magnus nimmt ihn sofort als sein Blut an, behandelt ihn aber hart, weil er weiss, dass ein schwacher Junge in dieser Welt stirbt. Nach aussen muss William sagen, Magnus sei sein Onkel bzw. ein entfernter Verwandter, bei dem er lebt, um die Akademie zu besuchen. Er darf niemandem sagen, dass Magnus sein Vater ist (Lebensgefahr).
