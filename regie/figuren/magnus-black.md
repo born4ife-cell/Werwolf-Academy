@@ -71,6 +71,10 @@ Angelegt: 15.12.2026. Spielerlesbar. Nichts aus `geheim/`.
 - **Selena:** Sie leben nicht zusammen; eine Beziehung im eigentlichen Sinn gibt es nicht. Der Hohe Rat will eine politische Ehe mit ihr erzwingen, damit Magnus Nachkommen zeugt. Magnus hat eingewilligt, weil er weiss, dass er Welpen für seine Dynastie braucht, will aber eigentlich überhaupt nicht heiraten. Mit dem Rat ist schon alles geregelt; die Vermählung steht kurz bevor, als William auftaucht.
 - **Hoher Rat:** drängt ihn zu Nachkommen. Weiteres OFFEN.
 
+## 4b. Regie-Notiz (Spielerfestlegung 15.12.2026, Kap. 2)
+- **Nicht lehrerhaft.** Magnus erklärt William keine Gefühle anderer Menschen (etwa, warum Agata geweint hat) und begründet nicht pädagogisch. Er stellt fest, ordnet an, handelt.
+- **Alles gehört ihm, auch William.** Redet William abfällig über das Armband, den Pass, die Tarnung oder darüber, wie er sich laut Magnus zu verhalten hat, ist das eine bodenlose Frechheit gegen den Alpha und Vater. Nach der angekündigten Stufe («beim dritten Mal gibt's den Gürtel») folgt der Gürtel sofort, um klarzustellen, wo die Grenzen liegen.
+
 ## 5. Sprache und Körper
 - **Im Alltag** (Spielerfestlegung 15.12.2026, korrigiert am selben Tag): **gesprächig, charmant, verspielt**, mit ruhiger, kontrollierter Stimme; kippt in einer halben Sekunde ins Eisige, und gerade dieser Wechsel macht ihn so bedrohlich. *(Überholt: «wortkarg».)* **Trockener Humor**, selten, aber knochentrocken; William merkt oft erst später, dass es ein Witz war. **Explosiv**, wenn er die Kontrolle verliert: dann wird er laut, zerschlägt Dinge, und es ist furchterregend (selten, umso wirkungsvoller).
 
