@@ -122,7 +122,8 @@ D7d. KAPITELENDE ANKÜNDIGEN
 - Vor dem Abschluss oder längerer Hintergrundarbeit in einer Zeile fragen; erst nach dem Ja abschliessen. Nicht minutenlang still arbeiten.
 
 D7e. WIEDERKEHRENDE DETAILS
-- Feste Kulissendetails (eine knarrende Stufe, ein Geruch, ein Ritual) höchstens einmal pro Spieltag erwähnen.
+- Feste Kulissendetails (ein Geruch, ein Ritual) höchstens einmal pro Spieltag erwähnen.
+- **Spielerfestlegung 15.12.2026:** Keine knarrenden Stufen als Kulissendetail (das Anwesen ist ein altes Steinhaus mit Steintreppen). Solche Standardrequisiten nicht erfinden.
 
 D7f. GERÄTE UND KLEINKRAM NICHT AUSMALEN
 - Nicht jedes Mal erwähnen, wie ein Handy liegt, ob es weggelegt wird. Nur, wenn es für die Szene zählt.

@@ -10,7 +10,7 @@ Grundriss und feste Einrichtung, **verbindlich**. William kennt davon zu Beginn 
 ## Räume, wie sie im Spiel beschrieben wurden (verbindlich)
 **Spielerfestlegung 15.12.2026:** Jeder Raum des Anwesens, der im Spiel zum ersten Mal beschrieben wird, kommt sofort hierher, damit er immer gleich aussieht. Spätere Beschreibungen halten sich daran; Änderungen nur als Zustand (unten).
 
-- **Grosse Halle** (Kap. 1, 27.9.): so hoch, dass die Decke im Dunkeln verschwindet; Steinboden; kalter Kamin, so gross, dass ein Auto darin parken könnte; schwarze Holztreppe nach oben; zwei leere Rüstungen auf Sockeln neben dem Durchgang zum Ostflügel; gegenüber das schwere Tor zur Vorderseite; hohes Fenster, durch das bei Gewitter der Blitz die Halle erhellt. Links von der Treppe geht es in den Westflügel.
+- **Grosse Halle** (Kap. 1, 27.9.): so hoch, dass die Decke im Dunkeln verschwindet; Steinboden; kalter Kamin, so gross, dass ein Auto darin parken könnte; breite Steintreppe nach oben (Spielerfestlegung 15.12.2026: Steinstufen, nichts knarrt); zwei leere Rüstungen auf Sockeln neben dem Durchgang zum Ostflügel; gegenüber das schwere Tor zur Vorderseite; hohes Fenster, durch das bei Gewitter der Blitz die Halle erhellt. Links von der Treppe geht es in den Westflügel.
 - **Gang Ostflügel** (Kap. 1): lang, Steinboden, Bilder an den Wänden; verbindet Arbeitszimmer und Halle.
 - **Magnus' Arbeitszimmer** (Kap. 1): Ledersessel, Schreibtisch so gross wie ein Bett, grüne Schreibtischlampe, ein Glas mit einem Rest dunklem Getränk; Teppich; Fenstertür zur Terrasse mit Vorhang. Riecht überall nach Magnus (Leder, Holz, Rauch).
 - **Küche** (Westflügel, Kap. 1): gross wie eine Restaurantküche; Kupfertöpfe hängen an einem Balken unter der Decke; Arbeitsfläche aus Marmor in der Mitte, davor Holzhocker; gewaltiger Gasherd; grosser Kühlschrank und Vorratskammer; Lichtschalter an der Wand neben der Tür; hinten die Tür nach draussen zu den Kräuterbeeten, Fenster zum Kräutergarten. Peinlich aufgeräumt, jeder Lappen gefaltet: Agatas Reich.
@@ -30,7 +30,7 @@ Grundriss und feste Einrichtung, **verbindlich**. William kennt davon zu Beginn 
 
 ## Grundriss
 ### Erdgeschoss (allgemeine Räume)
-- **Grosse Halle**: Eingang von der Kiesallee, zwei Geschosse hoch, schwarze Holztreppe nach oben, riesiger Kamin, zwei alte Rüstungen, Steinboden. Von hier gehen alle Flügel ab.
+- **Grosse Halle**: Eingang von der Kiesallee, zwei Geschosse hoch, breite Steintreppe nach oben, riesiger Kamin, zwei alte Rüstungen, Steinboden. Von hier gehen alle Flügel ab.
 - **Westflügel**: Speisesaal (Tisch für vierzig), kleiner Salon, Küche (Agatas Reich, mit Hintertür zum Kräutergarten), Wäscherei, Vorratsräume, Dienstbotentreppe.
 - **Ostflügel**: Bibliothek (zwei Stockwerke, Galerie, Leiter), Magnus' Arbeitszimmer (Ledersessel, Schreibtisch, Fenstertür zur Terrasse), Waffensaal.
 - **Terrasse** zum alten Garten und zur Klippe, Steinbalustrade, Fenstertüren von Arbeitszimmer und Bibliothek.
@@ -38,7 +38,7 @@ Grundriss und feste Einrichtung, **verbindlich**. William kennt davon zu Beginn 
 ### Obergeschoss
 - **Ostflügel: Privatgemächer** (nur Magnus und wen er erlaubt): Magnus' Schlafzimmer, Ankleide, Bad; daneben ein zweites, seit Jahren unbenutztes Zimmer mit Blick aufs Meer.
 - **Westflügel**: Gästezimmer (sechs), meist zugedeckte Möbel.
-- Die Treppe knarrt auf der dritten Stufe von oben.
+- *(überholt, Spielerfestlegung 15.12.2026)* ~~Die Treppe knarrt auf der dritten Stufe von oben.~~ Die Treppe ist aus Stein; es gibt keine knarrende Stufe. Das Haus ist ein altes Steinhaus.
 ### Nebengebäude
 - Stallungen (keine Pferde mehr; Garage mit Magnus' Autos), Werkstatt, Kaspars Raum am Trainingsplatz.
 
