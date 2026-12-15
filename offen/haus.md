@@ -40,6 +40,6 @@ Grundriss und feste Einrichtung, **verbindlich**. William kennt davon zu Beginn 
 - WLAN im ganzen Haupthaus («ANW-BLK», Passwort nur Magnus und Dario). Mobilfunk gut, ausser im Keller.
 
 ## Aktueller Zustand, verbindlich
-- Sa 27.9., ca. 23:59: **Küche: feiner Riss in der Kante der Marmorarbeitsfläche** (wo William sie gepackt hat, vor dem Hocker). Hocker ein Stück nach hinten gerutscht.
+- Sa 27.9., ca. 23:59: **Küche: feiner Riss in der Kante der Marmorarbeitsfläche** (wo William sie gepackt hat, vor dem Hocker). Hocker ein Stück nach hinten gerutscht. Williams nasser schwarzer Hoodie liegt über dem Hocker (ab 00:10).
 - Sa 27.9., ca. 23:55: Magnus und William in der Küche, Licht an. Auf dem Herd wärmt ein Eintopf (Fleisch und Bohnen, von Agata). Auf der Arbeitsfläche: Brett mit Brot, Käse, Schinken, Oliven, Krug Wasser, Glas Milch. Der Kasten (offen) und der Ring sind bei Magnus. Fenstertür des Arbeitszimmers steht noch offen, Lampe brennt; nasse Spuren auf Teppich und Steinboden vom Arbeitszimmer bis zur Halle.
 - *(überholt)* - Sa 27.9., 23:35: Gewitter, Regen. Haus dunkel, nur das Arbeitszimmer im Ostflügel ist erleuchtet, die Fenstertür zur Terrasse steht offen. Alle Angestellten sind nach Hause gegangen.
