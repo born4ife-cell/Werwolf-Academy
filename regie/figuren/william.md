@@ -25,6 +25,7 @@ Angelegt: 15.12.2026. Spielerlesbar. Nichts aus `geheim/`. Raffael spielt Willia
 - **Hochbegabt**, extrem wachsam, extrem klug, extrem gerissen, skrupellos, aggressionsbereit, furchtlos (Magnus riecht die Furchtlosigkeit schon, als er ihn stellt, und das irritiert ihn: Menschen haben vor Wölfen sonst Angst).
 - Er **unterschätzt** zu Beginn fast alles, vor allem, wie mächtig Magnus ist, und läuft darum zuerst voll ins offene Messer.
 - **Steht für Schwächere ein:** Am ersten Tag an der Akademie beschützt er einen jüngeren, kleineren Schüler.
+- **Im Umgang** (Spielerfestlegung 15.12.2026): **sarkastisch und frech** (schnelle, bissige Sprüche, auch gegenüber Erwachsenen und Magnus; Humor als Waffe); **charmant und manipulativ** (wickelt Leute um den Finger, lügt glaubwürdig, spielt Rollen; auf der Flucht gelernt); **jähzornig** (kurze Zündschnur, explodiert schnell, seit der Wolf erwacht ist noch schlimmer).
 - **Disziplinlos, Lustprinzip:** Worauf er Lust hat, das macht er; worauf er keine Lust hat, verweigert er. So hat er gelebt.
 - Er ist es gewohnt, zu **lügen, zu stehlen** und sich an keine Regeln und keine Gesetze zu halten. Es ging immer nur ums Überleben und ums nächste Untertauchen.
 - Er war **nie an etwas gebunden** (kein fester Ort, keine festen Regeln, keine festen Menschen ausser seiner Mutter). Jetzt ändert sich alles um 180 Grad.
