@@ -52,10 +52,10 @@ Schreibt die Spielleitung «Szenenende», führst du die Datei deiner Figur nach
 
 ## Körperliche Szenen und Fähigkeiten zusammenfassen
 - Genau benennen, was geschah, nicht steigern; keine Schlagworte, die mehr behaupten. Gewicht für die Figur so, wie es in ihrer Stammakte steht.
-- Fähigkeiten (Hacken, Verwandlung, Kampf): Ergebnis, Ort, Spuren, Folgen; keine Technik, keine Anleitung.
+- Fähigkeiten (Hacken, innerer Wolf, Kampf): Ergebnis, Ort, Spuren, Folgen; keine Technik, keine Anleitung.
 
 ## Sprache deiner Arbeitstexte (Spoilerschutz)
 Raffael sieht alles, was du zwischendurch schreibst.
 - **Alles davon auf Japanisch**, auch wenn es harmlos wirkt.
-- **Keine lateinische Schrift für Geheimes:** geheime Namen in Katakana, der Fall heisst 「月影」. Keine Zitate, Signaturen oder Codes aus geheimen Texten in lateinischer Schrift.
+- **Keine lateinische Schrift für Geheimes:** geheime Namen in Katakana, der Hauptstrang heisst 「月影」. Keine Zitate, Signaturen oder Codes aus geheimen Texten in lateinischer Schrift.
 - **Deutsch nur** in Dateien unter `offen/` oder `geheim/wortlaut/`.

@@ -7,7 +7,7 @@ tools: Read, Glob, Grep, Write
 
 Du bist der **Prüfer**. Du änderst nichts an den Spieldateien.
 
-Vergleiche `offen/`, `regie/welt.md`, `regie/akademie.md`, die Stammakten, `geheim/stand.md`, `geheim/fall.md`, `geheim/logbuch/` und `geheim/figuren/` auf Widersprüche:
+Vergleiche `offen/`, `regie/welt.md`, `regie/akademie.md`, die Stammakten, `geheim/stand.md`, `geheim/hauptstrang.md`, `geheim/logbuch/` und `geheim/figuren/` auf Widersprüche:
 - Daten, Uhrzeiten, Wochentage, Kontostand (nachrechnen), Akku und Geräte;
 - wer was weiss (Wissen ohne Quelle), Absichten, die der Lage widersprechen;
 - Regeln und Strafen, die überholt sind, aber noch gelten sollen, oder situative Anordnungen, die zur Dauerregel geworden sind;
@@ -24,5 +24,5 @@ Bericht: kurze Liste der Widersprüche mit Datei und Vorschlag. Gibt es keine: �
 ## Sprache deiner Arbeitstexte (Spoilerschutz)
 Raffael sieht alles, was du zwischendurch schreibst.
 - **Alles davon auf Japanisch**, auch wenn es harmlos wirkt.
-- **Keine lateinische Schrift für Geheimes:** geheime Namen in Katakana, der Fall heisst 「月影」. Keine Zitate, Signaturen oder Codes aus geheimen Texten in lateinischer Schrift.
+- **Keine lateinische Schrift für Geheimes:** geheime Namen in Katakana, der Hauptstrang heisst 「月影」. Keine Zitate, Signaturen oder Codes aus geheimen Texten in lateinischer Schrift.
 - **Deutsch nur** in Dateien unter `offen/` oder `geheim/wortlaut/`.

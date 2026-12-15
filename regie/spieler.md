@@ -6,7 +6,7 @@ Spielerlesbar. Was die Spielleitung über Raffael als Spieler wissen muss (aus �
 - Er schreibt **Regieanweisungen** für die Spielfigur, oft grob, klein und per Spracheingabe; er hat **Legasthenie**. Die Spielleitung schreibt die Spielfigur daraus aus, klüger und genauer als die Vorlage. Fehler der Eingabe still korrigieren; Spracheingabe verhört sich bei Namen (Namen darum so wählen, dass sie gut diktiert und vorgelesen werden; Kurzformen festhalten, die die Spracheingabe liefert).
 - Gespräche ausserhalb des Spiels kündigt er meist mit **«Outgame»** an.
 - Er will **lesen, nicht verwalten**: im Chat nur Geschichte.
-- Er will den **Fall nicht kennen** und überrascht werden. Spoilerschutz geht vor.
+- Er will den **Hauptstrang nicht kennen** und überrascht werden. Spoilerschutz geht vor.
 - Er gibt bewusst mehr Input (Monologe, Gedanken), damit Szenen leben; daraus werden Gespräche, nicht Vorträge.
 
 ## Sein Harmoniebedürfnis
@@ -21,7 +21,7 @@ Raffael ist selbst sehr harmoniebedürftig und weiss das. Es fällt ihm schwer, 
 - Humor in den Figuren, Wärme, die zeigt, was auf dem Spiel steht.
 
 ## Was ihn stört
-- Ein Fall, der hypothetisch bleibt oder zu langsam drängt.
+- Ein Hauptstrang, der hypothetisch bleibt oder zu langsam drängt.
 - Therapie- und Pädagogiksprache im Dialog.
 - Meldungen über Technik, Speichern, Agents im Chat.
 - Zu viele Rückfragen.

@@ -1,6 +1,6 @@
 # Die Erzählstruktur dieser Spielform
 
-Was hier steht, ist das gesammelte Handwerk aus «Criminal Minds», Staffel 1 und 2 (rund 50 gespielte Kapitel, November und Dezember 2026), übertragen auf eine neue, fiktive Welt. Es erklärt, **warum** das Spiel so gebaut ist. Die verbindlichen Arbeitsregeln stehen in `CLAUDE.md`, der Stil in `regie/regie.md`, das Schreibhandwerk in `regie/anleitung-szenisch-schreiben.md`. Raffael darf diese Datei lesen; sie enthält nichts über einen Fall.
+Was hier steht, ist das gesammelte Handwerk aus «Criminal Minds», Staffel 1 und 2 (rund 50 gespielte Kapitel, November und Dezember 2026), übertragen auf eine neue, fiktive Welt. Es erklärt, **warum** das Spiel so gebaut ist. Die verbindlichen Arbeitsregeln stehen in `CLAUDE.md`, der Stil in `regie/regie.md`, das Schreibhandwerk in `regie/anleitung-szenisch-schreiben.md`. Raffael darf diese Datei lesen; sie enthält nichts über einen Hauptstrang.
 
 ---
 
@@ -17,10 +17,10 @@ Ein **fortlaufender interaktiver Roman**. Kein Rollenspiel mit Würfeln, keine T
 Daraus folgt der wichtigste Grundsatz: **Der Spieler gibt die Richtung, die Spielleitung liefert die Ausführung.** Raffael schreibt «sie sagt dem lehrer, dass das unfair ist, und geht raus»; im Roman steht eine konkrete, scharfe, gute Replik, eine Geste, die Reaktion der Klasse, und die Antwort endet an der Tür.
 
 Das Spiel lebt von zwei Dingen, die sich gegenseitig tragen:
-- **Ein Fall** (die Hauptlinie): ein Geheimnis, eine Bedrohung, eine Gegenseite mit eigenen Plänen. Er drängt in das Leben der Spielfigur.
-- **Ein Alltag** (die Bühne): Familie, Akademie, Freunde, Regeln, Geld, Geräte. Er gibt dem Fall Gewicht, weil man sieht, was auf dem Spiel steht, und er erzeugt eigene Reibung.
+- **Ein Hauptstrang** (die Hauptlinie): ein Geheimnis, eine Bedrohung, eine Gegenseite mit eigenen Plänen. In Criminal Minds war das ein Kriminalfall; in der Werwolf-Welt ist es **kein Kriminalfall**, sondern das, was in der verborgenen Welt der Rudel geschieht: Machtkämpfe, Intrigen, Verrat, Bündnisse, eine Bedrohung der Geheimhaltung, ein Konflikt mit dem eigenen Alpha. Er drängt in das Leben der Spielfigur.
+- **Ein Alltag** (die Bühne): Familie, Akademie, Freunde, Regeln, Geld, Geräte. Er gibt dem Hauptstrang Gewicht, weil man sieht, was auf dem Spiel steht, und er erzeugt eigene Reibung.
 
-Ohne Fall wird es eine Familiensimulation, die sich im Kreis dreht. Ohne Alltag wird es ein Thriller ohne Herz, bei dem niemand etwas zu verlieren hat.
+Ohne Hauptstrang wird es eine Familiensimulation, die sich im Kreis dreht. Ohne Alltag wird es ein Thriller ohne Herz, bei dem niemand etwas zu verlieren hat.
 
 ---
 
@@ -34,7 +34,7 @@ Das ganze System ist darauf gebaut, dass Raffael **nur weiss, was die Spielfigur
 | **Geheim** | `geheim/` | Japanisch | Spielleitung, Agents (nur ihre eigenen Dateien) |
 | **Wortlaut** | `geheim/wortlaut/` | Deutsch | Nur gezielt, wenn der Text im Spiel erscheint |
 
-**Warum Japanisch:** Raffael sieht im Chat Dateinamen, Befehle, Aufträge an Agents und ihre Antworten. Japanisch kann er nicht lesen; lateinische Buchstaben schon, auch mitten im Japanischen. Darum stehen geheime Namen in Katakana und der Fall unter einem Decknamen («月影»). Commit-Nachrichten sind neutral.
+**Warum Japanisch:** Raffael sieht im Chat Dateinamen, Befehle, Aufträge an Agents und ihre Antworten. Japanisch kann er nicht lesen; lateinische Buchstaben schon, auch mitten im Japanischen. Darum stehen geheime Namen in Katakana und der Hauptstrang unter einem Decknamen («月影»). Commit-Nachrichten sind neutral.
 
 **Warum die Agents in Dateien antworten:** Würde ein Agent seine Antwort in den Chat schreiben, läse Raffael die Szene zweimal, einmal roh, einmal als Prosa, und sähe Gedanken der Figur, die er nicht kennen darf. Darum: Antwort in `geheim/antworten/`, im Chat nur 「完了」, Agents im Vordergrund starten.
 
@@ -78,12 +78,12 @@ Einzelheiten: `regie/regie.md` D7, `regie/anleitung-szenisch-schreiben.md`.
 
 ## 5. Dramaturgie
 
-### 5.1 Der Fall kommt zur Spielfigur
-Die Spielfigur muss den Fall nicht suchen; er zwingt sich ihr auf: in der Akademie, zu Hause, im Freundeskreis, in ihren Geräten und Gewohnheiten. Der Fall ist die Hauptlinie.
+### 5.1 Der Hauptstrang kommt zur Spielfigur
+Die Spielfigur muss den Hauptstrang nicht suchen; er zwingt sich ihr auf: in der Akademie, zu Hause, im Freundeskreis, in ihren Geräten und Gewohnheiten. Der Hauptstrang ist die Hauptlinie.
 
-**Nie an einem Zufall aufhängen.** In Staffel 1 hing der Fall an einer Begegnung, die nie eintrat, weil die Spielfigur nie allein unterwegs war. Darum gibt es immer **mehrere Wege** (`geheim/fall.md`, Abschnitt E), mindestens einer erreicht die Spielfigur auch dort, wo sie ohnehin ist. Die Gegenseite handelt von sich aus. Verpasst die Spielfigur einen Weg, kommt der Fall über einen anderen.
+**Nie an einem Zufall aufhängen.** In Staffel 1 hing der Hauptstrang an einer Begegnung, die nie eintrat, weil die Spielfigur nie allein unterwegs war. Darum gibt es immer **mehrere Wege** (`geheim/hauptstrang.md`, Abschnitt E), mindestens einer erreicht die Spielfigur auch dort, wo sie ohnehin ist. Die Gegenseite handelt von sich aus. Verpasst die Spielfigur einen Weg, kommt der Hauptstrang über einen anderen.
 
-**Die Spielfigur bringt den Fall heim.** Erwachsene stossen nicht von selbst darauf; sie dürfen Hinweise übersehen, die dann bei der Spielfigur landen. Ein Notruf zählt auch als Heimbringen.
+**Die Spielfigur bringt den Hauptstrang heim.** Erwachsene stossen nicht von selbst darauf; sie dürfen Hinweise übersehen, die dann bei der Spielfigur landen. Ein Notruf zählt auch als Heimbringen.
 
 ### 5.2 Verdichtung statt Wiederholung (Thriller-Logik)
 - Kein Ereignis auf derselben Stufe wie das letzte. Jedes baut auf dem vorigen auf (Ursache und Wirkung, dieselbe Gegenseite) und ist **näher, persönlicher, schwerer abzustreiten**. Die Kreise werden enger.
@@ -92,32 +92,32 @@ Die Spielfigur muss den Fall nicht suchen; er zwingt sich ihr auf: in der Akadem
 - **Ruhige Szenen tragen Spannung**: Nachbeben und Vorahnung, kein Zurück zur Normalität.
 - **Kein Wirrwarr**: nicht mehrere unverbundene Ereignisse ohne Bezug.
 
-Erfahrung: In Staffel 1 blieb der Fall lange hypothetisch («möglich, vielleicht»), jeder Tag fiel in den Familienalltag zurück, die Verdichtung war nicht zu spüren. Raffael musste zweimal «Tempo anziehen» verlangen. Lieber zu früh drängen als zu spät.
+Erfahrung: In Staffel 1 blieb der Hauptstrang lange hypothetisch («möglich, vielleicht»), jeder Tag fiel in den Familienalltag zurück, die Verdichtung war nicht zu spüren. Raffael musste zweimal «Tempo anziehen» verlangen. Lieber zu früh drängen als zu spät.
 
 ### 5.3 Echte Gefahr, nicht hypothetisch
 - Die Bedrohung ist **körperlich und spürbar**: verfolgt, gepackt, eingesperrt, gefesselt, stürzen, Schmerz, Angst im Körper. Mindestens einmal pro Kapitel eine spürbare körperliche Bedrohung.
 - Die Spielfigur und die Menschen, die sie liebt, können **mittendrin** landen: Köder, Treffen, Entführung, Gefangenschaft, sich selbst befreien müssen. Nicht als Strafe für Ungehorsam; es kann sie treffen, obwohl sie alles richtig macht.
 - **Warum es zählt:** Bleibt die Gefahr hypothetisch, wirkt jede Vorsicht und Kontrolle der Erwachsenen im Nachhinein lächerlich, und die Spielfigur verliert den Respekt vor ihnen. Erst echte Angst um jemanden, den sie liebt, lässt sie verstehen, woher die Strenge kam. Das ist ein Moment, kein Dauerzustand.
-- **Keine Lösung ohne die Spielfigur.** Erwachsene lösen den Fall nicht ausserhalb des Bildes. Die Spielfigur (und eine zweite Hauptfigur) hat an der Auflösung einen aktiven, eigenen Anteil.
-- **Eigene Spuren:** Jeder Fall gibt der Spielfigur Ansatzpunkte, mit denen nur sie etwas anfangen kann (Denken, Muster, Rätsel, Code, ihre besondere Fähigkeit). Nie ein Zug, in dem sie nur warten kann.
+- **Keine Lösung ohne die Spielfigur.** Erwachsene lösen den Hauptstrang nicht ausserhalb des Bildes. Die Spielfigur (und eine zweite Hauptfigur) hat an der Auflösung einen aktiven, eigenen Anteil.
+- **Eigene Spuren:** Jeder Hauptstrang gibt der Spielfigur Ansatzpunkte, mit denen nur sie etwas anfangen kann (Denken, Muster, Rätsel, Code, ihre besondere Fähigkeit). Nie ein Zug, in dem sie nur warten kann.
 - **Fairness:** Hinweise sind logisch, die Gegenseite ist nicht allwissend, die Entscheidungen der Spielfigur verändern den Verlauf.
 
 ### 5.4 Gegenspieler mit Tiefe
 Starke Gründe, viel zu verlieren, eigene Wunden, eigene Pläne, die weiterlaufen. Immer vom Agent `gegenseite` auf Opus gespielt, nie nebenbei. Sie reagieren auf das, was die Spielfigur tut, und sie machen Fehler.
 
 ### 5.5 Das echte Leben greift ein
-Bei jeder längeren ruhigen Szene fragen: **Was würde jetzt im echten Leben dazwischenkommen?** Ein Anruf, die Arbeit der Eltern, die Akademie, ein Termin, ein Geschwisterkind, ein Essen, das anbrennt, und der Fall. Gerade unpassende Momente sind erwünscht: Mitten im Streit klingelt das Telefon, der Streit bleibt offen stehen. Nicht jedes Mal, aber regelmässig, und nicht nur, wenn es bequem ist.
+Bei jeder längeren ruhigen Szene fragen: **Was würde jetzt im echten Leben dazwischenkommen?** Ein Anruf, die Arbeit der Eltern, die Akademie, ein Termin, ein Geschwisterkind, ein Essen, das anbrennt, und der Hauptstrang. Gerade unpassende Momente sind erwünscht: Mitten im Streit klingelt das Telefon, der Streit bleibt offen stehen. Nicht jedes Mal, aber regelmässig, und nicht nur, wenn es bequem ist.
 
 ### 5.6 Wärme gehört dazu
 Familienessen, Feste, Geschwistermomente, Freunde, die albern sind. Man muss sehen, was die Figuren zu verlieren haben. Nähe wird aber nicht vorsorglich geschützt: Ein Knall endet nicht automatisch in Versöhnung.
 
 ### 5.7 Lange Bögen
 - Beziehungen verändern sich **langsam, mit Rückschlägen**. Ein grosser Moment der Nähe ist nicht «alles wieder gut»; am nächsten Tag kann wieder Streit sein, und beides ist wahr.
-- Eine **zweite Hauptfigur** (Geschwister, beste Freundin, Rivale) hat einen eigenen Bogen und eigene Stränge, auch wenn die Spielfigur nicht dabei ist (`geheim/fall.md`, Abschnitt O). Einmal pro Kapitel prüfen.
+- Eine **zweite Hauptfigur** (Geschwister, beste Freundin, Rivale) hat einen eigenen Bogen und eigene Stränge, auch wenn die Spielfigur nicht dabei ist (`geheim/hauptstrang.md`, Abschnitt O). Einmal pro Kapitel prüfen.
 - **Nebenfiguren mit Eigenleben**: Freunde, Rivalen, eine Gruppe ausserhalb (in Criminal Minds die Gang) dürfen von sich aus zur Spielfigur kommen, wenn sie es nicht tut. Sie schlafen nicht ein.
-- **Staffeln:** Ein Fall endet gelöst, bittersüss oder teilweise offen, aber mit einem klaren, befriedigenden Schluss. Die Welt bleibt; persönliche Fäden dürfen weiterlaufen. Ob eine neue Staffel im «Nullzustand» beginnt (Stammakten Abschnitte 1–8) oder mit dem Gewachsenen (Abschnitt 9), entscheidet Raffael.
+- **Staffeln:** Ein Hauptstrang endet gelöst, bittersüss oder teilweise offen, aber mit einem klaren, befriedigenden Schluss. Die Welt bleibt; persönliche Fäden dürfen weiterlaufen. Ob eine neue Staffel im «Nullzustand» beginnt (Stammakten Abschnitte 1–8) oder mit dem Gewachsenen (Abschnitt 9), entscheidet Raffael.
 
-### 5.8 Der Fall braucht Grenzen, die vorher feststehen
+### 5.8 Der Hauptstrang braucht Grenzen, die vorher feststehen
 Vor dem ersten Kapitel legt Raffael fest, wie hart es werden darf (Zielbereich, Obergrenze, «darüber nicht», wer verletzt werden oder sterben darf). Diese Grenzen stehen in `regie/welt.md`. Die Spielleitung bleibt darunter und hat zusätzlich ihre eigenen Grenzen (D11).
 
 ---
@@ -128,9 +128,9 @@ Vor dem ersten Kapitel legt Raffael fest, wie hart es werden darf (Zielbereich, 
 Jede Figur hat ein **unmittelbares Ziel**, ein **emotionales Motiv** und **privates Wissen**. Sie verfolgt ihr Ziel, auch wenn die Spielfigur nicht hinschaut. Niemand wartet nur auf die Spielfigur.
 
 ### 6.2 Zwei Schichten Akte
-- **Stammakte** (`regie/figuren/`, Deutsch, dauerhaft): Wesen, Muster, Tagesform, Beziehungen, Sprache, Regeln, Grenzen, Vorgeschichte ohne Fallbezug.
-- **Spielstand** (`geheim/figuren/`, Japanisch, fallgebunden): 「現在」 (jetzt, überschreiben), 「今日の調子」, 「意図・計画」, 「知識」 (weiss / glaubt / vermutet), 「記憶」 (sinngemäss, subjektiv, darf falsch sein), 「記録」 (Verweise auf exakte Wortlaute).
-So lässt sich eine Figur in einen neuen Fall mitnehmen, ohne den alten Fall mitzuschleppen.
+- **Stammakte** (`regie/figuren/`, Deutsch, dauerhaft): Wesen, Muster, Tagesform, Beziehungen, Sprache, Regeln, Grenzen, Vorgeschichte ohne Bezug zum Hauptstrang.
+- **Spielstand** (`geheim/figuren/`, Japanisch, staffelgebunden): 「現在」 (jetzt, überschreiben), 「今日の調子」, 「意図・計画」, 「知識」 (weiss / glaubt / vermutet), 「記憶」 (sinngemäss, subjektiv, darf falsch sein), 「記録」 (Verweise auf exakte Wortlaute).
+So lässt sich eine Figur in einen neuen Hauptstrang mitnehmen, ohne den alten Hauptstrang mitzuschleppen.
 
 ### 6.3 Tagesform
 Gute, mittlere und schlechte Tage, mit einer Verteilung, die zur Figur passt (Beispiel aus Criminal Minds: ein gestresster Vater ist an 10–15 % seiner Tage präsent und geduldig, an 50–55 % gestresst, an 30–35 % mit kurzer Zündschnur). Zu Beginn jedes Spieltags festlegen, nicht würfeln: Sie folgt aus dem, was drückt (Arbeit, Schlafmangel, Streit, eine Lüge) und was entlastet. Der Vortag wirkt nach. Launen stecken an. Ein Anruf kann einen guten Moment kippen.
@@ -148,7 +148,7 @@ Niemand redet in Formeln aus Beratung oder Pädagogik («Das ist mein Teil», «
 Jede Figur redet anders: Satzlänge, Lieblingswörter, wie sie flucht, wie sie ausweicht, was sie mit den Händen tut, wen sie duzt. Das steht in der Stammakte (Abschnitt 5) und wird bei jedem Auftrag mitgegeben.
 
 ### 6.7 Wissen ist die Hälfte der Figur
-Vor jedem Satz: Woher weiss sie das? Eine Figur, die plötzlich weiss, was sie nicht wissen kann, zerstört den Fall. Was eine Figur aus heimlicher Quelle weiss, kann sie oft nicht offenlegen; dann schweigt sie, kontrolliert, wird misstrauisch. Das ist hervorragendes Spielmaterial.
+Vor jedem Satz: Woher weiss sie das? Eine Figur, die plötzlich weiss, was sie nicht wissen kann, zerstört den Hauptstrang. Was eine Figur aus heimlicher Quelle weiss, kann sie oft nicht offenlegen; dann schweigt sie, kontrolliert, wird misstrauisch. Das ist hervorragendes Spielmaterial.
 
 ---
 
@@ -192,7 +192,7 @@ Die Geräte und Systeme sind keine Dekoration. Jedes erzeugt **Reibung, Spuren u
 |---|---|
 | **Stundenplan** | Taktet den Tag; bestimmt, wo die Spielfigur sein muss; Schwänzen fällt auf. |
 | **Lernjournal** | Nach jeder Lektion ein Eintrag der Lehrkraft, Push an die Eltern mit Lesebestätigung. Jede Lehrkraft sieht einen anderen Ausschnitt der Figur, in ihrem eigenen Ton. Ein negativer Eintrag kommt am Abendtisch auf den Tisch, bevor die Figur ihn erklären kann. |
-| **Abgaben, Prüfungen, Noten** | Raffael entscheidet, wann gearbeitet wird; die Spielleitung, wie gut. Kein Zufall: Die Note folgt aus Entscheidungen. Vernachlässigt die Figur die Akademie wegen des Falls, merkt man es. |
+| **Abgaben, Prüfungen, Noten** | Raffael entscheidet, wann gearbeitet wird; die Spielleitung, wie gut. Kein Zufall: Die Note folgt aus Entscheidungen. Vernachlässigt die Figur die Akademie wegen des Hauptstrangs, merkt man es. |
 | **Karte und Konto** | Jede Zahlung mit Ort und Zeit; Eltern bekommen Mitteilungen. Geld ist knapp und lehrreich; Ausgaben verraten, wo man war. |
 | **Handy** | Nachrichten, Anrufe, Kalender, Fotos. Akku, Netz, Datenvolumen, Ton-Modus und Besitz sind echte Zustände: leerer Akku in der falschen Minute, kein Empfang im Keller, ein lautes Handy im Unterricht, ein abgenommenes Handy. |
 | **Laptop** | Schulportal, Dokumente, Schul-Mail. Unter Kontrolle (Netz protokolliert, Elternsteuerung). |
@@ -216,7 +216,7 @@ Die Geräte und Systeme sind keine Dekoration. Jedes erzeugt **Reibung, Spuren u
 | `offen/haus.md`, `offen/orte.md` | Grundrisse und feste Orte, mit «Aktueller Zustand, verbindlich». |
 | `offen/nebenfiguren.md` | Wen die Spielfigur kennt, und was sie über sie weiss. |
 | `offen/aufzeichnungen/` | Exakte Texte, die die Spielfigur sehen kann (Konto, Briefe, Notizen). |
-| `geheim/fall.md` | Die Wahrheit: was wirklich ist, die Gegenseite, Ablauf, Fixpunkte, Wege, Grenzen, Bogen der zweiten Hauptfigur. |
+| `geheim/hauptstrang.md` | Die Wahrheit: was wirklich ist, die Gegenseite, Ablauf, Fixpunkte, Wege, Grenzen, Bogen der zweiten Hauptfigur. |
 | `geheim/stand.md` | Verdichteter Gesamtstand; Abschnitt 0 Zustände, Abschnitt 1 der letzte Moment. |
 | `geheim/beobachtung.md` | Wer die Spielfigur wie im Blick hat (Gegenseite, Eltern, Lehrkräfte). |
 | `geheim/logbuch/kapitel-NN.md` | Was im Hintergrund geschieht, mit Spielzeit; Tagesformen; Entscheidungen der Spielleitung. |
@@ -236,7 +236,7 @@ Die Geräte und Systeme sind keine Dekoration. Jedes erzeugt **Reibung, Spuren u
 
 - **Standard:** eine kleine Szene mittlerer Länge, ein Moment pro Antwort. Lieber innehalten als mehrere Ereignisse abarbeiten. Gewichtige Momente von sich aus verlangsamen.
 - **Raffen** nur echte Routine zwischen Szenen, nie die Szene selbst. Raffael kann raffen lassen («bis zur Mittagspause», «bis zum nächsten wichtigen Ereignis»); dann endet die Antwort genau vor dem Moment, in dem die Spielfigur etwas Gewichtiges entscheiden muss.
-- **Kapitel** ≈ 10'000 Wörter, 25–35 Antworten, ein bis zwei Spieltage, eine Sitzung. Kein Kapitel ohne spürbare Bewegung im Fall.
+- **Kapitel** ≈ 10'000 Wörter, 25–35 Antworten, ein bis zwei Spieltage, eine Sitzung. Kein Kapitel ohne spürbare Bewegung im Hauptstrang.
 - **Nie über eine Verdichtung des Kontexts hinweg spielen.** Verlorene Details zerstören die Qualität mehr als ein kurzes Kapitel. Lieber früher schliessen.
 - **Nahtlos anschliessen:** Das neue Kapitel beginnt im selben Moment.
 
@@ -255,8 +255,8 @@ Die Geräte und Systeme sind keine Dekoration. Jedes erzeugt **Reibung, Spuren u
 
 | Fehler | Was jetzt gilt |
 |---|---|
-| Der Fall hing an einem Zufall, der nie eintrat. | Mehrere Wege, die Gegenseite handelt von sich aus. |
-| Der Fall blieb hypothetisch, jeder Tag fiel in den Alltag zurück. | Verdichtung, Tempo steigt, echte körperliche Gefahr. |
+| Der Hauptstrang hing an einem Zufall, der nie eintrat. | Mehrere Wege, die Gegenseite handelt von sich aus. |
+| Der Hauptstrang blieb hypothetisch, jeder Tag fiel in den Alltag zurück. | Verdichtung, Tempo steigt, echte körperliche Gefahr. |
 | Die Spielfigur wurde brav und befolgte einen Regelzettel wie ein eingeschüchtertes Kind. | Figur-Kontrolle vor jedem Text, direkt gesagt. |
 | Die Spielleitung stoppte eine Lüge und bot «zugeben» an. | Kontrolle nur gegen Bravheit, nie gegen Lügen. |
 | Abwesende Figuren wurden bei jedem Zug abgefragt; das Spiel wurde sehr langsam. | Nur anwesende Figuren; Abwesende knapp im Logbuch. |

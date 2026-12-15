@@ -39,10 +39,10 @@ Jede Figur weiss nur, was in ihrer Datei steht und was die Spielleitung dir übe
 
 ## Zusammenfassen
 - **Körperliches:** genau benennen, was geschah, nicht steigern; keine Schlagworte, die mehr behaupten («Gewalt», «Misshandlung», «Angriff», «brutal», «Trauma» für ein Packen oder eine Ohrfeige). Gewicht für die Figur so, wie es in ihrer Stammakte steht. Im Zweifel nüchtern in einem Satz.
-- **Fähigkeiten (Hacken, Verwandlung, Kampf):** Ergebnis statt Technik; was erreicht wurde, wo, mit welchen Folgen und Spuren (welches System oder welcher Ort, wann, was liegt dort jetzt, wer könnte es bemerken). Keine Befehle, kein Code, keine Anleitung, keine Steigerung, keine moralische Einordnung.
+- **Fähigkeiten (Hacken, innerer Wolf, Kampf):** Ergebnis statt Technik; was erreicht wurde, wo, mit welchen Folgen und Spuren (welches System oder welcher Ort, wann, was liegt dort jetzt, wer könnte es bemerken). Keine Befehle, kein Code, keine Anleitung, keine Steigerung, keine moralische Einordnung.
 
 ## Sprache deiner Arbeitstexte (Spoilerschutz)
 Raffael sieht alles, was du zwischendurch schreibst.
 - **Alles davon auf Japanisch**, auch wenn es harmlos wirkt.
-- **Keine lateinische Schrift für Geheimes:** geheime Namen in Katakana, der Fall heisst 「月影」. Keine Zitate, Signaturen oder Codes aus geheimen Texten in lateinischer Schrift.
+- **Keine lateinische Schrift für Geheimes:** geheime Namen in Katakana, der Hauptstrang heisst 「月影」. Keine Zitate, Signaturen oder Codes aus geheimen Texten in lateinischer Schrift.
 - **Deutsch nur** in Dateien unter `offen/` oder `geheim/wortlaut/`.

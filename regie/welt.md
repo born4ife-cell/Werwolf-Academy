@@ -7,37 +7,56 @@ Was nur die Spielleitung wissen darf (wer lügt, wer zur Gegenseite gehört, was
 ---
 
 ## W1. Grundidee und Ton
+**Festgelegt (Spielerfestlegung 15.12.2026):**
+- **Keine Kriminalfälle.** Es geht nicht um Ermittlungen wie in Criminal Minds, sondern um eine komplett eigene, fiktive Welt: die verborgene Welt der Werwolf-Rudel.
+- **Eine verborgene Welt:** Die Menschen leben ganz normal und wissen nicht, dass unter ihnen Rudel leben.
+- **Macht:** Die Mächtigsten der Mächtigen gehören alle zu irgendeinem Rudel. Wer in der Menschenwelt ganz oben steht, ist fast immer ein Wolf.
+- **Die Welt ist aufgeteilt:** Verschiedene Rudel mit verschiedenen Moralvorstellungen haben die Welt unter sich aufgeteilt.
+
 **OFFEN**
-- Ein Satz: Worum geht es in dieser Welt?
-- Ton: dunkler Thriller mit Witz (wie Criminal Minds)? Mehr Mystery? Mehr Coming-of-Age mit Gefahr?
-- Vorbilder, die Raffael mag (nur als Gefühl, nichts nachbauen): Serien, Bücher, Filme.
+- Ein Satz: Worum geht es in der ersten Staffel für die Spielfigur (nur die Richtung, die Raffael will; den Hauptstrang entwirft die Spielleitung geheim)?
+- Ton: dunkel mit Witz? Mehr Intrige und Machtspiel? Mehr Coming-of-Age mit Gefahr?
+- Vorbilder, die Raffael mag (nur als Gefühl, nichts nachbauen).
 - Was diese Welt ausdrücklich **nicht** sein soll.
 
 ## W2. Zeit und Ort
 **OFFEN**
 - Gegenwart, nahe Zukunft, eigene Zeitrechnung? Jahreszeit beim Start?
 - Echte Gegend als Rahmen oder vollständig erfundene Region/Stadt? (Alles Konkrete, Namen von Städten, Schulen, Firmen, ist fiktiv.)
-- Klima und Wetter, wie es sich im Alltag anfühlt (Jacke, Regen, Schnee).
+- Klima und Wetter, wie es sich im Alltag anfühlt.
 - Sprache der Welt im Spieltext: Deutsch; welche Anreden und Wörter bleiben in einer anderen Sprache?
 
 ## W3. Die Werwölfe
+**Festgelegt (Spielerfestlegung 15.12.2026):**
+- **Keine Verwandlung.** Werwölfe verwandeln sich nicht mehr in Wölfe. Sie haben nur noch den **inneren Wolf**.
+- **Rudel:** Die Clans nennen sich Rudel.
+- **Rangordnung:** Es gibt **Alphas**, dann die erwachsenen Wölfe, die **Jungwölfe** und die **Welpen**.
+- **Der Alpha** eines Rudels hat einen extrem hohen Stellenwert.
+- **Viele Rudel, verschiedene Moral:** Die Rudel unterscheiden sich in ihren Werten und haben die Welt unter sich aufgeteilt.
+- **Geheimhaltung:** Menschen wissen nichts davon.
+
 **OFFEN**
-- Woher kommen sie? Geboren, gebissen, beides?
-- **Verwandlung:** Wann (Mond, Gefühl, Wille, Alter)? Ganz oder halb? Wie lange? Was kostet sie (Schmerz, Erschöpfung, Hunger, Kleidung)? Ab welchem Alter beginnt sie, und wie unkontrolliert ist sie bei Jugendlichen?
-- **Sinne und Kräfte** im Menschenzustand: Was können sie riechen, hören, sehen, wie stark und schnell sind sie? (Wichtig für «Wissen prüfen»: Was ein Werwolf wahrnehmen kann, steht hier, mehr nicht.)
-- **Schwächen:** Silber, Pflanzen, Licht, Stress, etwas Eigenes?
-- **Gefühl und Wolf:** Wie hängen Wut, Angst, Scham mit der Verwandlung zusammen? (Starkes Spielmaterial für eine impulsive Spielfigur: Kontrollverlust hat Folgen für andere.)
-- **Heilung:** Heilen sie schneller? Wie schnell? (Entscheidet, wie schwer Verletzungen wiegen.)
-- **Rudel:** Gibt es Rudel, Rangordnung, Alphas? Wie wird man aufgenommen oder ausgestossen?
-- **Geheimhaltung:** Wissen normale Menschen davon? Wenn nein: Was droht bei Entdeckung, wer wacht darüber? Wenn ja: Wie lebt die Gesellschaft damit?
-- **Gesetz:** Gibt es eigene Regeln, einen Rat, Strafen, eine Behörde?
+- **Der innere Wolf:** Was ist er genau? Was spürt man von ihm, was kann er (Sinne, Kraft, Schnelligkeit, Heilung, Instinkt, Ausstrahlung von Rang)? Was kann er nicht? Wie zeigt er sich von aussen (Augen, Stimme, Haltung, nichts Sichtbares)? (Wichtig für «Wissen prüfen»: Was ein Wolf wahrnehmen kann, steht hier, mehr nicht.)
+- **Gefühl und Wolf:** Was passiert, wenn der innere Wolf durchbricht (Wut, Angst, Gefahr)? Was ist Kontrollverlust, und welche Folgen hat er für andere? Ab welchem Alter erwacht der Wolf, und wie unkontrolliert ist er bei Welpen und Jungwölfen?
+- **Rang spüren:** Spüren Wölfe den Rang des anderen? Können Alphas einem Wolf ihres Rudels etwas befehlen, dem er sich kaum widersetzen kann? Gilt das auch für fremde Rudel?
+- **Woher:** Ist man Wolf nur durch Geburt? Gibt es Kinder von Wolf und Mensch? Kann ein Mensch zum Wolf werden?
+- **Schwächen:** gibt es welche?
+- **Ab wann ist man was:** Welpe bis wann, Jungwolf bis wann, wann gilt man als erwachsen? Gibt es ein Ritual dazwischen?
+- **Wie wird man Alpha?** Geburt, Kampf, Wahl, Nachfolge?
+- **Aufnahme und Ausstoss:** Kann man das Rudel wechseln? Was heisst es, ohne Rudel zu sein?
+- **Die Rudel:** Wie viele (grob), wie heissen sie, wofür steht jedes (Moral, Stil, Gebiet, Branche, Macht in der Menschenwelt)? Welche sind verbündet, welche verfeindet? (Raffael legt fest, was er festlegen will; Geheimnisse der Rudel entscheidet die Spielleitung.)
+- **Gesetz zwischen den Rudeln:** Gibt es Abmachungen, einen Rat, Territorien, Strafen für Grenzverletzungen? Was ist das schlimmste Verbrechen unter Wölfen (z. B. Verrat der Geheimhaltung)?
+- **Geheimhaltung:** Was droht bei Entdeckung, wer wacht darüber? Gibt es Menschen, die es wissen (Partner, Angestellte, Feinde)?
 - Gibt es andere Wesen oder nur Werwölfe und Menschen?
 
 ## W4. Gesellschaft und Alltag
+**Festgelegt (Spielerfestlegung 15.12.2026):** Die Rudel stehen an der Spitze der Menschenwelt (Macht, Geld, Einfluss), verborgen.
 **OFFEN**
-- Wie leben Werwolffamilien zwischen den Menschen? Berufe der Eltern (eigene Wirkung auf die Tagesform: wer kann jederzeit wegmüssen)?
-- Feste, Rituale, Glaube, Mondnächte: Was ist Pflicht, was hasst die Spielfigur?
-- Was ist normal unter Jugendlichen (Partys, Alkohol, Rauchen, erste Liebe), was verboten?
+- In welchen Bereichen stecken die Rudel (Wirtschaft, Politik, Justiz, Medien, Unterwelt …)? Welches Rudel wo?
+- Wie leben Wolfsfamilien zwischen den Menschen? Gehen Welpen auch auf Menschenschulen? Berufe der Eltern (eigene Wirkung auf die Tagesform: wer kann jederzeit wegmüssen)?
+- Rituale und Pflichten des Rudels (Treffen, Feste, Rangrituale): Was ist Pflicht, was hasst die Spielfigur?
+- Was ist normal unter Jungwölfen (Partys, Alkohol, Rauchen, erste Liebe, Rangkämpfe), was verboten?
+- Liebe und Freundschaft über Rudelgrenzen hinweg: erlaubt, verpönt, verboten? Und mit Menschen?
 
 ## W5. Technik, Geräte, Geld
 Fest (übernommen aus der Spielform): Die Spielfigur hat ein **Handy** mit Abo, einen **Laptop** für die Akademie, eine **Karte** mit Konto. Die Handy-Seite zeigt Handy, ein zweites Handy (Geschwister/Freund), Laptop mit Schulportal und Planer (CLAUDE.md 6b).
@@ -53,7 +72,7 @@ Fest (übernommen aus der Spielform): Die Spielfigur hat ein **Handy** mit Abo, 
 Stammakte: `regie/figuren/<name>.md` (aus `_vorlage.md`). Hier nur der Kern:
 **OFFEN**
 - Name (gut diktierbar), Spitzname, Alter, Geburtstag, Klasse/Stufe.
-- Werwolf von Geburt? Wie weit ist die Verwandlung bei ihr?
+- Zu welchem Rudel gehört sie? Welpe oder Jungwolf? Welcher Rang, wessen Kind (z. B. Kind des Alphas)? Wie stark und wie kontrolliert ist ihr innerer Wolf?
 - Drei Wörter für ihr Wesen. Was liegt unter der sichtbaren Reaktion?
 - Stärken (Fächer, Fähigkeiten, Sport), Schwächen (Fächer, Eigenheiten, z. B. ADHS, Legasthenie, Jähzorn).
 - Begabung in Zahlen, falls ein Running Gag daraus werden soll.
@@ -85,13 +104,13 @@ Je eine Stammakte pro Figur mit Gewicht.
 - **Darüber nicht:** was es nie gibt.
 - **Wer darf in Gefahr geraten, verletzt werden, sterben?** (Spielfigur, zweite Hauptfigur, Eltern, kleine Geschwister, Freunde, Nebenfiguren.)
 - Sexuelle Gewalt: Was ist möglich (nur ausserhalb des Bildes, nie an Kindern), was nie? Die Grenzen der Spielleitung (D11) gelten immer.
-- Wie hart dürfen Folgen ausserhalb der Familie sein (Akademie, Freundschaften, Arbeit der Eltern, Rat der Werwölfe)?
+- Wie hart dürfen Folgen ausserhalb der Familie sein (Akademie, Freundschaften, Arbeit der Eltern, Rudel und Alphas)?
 - Darf eine Ehe/Beziehung der Eltern in eine Krise geraten?
 
 ## W10. Staffel
 **OFFEN**
 - Umfang (z. B. 10–15 Kapitel) und Art des Endes (gelöst, bittersüss, offen mit Übergang).
-- Beginnt der Fall zwischen Tag 1 und Tag 7? Davor Alltag kennenlernen?
+- Beginnt der Hauptstrang zwischen Tag 1 und Tag 7? Davor Alltag kennenlernen?
 - Langsamer oder schneller spielen als in Criminal Minds?
 
 ---

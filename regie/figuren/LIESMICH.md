@@ -1,13 +1,13 @@
 # Stammakten der Figuren
 
-Alles, was an einer Figur **immer gilt** (Wesen, Muster, Tagesform, Beziehungen, Sprache, Regeln), steht hier, getrennt von allem, was nur **diesen Fall und diesen Spielstand** betrifft. So lässt sich eine Figur in einen neuen Fall oder eine neue Staffel mitnehmen.
+Alles, was an einer Figur **immer gilt** (Wesen, Muster, Tagesform, Beziehungen, Sprache, Regeln), steht hier, getrennt von allem, was nur **diesen Hauptstrang und diesen Spielstand** betrifft. So lässt sich eine Figur in einen neuen Hauptstrang oder eine neue Staffel mitnehmen.
 
 ## Zwei Schichten
 
-| Schicht | Ort | Sprache | Inhalt | Neuer Fall |
+| Schicht | Ort | Sprache | Inhalt | Neue Staffel |
 |---|---|---|---|---|
 | **Stammakte** (dauerhaft) | `regie/figuren/<figur>.md` | Deutsch | Wer die Figur ist und wie sie funktioniert | mitnehmen |
-| **Spielstand** (fallgebunden) | `geheim/figuren/<figur>.md`, `offen/`, Logbuch | Japanisch bzw. Deutsch | Was die Figur gerade weiss, plant, erlebt hat | neu beginnen |
+| **Spielstand** (staffelgebunden) | `geheim/figuren/<figur>.md`, `offen/`, Logbuch | Japanisch bzw. Deutsch | Was die Figur gerade weiss, plant, erlebt hat | neu beginnen |
 
 Raffael darf die Stammakten lesen. Sie enthalten nichts aus `geheim/`. Was eine Figur **verbirgt**, gehört nicht hierher, sondern in `geheim/figuren/`.
 
@@ -18,7 +18,7 @@ Raffael darf die Stammakten lesen. Sie enthalten nichts aus `geheim/`. Was eine 
 - Figuren entstehen beim «Welt bauen» oder im Spiel; die Spielleitung legt die Akte beim ersten bedeutsamen Auftritt an und beschreibt das Aussehen (gilt dann als Kanon).
 
 ## Nullzustand und Entwicklung
-- **Nullzustand:** wie die Figur ist, bevor ein Fall beginnt (Abschnitte 1 bis 8).
+- **Nullzustand:** wie die Figur ist, bevor ein Hauptstrang beginnt (Abschnitte 1 bis 8).
 - **Entwicklung:** was die Figur während einer Staffel erkennt und verändert (Abschnitt 9). Bei einer neuen Staffel entscheidet Raffael je Punkt: übernehmen oder zurücksetzen.
 
 ## Regeln

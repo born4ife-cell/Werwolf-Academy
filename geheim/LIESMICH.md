@@ -2,7 +2,7 @@
 
 このフォルダは日本語のみ（`wortlaut/` を除く）。ラファエルは読まないこと。
 
-- `fall.md`：事件「月影」の真相（構成は `regie/fall-bauen.md`）
+- `hauptstrang.md`：本筋「月影」の真相（構成は `regie/hauptstrang-bauen.md`）
 - `stand.md`：全体の現状（0：状態、1：最後の瞬間）
 - `beobachtung.md`：誰が主人公をどう見ているか
 - `figuren/`：人物ごとの現状（「現在」「今日の調子」「意図・計画」「知識」「記憶」「記録」）

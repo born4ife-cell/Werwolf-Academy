@@ -6,8 +6,8 @@ Die Welt, die Figuren und die Akademie sind **noch nicht festgelegt**. Sie entst
 
 ## So startest du
 
-1. Schreib in einer neuen Sitzung: **«Welt bauen»**. Die Spielleitung geht mit dir die offenen Punkte in `regie/welt.md`, `regie/akademie.md` und `regie/figuren/` durch (Welt, Werwölfe, Akademie, Spielfigur, Familie, Freunde). Nur das, was du entscheiden willst; den Fall entwirft sie geheim.
-2. Dann **«Staffel vorbereiten»**: Die Spielleitung entwirft den geheimen Fall, füllt die offenen Dateien, legt Handy und Laptop an.
+1. Schreib in einer neuen Sitzung: **«Welt bauen»**. Die Spielleitung geht mit dir die offenen Punkte in `regie/welt.md`, `regie/akademie.md` und `regie/figuren/` durch (Welt, Werwölfe, Akademie, Spielfigur, Familie, Freunde). Nur das, was du entscheiden willst; den Hauptstrang entwirft sie geheim.
+2. Dann **«Staffel vorbereiten»**: Die Spielleitung entwirft den geheimen Hauptstrang, füllt die offenen Dateien, legt Handy und Laptop an.
 3. Dann **«Kapitel 1»**.
 
 ## Was wo steht
@@ -22,8 +22,8 @@ Die Welt, die Figuren und die Akademie sind **noch nicht festgelegt**. Sie entst
 | `regie/welt.md` | Kanon der Welt (Vorlage mit offenen Fragen) |
 | `regie/akademie.md` | Die Werwolf-Academy (Vorlage mit offenen Fragen) |
 | `regie/oberflaechen.md` | Handy, Laptop, Konto, Lernjournal: Funktionen und Datenformat |
-| `regie/fall-bauen.md` | Wie die Spielleitung den geheimen Fall baut (ohne Inhalt) |
-| `regie/figuren/` | Stammakten der Figuren (dauerhaft, ohne Fallbezug) |
+| `regie/hauptstrang-bauen.md` | Wie die Spielleitung den geheimen Hauptstrang baut (ohne Inhalt) |
+| `regie/figuren/` | Stammakten der Figuren (dauerhaft, ohne Bezug zum Hauptstrang) |
 | `offen/` | Alles, was die Spielfigur weiss |
-| `geheim/` | Fall, Stand, Logbuch (Japanisch; nicht hineinschauen) |
+| `geheim/` | Hauptstrang, Stand, Logbuch (Japanisch; nicht hineinschauen) |
 | `.claude/agents/` | Subagents (Figuren, Buchhaltung, Prüfer, Handy, Steuerungshilfe) |

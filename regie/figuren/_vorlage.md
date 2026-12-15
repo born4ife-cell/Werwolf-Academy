@@ -6,13 +6,13 @@ Angelegt: [Datum]. Spielerlesbar. Nichts aus `geheim/`.
 - Name, Spitzname(n), wie die Spracheingabe den Namen oft verhört:
 - Alter, Geburtstag:
 - Rolle (Familie, Akademie, Welt):
-- Werwolf? Wie weit, wie kontrolliert:
+- Rudel, Rang (Alpha, erwachsen, Jungwolf, Welpe, Mensch), innerer Wolf (wie stark, wie kontrolliert):
 - Aussehen (gilt als Kanon): Grösse, Haare, Augen, Kleidung, Ausdruck, Geruch für Wolfsnasen:
 
 ## 2. Wesen und Muster
 - Drei Wörter:
 - Was liegt unter der sichtbaren Reaktion (z. B. Trauer unter Wut):
-- Was triggert sie/ihn (Ohnmacht, Kontrolle, Vergleich, Mond …):
+- Was triggert sie/ihn (Ohnmacht, Kontrolle, Vergleich, Rang …):
 - Was braucht sie/er, wenn es kippt (und was tut stattdessen weh):
 - Schalter in echter Gefahr? Wie sieht echter Kontrollverlust aus:
 - Wie lügt sie/er, wie gut, wem gegenüber:
@@ -43,7 +43,7 @@ Angelegt: [Datum]. Spielerlesbar. Nichts aus `geheim/`.
 - Was die Figur nie tut:
 - Was mit ihr im Spiel nie geschieht:
 
-## 8. Vorgeschichte ohne Fallbezug
+## 8. Vorgeschichte ohne Bezug zum Hauptstrang
 -
 
 ## 9. Gewachsen in Staffel 1

@@ -8,7 +8,7 @@ Was die Familie als Ganzes ausmacht, im Nullzustand. Wird beim «Welt bauen» ge
 
 ## Strafen und wie sie laufen
 
-## Rituale, Feste, Mondnächte
+## Rituale, Feste, Pflichten im Rudel
 
 ## Hausregeln
 (Zeiten, Bildschirm, Ausgang, Ämtli, Handy; Raffael kann ändern)

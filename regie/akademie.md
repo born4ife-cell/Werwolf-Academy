@@ -8,24 +8,24 @@ Spielerlesbar. Kanon der Akademie. **OFFEN** wird beim «Welt bauen» mit Raffae
 **OFFEN**
 - Name (gut vorlesbar; «Werwolf-Academy» als Spitzname oder offizieller Name?).
 - Tagesschule oder Internat? Wenn Internat: Zimmer, Wochenenden zu Hause, wer kontrolliert abends?
-- Nur Werwölfe oder gemischt mit Menschen? Wissen die Menschen davon (Tarnschule)?
+- Nur Wölfe oder auch Menschen (die nichts wissen), also Tarnschule? Für alle Rudel (neutraler Boden, Rivalität unter einem Dach) oder für ein Rudel?
 - Lage (Wald, Stadtrand, Berge), Gelände, Gebäude, verbotene Orte → `offen/orte.md`.
-- Träger (Rat, Stiftung, privat?), Ruf, Geld, Einfluss reicher Familien.
+- Träger (ein Rudel, mehrere Rudel, ein Rat, nach aussen eine Elite-Privatschule?), Ruf, Geld, Einfluss der mächtigen Familien.
 
 ## A2. Aufbau
 **OFFEN**
 - Stufen und Alter, Klasse der Spielfigur. Gruppenbezeichnungen so wählen, dass die Sprachausgabe sie richtig vorliest (keine «8 B»).
 - Stammklasse und Wahlmodule? (Absicht aus Criminal Minds: weniger Grundfächer im Klassenverband, mehr Wahlmodule, damit sich Gruppen mischen.)
-- Häuser oder Rudel innerhalb der Akademie? Rivalität?
+- Sitzen die Rudel getrennt oder gemischt? Gelten Ränge auch im Klassenzimmer (Alpha-Kinder, Welpen, Jungwölfe)? Rivalität zwischen den Rudeln?
 - Sind Spielfigur und zweite Hauptfigur in derselben Klasse? (In Criminal Minds getrennt; das schafft eigene Welten und Begegnungen in den Wahlfächern.)
 
 ## A3. Fächer und Unterricht
 **OFFEN**, Vorschläge zum Auswählen:
 - **Gewöhnliche Fächer:** Sprache und Literatur, Mathematik, Naturwissenschaften, Geschichte, eine Fremdsprache, Informatik, Kunst, Musik, Sport.
-- **Werwolf-Fächer:** Verwandlungskontrolle (praktisch, mit Risiko), Fährtenlesen und Sinne, Menschenkunde und Tarnung, Rudelrecht und Geschichte der Wölfe, Kampf und Selbstverteidigung, Mondkunde, Heilkunde, Erste Hilfe für Verletzungen, die Menschen nicht sehen dürfen.
+- **Wolfs-Fächer (nur falls die Akademie für Wölfe ist):** Kontrolle des inneren Wolfs (praktisch, mit Risiko), Sinne, Menschenkunde und Tarnung (Geheimhaltung), Rudelrecht und Geschichte der Rudel, Rang und Etikette zwischen den Rudeln, Kampf und Selbstverteidigung, Macht in der Menschenwelt (Wirtschaft, Recht, Politik).
 - Unterricht je Lehrkraft modern (praktisch, fächerübergreifend) oder veraltet (Frontalunterricht, Diktate). Mit veraltetem Unterricht kommt eine Spielfigur mit ADHS schlecht zurecht: Reibung.
 - Wie viel läuft in Heften, wie viel digital über das Schulportal?
-- Praktische Prüfungen (Verwandlung, Fährte) und ihre Gefahren.
+- Praktische Prüfungen (Kontrolle des inneren Wolfs, Kampf) und ihre Gefahren.
 
 ## A4. Stundenplan
 **OFFEN**, wird bei der Vorbereitung in `offen/kalender.md` und `offen/handy/daten.json` (Feld `stundenplan`, Format `["08:00","08:50","Fach (Lehrkraft)"]`) eingetragen.
@@ -41,10 +41,10 @@ Je Lehrkraft mit Gewicht eine Stammakte oder ein Abschnitt in `regie/figuren/aka
 
 ## A6. Regeln und Sanktionen
 **OFFEN**
-- Hausordnung (z. B. Verwandlung nur unter Aufsicht, kein Verlassen des Geländes, Handys im Unterricht weg, Fluchen, Rennen, Essen).
+- Hausordnung (z. B. keine Rangkämpfe, Geheimhaltung vor menschlichen Mitschülern, kein Verlassen des Geländes, Handys im Unterricht weg, Fluchen, Rennen, Essen).
 - Sanktionen von leicht bis schwer: Lernjournal-Eintrag, Abschreiben der Ordnung, Nacharbeit, Putzen, Gespräch mit Lerncoach/Leitung, Elterngespräch, Ausschluss von Angeboten, Verweis, Meldung an den Rat?
 - Handys in der Akademie: lautlos in der Tasche? Eingezogen bei Wiederholung? Schul-WLAN loggt Geräte.
-- Was passiert bei einem Kontrollverlust (Verwandlung im Unterricht)?
+- Was passiert bei einem Kontrollverlust (der innere Wolf bricht im Unterricht durch)?
 
 ## A7. Lernjournal (fest aus der Spielform)
 - Nach **jeder** Lektion schreibt die Lehrkraft einen Eintrag, auch kurz, neutral oder positiv.
@@ -67,7 +67,7 @@ Je Lehrkraft mit Gewicht eine Stammakte oder ein Abschnitt in `regie/figuren/aka
 - Schulweg (Bus, Fahrrad, Eltern) oder Wohnheim.
 - Uniform?
 - Spinde, Rucksackregeln, verbotene Räume.
-- Jahreskalender: Feste, Mondnächte, Prüfungswochen, Ferien.
+- Jahreskalender: Feste, Rudeltreffen, Prüfungswochen, Ferien.
 
 ---
 
