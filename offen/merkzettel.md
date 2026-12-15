@@ -28,3 +28,4 @@ Was ich auf keinen Fall vergessen will. Nur, was ich selbst weiss. Erledigtes wi
 - So 28.9., Magnus: «Deine Kraft gehört mir. Du auch.»
 - So 28.9., ca. 10:01, alter Garten, Magnus: «Du fängst nie an. Aber wenn einer die Hand gegen dich hebt, dann beendest du es. Ganz.» Nicht mit Blicken prügeln.
 - So 28.9., ca. 10:01, Magnus: Das Wort «kastriert» (für das Armband) nie wieder benutzen. Wer mich auslacht, lacht über ihn; darum kümmert er sich, nicht ich.
+- So 28.9., ca. 10:06, alter Garten, Magnus: Zurück durch den Weinkeller, ich lege den Riegel wieder vor. Küche (Agata kühlt die Hand), dann oben Füsse waschen, bis 11:00 (Schneider) im Zimmer. «Diesmal heisst oben bleiben oben bleiben.» (für heute Vormittag)
