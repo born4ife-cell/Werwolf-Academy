@@ -178,6 +178,8 @@ Je eine Stammakte pro Figur mit Gewicht.
 - Hausregeln (Zeiten, Bildschirm, Ausgang, Ämtli) → hier eintragen, Raffael kann ändern.
 
 ## W8. Freunde, Rivalen, Gruppen
+**Festgelegt (Spielerfestlegung 15.12.2026):** Ausser Riley und dem jüngeren Schützling ist alles offen: Weitere Freunde, ein Mädchen, Rivalen, Mentoren oder Menschen aus der Stadt ergeben sich durch die Spielleitung und aus dem Spiel.
+
 **OFFEN**
 - Die engsten Freunde der Spielfigur (Anzahl, je ein Satz, Running Gags).
 - Die Gruppe der zweiten Hauptfigur, falls es eine gibt.
