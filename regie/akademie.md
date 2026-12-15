@@ -26,6 +26,13 @@ Spielerlesbar. Kanon der Akademie. **OFFEN** wird beim «Welt bauen» mit Raffae
 - Sind Spielfigur und zweite Hauptfigur in derselben Klasse? (In Criminal Minds getrennt; das schafft eigene Welten und Begegnungen in den Wahlfächern.)
 
 ## A3. Fächer und Unterricht
+**Festgelegt (Spielerfestlegung 15.12.2026):** Der Tag besteht aus vier Teilen:
+- **Normale Fächer** wie an einer Eliteschule (Mathe, Sprachen, Geschichte, Naturwissenschaften), nach aussen glaubwürdig.
+- **Kampftraining täglich**, Kampf und Körpertraining, oft mit Verletzungen.
+- **Wolfskunde:** Rudelrecht, Geschichte der Blutlinien, Etikette zwischen Rudeln, Kontrolle des Wolfs, Magie.
+- **Menschenwelt und Macht:** Wirtschaft, Recht, Politik, Tarnung; wie man die Menschenwelt beherrscht, ohne entdeckt zu werden.
+Genauer Stundenplan und Lehrkräfte: bei der Vorbereitung.
+
 **OFFEN**, Vorschläge zum Auswählen:
 - **Gewöhnliche Fächer:** Sprache und Literatur, Mathematik, Naturwissenschaften, Geschichte, eine Fremdsprache, Informatik, Kunst, Musik, Sport.
 - **Wolfs-Fächer (nur falls die Akademie für Wölfe ist):** Kontrolle des inneren Wolfs (praktisch, mit Risiko), Sinne, Menschenkunde und Tarnung (Geheimhaltung), Rudelrecht und Geschichte der Rudel, Rang und Etikette zwischen den Rudeln, Kampf und Selbstverteidigung, Macht in der Menschenwelt (Wirtschaft, Recht, Politik).
