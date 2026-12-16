@@ -28,6 +28,8 @@ Was ich auf keinen Fall vergessen will. Nur, was ich selbst weiss. Erledigtes wi
 - **Das Mädchen mit meinem Blut:** dass ich sie gerochen habe und Magnus angerufen habe, weiss nur Magnus. Riley sage ich nichts, ich tue so, als hätte ich nichts bemerkt.
 
 ## Versprechen und Abmachungen
+- **Di 30.9., 21:00, mein Zimmer:** Magnus, sechs mit dem Gürtel auf die Waden (für die Sache mit Gino; nicht auf die siebte, die Stockstriemen oder den Rücken). Gesagt 16:01.
+- **Neu (16:01):** Wenn Ferox aufsteht, weil ich Magnus anfahre: ihn zurückschicken, bevor ich den Mund aufmache.
 - **Ohrfeige links (Kap. 5, Di 30.9., 15:49):** nicht heilen bis Mi früh (Magnus: «Nicht heilen. Bis morgen früh.»).
 (mit Datum und Quelle; Überholtes als überholt markieren)
 - So 28.9., ca. 00:05, Küche, Magnus: Nachname Black. Auf dem Papier bin ich ein entfernter Verwandter (Neffe oder so). Nach aussen sagt niemand, dass ich sein Sohn bin, ich auch nicht. Papiere: Versicherungskarte in einem Tag, Pass in drei Tagen.
