@@ -51,8 +51,8 @@ Spielzeit ohne Jahreszahl. Herbstsemester der Akademie Monteluna (läuft schon s
 - **Offene Bezahlung (kein Termin):** Dass ich vor elf Uhr nicht im Zimmer geblieben bin (Balken, Bibliothek) und dass mich Kaspar erwischt hat, hat Magnus «gezählt». Wann das fällig wird, sagt er (So 28.9., 10:57 und 12:14).
 
 ## 4. Hausaufgaben und Abgaben
-- **Mathematik (Galli), bis Mi 1.10.:** Lösungsweg der Tafelaufgabe vom Mo 29.9., sauber auf Papier.
-- **Sprache und Literatur (Strand), bis Fr 3.10.:** eine Seite zu «Der Leuchtturmwärter»: Was sagt der Erzähler nicht, und woran merkt man es?
+- *(erledigt, Lernzeit Mo 29.9.)* **Mathematik (Galli), bis Mi 1.10.:** Lösungsweg der Tafelaufgabe vom Mo 29.9., sauber auf Papier. (Fünf Zeilen, im Heft; abgeben am Mi.)
+- **Sprache und Literatur (Strand), bis Fr 3.10.:** eine Seite zu «Der Leuchtturmwärter»: Was sagt der Erzähler nicht, und woran merkt man es? *(Mo 29.9. in der Lernzeit angefangen: vier Sätze.)*
 (Hausaufgaben macht man in der Lernzeit; zu Hause nur, was nicht fertig wird.)
 
 ## 5. Prüfungen
@@ -64,3 +64,5 @@ Spielzeit ohne Jahreszahl. Herbstsemester der Akademie Monteluna (läuft schon s
 - **Mo 29.9., 10:15, Mathematik, Professor Galli:** Hat die Aufgabe an der Tafel im Kopf gelöst, als Einziger richtig, und den Lösungsweg verweigert. Ein Ergebnis ohne Weg ist eine Behauptung. Bis Mittwoch: der Weg, sauber, auf Papier.
 - **Mo 29.9., 11:05, Sprache und Literatur, Frau Dr. Strand:** Erster Tag. William hat sich ohne Murren in unsere Lektüre («Der Leuchtturmwärter») eingefunden und flüssig vorgelesen, mit einem sicheren Gefühl für Pausen. Auf die Frage, was der Wärter seiner Tochter verschweigt, gab er eine knappe, treffende Antwort, die er auf Nachfrage nicht ausführen wollte. Das Ausführen ist aber das Fach. Bis Freitag eine Seite: Was sagt der Erzähler nicht, und woran merkt man es?
 - **Mo 29.9., 11:55, Wolfskunde, Dottore Marchesi:** Ein aufmerksamer Neuling. Auf meine Frage, warum der Jüngere vor dem Älteren den Blick senkt, antwortete er mit dem Buch und nicht mit einer eigenen Meinung, was in seinem Alter klug ist. Willkommen im Haus.
+- **Mo 29.9., 13:45, Menschenwelt und Macht, Frau Lenz:** Fallstudie Fischereigenossenschaft. Black hat die ganze Stunde geschwiegen und dann in einem Satz den einzigen Plan geliefert, bei dem niemand merkt, dass es eine Übernahme war. Ich will mehr davon hören, und zwar früher.
+- **Mo 29.9., 14:35, Geschichte, Herr Nieri:** Die Pax Lunaris und die Grenzziehung im Norden. Aufmerksam, hat mitgeschrieben. Hat mich auf einen Fehler im Datum an der Tafel hingewiesen, höflich. Das Datum stimmte tatsächlich nicht.
