@@ -3,6 +3,7 @@
 Je Figur ausserhalb der Akademie (Verwandte, Nachbarn, Stadt, Rudel) ein kurzer Abschnitt: Name, Rolle, Aussehen, Wesen, Sprache, Beziehung zur Familie. Angelegt bei der Vorbereitung (15.12.2026); Aussehen beim ersten Auftritt (dann Kanon).
 
 ## Im Anwesen (arbeiten dort; Spielerfestlegung 15.12.2026. *Überholt für Agata und Rosa, siehe unten, 16.12.2026*)
+- **Aufräumen** (Spielerfestlegung 16.12.2026): Agata und Rosa räumen und putzen permanent, auch Williams Zimmer und Bad, und füllen dort täglich Wäsche und Pflegesachen auf, ausser Magnus ordnet etwas anderes an.
 - **Agata und Rosa wohnen im Anwesen** (Spielerfestlegung 16.12.2026): Sie haben eigene Räume mit eigenem Bad, eigener Küche, Wohnzimmer usw. (im Gesindehaus, siehe `offen/haus.md`) und sind rund um die Uhr abrufbar. Ihre Familie dient den Blacks seit Generationen (Rosa ist Agatas Grossnichte, Festlegung der Spielleitung). Magnus ist sehr gütig zu den beiden und lässt ihnen alles durchgehen, solange sie ihm loyal sind. Beim Einkaufen kaufen sie für sich, für Magnus und jetzt auch für William ein. Sie stehen unter Magnus' Schutz; das Rudel begegnet ihnen mit Respekt.
 ### Dario Vela, Magnus' rechte Hand (Beta)
 - Aussehen (Kanon nach Bild `bilder/figuren/dario.webp`, 15.12.2026): Schwarz, schlank, kurzes schwarzes, leicht ergrautes Haar, glatt rasiert, dunkelbraune Augen, goldene Metallbrille, dunkelgraues Sakko über schwarzem Hemd, Ledermappe.

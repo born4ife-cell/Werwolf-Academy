@@ -51,6 +51,7 @@ Grundriss und feste Einrichtung, **verbindlich**. William kennt davon zu Beginn 
 - Stallungen (keine Pferde mehr; Garage mit Magnus' Autos), Werkstatt, Kaspars Raum am Trainingsplatz.
 
 ## Feste Einrichtung und Sicherheit
+- **Aufräumen** (Spielerfestlegung 16.12.2026): Grundzustand: Agata und Rosa räumen und putzen permanent. In Williams Zimmer und Bad füllen sie jeden Tag Boxershorts, T-Shirts, Handtücher und Pflegesachen auf. William kann alles liegen lassen; wenn er das nächste Mal ins Zimmer kommt, ist aufgeräumt. Ausnahme: Magnus ordnet ausdrücklich etwas anderes an (z. B. dass William selbst aufräumt und er jeden Abend kontrolliert); das entscheidet Magnus' Agent.
 - Kameras nur am Haupttor und an der Zufahrt. Die Rückseite zur Klippe gilt als unbezwingbar und ist nicht überwacht.
 - Hunde gibt es keine. Alarmanlage am Haupthaus, nachts meist nicht scharf (wer würde schon …).
 - WLAN im ganzen Haupthaus («ANW-BLK», Passwort nur Magnus und Dario). Mobilfunk gut, ausser im Keller.
