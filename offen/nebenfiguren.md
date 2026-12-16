@@ -32,20 +32,33 @@ Wen die Spielfigur kennt und was sie über sie weiss. Nur Sichtbares. Aussehen b
 - **Magnus' Rudel**: Die Hälfte der Welpen an der Akademie. «Halt sie nicht für deine Freunde. Sie sind meine.» Namen sagt Magnus mir Mo im Auto.
 
 ## Freunde
-(noch keine; laut Magnus am Anfang keine Freunde, keine Spiele)
+Noch keine (laut Magnus am Anfang keine Freunde, keine Spiele; Stand Mo 29.9. unverändert). Erste Kontakte an der Akademie: Riley Marchetti, Luca Bassi, Viola (siehe unten). Magnus weiss von Riley und Luca und schaut sich Riley zuerst selbst an.
 
 ## Akademie: Lehrkräfte und Personal
-- **Rektorin Livia Sartori**: vom Rat eingesetzt. Was ich vor ihr zeige, kommt beim Rat an (Magnus). Gesehen habe ich sie noch nicht.
-- **Meister Grey** (Kampftraining): prüft mich am ersten Tag (Magnus: «Und dann noch jemand anderes, nicht Grey»). Gesehen noch nicht.
+- **Rektorin Livia Sartori** (gesehen Mo 29.9., 07:14, Turmzimmer): schmal, sehr aufrecht, helle Haut, kurzes silbergraues Haar, graugrüne Augen, randlose Brille an feiner Kette, dunkelblaues Kostüm, undurchdringlicher Blick. Vom Rat eingesetzt. Was ich vor ihr zeige, kommt beim Rat an (Magnus). Hat mich mit «Black» angesprochen, ich sage «Frau Rektorin»; hat mir Stundenplan, Schul-Laptop und Login-Zettel gegeben («alles wird protokolliert»), hat Magnus' Wünsche (Armband bleibt, kein Lehrer hebt die Hand gegen mich, Berichte am selben Tag an ihn) aufgenommen und will es schriftlich schicken.
+- **Meister Grey** (Kampftraining; gesehen Mo 29.9., 07:45): sehnig, muskulös, sonnengebräunt, blondes Haar im Nacken gebunden, kurzer Bart, hellgrüngelbe Augen, feine helle Narbe quer über dem Hals, ärmelloses schwarzes Shirt voller Arenastaub. Wenige Worte. Hat mich gegen Gino kämpfen lassen, mir danach leise gesagt «Du fällst gut», Ginos Bein geprüft.
+- **Dottore Marchesi** (Wolfskunde; Appell, Mo 29.9.): wirkt wie Ende sechzig, ostasiatischer Herkunft, weisses nach hinten gestrichenes Haar, weisser Kinnbart, runde Drahtbrille, wache freundliche Augen, grauer Tweed-Dreiteiler mit Uhrkette. Führt den Appell (Pünktlichkeit; «Dottore»). Alter Wolf der Blacks. Lernjournal väterlich («Willkommen im Haus»).
+- **Professor Galli** (Mathematik): alt, Kreide, Frontalunterricht, trocken. Hat meinen verweigerten Lösungsweg verlangt.
+- **Frau Dr. Strand** (Sprache und Literatur): streng, genau, lässt laut lesen. «Der Leuchtturmwärter».
+- **Frau Lenz** (Menschenwelt und Macht): elegant, schnell, zynisch. Fischereigenossenschaft.
+- **Herr Nieri** (Geschichte, in der Mensa Aufsicht): gemütlich, zerstreut. Hat in der Mensa notiert, was ich gesagt habe, und nicht nachgefragt («Zwei Unglücke auf einmal»).
+- **Frau Dr. Ricci** (Naturwissenschaften): noch nicht gehabt (Stunden ab Mi).
+- **Schwester Marta** (Krankenstation): nur gehört; Ferros verletzter Mann ist dort.
 - Alle Lehrkräfte schreiben nach jeder Stunde ins Lernjournal; Magnus liest alles. Alle wissen, dass ich sein Neffe bin.
 
-## Akademie: Mitschüler (alle nur vom Hörensagen, Magnus 28.9., 19:21 bis 19:24)
-- **Gino Ferro**: mein Jahrgang, dritter Sohn des Ferro-Alphas, hasst die Blacks (Grenzstreit), hat immer vier Leute dabei, spürt keinen Schmerz (Ferro).
-- **Tiberio Valerius**: mein Jahrgang, jüngster Sohn von Aldric, Selenas Bruder. Weiss von der Verlobung.
-- **Chiara** (Darios Tochter): sechster Jahrgang, 17, schweigsam, beobachtet viel.
-- **Tommaso** (Darios Sohn): dritter Jahrgang, 13, laut, benutzt den Namen seines Vaters.
-- **Viola** (Tochter von Rocco): mein Jahrgang, prügelt sich gern. Rocco ist Anführer der Krieger in Magnus' Rudel.
-- Magnus: höflich und neutral zu Darios und Roccos Welpen, nichts erzählen (Haus, Magnus, mich), merken, was sie fragen, und es ihm sagen.
+## Akademie: Mitschüler
+- **Riley Marchetti** (erster Kontakt Mo 29.9., 07:33, Umkleide): mein Jahrgang, Black (Magnus: «ein kleines Haus von mir, das Haus kenne ich, den Jungen nicht»). Dunkelbraune wilde Locken, Sommersprossen, braune Augen, breites freches Grinsen, Uniform schlampig. Handelt mit allem (Klebeband, Ladegeräte, Zigaretten, Klatsch, Abendessen von draussen). Hat mir den Platz am Fenster in Mathe freigehalten, den Schrank und die Umkleide erklärt, den Schutzplan für Luca mitgemacht (liefert Pietro ein Handy, «gratis ist es nicht, wer zahlt, später»). Redet viel, scherzt, hört gut zu. Ich weiss nicht, was er will; Magnus will ihn zuerst selbst ansehen. Nummer geht nicht (mein Handy ruft nur Magnus).
+- **Luca Bassi** (Mo 29.9., 12:05, Mensa): zweiter Jahrgang, zwölf, Black, später Wolf (Wolf kaum erwacht). Zerzaustes hellbraunes Haar, braune Augen, Sommersprossen, viel zu grosser dunkelblauer Uniformpullover, eingezogene Schultern, ängstlicher Blick. Wird von Ginos Leuten geschubst, niemand bei den Blacks hilft. Hat seinen Teller zurückgeholt und weicht seitdem nicht von meiner Seite («Danke, Black»). Vater: Magnus' Hafenmeister (laut Magnus, 16:20). Zimmergenossen: Pietro (Black) und Enzo (schläft durch).
+- **Gino Ferro** (Mo 29.9., Appell, Umkleide, Arena, Tor): mein Jahrgang, sechzehn, dritter Sohn des Ferro-Alphas. Sehr breit und muskulös, wirkt älter, olivbraune Haut, kurzes schwarzes Stoppelhaar, dunkle Augen, aggressives Grinsen. Hat vier Leute (zwei in der Mensa verletzt: einer mit tiefem Schnitt in der Handfläche, einer mit Schnitt an der Schläfe). Hat mit mir in der Umkleide gewettet (zwei Versuche, er hat «Dein Wolf ist nicht in Ordnung» geraten), mich in der Arena fast «besiegt» und hinkt seither (rechtes Bein). Hat am Tor gesagt: «Morgen, Black.» Spürt keinen Schmerz (Ferro, laut Magnus).
+- **Ginos vier Leute:** Namen unbekannt; zwei haben Luca in der Mensa angegriffen (der mit der Handfläche, der mit der Schläfe), einer bewacht Türen, einer stellt sich hinter mich.
+- **Tiberio Valerius** (Mo 29.9., Appell, Umkleide, Arena): mein Jahrgang, jüngster Sohn von Aldric, Selenas Bruder. Gross, schlank, sehr helle Haut, kupferrotes Haar (an den Seiten kurz, oben zurück), bernsteinfarbene Augen, kühler Blick mit Hauch von Lächeln, tadellose Uniform (dunkelblauer Pullunder, gestreifte Krawatte in Dunkelrot und Marine). Hat mich aus den Augenwinkeln angesehen, mehr nicht. Weiss von der Verlobung.
+- **Viola** (Tochter von Rocco; Mo 29.9., Arena, Mensa): mein Jahrgang, Black. Kräftig, hellbraune Haut, dunkelbraune Augen, dichte gerade Augenbrauen, schwarzes Haar in zwei eng anliegenden Zöpfen, ruhiger abschätzender Blick. Mein Pratzenpartner bei Grey. Sagt wenig: «Du suchst dir aus, wohin man dich trifft.» In der Mensa: «Lass dich nicht totschlagen. Das wäre eine Schande für das Haus.» Rocco ist Anführer der Krieger in Magnus' Rudel.
+- **Chiara** (Darios Tochter): sechster Jahrgang, 17, schweigsam, beobachtet viel (Magnus: «Chiara schaut»). Noch nicht getroffen.
+- **Tommaso** (Darios Sohn): dritter Jahrgang, 13, laut, benutzt den Namen seines Vaters (Magnus: «Tommaso redet»). Noch nicht getroffen.
+- **Älterer Black am oberen Ende des Mensatisches** (sechster Jahrgang, Name unbekannt): hat nach dem Teller-Zwischenfall gesagt «Luca Bassi. Du hast dir deinen Teller zurückgeholt.» Hat mich einmal angesehen, sonst nichts. Blacks am Tisch haben nicht eingegriffen.
+- **Mädchen am Fenster in der Mensa** (Name unbekannt, Jahrgang nicht sicher): allein, liest. Schlank, kurzes graublondes Haar, sehr helle graue Augen, zieht die Ärmel über die Finger. Als ich vorbeiging, hat mich jemand beschnuppert; ich weiss nicht, ob sie es war. Sie hat danach ein paar Sekunden zugesehen, als ich Luca aufhalf.
+- **Pietro** (Black) und **Enzo**: Lucas Zimmergenossen. Pietro bekommt von Riley ein Handy (einmal klingeln heisst Alarm).
+- Magnus (28.9.): höflich und neutral zu Darios und Roccos Welpen, nichts erzählen (Haus, Magnus, mich), merken, was sie fragen, und es ihm sagen. Am 29.9. im Auto: «Chiara schaut. Tommaso redet. Viola schlägt. Der Ferro-Junge hat vier dabei. Der Jüngste von Valerius sticht mit dem Mund.»
 
 ## Umfeld
 - **Barmann am Hafen von Porto Scuro** (Sa 27.9.): dick, Schnauz, Geschirrtuch über der Schulter. Hat den Zwanziger genommen und den Weg erklärt, ohne William dabei anzusehen.
