@@ -1,104 +1,141 @@
 {
  "_hinweis": "Datenfelder: CLAUDE.md 6b und regie/oberflaechen.md. Die Jahreszahl in Datumsfeldern ist nur technisch (Wochentage); angezeigt wird sie nie.",
  "jetzt": {
-  "datum": "2025-09-27",
-  "uhrzeit": "23:35",
-  "wochentag": "Samstag",
+  "datum": "2025-09-28",
+  "uhrzeit": "12:05",
+  "wochentag": "Sonntag",
   "akku": 9
  },
  "kontakte": [
   {
-   "id": "mama",
-   "name": "Mama",
+   "id": "magnus",
+   "name": "Magnus",
    "bild": "",
    "gross": ""
   }
  ],
  "chats": [
   {
-   "mit": "mama",
+   "mit": "magnus",
    "gruppe": false,
-   "nachrichten": [
-    {
-     "von": "mama",
-     "datum": "2025-09-20",
-     "uhrzeit": "18:12",
-     "text": "Bin um acht zurück. Iss was. Nicht das Müsli von morgen.",
-     "gelesen": true
-    },
-    {
-     "von": "ich",
-     "datum": "2025-09-20",
-     "uhrzeit": "18:15",
-     "text": "zu spät",
-     "gelesen": true
-    },
-    {
-     "von": "mama",
-     "datum": "2025-09-21",
-     "uhrzeit": "16:40",
-     "text": "Heute Nacht bleibst du drin. Egal was. Ich bin früh zu Hause.",
-     "gelesen": true
-    },
-    {
-     "von": "mama",
-     "datum": "2025-09-21",
-     "uhrzeit": "23:58",
-     "text": "Atme. Ich bin gleich da.",
-     "gelesen": true
-    },
-    {
-     "von": "ich",
-     "datum": "2025-09-22",
-     "uhrzeit": "09:03",
-     "text": "sorry wegen der tür",
-     "gelesen": true
-    },
-    {
-     "von": "mama",
-     "datum": "2025-09-22",
-     "uhrzeit": "09:05",
-     "text": "Die Tür ist mir egal. Du bist mir nicht egal. Wir reden heute Abend.",
-     "gelesen": true
-    },
-    {
-     "von": "mama",
-     "datum": "2025-09-23",
-     "uhrzeit": "14:30",
-     "text": "Pack heute nichts aus. Rucksack bleibt gepackt.",
-     "gelesen": true
-    },
-    {
-     "von": "mama",
-     "datum": "2025-09-24",
-     "uhrzeit": "19:47",
-     "text": "Komm nicht nach Hause. Geh zum Bahnhof. Du weisst, wohin. Ich komme nach.",
-     "gelesen": true
-    },
-    {
-     "von": "ich",
-     "datum": "2025-09-24",
-     "uhrzeit": "19:48",
-     "text": "was ist los",
-     "gelesen": true
-    },
-    {
-     "von": "ich",
-     "datum": "2025-09-24",
-     "uhrzeit": "19:48",
-     "text": "mama",
-     "gelesen": true
-    },
-    {
-     "von": "ich",
-     "datum": "2025-09-24",
-     "uhrzeit": "19:51",
-     "text": "ich komm jetzt",
-     "gelesen": true
-    }
-   ]
+   "nachrichten": []
   }
  ],
+ "altes_handy_archiv": {
+  "hinweis": "Altes Handy, am 24.9. zerstört. Nicht auf dem neuen Gerät.",
+  "kontakte": [
+   {
+    "id": "mama",
+    "name": "Mama",
+    "bild": "",
+    "gross": ""
+   }
+  ],
+  "chats": [
+   {
+    "mit": "mama",
+    "gruppe": false,
+    "nachrichten": [
+     {
+      "von": "mama",
+      "datum": "2025-09-20",
+      "uhrzeit": "18:12",
+      "text": "Bin um acht zurück. Iss was. Nicht das Müsli von morgen.",
+      "gelesen": true
+     },
+     {
+      "von": "ich",
+      "datum": "2025-09-20",
+      "uhrzeit": "18:15",
+      "text": "zu spät",
+      "gelesen": true
+     },
+     {
+      "von": "mama",
+      "datum": "2025-09-21",
+      "uhrzeit": "16:40",
+      "text": "Heute Nacht bleibst du drin. Egal was. Ich bin früh zu Hause.",
+      "gelesen": true
+     },
+     {
+      "von": "mama",
+      "datum": "2025-09-21",
+      "uhrzeit": "23:58",
+      "text": "Atme. Ich bin gleich da.",
+      "gelesen": true
+     },
+     {
+      "von": "ich",
+      "datum": "2025-09-22",
+      "uhrzeit": "09:03",
+      "text": "sorry wegen der tür",
+      "gelesen": true
+     },
+     {
+      "von": "mama",
+      "datum": "2025-09-22",
+      "uhrzeit": "09:05",
+      "text": "Die Tür ist mir egal. Du bist mir nicht egal. Wir reden heute Abend.",
+      "gelesen": true
+     },
+     {
+      "von": "mama",
+      "datum": "2025-09-23",
+      "uhrzeit": "14:30",
+      "text": "Pack heute nichts aus. Rucksack bleibt gepackt.",
+      "gelesen": true
+     },
+     {
+      "von": "mama",
+      "datum": "2025-09-24",
+      "uhrzeit": "19:47",
+      "text": "Komm nicht nach Hause. Geh zum Bahnhof. Du weisst, wohin. Ich komme nach.",
+      "gelesen": true
+     },
+     {
+      "von": "ich",
+      "datum": "2025-09-24",
+      "uhrzeit": "19:48",
+      "text": "was ist los",
+      "gelesen": true
+     },
+     {
+      "von": "ich",
+      "datum": "2025-09-24",
+      "uhrzeit": "19:48",
+      "text": "mama",
+      "gelesen": true
+     },
+     {
+      "von": "ich",
+      "datum": "2025-09-24",
+      "uhrzeit": "19:51",
+      "text": "ich komm jetzt",
+      "gelesen": true
+     }
+    ]
+   }
+  ],
+  "anrufe": [
+   {
+    "mit": "mama",
+    "datum": "2025-09-24",
+    "uhrzeit": "19:52",
+    "richtung": "aus",
+    "verpasst": false,
+    "dauer": "0:00"
+   },
+   {
+    "mit": "mama",
+    "datum": "2025-09-24",
+    "uhrzeit": "19:53",
+    "richtung": "aus",
+    "verpasst": false,
+    "dauer": "0:00"
+   }
+  ]
+ },
+ "anrufe": [],
  "mails": [],
  "kalender": [],
  "hausaufgaben": [],
@@ -108,24 +145,6 @@
   "stand": 0,
   "buchungen": []
  },
- "anrufe": [
-  {
-   "mit": "mama",
-   "datum": "2025-09-24",
-   "uhrzeit": "19:52",
-   "richtung": "aus",
-   "verpasst": false,
-   "dauer": "0:00"
-  },
-  {
-   "mit": "mama",
-   "datum": "2025-09-24",
-   "uhrzeit": "19:53",
-   "richtung": "aus",
-   "verpasst": false,
-   "dauer": "0:00"
-  }
- ],
  "benachrichtigungen": [],
  "dc": {
   "name": "Zweithandy",
@@ -188,6 +207,7 @@
  "apps": [
   "chats",
   "anrufe",
+  "lernjournal",
   "einstellungen"
  ]
 }
