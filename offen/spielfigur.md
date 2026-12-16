@@ -48,6 +48,7 @@ Deutsch, nur was William weiss. Stand: Sonntag, 28. September, ca. 01:38 (Ende K
 - Das Armband löscht den Wolf nicht, es ist ein Deckel (Magnus).
 
 ### Über das, was gerade vorgeht
+- Magnus (So 28.9., 13:05): Ich habe letzte Nacht auf dem Trainingsplatz zweimal geleuchtet. Er hat es von oben überdeckt, trotzdem hat Kaspar es am Stadtrand gespürt. Wer sonst, weiss er noch nicht. Das ist der Hauptgrund für das Armband.
 - Wer weiss, dass ich Magnus' Sohn bin (Magnus, So 28.9., 12:06): Magnus, Agata, Dario (der mit dem Tabak und Zedernholz, der mein Geld gezählt hat). Kaspar hat gehört, ich sei der Neffe; ob er's glaubt, weiss Magnus nicht. Mamas zwei übrige Brüder: soll ich davon ausgehen, dass sie wissen, wessen Kind ich bin. Der Rat weiss es nicht, bis Magnus es entscheidet.
 - So 28.9., ca. 10:10, Küche: Magnus hat meinen Rucksack durchsuchen und das Geld zählen lassen («Ich hab's zählen lassen. Viertausendachthundertfünfzig.»). Gezählt hat ein Wolf, der nach Tabak und Zedernrasierwasser riecht (vermutlich die leise, sorgfältige Stimme aus dem Arbeitszimmer). Der Rucksack ist zu, obwohl ich ihn offen gelassen habe.
 - Ich bin seit Mittwochnacht unterwegs, kaum geschlafen.
