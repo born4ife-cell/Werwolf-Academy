@@ -57,6 +57,7 @@ Grundriss und feste Einrichtung, **verbindlich**. William kennt davon zu Beginn 
 - WLAN im ganzen Haupthaus («ANW-BLK», Passwort nur Magnus und Dario). Mobilfunk gut, ausser im Keller.
 
 ## Aktueller Zustand, verbindlich
+- **Di 30.9., 03:41 (gilt jetzt):** Williams Kleiderschrank: Heft 2 (beschrieben) und Mamas zweiter Brief (sonst leer). Neben dem Bett: ein Apfel, Flasche Wasser; Apfelgriebs auf dem Nachttisch. Heft 1 und Bleistifte im Zimmer. Kleider, Handtuch, Handy (Hosentasche) am Boden.
 - **Di 30.9., ca. 03:00 (gilt jetzt):** Küche: Schüssel und leerer Krug in der Spüle, Knochen im Abfall, Kühlschrank zu. Williams Zimmer: William zurück, mit zwei Äpfeln und einer kalten Flasche Wasser; Handtuch um die Hüfte. Magnus in seinem Zimmer, wach (hinter der Tür, still).
 - **Di 30.9., 02:41 (gilt jetzt):** Williams Zimmer: dunkel, Tür halb offen, Gang dunkel. William wacht auf, nackt im Bett (Decke über Rücken und Beinen). Kleider und Handy am Boden. Magnus nicht im Zimmer. Haus still.
 - **Mo 29.9., ca. 20:00 (gilt jetzt):** Williams Zimmer: William nackt im Bett, Decke über Rücken und Beinen, über dem Hintern eine Lücke; Kleider (Hose mit Handy, T-Shirt) am Boden. Magnus auf der Bettkante. Licht aus.

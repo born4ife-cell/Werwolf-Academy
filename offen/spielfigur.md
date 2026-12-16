@@ -129,3 +129,4 @@ Deutsch, nur was William weiss. Stand: Montag, 29. September, ca. 16:46 (Ende Ka
 - Das können nicht alle Blacks: nur die Alpha-Blutlinie (sein Vater, er, vielleicht ich, weiss man noch nicht). Im Rudel weiss es niemand, auch Dario und Kaspar nicht; nur «ganz oben eine Handvoll». Ich darf es niemandem sagen, nirgends, auch Luca nicht.
 - Meine Augen leuchten bernsteinfarben, wenn ich den Wolf beherrsche (Magnus, 19:40).
 - Das Armband hält nur zurück, was nach aussen will (Leuchten, der ganze Wolf); Reden, Handeln, Heilen lässt es durch (Magnus wusste das mit dem Heilen bis heute auch nicht).
+- Heft 2 beschrieben (Di 30.9., 03:05–03:40, Wortlaut `offen/aufzeichnungen/heft-william-2.md`); liegt mit Mamas zweitem Brief in meinem Kleiderschrank.
