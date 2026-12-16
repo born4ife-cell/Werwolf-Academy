@@ -57,6 +57,8 @@ Grundriss und feste Einrichtung, **verbindlich**. William kennt davon zu Beginn 
 - WLAN im ganzen Haupthaus («ANW-BLK», Passwort nur Magnus und Dario). Mobilfunk gut, ausser im Keller.
 
 ## Aktueller Zustand, verbindlich
+- **Di 30.9., 13:50 (gilt jetzt):** Williams Bad: nass, Uniform am Boden im Zimmer (Hose mit Handy), Rucksack im Zimmer. William nach dem Duschen im Handtuch, Mull am Rand leicht feucht, innen trocken. Magnus und Dario auf der Terrasse unter Williams Fenster, unterwegs ins Arbeitszimmer.
+- *(überholt, 13:50)* Eintrag 13:39.
 - **Di 30.9., 13:39 (gilt jetzt):** William in seinem Zimmer, Rucksack bei sich; Bett frisch bezogen, Fenster offen (Rosa). Dario im Haus (kam 13:36 mit dem Wagen, in der Küche bei Agata). Magnus auf dem Trainingsplatz.
 - *(überholt, 13:39)* Eintrag 13:33.
 - **Di 30.9., 13:33 (Ende Kapitel 4, gilt jetzt, Ergänzung):** William kommt in die Küche, Rucksack (Laptop, Etui, Heft 1) bei sich. Magnus auf dem Trainingsplatz. Williams Zimmer: Kleiderschrank mit Heft 2 und Mamas zweitem Brief; Apfel und Wasserflasche am Bett.
