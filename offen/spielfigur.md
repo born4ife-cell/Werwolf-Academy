@@ -63,6 +63,7 @@ Deutsch, nur was William weiss. Stand: Sonntag, 28. September, ca. 01:38 (Ende K
 - Wölfe sind Leute, die schneller und stärker sind und sich für etwas Besseres halten.
 
 ## Aktueller Zustand, verbindlich
+- So 28.9., ca. 16:40: auf dem Bett, nur in Boxershorts (beim Denken wird mir heiss). Mamas Kleider liegen auf dem Boden neben dem Bett, Bassis Sachen auf dem Sessel. Heft 1 vollgeschrieben bis zu den «3 Fragen» (leer). Magnus wacht nebenan auf.
 - So 28.9., ca. 14:40: im Bett in meinem Zimmer, das rote Buch ausgelesen. Ich trage wieder Mamas Sachen (Hoodie, Hose, T-Shirt, Socken, alte Turnschuhe). Keine Spuren mehr am Körper. Bassis schwarze Sachen liegen auf dem Sessel. Magnus schläft nebenan.
 - So 28.9., ca. 13:12: in meinem Zimmer, das rote Buch dabei. Bis 19:00 hier (Magnus). Meine Kleider von Mama (die mit den Fasern, die den Geruch verstecken) liegen gewaschen auf dem Sessel, die alten Turnschuhe sauber darunter.
 - So 28.9., ca. 12:52: Hintern, Haut unter dem Armband und rechte Hand sind schon so gut wie heil (Schiene und Stoffstreifen noch dran).
