@@ -1,0 +1,30 @@
+# «Von den Rudeln und ihrem Recht» (Auszüge, die William gelesen hat)
+
+Altes gedrucktes Buch, dunkelroter Einband, Ecken abgestossen, goldene Rückenschrift. Bibliothek im Ostflügel. Lesebuch für Welpen (laut Magnus lesen es die meisten mit fünf). Ohne Verfasser, ohne Jahr. Gelesen So 28.9., 12:31–12:46. Exakter Wortlaut der Stellen, die William gelesen hat:
+
+> **Erstes Kapitel. Vom Rudel.**
+> Jeder Wolf gehört einem Rudel, und jedes Rudel gehört seinem Alpha. Was ein Wolf hat, hat er vom Alpha; was ein Wolf ist, ist er durch das Rudel. Wer einem Wolf des Rudels etwas stiehlt, stiehlt es dem Alpha.
+> Ein Wolf ohne Rudel ist ein toter Wolf, der noch läuft.
+
+> **Zweites Kapitel. Von der Ordnung.**
+> Zuoberst steht der Alpha. Unter ihm stehen die erwachsenen Wölfe, unter ihnen die Jungwölfe, unter ihnen die Welpen. Jeder Wolf kennt seinen Platz an der Nase und am Nacken.
+> Dem Alpha gebührt Treue ohne Bedingung. Dieselbe Treue gebührt den Welpen des Alphas.
+> Wer einen Wolf herabsetzt, der unter dem Schutz des Alphas steht, der fordert den Alpha selbst.
+
+> **Drittes Kapitel. Vom Alpha.**
+> Alpha wird nicht der Erstgeborene, sondern der stärkste Welpe.
+> Der Alpha trägt das Rudel. Für seinen Schutz und für sein Brot steht er allein ein, darum lebt das Rudel, wo der Alpha lebt.
+> Jeder Wolf kann den Alpha zum Blutkampf fordern. Der Alpha muss annehmen. Gekämpft wird vor dem ganzen Rudel, bis einer nicht mehr aufsteht.
+
+> **Viertes Kapitel. Vom Gericht.**
+> Gerichtet wird an jedem Neumond. Der Alpha richtet selbst, und er vollstreckt selbst.
+> Wer den Alpha vor Zeugen beleidigt, wird nicht bis zum Neumond geschont.
+> Für die Schuld eines Wolfes kann ein anderer eintreten, wenn der Alpha den Handel annimmt.
+> Für den Welpen haften die Eltern.
+
+> **Fünftes Kapitel. Von den Welpen.**
+> Bis zum fünfundzwanzigsten Jahr gehört der Welpe seinen Eltern, mit Leib und Leben. Sie haben es ihm gegeben, sie dürfen es nehmen.
+> Ein schwacher Welpe ist eine Gefahr für alle. Wer schwach ist, werde stark, oder er werde nicht alt.
+
+> **Sechstes Kapitel. Von den Menschen.**
+> Der Mensch weiss nichts, und er soll nichts wissen. Wer das Geheimnis bricht, über den richtet nicht sein Alpha, sondern der Hohe Rat.
