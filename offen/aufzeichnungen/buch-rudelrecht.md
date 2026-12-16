@@ -28,3 +28,17 @@ Altes gedrucktes Buch, dunkelroter Einband, Ecken abgestossen, goldene Rückensc
 
 > **Sechstes Kapitel. Von den Menschen.**
 > Der Mensch weiss nichts, und er soll nichts wissen. Wer das Geheimnis bricht, über den richtet nicht sein Alpha, sondern der Hohe Rat.
+
+Weitergelesen So 28.9., 12:53–12:58:
+
+> **Siebtes Kapitel. Von den Blutlinien.**
+> Jedes Rudel ist eine Blutlinie, und jede Blutlinie hat ihre Gaben und ihre Schwächen. Die Linien haben die Welt seit alter Zeit unter sich geteilt, und was geteilt ist, bleibt geteilt.
+> Über die Ordnung zwischen den Linien wacht der Hohe Rat. Er kann verbieten, dass zwei Linien sich kreuzen. Was aus einer verbotenen Kreuzung geboren wird, darf nicht sein.
+
+> **Achtes Kapitel. Von den fremden Rudeln.**
+> Jedes Rudel trägt sein eigenes Zeichen im Geruch. Wer die Nase hat, weiss, wer vor ihm steht.
+> Zwischen zwei Rudeln ist Frieden oder Krieg. Ein Bund hält, solange er beiden nützt. Wahre Freundschaft gibt es nur im eigenen Rudel.
+> Jedes Rudel hat seine eigenen Gesetze, und jedes Rudel achtet die Gesetze der anderen.
+
+> **Neuntes Kapitel. Vom Gefährten.**
+> Ein Wolf wählt einmal. Zerbricht der Bund, bleibt er allein.
