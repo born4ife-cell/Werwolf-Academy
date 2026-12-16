@@ -9,6 +9,8 @@ Spielerlesbar. Kanon der Akademie. **OFFEN** wird beim «Welt bauen» mit Raffae
 
 **Festgelegt (Spielerfestlegung 15.12.2026):** Auf die Werwolf-Academy geht der Nachwuchs **aller Rudel**. Sie ist neutraler Boden, mit allen Rivalitäten unter einem Dach. Die Menschen halten sie für eine Eliteschule.
 
+**Nur Wölfe** (Spielerfestlegung 16.12.2026): Alle Schüler sind Wölfe, keine Menschen. Niemand im Unterricht muss sich verstellen.
+
 **Name** (Spielerfestlegung 15.12.2026): offiziell **Akademie Monteluna** («Mondberg»), auf einem Hügel über dem Meer bei Porto Scuro. «Werwolf-Academy» ist der Spitzname unter den Wölfen.
 
 **OFFEN**
@@ -29,6 +31,8 @@ Spielerlesbar. Kanon der Akademie. **OFFEN** wird beim «Welt bauen» mit Raffae
 - Stammklasse und Wahlmodule? (Absicht aus Criminal Minds: weniger Grundfächer im Klassenverband, mehr Wahlmodule, damit sich Gruppen mischen.)
 - Sitzen die Rudel getrennt oder gemischt? Gelten Ränge auch im Klassenzimmer (Alpha-Kinder, Welpen, Jungwölfe)? Rivalität zwischen den Rudeln?
 - Sind Spielfigur und zweite Hauptfigur in derselben Klasse? (In Criminal Minds getrennt; das schafft eigene Welten und Begegnungen in den Wahlfächern.)
+
+**Wahlfächer** (Spielerfestlegung 16.12.2026): Der Alpha wählt die Wahlfächer seiner Welpen. William erfährt am ersten Tag, was Magnus für ihn gewählt hat (Magnus' Agent entscheidet).
 
 **Sitzordnung und Ränge im Klassenzimmer** (Spielerfestlegung 16.12.2026): Offiziell freie Platzwahl. Unter der Hand weiss jeder, welcher Platz wem gehört; die Ränge gelten auch im Klassenzimmer. Die Lehrkräfte mischen sich nicht ein. Wer sich auf einen fremden Platz setzt, provoziert.
 
@@ -67,6 +71,10 @@ Je Lehrkraft mit Gewicht eine Stammakte oder ein Abschnitt in `regie/figuren/aka
 ## A6. Regeln und Sanktionen
 **Festgelegt (Spielerfestlegung 16.12.2026):**
 - **Alte Strafen:** Körperliche Strafen sind auch an der Akademie erlaubt, durch Lehrkräfte und Aufsicht. Dazu kommen Nacharbeit, Putzen und Meldung ans Rudel. Rangkämpfe sind nur in der Arena erlaubt.
+- **Rangkämpfe in der Arena** (Spielerfestlegung 16.12.2026): Jeder darf jeden herausfordern. Wer herausgefordert wird, muss annehmen oder verliert Rang. Ein Meister sieht zu, bis einer aufgibt oder nicht mehr aufsteht.
+- **Pausen** (Spielerfestlegung 16.12.2026): Ab dem fünften Jahrgang darf man mittags in die Stadt (Porto Scuro). Ein Alpha kann das seinen Welpen verbieten. Sonst verlässt man das Gelände nur mit Erlaubnis.
+- **Kontrollverlust (Spielerfestlegung 16.12.2026):** Kein fester Ablauf. Bricht bei einem Schüler der Wolf durch, unterbindet es die Lehrkraft mit Gewalt. Wer die Kontrolle verliert, verliert Rang bei den Mitschülern.
+- **Direkte Angehörige von Alphas** (Spielerfestlegung 16.12.2026): Sie werden an der Akademie nicht gezüchtigt. Sie werden immer von ihrem Alpha bestraft. Ob die Akademie sie körperlich strafen darf, entscheiden die Eltern. (Für William: Magnus beantwortet die Frage am ersten Tag im Direktionszimmer vor William, so, wie Magnus' Agent entscheidet.)
 - **Handys:** Im Unterricht lautlos in der Tasche, in den Pausen erlaubt. Wer im Unterricht damit erwischt wird, gibt es ab und bekommt es erst am Abend zurück.
 
 **OFFEN**
@@ -91,6 +99,8 @@ Je Lehrkraft mit Gewicht eine Stammakte oder ein Abschnitt in `regie/figuren/aka
 - Auf der Handy-Seite heissen die Lesebestätigungen technisch `mom` und `dad`; bei der Vorbereitung auf «Magnus» und «Beta» (bzw. seinen Namen) umbenennen.
 
 ## A8. Abgaben, Prüfungen, Noten
+**Notensystem (Spielerfestlegung 16.12.2026):** Jede Arbeit wird in Prozent bewertet. Dazu gibt es einen öffentlichen Rang im Jahrgang: Alle sehen, wer vorne und wer hinten ist.
+
 - Ablauf fest (CLAUDE.md 6b, Laptop): Raffael entscheidet, wann gearbeitet wird; die Spielleitung, wie viel und wie gut; die Lehrkraft korrigiert fair in ihrem Charakter; kein Zufall.
 - **Kompensationsaufgaben:** Fehlt die Spielfigur (krank, beurlaubt), lädt jede Lehrkraft für jede verpasste Lektion eine Aufgabe ins Portal, Frist mindestens eine Woche. *(aus Criminal Minds übernommen; Raffael kann streichen)*
 **OFFEN**
@@ -98,6 +108,11 @@ Je Lehrkraft mit Gewicht eine Stammakte oder ein Abschnitt in `regie/figuren/aka
 - Stärken und Schwächen der Spielfigur je Fach (Stammakte), und wie treffend sie sich selbst einschätzt.
 
 ## A9. Alltag an der Akademie
+**Festgelegt (Spielerfestlegung 16.12.2026):**
+- **Essen:** gemeinsame Mensa, im Schulgeld enthalten. Viel Fleisch, Wolfsportionen. Wer wo sitzt, folgt denselben unsichtbaren Rängen wie im Klassenzimmer.
+- **Spinde:** Jeder hat einen Spind mit Zahlenschloss. Lehrkräfte dürfen ihn jederzeit öffnen.
+- **Verbotene Zonen:** Es gibt Orte, die für Schüler verboten sind. Welche, legt die Spielleitung fest (dann in `offen/orte.md`, sobald William davon erfährt).
+
 **OFFEN**
 - Essen: Mensa mit Karte (Preise), mitgebrachtes Essen, Internatskantine?
 - Schulweg (Bus, Fahrrad, Eltern) oder Wohnheim.
@@ -109,14 +124,14 @@ Je Lehrkraft mit Gewicht eine Stammakte oder ein Abschnitt in `regie/figuren/aka
 
 ## Festlegungen der Spielleitung bei der Vorbereitung (15.12.2026; Raffael kann jederzeit ändern)
 - **Lage:** Die Akademie Monteluna liegt auf einem Hügel östlich über Porto Scuro, ein altes Kloster mit Neubauten, Arena, Wald im Hinterland, Klippen zum Meer. Grundriss: `offen/orte.md`. Mit dem Auto zehn Minuten vom Anwesen.
-- **Nach aussen** eine Elite-Privatschule; ein kleiner Teil der Schüler sind Menschen aus reichen Familien, die nichts wissen (Geheimhaltung ist Pflicht). *(Wenn Raffael eine reine Wolfsschule will: streichen.)*
+- **Nach aussen** eine Elite-Privatschule. ~~ein kleiner Teil der Schüler sind Menschen aus reichen Familien, die nichts wissen (Geheimhaltung ist Pflicht). *(Wenn Raffael eine reine Wolfsschule will: streichen.)*~~ *(Überholt 16.12.2026: nur Wölfe als Schüler, siehe A1.)*
 - **Uniform:** dunkelgraue Hose oder Rock, weisses Hemd, dunkelblauer Pullover mit dem Wappen (Mondsichel über einem Berg). Im Kampftraining schwarze Trainingskleidung.
 - **Tagesablauf:** 07:30 Appell im Kreuzgang (Anwesenheit; Ränge stehen sichtbar: Alpha-Kinder vorne). Lektionen à 45 Minuten, Kampftraining täglich 90 Minuten. Mittag 12:00–13:00 in der Mensa (Refektorium). Schluss 16:15, danach Lernzeit oder freiwilliges Training. Stundenplan: `offen/kalender.md`.
 - **Anrede:** Lehrkräfte werden gesiezt («Herr», «Frau», «Professor»); die Kampflehrer heissen «Meister». Unter Schülern du. Lehrkräfte duzen die Schüler.
-- **Notensystem:** Buchstaben A bis F mit Prozent (A ≥ 90 %, B ≥ 80 %, C ≥ 70 %, D ≥ 60 %, E ≥ 50 %, F darunter). Die Handy-Seite zeigt eine Schweizer Note als Lesehilfe.
-- **Hausordnung (Auszug):** Handys im Unterricht lautlos in der Tasche; wer erwischt wird, gibt es bis Schulschluss ab. Kämpfe ausserhalb von Arena und Training sind verboten, aber die Aufsicht greift erst ein, wenn Blut fliesst oder Menschen in der Nähe sind. Das Gelände verlässt man nur mit Erlaubnis. Geheimhaltung vor menschlichen Mitschülern ist das oberste Gebot; ein Verstoss geht an den Rat.
+- ~~**Notensystem:** Buchstaben A bis F mit Prozent (A ≥ 90 %, B ≥ 80 %, C ≥ 70 %, D ≥ 60 %, E ≥ 50 %, F darunter). Die Handy-Seite zeigt eine Schweizer Note als Lesehilfe.~~ *(Überholt durch Spielerfestlegung 16.12.2026, siehe oben, A6/A8.)*
+- **Hausordnung (Auszug):** Handys im Unterricht lautlos in der Tasche; wer erwischt wird, gibt es bis Schulschluss ab *(präzisiert 16.12.2026: bis zum Abend, also bis William abgeholt wird)*. Kämpfe ausserhalb von Arena und Training sind verboten, aber die Aufsicht greift erst ein, wenn Blut fliesst oder Menschen in der Nähe sind. Das Gelände verlässt man nur mit Erlaubnis. ~~Geheimhaltung vor menschlichen Mitschülern ist das oberste Gebot~~ *(überholt 16.12.2026: keine menschlichen Schüler)*; Geheimhaltung gegenüber Menschen ausserhalb (Stadt, Touristen, menschliches Personal) bleibt Pflicht, ein Verstoss geht an den Rat.
 - **Sanktionen:** Lernjournal-Eintrag; Nacharbeit (Putzen der Arena, Küchendienst); Strafarbeit; Gespräch bei der Rektorin; Meldung an den Alpha des Rudels (der straft dann selbst); Ausschluss vom Wettkampf; Verweis; Meldung an den Rat.
-- **Kontrollverlust im Unterricht:** Die Lehrkraft bricht den Wolf mit Rang oder Gewalt; der Schüler kommt in die Krankenstation und der Alpha wird benachrichtigt.
+- ~~**Kontrollverlust im Unterricht:** Die Lehrkraft bricht den Wolf mit Rang oder Gewalt; der Schüler kommt in die Krankenstation und der Alpha wird benachrichtigt.~~ *(Überholt durch Spielerfestlegung 16.12.2026, siehe oben, A6/A8.)*
 - **Wettkämpfe:** Ende Oktober das Herbstturnier in der Arena (nach dem Vollmond), Mannschaften nach Jahrgängen, bei manchen Disziplinen ohne Regeln.
 - **Lehrkräfte** (Namen und Rolle; Aussehen beim ersten Auftritt): `regie/figuren/akademie.md`.
 - **Laptop:** Jeder Schüler bekommt einen Laptop der Akademie mit dem Schulportal; das Netz protokolliert alles.
