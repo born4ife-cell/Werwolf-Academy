@@ -130,3 +130,14 @@ Deutsch, nur was William weiss. Stand: Montag, 29. September, ca. 16:46 (Ende Ka
 - Meine Augen leuchten bernsteinfarben, wenn ich den Wolf beherrsche (Magnus, 19:40).
 - Das Armband hält nur zurück, was nach aussen will (Leuchten, der ganze Wolf); Reden, Handeln, Heilen lässt es durch (Magnus wusste das mit dem Heilen bis heute auch nicht).
 - Heft 2 beschrieben (Di 30.9., 03:05–03:40, Wortlaut `offen/aufzeichnungen/heft-william-2.md`); liegt mit Mamas zweitem Brief in meinem Kleiderschrank.
+
+## Kampfnotizen (im Kopf, Di 30.9., Arena, Grey)
+| Wer | Wie er/sie kämpft | Stärke | Schwäche / was ich gesehen hab |
+|---|---|---|---|
+| **Gino Ferro** | Seit gestern auf Abstand, keine Clinches, kein Griff; Fäuste und Tritte aus einem Schritt Distanz. Sucht Schwachstellen (heute die Striemen) und wartet auf den Moment, in dem der Lehrer wegschaut. | Schwer, hart, spürt kaum Schmerz (Ferro). Geduldig, wenn er etwas will. | Traut seinem Bein nicht mehr, dreht mir die rechte Seite nicht zu. Schaut vor dem Tritt auf das Ziel. Will gewinnen, um nicht schlecht auszusehen, nicht nur um zu gewinnen. |
+| **Viola** | Geht rein, sucht den Griff, wirft. Hat Tiberio in den Sand geworfen. | Kraft im Unterkörper, Timing beim Wurf, ruhig. | Kommt gerade, ohne Täuschung. Wer ihr den Griff nicht gibt, muss gegen ihre Fäuste, die sind schwächer als ihre Würfe. |
+| **Tiberio Valerius** | Sauber, schulmässig, viel Abstand und Fussarbeit. Redet lieber als zu kämpfen. | Technik, Fussarbeit. | Lässt sich in den Clinch zwingen und hat dann nichts. Stolz: nach dem Wurf gekränkt, unkonzentriert. |
+| **Riley** | Schnell fertig: ein Treffer an die Seite, Gegner in den Sand, «fertig». Kein Gesicht. | Tempo, Auge für den kürzesten Weg, spart Kraft. | Will es kurz haben. Wenn es lang wird, weiss ich noch nicht, was er macht. |
+| **Ginos Dritter** | Stürmt, schlägt rund. | Masse. | Deckung offen an der Seite, nach einem Treffer fertig. |
+| **Ginos Vierter** | Bleibt hinter Gino, nicht viel gesehen. | ? | Rechte nach Ginos Kommando. |
+| **Grey** (kein Kämpfer, aber): | Schaut auf Füsse, nicht auf Fäuste. Steht nie mit dem Rücken zum Ring. Sagt nie, was falsch war, wartet. | Sieht fast alles. | Hat heute einen halben Atemzug weggeschaut, als es im Nachbarring krachte. |
