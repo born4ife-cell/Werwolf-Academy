@@ -5,6 +5,7 @@ Spielerlesbar. Was die Spielleitung über Raffael als Spieler wissen muss (aus �
 ## Wie er spielt
 - Er schreibt **Regieanweisungen** für die Spielfigur, oft grob, klein und per Spracheingabe; er hat **Legasthenie**. Die Spielleitung schreibt die Spielfigur daraus aus, klüger und genauer als die Vorlage. Fehler der Eingabe still korrigieren; Spracheingabe verhört sich bei Namen (Namen darum so wählen, dass sie gut diktiert und vorgelesen werden; Kurzformen festhalten, die die Spracheingabe liefert).
 - Gespräche ausserhalb des Spiels kündigt er meist mit **«Outgame»** an.
+- **Gefühle in Klammern** (Spielerfestlegung 16.12.2026): Was er in Klammern schreibt, ist Williams Gefühl, nichts, was William sagt (wenn er daran denkt; im Zweifel aus dem Zusammenhang lesen).
 - Er will **lesen, nicht verwalten**: im Chat nur Geschichte.
 - Er will den **Hauptstrang nicht kennen** und überrascht werden. Spoilerschutz geht vor.
 - Er gibt bewusst mehr Input (Monologe, Gedanken), damit Szenen leben; daraus werden Gespräche, nicht Vorträge.
