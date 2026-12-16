@@ -28,7 +28,7 @@ Was ich auf keinen Fall vergessen will. Nur, was ich selbst weiss. Erledigtes wi
 - **Das Mädchen mit meinem Blut:** dass ich sie gerochen habe und Magnus angerufen habe, weiss nur Magnus. Riley sage ich nichts, ich tue so, als hätte ich nichts bemerkt.
 
 ## Versprechen und Abmachungen
-- **Erinnerung teilen (Magnus, 16:08):** Das, was ich eben gemacht habe (ihn in eine Erinnerung mitnehmen), mit keinem anderen. Nur mit ihm.
+- **Erinnerung teilen (Magnus, 16:08/16:10):** Das, was ich eben gemacht habe (ihn in eine Erinnerung mitnehmen), mit keinem anderen. Nur mit ihm. Er will alle sehen, auch die schlechten. Eine pro Abend, nicht alle auf einmal.
 - **Armband (Magnus, 16:06):** Ferox ganz rauslassen erst, wenn das Armband ab ist; das macht und entscheidet Magnus. Das erste Mal nur mit ihm, draussen, nachts, ohne Zeugen. Bis dahin jeden Tag zeigen: kommt, wenn ich rufe; hört auf bei «Stopp»; kein Licht nach aussen; Schmerz bewegt ihn nicht. Wenn das hält, sagt Magnus es. Fragen darf ich, so oft ich will.
 - **Ab Di 30.9. (16:05), jeden Abend:** vor dem Schlafen, nachdem der Wolf an der Tür liegt, drückt Magnus in meinen Kopf, ich halte zu. Heute (korrigiert 16:06): bis 19:00 frei im Haus (nicht raus), Aufgaben machen (Mathe-Weg für morgen), das mit Rosa klären; 19:00 Abendessen; 21:00 mein Zimmer.
 - **Di 30.9., 21:00, mein Zimmer:** Magnus, sechs mit dem Gürtel auf die Waden (für die Sache mit Gino; nicht auf die siebte, die Stockstriemen oder den Rücken). Gesagt 16:01.
