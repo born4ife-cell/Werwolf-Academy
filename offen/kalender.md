@@ -32,6 +32,7 @@ Spielzeit ohne Jahreszahl. Herbstsemester der Akademie Monteluna (läuft schon s
 - So 28.9.: meine eigenen Kleider gewaschen (Agata, laut Magnus).
 - Ab Mo 29.9.: Akademie Monteluna (laut Magnus: «ab Montag Akademie»; Laptop kommt von dort).
 
+- So 28.9., 19:00: Abendessen unten, Magnus ruft. Bis dahin im Zimmer, drei Fragen vorbereiten.
 - So 28.9., Abend: Magnus legt Blut für das Armband in den Tresor, zeigt mir und Agata, wo (laut Magnus, 13:07).
 - So 28.9., Nachmittag: Bibliothek mit Magnus (laut Magnus, 12:10).
 - Ab Mo 29.9.: jeden Morgen um 06:00 (laut Kaspar, So 28.9., 10:31: «Ab morgen schau ich dich an. Jeden Morgen um sechs.» Magnus hat dazu noch nichts gesagt).
