@@ -9,6 +9,7 @@ Was ich auf keinen Fall vergessen will. Nur, was ich selbst weiss. Erledigtes wi
 - Mamas Namen niemandem sagen. (Brief)
 
 ## Was ich verheimliche (und vor wem)
+- Dass ich mich zum Menschen machen kann: vor allen ausser Magnus (er weiss es seit So 28.9.).
 - Das Bargeld (4'850 €) und die zwei Karten: vor allen. *(Magnus weiss seit So 28.9. vom Geld: «Ich hab's zählen lassen. Viertausendachthundertfünfzig.» Ob er die Karten kennt, weiss ich nicht.)*
 - Mamas Nachnamen: vor allen ausser Magnus (er kennt ihn seit So 28.9.).
 - Dass ich einen ihrer Brüder getötet habe: vor allen.
@@ -42,3 +43,4 @@ Was ich auf keinen Fall vergessen will. Nur, was ich selbst weiss. Erledigtes wi
 - So 28.9., ca. 13:10, Bibliothek, Magnus: Buch mitnehmen, weiterlesen. «Zimmer. Diesmal das Zimmer.» Bis 19:00 (Abendessen unten, er ruft). Bis dahin drei Fragen aussuchen. *(Zimmer-Regel um 16:46 gelockert, siehe unten.)*
 - So 28.9., ca. 16:46, Magnus (aus seinem Zimmer): Bis zum Abendessen darf ich im Haus herum. Nicht raus. Nicht in den Keller. Nicht auf die Balken.
 - So 28.9., ca. 19:10, Speisesaal, Magnus: Sein Blut (Fläschchen mit Wachs) hat jetzt Agata. Sie entscheidet, wo es liegt, und sagt es nur mir, nicht ihm. Für das Armband, falls er stirbt.
+- So 28.9., ca. 19:13, Speisesaal, Magnus: Dass ich mich zum Menschen machen kann, sage ich niemandem. Nicht Kaspar, nicht Agata. Nicht vor anderen machen, bis er es erlaubt. (Er weiss nicht, ob das leuchtet. Riechen tut man mich dann als Mensch.)
