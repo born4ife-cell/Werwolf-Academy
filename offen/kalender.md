@@ -50,6 +50,8 @@ Spielzeit ohne Jahreszahl. Herbstsemester der Akademie Monteluna (läuft schon s
 - *(offen, nicht wieder erwähnt)* Mo 29.9., abends: Wolf noch einmal vor Magnus rufen (Magnus, So 28.9., 22:43). Nach dem Stock hat er es nicht mehr angesprochen.
 
 ## 3a. Anstehend
+- **Di 30.9., abends:** Gespräch mit Magnus im Arbeitszimmer (Arena, Striemen, Viola); «danach entscheide ich». Er schaut auch nach den Striemen.
+- **Wunde (7. Striemen, zugeklebt, Marta 30.9.):** drei Tage, nicht bewegen, nicht nass machen, bei Schmutz wieder zu Marta. Heute nicht rennen, nicht sitzen (Marta).
 - **Mo 29.9., 19:00:** Abendessen unten (Magnus).
 - **Mo 29.9., 22:00:** Bibliothek verlassen; dann gehört mir «Wolfskunde. Fünfter Jahrgang». Nicht aufstehen heisst: Buch weg.
 - **Di 30.9., 05:30:** Magnus weckt mich.
@@ -74,6 +76,7 @@ Spielzeit ohne Jahreszahl. Herbstsemester der Akademie Monteluna (läuft schon s
 ## 6. Noten
 
 ## 7. Lernjournal (wortgenau)
+- **Di 30.9., 09:15, Kampftraining, Meister Grey:** Erstes Blut bei ihm, Sieger Ferro. Hat einen vermeidbaren Tritt auf einer alten Wunde genommen. Nach dem Grund gefragt: kurz, um das Suchen des Gegners mit einem Treffer zu beenden. Nicht gelogen, nicht alles. Ferro ist unmittelbar danach selbst eingeknickt, dieselbe Art Schwäche wie gestern. Ursache unklar. Beobachten. Krankenstation.
 - **Mo 29.9., 09:15, Kampftraining, Meister Grey:** Fünf Minuten gegen Ferro. Einseitig verprügelt worden. Fällt gut. Hat dem Gegner das Bein kaputtgemacht, bevor er wieder aufstand.
 - **Mo 29.9., 10:15, Mathematik, Professor Galli:** Hat die Aufgabe an der Tafel im Kopf gelöst, als Einziger richtig, und den Lösungsweg verweigert. Ein Ergebnis ohne Weg ist eine Behauptung. Bis Mittwoch: der Weg, sauber, auf Papier.
 - **Mo 29.9., 11:05, Sprache und Literatur, Frau Dr. Strand:** Erster Tag. William hat sich ohne Murren in unsere Lektüre («Der Leuchtturmwärter») eingefunden und flüssig vorgelesen, mit einem sicheren Gefühl für Pausen. Auf die Frage, was der Wärter seiner Tochter verschweigt, gab er eine knappe, treffende Antwort, die er auf Nachfrage nicht ausführen wollte. Das Ausführen ist aber das Fach. Bis Freitag eine Seite: Was sagt der Erzähler nicht, und woran merkt man es?
