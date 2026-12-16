@@ -74,7 +74,8 @@ Spielzeit ohne Jahreszahl. Herbstsemester der Akademie Monteluna (läuft schon s
 - *(erledigt, Lernzeit Mo 29.9.)* **Mathematik (Galli), bis Mi 1.10.:** Lösungsweg der Tafelaufgabe vom Mo 29.9., sauber auf Papier. (Fünf Zeilen, im Heft; abgeben am Mi.)
 - **Sprache und Literatur (Strand), bis Fr 3.10.:** eine Seite zu «Der Leuchtturmwärter»: Was sagt der Erzähler nicht, und woran merkt man es? *(Mo 29.9. in der Lernzeit angefangen: vier Sätze, dann nicht weiter.)*
 - **Mathematik:** Abgabe des Lösungswegs am Mi 1.10. (fünf Zeilen fertig im Heft, Mo 29.9.).
-- Stand Di 30.9., 13:33: Keine weiteren Hausaufgaben (Mathe-Weg für Mi 1.10.: fünf Zeilen stehen in Heft 1, im Rucksack, der bei mir ist. Strand-Seite für Fr 3.10.: vier Sätze). Lernjournal: Mo 29.9. sechs Einträge (Grey, Galli, Strand, Marchesi, Lenz, Nieri), Di 30.9. vier Einträge (Grey, Strand, Marchesi, Lenz), siehe Abschnitt 7; Magnus liest alle. Ein Bericht von Nieri (Mensa, 12:05, Mo 29.9.) ging ausserdem an Magnus. Noten: noch keine.
+- Stand Di 30.9., 17:02: Strand-Seite fertig geschrieben (Entwurf im Laptop, 236 Wörter, abgeben bis Fr 3.10.). Laptop zu Hause ohne Netz (WLAN mit Passwort), Schulportal nicht erreichbar.
+- *(überholt)* Stand Di 30.9., 13:33: Keine weiteren Hausaufgaben (Mathe-Weg für Mi 1.10.: fünf Zeilen stehen in Heft 1, im Rucksack, der bei mir ist. Strand-Seite für Fr 3.10.: vier Sätze). Lernjournal: Mo 29.9. sechs Einträge (Grey, Galli, Strand, Marchesi, Lenz, Nieri), Di 30.9. vier Einträge (Grey, Strand, Marchesi, Lenz), siehe Abschnitt 7; Magnus liest alle. Ein Bericht von Nieri (Mensa, 12:05, Mo 29.9.) ging ausserdem an Magnus. Noten: noch keine.
 (Hausaufgaben macht man in der Lernzeit; zu Hause nur, was nicht fertig wird.)
 
 ## 5. Prüfungen
