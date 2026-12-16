@@ -52,6 +52,7 @@ Grundriss und feste Einrichtung, **verbindlich**. William kennt davon zu Beginn 
 - WLAN im ganzen Haupthaus («ANW-BLK», Passwort nur Magnus und Dario). Mobilfunk gut, ausser im Keller.
 
 ## Aktueller Zustand, verbindlich
+- So 28.9., ca. 13:12: **Williams Zimmer:** Auf dem Ohrensessel Williams eigene Kleider von Mama, gewaschen, getrocknet, gefaltet (schwarzer Hoodie, dunkelblaue Hose, schwarzes T-Shirt, Socken); darunter seine alten Turnschuhe, sauber. Mamas zweiter Brief liegt umgedreht auf dem Bett. Tablett weg.
 - So 28.9., ca. 12:53: **Bibliothek:** Auf dem Lesetisch liegen das Eichenholzstück und drei schwarze Stoffstreifen (Williams abgenommene Schiene), daneben «Von den Rudeln und ihrem Recht», offen.
 - So 28.9., ca. 10:24: William liegt rücklings auf einem Balken mitten über der Halle, in der Sonne aus den Dachfenstern.
 - So 28.9., ca. 10:16: **Bad bei Magnus' Schlafzimmer:** Wanne halb voll, lauwarm; Seife und Tuch auf dem Hocker. Williams Schuhe nicht mehr da (Agata). **Küche:** Rucksack beim Hocker, zu.

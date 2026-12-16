@@ -14,7 +14,8 @@ Deutsch, nur was William weiss. Stand: Sonntag, 28. September, ca. 01:38 (Ende K
 - **Zweiter Brief von Mama an mich** (Spielerfestlegung 15.12.2026): Umschlag «Wenn du denkst, dass du deinen Vater hasst, dann lies das hier.» Seit So 28.9., 10:15, im Hosenbund (aus dem Rucksack geholt), um 10:26 gelesen. Wortlaut: `offen/aufzeichnungen/brief-mama-2.md`.
 - **Rucksack** (steht seit So 28.9. in der Küche; *Kasten und zweiter Brief sind nicht mehr drin, sie sind bei Magnus*): ursprünglich der Kasten (in ein Tuch gewickelt), Mamas Brief, Magnus' Pullover im Vakuumbeutel (einmal geöffnet, mit Klebeband wieder zu), Bargeld 4'850 € (unter dem Innenfutter), zwei Karten auf falsche Namen (im Portemonnaie), eine halbe Flasche Wasser, ein Schokoriegel, ein Ersatz-T-Shirt.
 - *(überholt seit 28.9., 12:15)* **Handy:** keins. *(Spielerfestlegung 15.12.2026: Als ich am 24.9. nach Hause kam, kurz bevor ihre Brüder mich überwältigten, hat Mama mir in der Wohnung das Handy aus der Hand genommen und auf den Boden geschmettert, damit niemand gefunden wird, der uns je geholfen hat.)*
-- *(überholt, Kleidung ist bei Magnus zur Wäsche)* **Kleidung:** was ich trage, alles von Mama: schwarzer Hoodie, dunkelblaue Hose, alte Turnschuhe. Mama sagte, die Fasern verstecken meinen Geruch.
+- **Kleidung von Mama** (seit So 28.9., 13:12 wieder bei mir, gewaschen, auf dem Sessel in meinem Zimmer): schwarzer Hoodie, dunkelblaue Hose, T-Shirt, Socken, alte Turnschuhe. Die Fasern verstecken meinen Geruch.
+- *(überholt)* **Kleidung:** was ich trage, alles von Mama: schwarzer Hoodie, dunkelblaue Hose, alte Turnschuhe. Mama sagte, die Fasern verstecken meinen Geruch.
 - *(überholt: habe ich Magnus gegeben, er hat ihn gelesen)* **Zweiter Brief von Mama, für Magnus** (Spielerfestlegung 15.12.2026): eigener Umschlag im Rucksack, mit Blutsmagie verschlossen, ich durfte ihn nicht öffnen. Mama: Darin steht alles, was er «dringend über meine Erziehung» wissen muss.
 - **Kette mit Stein** von Mama (versteckt, wer oder was ich bin). *Seit So 28.9., 00:58, bei Magnus.*
 - Kein Messer mehr (auf der Flucht weggeworfen).
@@ -61,6 +62,7 @@ Deutsch, nur was William weiss. Stand: Sonntag, 28. September, ca. 01:38 (Ende K
 - Wölfe sind Leute, die schneller und stärker sind und sich für etwas Besseres halten.
 
 ## Aktueller Zustand, verbindlich
+- So 28.9., ca. 13:12: in meinem Zimmer, das rote Buch dabei. Bis 19:00 hier (Magnus). Meine Kleider von Mama (die mit den Fasern, die den Geruch verstecken) liegen gewaschen auf dem Sessel, die alten Turnschuhe sauber darunter.
 - So 28.9., ca. 12:52: Hintern, Haut unter dem Armband und rechte Hand sind schon so gut wie heil (Schiene und Stoffstreifen noch dran).
 - So 28.9., ca. 12:30: Bibliothek, allein am Lesetisch. Magnus hat mir ein Buch hingelegt («Von den Rudeln und ihrem Recht») und ist für zwanzig Minuten raus. Altes Tastenhandy in der Hosentasche (eine Nummer: Magnus), nicht angeschaut.
 - So 28.9., ca. 11:39: grosse Halle, allein mit Magnus. Neue Kleider an: schwarze schmale Hose, schwarzes langärmliges Hemd mit Manschetten (Armband bedeckt), schwarze Turnschuhe. Der Rest (Uniform, Hemden, Pullover, Lederschuhe) kommt bis morgen früh. Magnus' T-Shirt und Hose liegen im kleinen Salon.
