@@ -57,6 +57,8 @@ Grundriss und feste Einrichtung, **verbindlich**. William kennt davon zu Beginn 
 - WLAN im ganzen Haupthaus («ANW-BLK», Passwort nur Magnus und Dario). Mobilfunk gut, ausser im Keller.
 
 ## Aktueller Zustand, verbindlich
+- **Di 30.9., 16:13 (gilt jetzt):** Wäscherei (Westflügel): Rosa faltet Laken, William kommt dazu. Magnus im Arbeitszimmer (Gürtel auf dem Schreibtisch). Williams Zimmer: Hemd und Pullover der Uniform am Boden, Rucksack am Sessel.
+- *(überholt, 16:13)* Eintrag 15:37.
 - **Di 30.9., 15:37 (gilt jetzt):** Williams Zimmer: Bett benutzt, Handtuch am Boden, Uniform am Boden (Hose mit Handy), Rucksack am Sessel. Williams Bad: frische Handtücher im Regal (von Rosa, 15:34 vor der Tür fallen gelassen). Ferox nicht mehr auf der Zimmerschwelle, sondern bei William (innen, an seiner Tür). Dario fährt weg. Magnus im Arbeitszimmer.
 - *(überholt, 15:37)* Eintrag 13:50.
 - **Di 30.9., 13:50 (gilt jetzt):** Williams Bad: nass, Uniform am Boden im Zimmer (Hose mit Handy), Rucksack im Zimmer. William nach dem Duschen im Handtuch, Mull am Rand leicht feucht, innen trocken. Magnus und Dario auf der Terrasse unter Williams Fenster, unterwegs ins Arbeitszimmer.
