@@ -183,6 +183,8 @@ Spielerfestlegung 15.12.2026:
 
 **Das Armband:** Er wird Magnus noch oft ins Gesicht sagen, dass er ihn damit **kastriert**. Die Ohnmacht, diese Entscheidung nicht selbst getroffen zu haben, treibt ihn in den Wahnsinn.
 
+**Die zwölf Schritte zur vollkommenen Kontrolle** (Spielerfestlegung 16.12.2026, im Spiel Kap. 3, Mo 29.9.): eine Technik von Lilith. Elf Schritte bereitet William im Gehen vor; der zwölfte braucht volle Konzentration für genau neun Sekunden, die Augen zu. Dann liegt ein Deckel über jedem Gefühl, das er je hatte und je haben wird; nach aussen ist nichts mehr zu sehen (und, soweit es der Wolf zulässt, zu riechen). Der Deckel hält, bis William ihn hebt. **Das Problem:** Hebt er ihn, schiesst jedes Gefühl des Tages auf einmal heraus wie ein Tornado und reisst alles mit. Bis heute hat er das nicht im Griff. (Er hebt ihn meist erst abends.)
+
 ## 9. Gewachsen in Staffel 1
 
 ## 10. Quellen
