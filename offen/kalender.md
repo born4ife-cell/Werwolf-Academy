@@ -35,6 +35,8 @@ Spielzeit ohne Jahreszahl. Herbstsemester der Akademie Monteluna (läuft schon s
 - So 28.9., Nachmittag: Bibliothek mit Magnus (laut Magnus, 12:10).
 - Ab Mo 29.9.: jeden Morgen um 06:00 (laut Kaspar, So 28.9., 10:31: «Ab morgen schau ich dich an. Jeden Morgen um sechs.» Magnus hat dazu noch nichts gesagt).
 
+- Ende Oktober (nach dem Vollmond 20.10.): Herbstturnier in der Arena der Akademie (laut Magnus).
+
 ## 4. Hausaufgaben und Abgaben
 
 ## 5. Prüfungen

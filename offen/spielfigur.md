@@ -43,6 +43,10 @@ Deutsch, nur was William weiss. Stand: Sonntag, 28. September, ca. 01:38 (Ende K
 - Magnus: «Du bist kein Bastard. Du bist mein Sohn.» Wer mich so nennt, dem holt er die Zunge.
 - Fast nichts. Es gibt Wölfe, die aussehen wie Menschen. Sie riechen andere Wölfe. Silber hält sie fest. Mama konnte sich als Mensch tarnen, ich auch.
 - Wenn ich die Kraft benutze (das Licht), passiert etwas Schlimmes: Danach haben sie uns gefunden. Ich glaube, sie haben uns deswegen gefunden.
+### Über die Akademie (Magnus, So 28.9., 13:03)
+- Ende Oktober, nach dem Vollmond: Herbstturnier in der Arena, Mannschaften nach Jahrgängen, manche Disziplinen ohne Regeln («alles erlaubt»). Rang ist alles: Wer unten ist, wird getreten, Lehrer greifen nicht ein. Etwa die Hälfte sind Welpen aus Magnus' Rudel, der Rest aus anderen Rudeln, manche verfeindet. Magnus' Rudel geht mich als Neffen erst mal nicht frontal an; die anderen schon, gerade weil ich sein Neffe bin. Ich soll sie glauben lassen, ich sei der Schwächste. Wer anfängt, den beende ich. Bis Oktober soll Kaspar mich fertig machen.
+- Das Armband löscht den Wolf nicht, es ist ein Deckel (Magnus).
+
 ### Über das, was gerade vorgeht
 - Wer weiss, dass ich Magnus' Sohn bin (Magnus, So 28.9., 12:06): Magnus, Agata, Dario (der mit dem Tabak und Zedernholz, der mein Geld gezählt hat). Kaspar hat gehört, ich sei der Neffe; ob er's glaubt, weiss Magnus nicht. Mamas zwei übrige Brüder: soll ich davon ausgehen, dass sie wissen, wessen Kind ich bin. Der Rat weiss es nicht, bis Magnus es entscheidet.
 - So 28.9., ca. 10:10, Küche: Magnus hat meinen Rucksack durchsuchen und das Geld zählen lassen («Ich hab's zählen lassen. Viertausendachthundertfünfzig.»). Gezählt hat ein Wolf, der nach Tabak und Zedernrasierwasser riecht (vermutlich die leise, sorgfältige Stimme aus dem Arbeitszimmer). Der Rucksack ist zu, obwohl ich ihn offen gelassen habe.
