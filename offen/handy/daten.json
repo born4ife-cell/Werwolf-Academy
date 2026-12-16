@@ -1,213 +1,213 @@
 {
- "_hinweis": "Datenfelder: CLAUDE.md 6b und regie/oberflaechen.md. Die Jahreszahl in Datumsfeldern ist nur technisch (Wochentage); angezeigt wird sie nie.",
- "jetzt": {
-  "datum": "2025-09-28",
-  "uhrzeit": "12:05",
-  "wochentag": "Sonntag",
-  "akku": 9
- },
- "kontakte": [
-  {
-   "id": "magnus",
-   "name": "Magnus",
-   "bild": "",
-   "gross": ""
-  }
- ],
- "chats": [
-  {
-   "mit": "magnus",
-   "gruppe": false,
-   "nachrichten": []
-  }
- ],
- "altes_handy_archiv": {
-  "hinweis": "Altes Handy, am 24.9. zerstört. Nicht auf dem neuen Gerät.",
+  "_hinweis": "Datenfelder: CLAUDE.md 6b und regie/oberflaechen.md. Die Jahreszahl in Datumsfeldern ist nur technisch (Wochentage); angezeigt wird sie nie.",
+  "jetzt": {
+    "datum": "2025-09-28",
+    "uhrzeit": "12:05",
+    "wochentag": "Sonntag",
+    "akku": 100
+  },
   "kontakte": [
-   {
-    "id": "mama",
-    "name": "Mama",
-    "bild": "",
-    "gross": ""
-   }
+    {
+      "id": "magnus",
+      "name": "Magnus",
+      "bild": "",
+      "gross": ""
+    }
   ],
   "chats": [
-   {
-    "mit": "mama",
-    "gruppe": false,
-    "nachrichten": [
-     {
-      "von": "mama",
-      "datum": "2025-09-20",
-      "uhrzeit": "18:12",
-      "text": "Bin um acht zurück. Iss was. Nicht das Müsli von morgen.",
-      "gelesen": true
-     },
-     {
-      "von": "ich",
-      "datum": "2025-09-20",
-      "uhrzeit": "18:15",
-      "text": "zu spät",
-      "gelesen": true
-     },
-     {
-      "von": "mama",
-      "datum": "2025-09-21",
-      "uhrzeit": "16:40",
-      "text": "Heute Nacht bleibst du drin. Egal was. Ich bin früh zu Hause.",
-      "gelesen": true
-     },
-     {
-      "von": "mama",
-      "datum": "2025-09-21",
-      "uhrzeit": "23:58",
-      "text": "Atme. Ich bin gleich da.",
-      "gelesen": true
-     },
-     {
-      "von": "ich",
-      "datum": "2025-09-22",
-      "uhrzeit": "09:03",
-      "text": "sorry wegen der tür",
-      "gelesen": true
-     },
-     {
-      "von": "mama",
-      "datum": "2025-09-22",
-      "uhrzeit": "09:05",
-      "text": "Die Tür ist mir egal. Du bist mir nicht egal. Wir reden heute Abend.",
-      "gelesen": true
-     },
-     {
-      "von": "mama",
-      "datum": "2025-09-23",
-      "uhrzeit": "14:30",
-      "text": "Pack heute nichts aus. Rucksack bleibt gepackt.",
-      "gelesen": true
-     },
-     {
-      "von": "mama",
-      "datum": "2025-09-24",
-      "uhrzeit": "19:47",
-      "text": "Komm nicht nach Hause. Geh zum Bahnhof. Du weisst, wohin. Ich komme nach.",
-      "gelesen": true
-     },
-     {
-      "von": "ich",
-      "datum": "2025-09-24",
-      "uhrzeit": "19:48",
-      "text": "was ist los",
-      "gelesen": true
-     },
-     {
-      "von": "ich",
-      "datum": "2025-09-24",
-      "uhrzeit": "19:48",
-      "text": "mama",
-      "gelesen": true
-     },
-     {
-      "von": "ich",
-      "datum": "2025-09-24",
-      "uhrzeit": "19:51",
-      "text": "ich komm jetzt",
-      "gelesen": true
-     }
-    ]
-   }
+    {
+      "mit": "magnus",
+      "gruppe": false,
+      "nachrichten": []
+    }
   ],
-  "anrufe": [
-   {
-    "mit": "mama",
-    "datum": "2025-09-24",
-    "uhrzeit": "19:52",
-    "richtung": "aus",
-    "verpasst": false,
-    "dauer": "0:00"
-   },
-   {
-    "mit": "mama",
-    "datum": "2025-09-24",
-    "uhrzeit": "19:53",
-    "richtung": "aus",
-    "verpasst": false,
-    "dauer": "0:00"
-   }
-  ]
- },
- "anrufe": [],
- "mails": [],
- "kalender": [],
- "hausaufgaben": [],
- "lernjournal": [],
- "konto": {
-  "karte": "keine Karte",
-  "stand": 0,
-  "buchungen": []
- },
- "benachrichtigungen": [],
- "dc": {
-  "name": "Zweithandy",
-  "kontakte": [],
-  "chats": [],
-  "foren": [],
-  "briefkasten": [],
-  "tor": {
-   "lesezeichen": [],
-   "verlauf": []
-  },
-  "werkzeuge": [],
-  "cloud": {},
-  "vpn": {
-   "aktiv": false,
-   "server": ""
+  "altes_handy_archiv": {
+    "hinweis": "Altes Handy, am 24.9. zerstört. Nicht auf dem neuen Gerät.",
+    "kontakte": [
+      {
+        "id": "mama",
+        "name": "Mama",
+        "bild": "",
+        "gross": ""
+      }
+    ],
+    "chats": [
+      {
+        "mit": "mama",
+        "gruppe": false,
+        "nachrichten": [
+          {
+            "von": "mama",
+            "datum": "2025-09-20",
+            "uhrzeit": "18:12",
+            "text": "Bin um acht zurück. Iss was. Nicht das Müsli von morgen.",
+            "gelesen": true
+          },
+          {
+            "von": "ich",
+            "datum": "2025-09-20",
+            "uhrzeit": "18:15",
+            "text": "zu spät",
+            "gelesen": true
+          },
+          {
+            "von": "mama",
+            "datum": "2025-09-21",
+            "uhrzeit": "16:40",
+            "text": "Heute Nacht bleibst du drin. Egal was. Ich bin früh zu Hause.",
+            "gelesen": true
+          },
+          {
+            "von": "mama",
+            "datum": "2025-09-21",
+            "uhrzeit": "23:58",
+            "text": "Atme. Ich bin gleich da.",
+            "gelesen": true
+          },
+          {
+            "von": "ich",
+            "datum": "2025-09-22",
+            "uhrzeit": "09:03",
+            "text": "sorry wegen der tür",
+            "gelesen": true
+          },
+          {
+            "von": "mama",
+            "datum": "2025-09-22",
+            "uhrzeit": "09:05",
+            "text": "Die Tür ist mir egal. Du bist mir nicht egal. Wir reden heute Abend.",
+            "gelesen": true
+          },
+          {
+            "von": "mama",
+            "datum": "2025-09-23",
+            "uhrzeit": "14:30",
+            "text": "Pack heute nichts aus. Rucksack bleibt gepackt.",
+            "gelesen": true
+          },
+          {
+            "von": "mama",
+            "datum": "2025-09-24",
+            "uhrzeit": "19:47",
+            "text": "Komm nicht nach Hause. Geh zum Bahnhof. Du weisst, wohin. Ich komme nach.",
+            "gelesen": true
+          },
+          {
+            "von": "ich",
+            "datum": "2025-09-24",
+            "uhrzeit": "19:48",
+            "text": "was ist los",
+            "gelesen": true
+          },
+          {
+            "von": "ich",
+            "datum": "2025-09-24",
+            "uhrzeit": "19:48",
+            "text": "mama",
+            "gelesen": true
+          },
+          {
+            "von": "ich",
+            "datum": "2025-09-24",
+            "uhrzeit": "19:51",
+            "text": "ich komm jetzt",
+            "gelesen": true
+          }
+        ]
+      }
+    ],
+    "anrufe": [
+      {
+        "mit": "mama",
+        "datum": "2025-09-24",
+        "uhrzeit": "19:52",
+        "richtung": "aus",
+        "verpasst": false,
+        "dauer": "0:00"
+      },
+      {
+        "mit": "mama",
+        "datum": "2025-09-24",
+        "uhrzeit": "19:53",
+        "richtung": "aus",
+        "verpasst": false,
+        "dauer": "0:00"
+      }
+    ]
   },
   "anrufe": [],
-  "wallet": {
-   "name": "",
-   "adresse": "",
-   "start_btc": 0,
-   "guthaben_btc": 0,
-   "kurs_usd": {},
-   "transaktionen": []
-  },
-  "markt": {
-   "plattform": "",
-   "verkaeufer": "",
-   "bewertung": 0,
-   "bewertungen": 0,
-   "angebote": [],
-   "regeln": ""
-  },
-  "ich_bild": "",
-  "nummer": "",
-  "_hinweis": "Geheimgerät der Spielfigur (optional). Gibt es keins: status/besitz.dc = {gibt:false}. Name, Währung und Inhalte bei der Vorbereitung festlegen."
- },
- "stundenplan": {},
- "projekte": [],
- "hintergrund": "",
- "ich_bild": "",
- "laptop": {
-  "adresse": "",
-  "dokumente": [],
   "mails": [],
-  "noten": [],
-  "klasse": "Fünfter Jahrgang"
- },
- "jack": {
-  "name": "Rileys Handy",
+  "kalender": [],
+  "hausaufgaben": [],
+  "lernjournal": [],
+  "konto": {
+    "karte": "keine Karte",
+    "stand": 0,
+    "buchungen": []
+  },
+  "benachrichtigungen": [],
+  "dc": {
+    "name": "Zweithandy",
+    "kontakte": [],
+    "chats": [],
+    "foren": [],
+    "briefkasten": [],
+    "tor": {
+      "lesezeichen": [],
+      "verlauf": []
+    },
+    "werkzeuge": [],
+    "cloud": {},
+    "vpn": {
+      "aktiv": false,
+      "server": ""
+    },
+    "anrufe": [],
+    "wallet": {
+      "name": "",
+      "adresse": "",
+      "start_btc": 0,
+      "guthaben_btc": 0,
+      "kurs_usd": {},
+      "transaktionen": []
+    },
+    "markt": {
+      "plattform": "",
+      "verkaeufer": "",
+      "bewertung": 0,
+      "bewertungen": 0,
+      "angebote": [],
+      "regeln": ""
+    },
+    "ich_bild": "",
+    "nummer": "",
+    "_hinweis": "Geheimgerät der Spielfigur (optional). Gibt es keins: status/besitz.dc = {gibt:false}. Name, Währung und Inhalte bei der Vorbereitung festlegen."
+  },
+  "stundenplan": {},
+  "projekte": [],
+  "hintergrund": "",
   "ich_bild": "",
-  "kontakte": [],
-  "chats": [],
-  "anrufe": [],
-  "hintergrund": ""
- },
- "geloescht_archiv": [],
- "retro": true,
- "apps": [
-  "chats",
-  "anrufe",
-  "lernjournal",
-  "einstellungen"
- ]
+  "laptop": {
+    "adresse": "",
+    "dokumente": [],
+    "mails": [],
+    "noten": [],
+    "klasse": "Fünfter Jahrgang"
+  },
+  "jack": {
+    "name": "Rileys Handy",
+    "ich_bild": "",
+    "kontakte": [],
+    "chats": [],
+    "anrufe": [],
+    "hintergrund": ""
+  },
+  "geloescht_archiv": [],
+  "retro": true,
+  "apps": [
+    "chats",
+    "anrufe",
+    "lernjournal",
+    "einstellungen"
+  ]
 }
