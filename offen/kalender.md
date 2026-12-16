@@ -25,7 +25,7 @@ Spielzeit ohne Jahreszahl. Herbstsemester der Akademie Monteluna (läuft schon s
 | 14:45–16:15 | Lernzeit | Wahlfach: Rudelrecht und Gericht | Lernzeit | Wahlfach: Etikette und Rang zwischen den Rudeln | Lernzeit |
 
 ## 2. Feste Termine (Woche)
-- jeden Morgen 06:00 Kaspar (Training, Magnus' Anordnung; So 28.9.).
+- jeden Morgen 06:00 Kaspar (Training, Magnus' Anordnung; So 28.9.). Seit Di 30.9.: er schlägt selbst; zwei Teile (Abwehr und Angriff mit «Stopp»; Getroffenwerden, den zweiten Teil länger).
 - Mo–Fr 16:15 abholen am Tor; diese Woche (ab 29.9.) jeden Tag Magnus (laut Magnus, 29.9.). Nicht bei anderen einsteigen. Mittags nicht in die Stadt (Magnus, bis auf Weiteres).
 - Mo–Fr 07:30 Appell; Mo 29.9. hat Magnus mich gefahren (07:00 ab Haus) und um 16:15 am Tor geholt. Diese Woche jeden Tag er (laut Magnus, 29.9.); wer ab der zweiten Woche fährt, hat er nicht gesagt.
 - Mo–Fr 07:45–09:15 Kampftraining (Grey); Lernzeit Mo/Mi/Fr 14:45–16:15 in der alten Bibliothek mit Aufsicht.
@@ -47,17 +47,23 @@ Spielzeit ohne Jahreszahl. Herbstsemester der Akademie Monteluna (läuft schon s
 - *(erledigt)* Mo 29.9., 07:00 bis 07:12: Fahrt mit Magnus zur Akademie; Rektorin (07:14 bis 07:24); Uniform von Bassi lag am Morgen auf dem Bett; Schul-Laptop, Stundenplan und Login-Zettel von der Rektorin.
 - *(erledigt)* Mo 29.9., 07:30: Appell im Kreuzgang; 07:45 Kampftraining gegen Gino Ferro (Grey); Unterricht 09:30 bis 14:35; Lernzeit 14:45 bis 16:15; 16:15 Abholung am Tor durch Magnus.
 - *(erledigt)* Mo 29.9., 16:34 bis 16:46: Arbeitszimmer, Stock (zwölf plus sechs).
-- *(offen, nicht wieder erwähnt)* Mo 29.9., abends: Wolf noch einmal vor Magnus rufen (Magnus, So 28.9., 22:43). Nach dem Stock hat er es nicht mehr angesprochen.
+- *(erledigt, Di 30.9., 13:24)* Wolf noch einmal vor Magnus rufen (Magnus, So 28.9., 22:43): auf dem Trainingsplatz habe ich den Wolf vor ihm bis zu den Augen gerufen und selbst wieder geschlossen.
+
+### Erledigt (Kapitel 4, Mo 29.9., 16:46 bis Di 30.9., 13:33)
+- *(erledigt)* Mo 29.9., 19:00 bis 19:30: Abendessen unten; 19:32 bis 19:46 Arbeitszimmer (achtzehn Stockschläge zurück an dieselben Stellen plus sechs mit der Hand).
+- *(erledigt)* Mo 29.9., 22:00 Buch: Magnus hat es auf Di 30.9., 22:00 verschoben («Das Buch morgen um zehn», 19:53).
+- *(erledigt)* Di 30.9., 05:30: Magnus sieht die Striemen nach (alle noch da). 06:00 bis 06:50 Kaspar (selbst, Stopp, Getroffenwerden). 07:00 Fahrt. 07:30 Appell. 07:45 Kampftraining: Gino, erstes Blut (meins, siebte Striemen aufgeplatzt), Sieger Ferro. 07:54 Schwester Marta (geklebt). 08:12 Anruf an Magnus (alte Klostertoilette). 09:15 Umziehen, Literatur (Strand) im Stehen; 10:20 Wolfskunde (Marchesi), 11:10 Menschenwelt und Macht (Lenz). 12:02 Mensa. 12:43 zweiter Anruf. 12:52 Marta (Mull gewechselt, alter Mull mitgenommen). 13:04 von Magnus abgeholt.
+- *(verpasst, Di 30.9.)* 13:00 Mathematik (Galli), 13:50 Naturwissenschaften (Ricci), 14:45 Wahlfach «Rudelrecht und Gericht» (Wunde, Magnus hat mich um 13:04 abgeholt). Keine Lernjournal-Einträge dafür.
 
 ## 3a. Anstehend
-- **Di 30.9., abends:** Gespräch mit Magnus im Arbeitszimmer (Arena, Striemen, Viola); «danach entscheide ich». Er schaut auch nach den Striemen.
-- **Wunde (7. Striemen, zugeklebt, Marta 30.9.):** drei Tage, nicht bewegen, nicht nass machen, bei Schmutz wieder zu Marta. Heute nicht rennen, nicht sitzen (Marta).
-- **Mo 29.9., 19:00:** Abendessen unten (Magnus).
-- **Mo 29.9., 22:00:** Bibliothek verlassen; dann gehört mir «Wolfskunde. Fünfter Jahrgang». Nicht aufstehen heisst: Buch weg.
-- **Di 30.9., 05:30:** Magnus weckt mich.
-- **Di 30.9., 06:00:** Kaspar, Training («Morgen ist es nicht der Pfahl. Morgen bin ich es.»). Er trainiert mich jeden Morgen um 06:00 (Kaspar, So 28.9., 10:31; von Magnus bestätigt: «Was er sagt, sage ich»; Mo 29.9.: «bis das Maul kleiner wird», bei «Stopp» soll er mich anhalten).
-- **Di 30.9., 07:30:** Appell; 07:45 Kampftraining (Grey); 14:45 Wahlfach «Rudelrecht und Gericht»; 16:15 Tor (Magnus).
-- **Di 30.9., Gino:** «Morgen, Black» (Gino am Tor, 16:15). Luca-Schutzplan: Luca nirgends allein (Riley oder ein Black), Pietro hat ein Handy von Riley.
+- **Di 30.9., 16:00:** Arbeitszimmer, Gespräch mit Magnus (Narbe, das Mädchen mit meinem Blut, das vom Trainingsplatz; Magnus 13:27: «Um vier»). Das frühere «Gespräch am Abend» (Magnus, 30.9., 08:15: «danach entscheide ich») ist damit vorgezogen; ob abends noch etwas folgt, hat er nicht gesagt. Vorher: essen, eine Stunde schlafen (Magnus).
+- **Di 30.9., 19:00:** Abendessen unten. **22:00:** Bibliothek, «Wolfskunde. Fünfter Jahrgang» (Magnus: «Das Buch morgen um zehn», Mo 29.9., 19:53; gehört mir, wenn ich um 22:00 draussen bin). Vor dem Schlafen dem Wolf sagen: Tür, Wache, und dass er an der Tür bleibt, auch wenn ich das Zimmer verlasse. Magnus schaut am Mi früh wieder nach den Striemen (05:30); sind sie weg, wird jeden Abend zurückgesetzt.
+- **Wunde (7. Striemen, geklebt, Marta 30.9.):** drei Tage (bis Fr 3.10.), nicht bewegen, nicht nass machen, bei Schmutz wieder zu Marta; was Marta wechselt, nehme ich mit zu Magnus. Heute nicht rennen, nicht sitzen (Marta).
+- **Mi 1.10., 05:30:** Magnus weckt mich / sieht nach. **06:00 Kaspar**, zwei Teile (der zweite, das Getroffenwerden, soll laut Magnus länger werden; trifft Kaspar meine «Lesart», sagt er es gleich). Er trainiert mich jeden Morgen (Kaspar, So 28.9.; «Morgen wieder sechs», 30.9.). Wie sehr ich bei Grey mitmache (Wunde), hat niemand gesagt.
+- **Mi 1.10.:** Mathe (Galli): Lösungsweg abgeben (siehe Abschnitt 4). Rucksack mit Heft 1 und Laptop: Verbleib seit 13:04 offen.
+- **Do 2.10., 14:45:** Wahlfach «Etikette und Rang zwischen den Rudeln».
+- **Fr 3.10.:** Strand: eine Seite zu «Der Leuchtturmwärter».
+- **Di 30.9., Gino:** «Morgen, Black» (Gino am Tor, 16:15, Mo 29.9.) war überholt: Das Duell hat heute früh stattgefunden (siehe oben). Luca-Schutzplan bleibt: Luca nirgends allein (Riley oder ein Black), Pietro hat ein Handy von Riley.
 - **Ab Mo 29.9.:** Akademie Monteluna, Herbstsemester läuft.
 - **So 5.10.:** Neumond, Gerichtstag der Rudel (laut Magnus: an jedem Neumond wird gerichtet).
 - **Ende Oktober (nach dem Vollmond 20.10.):** Herbstturnier in der Arena der Akademie (laut Magnus; Mannschaften nach Jahrgängen, manche Disziplinen ohne Regeln). Ob ich starte, hat Magnus nicht gesagt.
@@ -68,7 +74,7 @@ Spielzeit ohne Jahreszahl. Herbstsemester der Akademie Monteluna (läuft schon s
 - *(erledigt, Lernzeit Mo 29.9.)* **Mathematik (Galli), bis Mi 1.10.:** Lösungsweg der Tafelaufgabe vom Mo 29.9., sauber auf Papier. (Fünf Zeilen, im Heft; abgeben am Mi.)
 - **Sprache und Literatur (Strand), bis Fr 3.10.:** eine Seite zu «Der Leuchtturmwärter»: Was sagt der Erzähler nicht, und woran merkt man es? *(Mo 29.9. in der Lernzeit angefangen: vier Sätze, dann nicht weiter.)*
 - **Mathematik:** Abgabe des Lösungswegs am Mi 1.10. (fünf Zeilen fertig im Heft, Mo 29.9.).
-- Stand Mo 29.9. abends: Keine weiteren Hausaufgaben. Lernjournal: sechs Einträge (Grey, Galli, Strand, Marchesi, Lenz, Nieri), siehe Abschnitt 7; Magnus liest alle. Ein Bericht von Nieri (Mensa, 12:05) ging ausserdem an Magnus.
+- Stand Di 30.9., 13:33: Keine weiteren Hausaufgaben (Mathe-Weg für Mi 1.10.: fünf Zeilen stehen in Heft 1, das im Rucksack liegt; Verbleib des Rucksacks seit 13:04 offen. Strand-Seite für Fr 3.10.: vier Sätze). Lernjournal: Mo 29.9. sechs Einträge (Grey, Galli, Strand, Marchesi, Lenz, Nieri), Di 30.9. vier Einträge (Grey, Strand, Marchesi, Lenz), siehe Abschnitt 7; Magnus liest alle. Ein Bericht von Nieri (Mensa, 12:05, Mo 29.9.) ging ausserdem an Magnus. Noten: noch keine.
 (Hausaufgaben macht man in der Lernzeit; zu Hause nur, was nicht fertig wird.)
 
 ## 5. Prüfungen

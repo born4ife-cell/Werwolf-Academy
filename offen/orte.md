@@ -33,6 +33,13 @@ Feste Orte der Welt, **verbindlich** (Festlegung der Spielleitung bei der Vorber
 - **Sanmarco**: grosse Stadt im Norden, Postfach in der Hauptpost.
 
 ## Aktueller Zustand, verbindlich
+- **Di 30.9., Ende Kapitel 4 (neu gesehen an der Akademie):**
+  - **Alte Klostertoilette** (Akademie, Altbau; hinter der Umkleide, rechts vom Steinbogen, nach Riley): kaum benutzt, Mauer etwa einen Meter dick, hinterste Kabine; Wassertonne: Stöpsel ziehen, das Rauschen übertönt Stimmen; am Fenstergitter zwei Balken Empfang, nicht ins Akademienetz gehen. Zweimal benutzt (Anrufe an Magnus, 08:12 und 12:43). Sieben Minuten Frist (sonst kommt Riley, hustet zweimal).
+  - **Krankenstation (Schwester Marta):** Erdgeschoss Altbau; Betten, ein Waschbecken, Papier zum Wickeln. «Die Wand ist dünn.»
+  - **Neubau, Literaturzimmer (Strand):** Fensterreihe hinten; ich stehe an der Rückwand (Wunde).
+  - **Steintreppe hinter der Mensa:** Zigarettenplatz von Riley; Di 30.9. mittags roch es dort nach Riley und nach dem Mädchen mit dem Buch.
+  - **Mensa, Tisch der Blacks (Di 30.9.):** oben Danilo Costa; wer steht, bekommt einen Platz am Fenstersims.
+  - **Trainingsplatz am Haus (Di 30.9., 13:22 bis 13:33):** Mittag, niemand ausser Magnus und mir; hier habe ich den Wolf vor Magnus bis zu den Augen gerufen und das Fenster der Sinne geschlossen.
 - **Mo 29.9., Ende Kapitel 3 (was William über die Akademie weiss, von Magnus, Riley und eigenem Gang):**
   - **Torhaus und Vorhof:** Mauer des alten Klosters, Glockenturm, Kiesfläche vor dem Eingang; hier steige ich aus und hier warte ich um 16:15 am Tor.
   - **Turm, Zimmer der Rektorin** (Altbau).
