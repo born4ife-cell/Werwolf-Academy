@@ -25,26 +25,35 @@ Spielzeit ohne Jahreszahl. Herbstsemester der Akademie Monteluna (läuft schon s
 | 14:45–16:15 | Lernzeit | Wahlfach | Lernzeit | Wahlfach | Lernzeit |
 
 ## 2. Feste Termine (Woche)
-- Mo–Fr 07:30 Appell; *(Wer mich bringt und holt, hat Magnus noch nicht gesagt.)*
+- Mo–Fr 06:00 Kaspar (Training, Magnus' Anordnung; So 28.9.).
+- Mo–Fr 07:30 Appell; *(Wer mich bringt und holt: Mo 29.9. fährt Magnus mich; danach nicht gesagt.)*
 
 ## 3. Termine
-- So 28.9.: neue Kleider und ein altes Handy (laut Magnus). *(erledigt)* 11:00 Schneider Bassi: Kleider für heute an; Uniform und Rest kommen bis Mo früh.
-- So 28.9.: meine eigenen Kleider gewaschen (Agata, laut Magnus).
-- Ab Mo 29.9.: Akademie Monteluna (laut Magnus: «ab Montag Akademie»; Laptop kommt von dort).
+### Erledigt (Kapitel 2, So 28.9.)
+- *(erledigt)* So 28.9., 11:00: Schneider Bassi, Mass genommen; Kleider für heute an (schmale schwarze Hose, schwarzes Langarmhemd mit Manschetten, schwarze Turnschuhe). Uniform und Rest kommen bis Mo früh.
+- *(erledigt)* So 28.9., 12:05: Handy (altes Tastenhandy) bekommen, über Dario.
+- *(erledigt)* So 28.9.: meine eigenen Kleider gewaschen (Agata); seit 13:12 wieder bei mir.
+- *(erledigt)* So 28.9., 12:15 bis 13:10 und 12:30 bis 14:40: Bibliothek (mit Magnus, dann allein).
+- *(erledigt)* So 28.9., 19:09: Abendessen unten; Magnus gibt Agata das Fläschchen mit seinem Blut (statt Tresor, laut Magnus, 19:10).
+- *(offen)* So 28.9., Abend: Agata sagt mir, wo sie das Fläschchen verwahrt (nur mir, nicht Magnus).
+- *(offen)* So 28.9., bis 22:00: Bibliothek (Lehrbücher, Wolfskunde, laut Magnus, 19:25), dann schlafen.
 
-- So 28.9., 19:00: Abendessen unten, Magnus ruft. Bis dahin im Zimmer, drei Fragen vorbereiten.
-- So 28.9., Abend: Magnus legt Blut für das Armband in den Tresor, zeigt mir und Agata, wo (laut Magnus, 13:07).
-- So 28.9., Nachmittag: Bibliothek mit Magnus (laut Magnus, 12:10).
-- So 28.9., bis 22:00: Bibliothek (Lehrbücher, Wolfskunde), dann schlafen (Magnus).
-- Mo 29.9., 05:30: Magnus weckt mich. 06:00 Kaspar (Training). Danach Akademie.
-- Ab Mo 29.9.: jeden Morgen um 06:00 (laut Kaspar, So 28.9., 10:31: «Ab morgen schau ich dich an. Jeden Morgen um sechs.» Magnus hat dazu noch nichts gesagt).
-
-- Ende Oktober (nach dem Vollmond 20.10.): Herbstturnier in der Arena der Akademie (laut Magnus).
+## 3a. Anstehend
+- **Mo 29.9., 05:30:** Magnus weckt mich.
+- **Mo 29.9., 06:00:** Kaspar, Training («Sechs Uhr, keine Minute zu spät»; Schuhe anziehen). Er trainiert mich ab jetzt jeden Morgen um 06:00 (Kaspar, So 28.9., 10:31; von Magnus bestätigt: «Was er sagt, sage ich»).
+- **Mo 29.9., danach:** Magnus fährt mich zur Akademie; im Auto nennt er mir die Namen der Welpen seines Rudels.
+- **Mo 29.9., 07:30:** Appell im Kreuzgang. 07:45 Kampftraining (Grey, prüft mich am ersten Tag, laut Magnus). Uniform kommt bis Mo früh von Bassi. Laptop von der Akademie. Stundenplan bekomme ich am ersten Akademietag.
+- **Ab Mo 29.9.:** Akademie Monteluna, Herbstsemester läuft schon.
+- **So 5.10.:** Neumond, Gerichtstag der Rudel (laut Magnus: an jedem Neumond wird gerichtet).
+- **Ende Oktober (nach dem Vollmond 20.10.):** Herbstturnier in der Arena der Akademie (laut Magnus; Mannschaften nach Jahrgängen, manche Disziplinen ohne Regeln). Ob ich starte, hat Magnus nicht gesagt.
+- **Offene Bezahlung (kein Termin):** Dass ich vor elf Uhr nicht im Zimmer geblieben bin (Balken, Bibliothek) und dass mich Kaspar erwischt hat, hat Magnus «gezählt». Wann das fällig wird, sagt er (So 28.9., 10:57 und 12:14).
 
 ## 4. Hausaufgaben und Abgaben
+Keine (noch keine Lektion gehabt, Stand So 28.9., 19:27).
 
 ## 5. Prüfungen
 
 ## 6. Noten
 
 ## 7. Lernjournal (wortgenau)
+Keine Einträge (Stand So 28.9., 19:27; die erste Lektion ist am Mo 29.9.).
