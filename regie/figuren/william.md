@@ -186,6 +186,9 @@ Spielerfestlegung 15.12.2026:
 **Die zwölf Schritte zur vollkommenen Kontrolle** (Spielerfestlegung 16.12.2026, im Spiel Kap. 3, Mo 29.9.): eine Technik von Lilith. Elf Schritte bereitet William im Gehen vor; der zwölfte braucht volle Konzentration für genau neun Sekunden, die Augen zu. Dann liegt ein Deckel über jedem Gefühl, das er je hatte und je haben wird; nach aussen ist nichts mehr zu sehen (und, soweit es der Wolf zulässt, zu riechen). Der Deckel hält, bis William ihn hebt. **Das Problem:** Hebt er ihn, schiesst jedes Gefühl des Tages auf einmal heraus wie ein Tornado und reisst alles mit. Bis heute hat er das nicht im Griff. (Er hebt ihn meist erst abends.)
 
 ## 9. Gewachsen in Staffel 1
+- **Augen** (Spielerfestlegung 16.12.2026): Wenn der Wolf in William aufsteigt oder William ihn beherrscht, leuchten seine Augen **bernsteinfarben** (zuerst Kap. 4, 29.9.).
+- **Den Wolf wegschicken** (Kap. 4, 29.9., gespielt): Mit Bild und Laut zugleich (die gutturalen Laute, nicht Wörter) kann William den Wolf zurückschicken; am 29.9. rollte er sich in die hinterste Ecke zurück.
+- **Er hat Magnus «im Kopf» gespürt** (Spielerfestlegung 16.12.2026, Kap. 4, 29.9., ca. 19:40): mitten in der Strafe, plötzlich, ohne zu wissen wie und seit wann: Magnus war drin und hat zugeschaut. William weiss nicht, was das ist.
 
 ## 10. Quellen
 - Spielerfestlegung 15.12.2026: Name, Vater, verbotene Kreuzung, Blutlinien.
