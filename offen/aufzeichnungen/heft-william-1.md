@@ -69,3 +69,16 @@ Sinne:
 
 Nachtrag, ca. 16:41, am Rand neben der Tabelle, quer geschrieben:
 > Sie hat mich zum Alpha erzogen. Und zu einem, der unter Wölfen Mensch sein muss.
+
+---
+
+**BIBLIOTHEK (Übersicht, So 28.9., ca. 17:00–17:25)**
+
+EG links vom Kamin: Geschichte / Krieg + Strategie / Recht (Menschen) / Wirtschaft, Handel / Seefahrt, Hafen / Wein
+EG rechts: Medizin, Anatomie / Natur / Mathe + Sterne (!!) / Philosophie
+Fenster: Welpenbücher (rotes Buch war da) / Rudelrecht / Ratsrecht / Blutlinien-Geschichte
+Rückwand: Lederbände ohne Titel, Mondzeichen = Gerichtsbücher + Chroniken (nach Monden sortiert?)
+Kassetten: Hafen, Weinberg, Ländereien, Monteluna, Rat, Verträge, Rudel – Abgaben … und unten allein: «L.»
+Galerie (Wendeltreppe Ecke): Literatur, Gedichte, viele Sprachen / Karten + Atlanten (Schubladen) / Glasschrank, alte Handschriften, ABGESCHLOSSEN. Kein Schlüssel.
+
+L. = ???
