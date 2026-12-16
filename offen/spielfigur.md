@@ -141,3 +141,4 @@ Deutsch, nur was William weiss. Stand: Montag, 29. September, ca. 16:46 (Ende Ka
 | **Ginos Dritter** | Stürmt, schlägt rund. | Masse. | Deckung offen an der Seite, nach einem Treffer fertig. |
 | **Ginos Vierter** | Bleibt hinter Gino, nicht viel gesehen. | ? | Rechte nach Ginos Kommando. |
 | **Grey** (kein Kämpfer, aber): | Schaut auf Füsse, nicht auf Fäuste. Steht nie mit dem Rücken zum Ring. Sagt nie, was falsch war, wartet. | Sieht fast alles. | Hat heute einen halben Atemzug weggeschaut, als es im Nachbarring krachte. |
+- Mein Wolf heisst **Ferox** (er hat es mir selbst gesagt, Di 30.9.). Magnus' Wolf heisst **Atrox**; er hat es ihm mit neunzehn gesagt, im Winter. Wussten nur Mama und jetzt ich. «Sag es keinem. Weder meinen noch deinen. Kein Geheimnis zum Verstecken, aber auch keins zum Vorzeigen.»

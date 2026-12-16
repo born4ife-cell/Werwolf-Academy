@@ -99,3 +99,5 @@ Angelegt: 15.12.2026. Spielerlesbar. Nichts aus `geheim/`.
 
 ## 10. Quellen
 - Spielerfestlegung 15.12.2026.
+
+- **Sein Wolf heisst Atrox** (lateinisch: der Schreckliche; im Spiel festgelegt, Kap. 4, 30.9.). Der Wolf hat sich ihm mit neunzehn genannt, im Winter. Wussten bisher nur Lilith und jetzt William.
