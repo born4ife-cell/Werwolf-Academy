@@ -1,9 +1,9 @@
 {
   "_hinweis": "Datenfelder: CLAUDE.md 6b und regie/oberflaechen.md. Die Jahreszahl in Datumsfeldern ist nur technisch (Wochentage); angezeigt wird sie nie.",
   "jetzt": {
-    "datum": "2025-09-28",
-    "uhrzeit": "12:05",
-    "wochentag": "Sonntag",
+    "datum": "2025-09-29",
+    "uhrzeit": "16:46",
+    "wochentag": "Montag",
     "akku": 100
   },
   "kontakte": [
@@ -137,9 +137,26 @@
   },
   "anrufe": [],
   "mails": [],
-  "kalender": [],
-  "hausaufgaben": [],
-  "lernjournal": [],
+  "kalender": [
+    {"datum": "2025-09-29", "von": "06:00", "bis": "", "titel": "Training mit Kaspar, jeden Morgen (Magnus' Anordnung)", "wer": "kyle"},
+    {"datum": "2025-09-29", "von": "07:30", "bis": "", "titel": "Appell im Kreuzgang (Mo–Fr)", "wer": "kyle"},
+    {"datum": "2025-09-29", "von": "16:15", "bis": "", "titel": "Abholung am Tor, diese Woche jeden Tag Magnus (Mo–Fr)", "wer": "kyle"},
+    {"datum": "2025-10-05", "von": "", "bis": "", "titel": "Neumond: Gerichtstag der Rudel", "wer": "kyle"},
+    {"datum": "2025-10-31", "von": "", "bis": "", "titel": "Herbstturnier in der Arena (Ende Oktober, nach dem Vollmond; Tag noch offen)", "wer": "kyle"},
+    {"datum": "2025-11-11", "von": "", "bis": "", "titel": "Mein 16. Geburtstag", "wer": "gemeinsam"}
+  ],
+  "hausaufgaben": [
+    {"fach": "Mathematik", "aufgabe": "Lösungsweg der Tafelaufgabe vom Mo 29.9., sauber auf Papier.", "faellig": "2025-10-01 23:59", "lehrkraft": "Professor Galli", "erledigt": true, "stand": "Lösungsweg im Heft fertig, abgeben am Mittwoch."},
+    {"fach": "Sprache und Literatur", "aufgabe": "Eine Seite zu «Der Leuchtturmwärter»: Was sagt der Erzähler nicht, und woran merkt man es?", "faellig": "2025-10-03 23:59", "lehrkraft": "Frau Dr. Strand", "erledigt": false, "stand": "Vier Sätze geschrieben (Lernzeit Mo 29.9.)."}
+  ],
+  "lernjournal": [
+    {"datum": "2025-09-29", "uhrzeit": "09:15", "fach": "Kampftraining", "lehrkraft": "Meister Grey", "text": "Fünf Minuten gegen Ferro. Einseitig verprügelt worden. Fällt gut. Hat dem Gegner das Bein kaputtgemacht, bevor er wieder aufstand.", "gelesen": {"mom": true, "dad": false}},
+    {"datum": "2025-09-29", "uhrzeit": "10:15", "fach": "Mathematik", "lehrkraft": "Professor Galli", "text": "Hat die Aufgabe an der Tafel im Kopf gelöst, als Einziger richtig, und den Lösungsweg verweigert. Ein Ergebnis ohne Weg ist eine Behauptung. Bis Mittwoch: der Weg, sauber, auf Papier.", "gelesen": {"mom": true, "dad": false}},
+    {"datum": "2025-09-29", "uhrzeit": "11:05", "fach": "Sprache und Literatur", "lehrkraft": "Frau Dr. Strand", "text": "Erster Tag. William hat sich ohne Murren in unsere Lektüre («Der Leuchtturmwärter») eingefunden und flüssig vorgelesen, mit einem sicheren Gefühl für Pausen. Auf die Frage, was der Wärter seiner Tochter verschweigt, gab er eine knappe, treffende Antwort, die er auf Nachfrage nicht ausführen wollte. Das Ausführen ist aber das Fach. Bis Freitag eine Seite: Was sagt der Erzähler nicht, und woran merkt man es?", "gelesen": {"mom": true, "dad": false}},
+    {"datum": "2025-09-29", "uhrzeit": "11:55", "fach": "Wolfskunde", "lehrkraft": "Dottore Marchesi", "text": "Ein aufmerksamer Neuling. Auf meine Frage, warum der Jüngere vor dem Älteren den Blick senkt, antwortete er mit dem Buch und nicht mit einer eigenen Meinung, was in seinem Alter klug ist. Willkommen im Haus.", "gelesen": {"mom": true, "dad": false}},
+    {"datum": "2025-09-29", "uhrzeit": "13:45", "fach": "Menschenwelt und Macht", "lehrkraft": "Frau Lenz", "text": "Fallstudie Fischereigenossenschaft. Black hat die ganze Stunde geschwiegen und dann in einem Satz den einzigen Plan geliefert, bei dem niemand merkt, dass es eine Übernahme war. Ich will mehr davon hören, und zwar früher.", "gelesen": {"mom": true, "dad": false}},
+    {"datum": "2025-09-29", "uhrzeit": "14:35", "fach": "Geschichte", "lehrkraft": "Herr Nieri", "text": "Die Pax Lunaris und die Grenzziehung im Norden. Aufmerksam, hat mitgeschrieben. Hat mich auf einen Fehler im Datum an der Tafel hingewiesen, höflich. Das Datum stimmte tatsächlich nicht.", "gelesen": {"mom": true, "dad": false}}
+  ],
   "konto": {
     "karte": "keine Karte",
     "stand": 0,
@@ -183,7 +200,63 @@
     "nummer": "",
     "_hinweis": "Geheimgerät der Spielfigur (optional). Gibt es keins: status/besitz.dc = {gibt:false}. Name, Währung und Inhalte bei der Vorbereitung festlegen."
   },
-  "stundenplan": {},
+  "stundenplan": {
+    "Montag": [
+      ["07:30", "07:45", "Appell im Kreuzgang"],
+      ["07:45", "09:15", "Kampftraining (Grey)"],
+      ["09:30", "10:15", "Mathematik (Galli)"],
+      ["10:20", "11:05", "Sprache und Literatur (Strand)"],
+      ["11:10", "11:55", "Wolfskunde (Marchesi)"],
+      ["12:00", "13:00", "Mittagspause"],
+      ["13:00", "13:45", "Menschenwelt und Macht (Lenz)"],
+      ["13:50", "14:35", "Geschichte (Nieri)"],
+      ["14:45", "16:15", "Lernzeit"]
+    ],
+    "Dienstag": [
+      ["07:30", "07:45", "Appell im Kreuzgang"],
+      ["07:45", "09:15", "Kampftraining (Grey)"],
+      ["09:30", "10:15", "Sprache und Literatur (Strand)"],
+      ["10:20", "11:05", "Wolfskunde (Marchesi)"],
+      ["11:10", "11:55", "Menschenwelt und Macht (Lenz)"],
+      ["12:00", "13:00", "Mittagspause"],
+      ["13:00", "13:45", "Mathematik (Galli)"],
+      ["13:50", "14:35", "Naturwissenschaften (Ricci)"],
+      ["14:45", "16:15", "Wahlfach: Rudelrecht und Gericht"]
+    ],
+    "Mittwoch": [
+      ["07:30", "07:45", "Appell im Kreuzgang"],
+      ["07:45", "09:15", "Kampftraining (Grey)"],
+      ["09:30", "10:15", "Mathematik (Galli)"],
+      ["10:20", "11:05", "Geschichte (Nieri)"],
+      ["11:10", "11:55", "Naturwissenschaften (Ricci)"],
+      ["12:00", "13:00", "Mittagspause"],
+      ["13:00", "13:45", "Wolfskunde: Kontrolle (Marchesi)"],
+      ["13:50", "14:35", "Sprache und Literatur (Strand)"],
+      ["14:45", "16:15", "Lernzeit"]
+    ],
+    "Donnerstag": [
+      ["07:30", "07:45", "Appell im Kreuzgang"],
+      ["07:45", "09:15", "Kampftraining (Grey)"],
+      ["09:30", "10:15", "Naturwissenschaften (Ricci)"],
+      ["10:20", "11:05", "Wolfskunde (Marchesi)"],
+      ["11:10", "11:55", "Menschenwelt und Macht (Lenz)"],
+      ["12:00", "13:00", "Mittagspause"],
+      ["13:00", "13:45", "Geschichte (Nieri)"],
+      ["13:50", "14:35", "Mathematik (Galli)"],
+      ["14:45", "16:15", "Wahlfach: Etikette und Rang zwischen den Rudeln"]
+    ],
+    "Freitag": [
+      ["07:30", "07:45", "Appell im Kreuzgang"],
+      ["07:45", "09:15", "Kampftraining (Grey)"],
+      ["09:30", "10:15", "Mathematik (Galli)"],
+      ["10:20", "11:05", "Sprache und Literatur (Strand)"],
+      ["11:10", "11:55", "Wolfskunde: Kontrolle (Marchesi)"],
+      ["12:00", "13:00", "Mittagspause"],
+      ["13:00", "13:45", "Menschenwelt und Macht (Lenz)"],
+      ["13:50", "14:35", "Naturwissenschaften (Ricci)"],
+      ["14:45", "16:15", "Lernzeit"]
+    ]
+  },
   "projekte": [],
   "hintergrund": "william.webp",
   "ich_bild": "",
