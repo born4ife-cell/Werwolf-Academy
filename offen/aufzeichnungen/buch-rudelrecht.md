@@ -42,3 +42,24 @@ Weitergelesen So 28.9., 12:53–12:58:
 
 > **Neuntes Kapitel. Vom Gefährten.**
 > Ein Wolf wählt einmal. Zerbricht der Bund, bleibt er allein.
+
+Zu Ende gelesen So 28.9., ca. 13:45–14:40, im Bett:
+
+> **Zehntes Kapitel. Vom Mond.**
+> Der volle Mond ruft jeden Wolf, welcher Linie er auch sei. In diesen Nächten ist das Blut heiss, und der Zorn sitzt locker. Wer klug ist, meidet in diesen Nächten Streit, den er nicht gewinnen will.
+
+> **Elftes Kapitel. Vom Schmerz.**
+> Schmerz und Wolf wohnen im selben Haus. Wer den Schmerz beherrscht, hat den ersten Schritt getan, seinen Wolf zu beherrschen. Ein ungezähmter Wolf lässt sich oft nur durch Schmerz bändigen.
+
+> **Zwölftes Kapitel. Von der Zucht.**
+> Ein Welpe, der die Spuren der Hand seiner Eltern trägt, hat Eltern, die ihn führen. Das ist keine Schande, sondern eine Ehre für das Haus.
+> Härte und Stolz schliessen einander nicht aus.
+
+> **Dreizehntes Kapitel. Von der Gabe.**
+> Wer seine Gabe gebraucht, leuchtet für jeden Wolf wie ein Feuer auf dem Berg, und wer die Nase hat, findet ihn. Darum gebraucht man seine Gabe mit Bedacht.
+
+> **Vierzehntes Kapitel. Vom Silber.**
+> Geweihtes Silber bindet den stärksten Wolf. Es bindet den Wolf, nicht den Menschen. Darum hält es nur den, der Wolf ist.
+
+> **Fünfzehntes Kapitel. Vom Geruch des Hauses.**
+> Die Welpen eines Alphas tragen einen Geruch, den kein anderer Welpe trägt. Wer ihn einmal gerochen hat, vergisst ihn nicht.
