@@ -14,6 +14,8 @@ Je Figur ausserhalb der Akademie (Verwandte, Nachbarn, Stadt, Rudel) ein kurzer 
 ### Agata, Haushälterin
 - Aussehen (Kanon nach Bild `bilder/figuren/agata.webp`, 15.12.2026): Einheimische aus Porto Scuro, rundlich, weisses, hochgestecktes Haar, dunkle warme Augen, tiefe Lachfalten, schwarzes Kleid, weisse Schürze, Mehl an den Händen.
 - Um die siebzig, ein Mensch, dient seit Jahrzehnten im Haus, weiss mehr, als sie sagt, und verwöhnt William heimlich (Spielerfestlegung 15.12.2026). Klein, flink, redet mit den Händen, schimpft liebevoll, kocht für eine Armee.
+### Signor Bassi, Schneider (Kap. 2, 28.9.)
+- Mensch aus Porto Scuro, führt die Schneiderei und das Kleidergeschäft in der Altstadt, das Magnus gehört. Um die sechzig, klein und drahtig, runde Brille an einer Kette, schütteres graues Haar zurückgekämmt, heller Leinenanzug, ein gelbes Massband um den Hals, Stecknadeln im Revers. Riecht nach Rasierwasser mit Zitrone und nach Kampfer. Redet ohne Pause, schmeichelt, bemerkt alles an Stoff und Schnitt. (Festlegung der Spielleitung beim ersten Auftritt.)
 ### Die Diener
 - Menschen aus der Stadt, kommen um sieben, gehen nach dem Abendessen. Kein Diener schläft im Haus.
 

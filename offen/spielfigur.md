@@ -52,6 +52,7 @@ Deutsch, nur was William weiss. Stand: Sonntag, 28. September, ca. 01:38 (Ende K
 - Wölfe sind Leute, die schneller und stärker sind und sich für etwas Besseres halten.
 
 ## Aktueller Zustand, verbindlich
+- So 28.9., ca. 11:00: grosse Halle, beim Schneider Bassi, Magnus daneben. Mamas zweiter Brief liegt umgedreht auf meinem Bett (Magnus hat die Aufschrift gesehen). Nach aussen: Neffe, Magnus redet.
 - So 28.9., ca. 10:52: in meinem Zimmer. Habe in der Bibliothek ein Gerichtsbuch des Rudels gelesen und zurückgestellt (Wortlaut `offen/aufzeichnungen/rudelbuch-auszug.md`).
 - So 28.9., ca. 10:32: unten in der grossen Halle vor dem Kamin, über Balken und Kaminsims runtergesprungen. Brief in der Hand bzw. im Hosenbund. Kaspar oben auf der Galerie.
 - So 28.9., ca. 10:29: liege auf dem Balken mitten über der Halle in der Sonne, Mamas zweiten Brief in der Hand. Füsse gewaschen. Eigentlich soll ich bis elf in meinem Zimmer sein.

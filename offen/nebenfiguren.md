@@ -28,3 +28,9 @@ Wen die Spielfigur kennt und was sie über sie weiss. Nur Sichtbares. Aussehen b
 
 ## Kaspar (kennengelernt So 28.9., ca. 10:29, grosse Halle)
 - Gross, massig, breite Unterarme, kahl geschoren, grauer Stoppelbart, blaue harte Augen, schwarzes T-Shirt, schwarze Trainingshose, Stahluhr. Gut fünfzig. Wolf (riecht nach Leder, Waffenöl, kaltem Kaffee). Redet in Befehlen. Hat gesagt: ab morgen jeden Morgen um sechs «schau ich dich an».
+
+## Dario (gesehen So 28.9., 11:00, grosse Halle)
+- Schwarz, schlank, um die vierzig, kurzes schwarzes, leicht ergrautes Haar, glatt rasiert, goldene Brille, dunkelgraues Sakko über schwarzem Hemd, Ledermappe. Wolf. Riecht nach Tabak und Zedernholz-Rasierwasser: derselbe Geruch wie an meinem Geld. Die leise, sorgfältige Stimme aus dem Arbeitszimmer. Magnus hat ihn losgeschickt, «das Handy» bis Mittag. Er hat vor mir die Augen gesenkt.
+
+## Signor Bassi (Schneider, So 28.9., 11:00)
+- Klein, drahtig, um die sechzig, runde Brille an einer Kette, Leinenanzug, gelbes Massband um den Hals, redet ohne Pause. Riecht nach Zitrone und Kampfer. Mensch.
