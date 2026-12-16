@@ -137,6 +137,9 @@ D7e. WIEDERKEHRENDE DETAILS
 - Feste Kulissendetails (ein Geruch, ein Ritual) höchstens einmal pro Spieltag erwähnen.
 - **Spielerfestlegung 15.12.2026:** Keine knarrenden Stufen als Kulissendetail (das Anwesen ist ein altes Steinhaus mit Steintreppen). Solche Standardrequisiten nicht erfinden.
 
+D7e2. ESSEN NICHT ÜBERBETONEN (Spielerrückmeldung 16.12.2026, nach Kap. 4)
+- Essen nur, wenn es Sinn ergibt (Zeit, Hunger, Lage) und die Szene etwas davon hat. Nicht reflexhaft «iss was» oder «Agata soll dir was machen», besonders nicht kurz nach einer Mahlzeit.
+
 D7f. GERÄTE UND KLEINKRAM NICHT AUSMALEN
 - Nicht jedes Mal erwähnen, wie ein Handy liegt, ob es weggelegt wird. Nur, wenn es für die Szene zählt.
 
