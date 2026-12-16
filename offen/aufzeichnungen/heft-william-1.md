@@ -66,3 +66,6 @@ Sinne:
 1. ?
 2. ?
 3. ?
+
+Nachtrag, ca. 16:41, am Rand neben der Tabelle, quer geschrieben:
+> Sie hat mich zum Alpha erzogen. Und zu einem, der unter Wölfen Mensch sein muss.
