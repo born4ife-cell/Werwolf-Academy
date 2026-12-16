@@ -9,6 +9,7 @@ Deutsch, nur was William weiss. Stand: Sonntag, 28. September, ca. 01:38 (Ende K
 - Mamas Nachname, den ich nie wissen durfte: **Morvan**. Ich habe ihn gehört, als ihre Brüder sie so nannten.
 
 ## Was ich besitze
+- **Schreibzeug** (So 28.9., 15:10, von Agata): zwei dicke, leere karierte Hefte mit schwarzem Stoffeinband, fünf Bleistifte und ein Spitzer, zwei Kugelschreiber.
 - **Handy** (seit So 28.9., 12:15): altes schwarzes Tastenhandy von Magnus (über Dario), voll geladen, eine Nummer gespeichert: Magnus. Anrufen, Nachrichten, Lernjournal.
 - **Kleider von Bassi** (So 28.9.): an: schwarze schmale Hose, schwarzes Langarmhemd mit Manschetten, schwarze Turnschuhe. Bis Mo früh: Akademie-Uniform (dunkelgraue Hose, weisse Hemden, dunkelblauer Pullover mit Wappen), schwarze Lederschuhe, weitere Sachen.
 - **Zweiter Brief von Mama an mich** (Spielerfestlegung 15.12.2026): Umschlag «Wenn du denkst, dass du deinen Vater hasst, dann lies das hier.» Seit So 28.9., 10:15, im Hosenbund (aus dem Rucksack geholt), um 10:26 gelesen. Wortlaut: `offen/aufzeichnungen/brief-mama-2.md`.
