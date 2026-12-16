@@ -142,3 +142,5 @@ Je Lehrkraft mit Gewicht eine Stammakte oder ein Abschnitt in `regie/figuren/aka
 
 ## Spielerfestlegungen (laufend)
 *(mit Datum)*
+
+- **Wer das Lernjournal liest** (Spielerfestlegung 16.12.2026): nur Magnus. Dario (Beta) liest es nicht. (Die zweite Lesebestätigung auf der Handy-Seite bleibt unbenutzt.)
