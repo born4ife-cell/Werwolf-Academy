@@ -17,6 +17,7 @@ Je Figur ausserhalb der Akademie (Verwandte, Nachbarn, Stadt, Rudel) ein kurzer 
 ### Signor Bassi, Schneider (Kap. 2, 28.9.)
 - Mensch aus Porto Scuro, führt die Schneiderei und das Kleidergeschäft in der Altstadt, das Magnus gehört. Um die sechzig, klein und drahtig, runde Brille an einer Kette, schütteres graues Haar zurückgekämmt, heller Leinenanzug, ein gelbes Massband um den Hals, Stecknadeln im Revers. Riecht nach Rasierwasser mit Zitrone und nach Kampfer. Redet ohne Pause, schmeichelt, bemerkt alles an Stoff und Schnitt. (Festlegung der Spielleitung beim ersten Auftritt.)
 ### Die Diener
+- **Rosa** (Kap. 2, 28.9., Festlegung der Spielleitung beim ersten Auftritt): junges Dienstmädchen aus der Stadt, Mensch, um die neunzehn, schwarze Locken, rote Wangen, summt bei der Arbeit, knickst hastig vor Magnus.
 - Menschen aus der Stadt, kommen um sieben, gehen nach dem Abendessen. Kein Diener schläft im Haus.
 
 ## Die Verlobte
