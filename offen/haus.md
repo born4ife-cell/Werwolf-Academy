@@ -57,6 +57,7 @@ Grundriss und feste Einrichtung, **verbindlich**. William kennt davon zu Beginn 
 - WLAN im ganzen Haupthaus («ANW-BLK», Passwort nur Magnus und Dario). Mobilfunk gut, ausser im Keller.
 
 ## Aktueller Zustand, verbindlich
+- **Mo 29.9., ca. 19:53 (gilt jetzt):** Williams Zimmer: Licht aus, nur Licht vom Gang. William beim Bett, Magnus sitzt auf der Bettkante. Arbeitszimmer: Stock auf dem Schreibtisch, Lampe an. Speisesaal: abgeräumt (Agata).
 - **Mo 29.9., ca. 19:15 (gilt jetzt):** Speisesaal: Magnus und William beim Abendessen (Rosmarinhähnchen, Ofenkartoffeln, Brot; Agata). Williams Zimmer: Bett ohne Decke benutzt, Kleider aufgehoben (William trägt die schwarze Baumwollhose und das dunkelgraue T-Shirt, Handy in der Hosentasche).
 - **Mo 29.9., 19:00 (gilt jetzt):** William wacht in seinem Zimmer auf (nackt auf dem Bett, Kleider und Handy am Boden). Magnus unten, Abendessen im Speisesaal.
 - **Mo 29.9., ca. 17:00 (gilt jetzt):** **Williams Zimmer:** William liegt nackt bäuchlings auf dem Bett, ohne Decke, und schläft. T-Shirt und Hose (Handy in der Hosentasche) auf dem Boden neben dem Bett. Sonst wie 16:46. **Arbeitszimmer:** Magnus (zuletzt gesehen).
