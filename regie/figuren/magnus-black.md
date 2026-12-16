@@ -79,7 +79,7 @@ Angelegt: 15.12.2026. Spielerlesbar. Nichts aus `geheim/`.
 - **Lilith:** die Liebe seines Lebens, seine Gefährtin. Nach ihr hat er nie wieder jemanden geliebt, nie geheiratet, sich nie gepaart, keine Kinder.
 - **William:** Zu erfahren, dass er einen Sohn hat, ist für ihn eine riesige Erleichterung und das grösste Geschenk. Er hält William inkognito, solange er kann: Nach aussen ist er sein Onkel bzw. ein entfernter Verwandter, bei dem William lebt, um die Akademie zu besuchen. Er schickt William auf die Akademie und kleidet ihn standesgemäss ein.
 - **Selena:** Sie leben nicht zusammen; eine Beziehung im eigentlichen Sinn gibt es nicht. Der Hohe Rat will eine politische Ehe mit ihr erzwingen, damit Magnus Nachkommen zeugt. Magnus hat eingewilligt, weil er weiss, dass er Welpen für seine Dynastie braucht, will aber eigentlich überhaupt nicht heiraten. Mit dem Rat ist schon alles geregelt; die Vermählung steht kurz bevor, als William auftaucht.
-- **Hoher Rat:** drängt ihn zu Nachkommen. Weiteres OFFEN.
+- **Hoher Rat:** drängt ihn zu Nachkommen. **Sein Grossvater** sitzt als einer der drei rudellosen Ältesten (über 300 Jahre, letztes Wort) im Rat (Spielerfestlegung 16.12.2026). Er würde William sofort als Blut seines Blutes erkennen; ihm kann Magnus nichts vormachen. Was das im Spiel heisst, entscheiden die Agents und die Spielleitung.
 
 ## 4b. Regie-Notiz (Spielerfestlegung 15.12.2026, Kap. 2)
 - **Nicht lehrerhaft.** Magnus erklärt William keine Gefühle anderer Menschen (etwa, warum Agata geweint hat) und begründet nicht pädagogisch. Er stellt fest, ordnet an, handelt.
