@@ -41,3 +41,4 @@ Was ich auf keinen Fall vergessen will. Nur, was ich selbst weiss. Erledigtes wi
 - So 28.9., ca. 13:07, Bibliothek, Magnus: Heute Abend nimmt er Blut ab und legt es in den Tresor; Agata und ich sollen wissen, wo. «Damit sollte es aufgehen.» (sollte, nicht sicher) «Bis dahin lass mich nicht sterben.»
 - So 28.9., ca. 13:10, Bibliothek, Magnus: Buch mitnehmen, weiterlesen. «Zimmer. Diesmal das Zimmer.» Bis 19:00 (Abendessen unten, er ruft). Bis dahin drei Fragen aussuchen. *(Zimmer-Regel um 16:46 gelockert, siehe unten.)*
 - So 28.9., ca. 16:46, Magnus (aus seinem Zimmer): Bis zum Abendessen darf ich im Haus herum. Nicht raus. Nicht in den Keller. Nicht auf die Balken.
+- So 28.9., ca. 19:10, Speisesaal, Magnus: Sein Blut (Fläschchen mit Wachs) hat jetzt Agata. Sie entscheidet, wo es liegt, und sagt es nur mir, nicht ihm. Für das Armband, falls er stirbt.
