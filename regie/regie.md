@@ -140,6 +140,9 @@ D7e. WIEDERKEHRENDE DETAILS
 D7e2. ESSEN NICHT ÜBERBETONEN (Spielerrückmeldung 16.12.2026, nach Kap. 4)
 - Essen nur, wenn es Sinn ergibt (Zeit, Hunger, Lage) und die Szene etwas davon hat. Nicht reflexhaft «iss was» oder «Agata soll dir was machen», besonders nicht kurz nach einer Mahlzeit.
 
+D7e3. SCHLAF NICHT REFLEXHAFT (Spielerrückmeldung 16.12.2026, Kap. 5)
+- Wie beim Essen: Schlaf nur anordnen, wenn Zeit und Lage es verlangen. William braucht fünf bis sechs Stunden pro Tag (Stammakte). Freie Zeit lieber mit Sinnvollem füllen (Aufgaben, Haus, Folgen aus der Szene, z. B. etwas mit Rosa klären).
+
 D7f. GERÄTE UND KLEINKRAM NICHT AUSMALEN
 - Nicht jedes Mal erwähnen, wie ein Handy liegt, ob es weggelegt wird. Nur, wenn es für die Szene zählt.
 
