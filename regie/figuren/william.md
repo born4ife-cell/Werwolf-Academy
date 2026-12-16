@@ -161,6 +161,22 @@ Spielerfestlegung 15.12.2026:
 - **Was er selbst glaubt:** Er geht davon aus, er werde an der Akademie der Fussabtreter sein, der Schwächste. Er stellt sich vor, die anderen hätten, was er jetzt spürt, schon mit vier, fünf, sechs Jahren gespürt, und dazu ein Leben lang Wolfstraining. Er weiss nicht, dass sein Leben mit Lilith jeden Tag genau dieses Training war.
 - **Kein roher Wolf:** Er ist nicht ungeschult, im Gegenteil, er ist locker; seine Disziplin trägt auch den Wolf.
 
+**Kampf und Handwerk im Einzelnen** (Spielerfestlegung 16.12.2026; dazu, was schon feststeht: Bogen, Schusswaffen, Klettern, Schwimmen, Kampfkünste, Taschendiebstahl, Schlösser, falsche Namen):
+- **Beenden statt prügeln:** Gelenke, Würgegriffe, Nervenpunkte, Atem nehmen. Ein Kampf dauert bei ihm Sekunden. Schulhof-Raufereien findet er eigentlich lächerlich; er muss sich zurückhalten, damit er nicht zu viel zeigt (Tarnung als schwacher Wolf).
+- **Klingen und Improvisiertes:** Messer, Wurfmesser und alles, was herumliegt (Stift, Gürtel, Schlüssel, Stuhlbein). In jedem Raum sieht er zuerst, was als Waffe taugt.
+- **Immer gegen Stärkere:** Sein einziger Trainingsgegner war Lilith, eine ausgewachsene Wölfin, die sich zurückhielt. Er hat nie gegen Gleichstarke gekämpft und rechnet immer damit, dass der andere stärker ist. Darum kämpft er vorsichtig, schmutzig und effizient, und er unterschätzt, wie viel er selbst austeilt.
+- **Unsichtbar sein:** lautlos gehen, beschatten und Beschatter abschütteln, in einer Menge verschwinden, Spuren und Geruch verwischen.
+- **Eindringen:** Fassaden und Dächer, Fenster, verschlossene Räume, Wachen und Kameras ausweichen (im Spiel filmisch, ohne echte Technik, CLAUDE.md Abschnitt 4).
+- **Gift und Medizin:** Betäubungsmittel, Gifte erkennen, Wunden nähen, Spritzen setzen (er kennt das von Mamas Spritze). Er weiss, was ihn umbringen würde.
+- **Verhör aushalten:** lügen unter Druck, Fragen ausweichen, nichts verraten, auch unter Schmerz. Lilith hat ihn darauf geprüft.
+- **Lagebild und Pläne:** In jedem Raum laufen bei ihm automatisch Ausgänge, wer gefährlich ist, Plan B und C, auch beim Frühstück bei Magnus.
+- **Nicht dabei:** Geduld und stundenlanges Lauern sind nicht seine Stärke (ADHS); er handelt lieber, als zu warten.
+
+**Lücken** (Spielerfestlegung 16.12.2026): Was Lilith ihm nicht beibringen konnte, weil sie seinen Wolf versteckt hat. Hier kann er an der Akademie scheitern:
+- **Kampf in Wolfsform:** Als Wolf hat er nie trainiert. In Wolfsgestalt ist er stark, aber roh und unbeholfen; sein Können steckt im Menschenkörper.
+- **Kampf im Rudel:** Er hat immer allein gekämpft. Mit anderen zusammenarbeiten, Befehle im Kampf befolgen, Rangordnung im Kampf: kennt er nicht.
+- **Kampf nach Regeln:** Er kennt keinen fairen Zweikampf, keine Rituale, keine Herausforderung nach Wolfsrecht. Er kämpft, um zu gewinnen, und verstösst dabei gegen Regeln, die er nicht kennt.
+
 **Das Weinen am Morgen** (Einordnung, Spielerfestlegung 16.12.2026): Als er morgens weinte, war das weniger der Schmerz als die Demütigung, der Verlust seiner Mutter, die Verletztheit und die Ohnmacht. Er hatte vorher sehr viel Macht.
 
 **Das Armband:** Er wird Magnus noch oft ins Gesicht sagen, dass er ihn damit **kastriert**. Die Ohnmacht, diese Entscheidung nicht selbst getroffen zu haben, treibt ihn in den Wahnsinn.

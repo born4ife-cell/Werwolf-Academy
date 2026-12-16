@@ -20,6 +20,7 @@ Angelegt: 15.12.2026. Spielerlesbar. Name: **Lilith**. Den Nachnamen hat sie Wil
 - Schenkte ihm den Schlüssel zu einem Schliessfach (siehe `regie/figuren/william.md`).
 - Wurde entdeckt, als sein Wolf in der Pubertät durchbrach.
 - **Erzog William wie einen jungen Alpha** (Spielerfestlegung 16.12.2026), ohne es ihm zu sagen: Kampf, Sinne, Schmerz, Tarnung, Fähigkeiten einer Attentäterin (Stammakte William, 8a). **Bestraft hat sie ihn nie:** Wie ein Alpha-Vater konnte sie es wegen der Menschenwelt nicht, und jede andere Strafe als geistige und damit einhergehende körperliche Macht hätte den Welpen von Magnus Black nicht beeindruckt. Also liess sie es.
+- **Was sie ihm im Einzelnen beigebracht hat und was nicht** (Kampf, Klingen, Unsichtbarkeit, Eindringen, Gift und Medizin, Verhör, Lagebild; Lücken bei Wolfsform, Rudel und Wolfsrecht): Stammakte William, 8a. Sie war sein einziger Trainingsgegner und hielt sich dabei zurück.
 
 ## Aussehen (Kanon nach Bild `bilder/figuren/lilith.webp`, 15.12.2026)
 - Dunkle, fast schwarze Haare, locker zurückgebunden, Strähnen im Gesicht; graugrüne Augen, ein paar Sommersprossen, wacher, prüfender Blick mit einem Mundwinkel, der fast lächelt; schwarze Jacke.
