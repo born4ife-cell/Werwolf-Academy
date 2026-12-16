@@ -123,3 +123,9 @@ Deutsch, nur was William weiss. Stand: Montag, 29. September, ca. 16:46 (Ende Ka
 - *(überholt)* So 28.9., ca. 00:41, Trainingsplatz: Kampf mit Magnus. Hintern brennt (über zehn Schläge mit der flachen Hand auf dieselbe Stelle), Nacken und linkes Handgelenk tun weh (nichts gebrochen), Kinn aufgeschürft, voller Schlamm, nass bis auf die Haut. Habe zum ersten Mal den Wolf im Schmerz gepackt und zurückgedrückt.
 - *(überholt)* So 28.9., 00:06: Ohrfeige von Magnus, linke Wange, roter Handabdruck.
 - *(überholt)* Sa 27.9., 23:35: vor der Mauer des Anwesens, Regen, Gewitter über dem Meer. Seit vier Tagen kaum geschlafen, hungrig. Schürfung am rechten Handrücken, heilende Schnittwunde am linken Unterarm (vom Silber).
+
+## Neu gewusst (Kap. 4, Mo 29.9.)
+- Magnus kann in meinen Kopf, seit der ersten Nacht, wann er will. Mit dem Armband hört er keine Worte, nur «Wärme und Form». Im Auto hat er nicht meine Gedanken gehört, nur mein Gesicht gesehen («dein Gesicht ist laut»).
+- Das können nicht alle Blacks: nur die Alpha-Blutlinie (sein Vater, er, vielleicht ich, weiss man noch nicht). Im Rudel weiss es niemand, auch Dario und Kaspar nicht; nur «ganz oben eine Handvoll». Ich darf es niemandem sagen, nirgends, auch Luca nicht.
+- Meine Augen leuchten bernsteinfarben, wenn ich den Wolf beherrsche (Magnus, 19:40).
+- Das Armband hält nur zurück, was nach aussen will (Leuchten, der ganze Wolf); Reden, Handeln, Heilen lässt es durch (Magnus wusste das mit dem Heilen bis heute auch nicht).
