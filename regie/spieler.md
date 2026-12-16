@@ -23,6 +23,8 @@ Raffael ist selbst sehr harmoniebedürftig und weiss das. Es fällt ihm schwer, 
 
 - Lagen, in denen jede Option einen echten Preis hat und William trotzdem klug wählen muss (Kap. 4: «grosses Kino, genau das, was ich mir gewünscht habe», 16.12.2026).
 
+- **Permanente, greifbare Gefahr** (16.12.2026, nach Kap. 4): Jedes Wort, jede Handlung, jeder Blick kann gefährlich sein, immer. Die Welt ist brutal, rau, grob und lebensbedrohlich, und genau das liebt er. (Im Gegensatz zu «Criminal Minds», wo die Gefahr abstrakt blieb.) Diese Dichte halten: keine sicheren Räume ohne Preis, auch nicht zu Hause.
+
 ## Was ihn stört
 - Ein Hauptstrang, der hypothetisch bleibt oder zu langsam drängt.
 - Therapie- und Pädagogiksprache im Dialog.
