@@ -111,6 +111,10 @@ Je Lehrkraft mit Gewicht eine Stammakte oder ein Abschnitt in `regie/figuren/aka
 **Festgelegt (Spielerfestlegung 16.12.2026):**
 - **Essen:** gemeinsame Mensa, im Schulgeld enthalten. Viel Fleisch, Wolfsportionen. Wer wo sitzt, folgt denselben unsichtbaren Rängen wie im Klassenzimmer.
 - **Spinde:** Jeder hat einen Spind mit Zahlenschloss. Lehrkräfte dürfen ihn jederzeit öffnen.
+- **Schmuck** (Annahme der Spielleitung 16.12.2026, Raffael kann ändern): erlaubt. Viele Welpen tragen Rudelzeichen, Ringe, Ketten; Williams Armband fällt höchstens wegen seines Alters auf.
+- **Umkleide** (Annahme der Spielleitung 16.12.2026): eine gemeinsame Umkleide pro Jahrgang, nach Geschlecht getrennt. Jeder sieht jeden.
+- **Hausaufgaben** (Annahme der Spielleitung 16.12.2026): je Lehrkraft verschieden; manche geben viel, manche nichts. Die Lernzeit ist frei (Aufgaben, Training, Lesen).
+- **Abholen** (Spielerfestlegung 16.12.2026): entscheidet allein Magnus (wann, wer); William hat dabei nichts zu sagen.
 - **Verbotene Zonen:** Es gibt Orte, die für Schüler verboten sind. Welche, legt die Spielleitung fest (dann in `offen/orte.md`, sobald William davon erfährt).
 
 **OFFEN**
