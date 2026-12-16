@@ -5,7 +5,8 @@ Grundriss und feste Einrichtung, **verbindlich**. William kennt davon zu Beginn 
 ## Festgelegt (Spielerfestlegung 15.12.2026)
 - Das Anwesen von Magnus Black thront oberhalb der Kleinstadt Porto Scuro: gigantisch, alt, dunkel, düster, mächtig; zum Teil Möbel, die Hunderte Jahre alt sind.
 - **Privatgemächer** (Magnus, später William) und **allgemeine Räume** sind getrennt.
-- Dort arbeiten (wohnen aber nicht): menschliche Diener (putzen, kochen, Wäsche), die alte Haushälterin Agata, Magnus' rechte Hand Dario (Beta), der Trainer und Leibwächter Kaspar. Nachts ist Magnus allein im Haus.
+- Dort arbeiten (wohnen aber nicht): menschliche Diener (putzen, kochen, Wäsche), Magnus' rechte Hand Dario (Beta), der Trainer und Leibwächter Kaspar. ~~Nachts ist Magnus allein im Haus.~~ *(überholt 16.12.2026)*
+- **Agata und Rosa wohnen im Anwesen** (Spielerfestlegung 16.12.2026), rund um die Uhr abrufbar, mit eigenen Räumen (eigenes Bad, eigene Küche, Wohnzimmer). Ihre Familie dient den Blacks seit Generationen.
 
 ## Räume, wie sie im Spiel beschrieben wurden (verbindlich)
 **Spielerfestlegung 15.12.2026:** Jeder Raum des Anwesens, der im Spiel zum ersten Mal beschrieben wird, kommt sofort hierher, damit er immer gleich aussieht. Spätere Beschreibungen halten sich daran; Änderungen nur als Zustand (unten).
@@ -45,6 +46,7 @@ Grundriss und feste Einrichtung, **verbindlich**. William kennt davon zu Beginn 
 - Die Treppe ist aus Stein; es gibt keine knarrende Stufe (Spielerfestlegung 15.12.2026). Das Haus ist ein altes Steinhaus.
 - **Galerie und Balken über der Halle** (Spielerfestlegung 15.12.2026, Kap. 2): Oben läuft ein Gang mit Geländer um die Halle. Auf Höhe des Geländers spannen sich grosse Holzbalken quer über die Halle, mit anderen Balken verbunden; der nächste etwa einen Meter vom Geländer entfernt. Darunter fünf bis sechs Meter bis zum Steinboden. Durch Dachfenster fällt Sonne auf die Balken. Das andere Ende eines Balkens reicht bis über den grossen Kamin; dessen massiger steinerner Kaminsims liegt etwa drei Meter unter dem Balken und gut zwei Meter über dem Boden (Spielerfestlegung 15.12.2026).
 ### Nebengebäude
+- **Gesindehaus** (Festlegung der Spielleitung zur Spielerfestlegung 16.12.2026): zweistöckiges Steinhaus hinter dem Kräutergarten, über einen kurzen überdachten Gang mit der Küchentür des Westflügels verbunden. Unten Agatas Wohnung, oben Rosas (je Wohnzimmer, Küche, Bad, Schlafzimmer). Von der Küche aus etwa dreissig Schritte.
 - Stallungen (keine Pferde mehr; Garage mit Magnus' Autos), Werkstatt, Kaspars Raum am Trainingsplatz.
 
 ## Feste Einrichtung und Sicherheit
