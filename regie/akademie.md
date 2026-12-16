@@ -30,6 +30,8 @@ Spielerlesbar. Kanon der Akademie. **OFFEN** wird beim «Welt bauen» mit Raffae
 - Sitzen die Rudel getrennt oder gemischt? Gelten Ränge auch im Klassenzimmer (Alpha-Kinder, Welpen, Jungwölfe)? Rivalität zwischen den Rudeln?
 - Sind Spielfigur und zweite Hauptfigur in derselben Klasse? (In Criminal Minds getrennt; das schafft eigene Welten und Begegnungen in den Wahlfächern.)
 
+**Sitzordnung und Ränge im Klassenzimmer** (Spielerfestlegung 16.12.2026): Offiziell freie Platzwahl. Unter der Hand weiss jeder, welcher Platz wem gehört; die Ränge gelten auch im Klassenzimmer. Die Lehrkräfte mischen sich nicht ein. Wer sich auf einen fremden Platz setzt, provoziert.
+
 **Die verfeindeten Rudel am ersten Tag** (Spielerfestlegung 15.12.2026): Mindestens eines ist **wild und gewalttätig**, setzt offen auf Gewalt und liebt den Kampf. Namen, Gaben, Moral und alles Weitere legt die Spielleitung fest.
 
 ## A3. Fächer und Unterricht
@@ -54,12 +56,19 @@ Genauer Stundenplan und Lehrkräfte: bei der Vorbereitung.
 
 ## A5. Lehrkräfte und Personal
 Je Lehrkraft mit Gewicht eine Stammakte oder ein Abschnitt in `regie/figuren/akademie.md`.
+
+**Anrede** (Spielerfestlegung 16.12.2026): Lehrkräfte werden mit Titel und Sie angesprochen («Meister Grey»). Schüler werden geduzt und mit dem Nachnamen gerufen («Black»).
+
 **OFFEN**
 - Für jede: Name, Fach, Alter, Aussehen in einem Satz, Unterrichtsstil, wie sie die Spielfigur sieht (jede sieht einen anderen Ausschnitt), Ton im Lernjournal, Anrede.
 - Schulleitung, Lerncoach/Vertrauensperson, Hausmeister, Krankenstation, Aufsicht im Wald.
 - **Anrede:** Wer wird geduzt, wer gesiezt, welche Titel?
 
 ## A6. Regeln und Sanktionen
+**Festgelegt (Spielerfestlegung 16.12.2026):**
+- **Alte Strafen:** Körperliche Strafen sind auch an der Akademie erlaubt, durch Lehrkräfte und Aufsicht. Dazu kommen Nacharbeit, Putzen und Meldung ans Rudel. Rangkämpfe sind nur in der Arena erlaubt.
+- **Handys:** Im Unterricht lautlos in der Tasche, in den Pausen erlaubt. Wer im Unterricht damit erwischt wird, gibt es ab und bekommt es erst am Abend zurück.
+
 **OFFEN**
 - Hausordnung (z. B. keine Rangkämpfe, Geheimhaltung vor menschlichen Mitschülern, kein Verlassen des Geländes, Handys im Unterricht weg, Fluchen, Rennen, Essen).
 - Sanktionen von leicht bis schwer: Lernjournal-Eintrag, Abschreiben der Ordnung, Nacharbeit, Putzen, Gespräch mit Lerncoach/Leitung, Elterngespräch, Ausschluss von Angeboten, Verweis, Meldung an den Rat?
