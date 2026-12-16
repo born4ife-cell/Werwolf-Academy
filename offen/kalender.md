@@ -27,7 +27,9 @@ Spielzeit ohne Jahreszahl. Herbstsemester der Akademie Monteluna (läuft schon s
 ## 2. Feste Termine (Woche)
 - jeden Morgen 06:00 Kaspar (Training, Magnus' Anordnung; So 28.9.).
 - Mo–Fr 16:15 abholen am Tor; diese Woche (ab 29.9.) jeden Tag Magnus (laut Magnus, 29.9.). Nicht bei anderen einsteigen. Mittags nicht in die Stadt (Magnus, bis auf Weiteres).
-- Mo–Fr 07:30 Appell; *(Wer mich bringt und holt: Mo 29.9. fährt Magnus mich; danach nicht gesagt.)*
+- Mo–Fr 07:30 Appell; Mo 29.9. hat Magnus mich gefahren (07:00 ab Haus) und um 16:15 am Tor geholt. Diese Woche jeden Tag er (laut Magnus, 29.9.); wer ab der zweiten Woche fährt, hat er nicht gesagt.
+- Mo–Fr 07:45–09:15 Kampftraining (Grey); Lernzeit Mo/Mi/Fr 14:45–16:15 in der alten Bibliothek mit Aufsicht.
+- Abendessen im Haus 19:00 (unten, Magnus ruft nur einmal); 22:00 Bibliothek verlassen (laut Magnus, täglich; dann gehört mir das Wolfskunde-Buch).
 
 ## 3. Termine
 ### Erledigt (Kapitel 2, So 28.9.)
@@ -36,23 +38,35 @@ Spielzeit ohne Jahreszahl. Herbstsemester der Akademie Monteluna (läuft schon s
 - *(erledigt)* So 28.9.: meine eigenen Kleider gewaschen (Agata); seit 13:12 wieder bei mir.
 - *(erledigt)* So 28.9., 12:15 bis 13:10 Bibliothek (mit Magnus, dann allein); 13:12 bis 16:45 Zimmer; 16:50 bis 19:03 Bibliothek.
 - *(erledigt)* So 28.9., 19:09: Abendessen unten; Magnus gibt Agata das Fläschchen mit seinem Blut (statt Tresor, laut Magnus, 19:10).
-- *(offen)* So 28.9., Abend: Agata sagt mir, wo sie das Fläschchen verwahrt (nur mir, nicht Magnus).
-- *(offen)* So 28.9., bis 22:00: Bibliothek (Lehrbücher, Wolfskunde, laut Magnus, 19:25), dann schlafen.
+- *(erledigt)* So 28.9., 19:52: Agata sagt mir, wo sie das Fläschchen verwahrt (Küche, Vorratskammer, oberstes Brett hinter dem Mehlsack, Safrandose; nur sie und ich).
+- *(erledigt)* So 28.9., 19:29 bis 22:00: Bibliothek (Wolfskunde-Lehrbuch von Magnus). Um 22:02 noch dort gewesen, Buch weggenommen.
+
+### Erledigt (Kapitel 3, Mo 29.9.)
+- *(erledigt)* Mo 29.9., 05:30: Magnus weckt mich (Ohrfeige links, «Bis zum Appell bleibt die»).
+- *(erledigt)* Mo 29.9., 06:00 bis 06:49: Training bei Kaspar (Lauf, Vollgas, Pfahl). Morgen: Schlagabtausch mit Kaspar selbst.
+- *(erledigt)* Mo 29.9., 07:00 bis 07:12: Fahrt mit Magnus zur Akademie; Rektorin (07:14 bis 07:24); Uniform von Bassi lag am Morgen auf dem Bett; Schul-Laptop, Stundenplan und Login-Zettel von der Rektorin.
+- *(erledigt)* Mo 29.9., 07:30: Appell im Kreuzgang; 07:45 Kampftraining gegen Gino Ferro (Grey); Unterricht 09:30 bis 14:35; Lernzeit 14:45 bis 16:15; 16:15 Abholung am Tor durch Magnus.
+- *(erledigt)* Mo 29.9., 16:34 bis 16:46: Arbeitszimmer, Stock (zwölf plus sechs).
+- *(offen, nicht wieder erwähnt)* Mo 29.9., abends: Wolf noch einmal vor Magnus rufen (Magnus, So 28.9., 22:43). Nach dem Stock hat er es nicht mehr angesprochen.
 
 ## 3a. Anstehend
-- **Mo 29.9., 05:30:** Magnus weckt mich.
-- **Mo 29.9., 06:00:** Kaspar, Training («Sechs Uhr, keine Minute zu spät»). Er trainiert mich ab jetzt jeden Morgen um 06:00 (Kaspar, So 28.9., 10:31; von Magnus bestätigt: «Was er sagt, sage ich»).
-- **Mo 29.9., danach:** Magnus fährt mich zur Akademie; im Auto nennt er mir die Namen der Welpen seines Rudels.
-- **Mo 29.9., 07:30:** Appell im Kreuzgang. 07:45 Kampftraining (Grey, prüft mich am ersten Tag, laut Magnus). Uniform kommt bis Mo früh von Bassi. Laptop von der Akademie. Stundenplan bekomme ich am ersten Akademietag.
-- **Ab Mo 29.9.:** Akademie Monteluna, Herbstsemester läuft schon.
+- **Mo 29.9., 19:00:** Abendessen unten (Magnus).
+- **Mo 29.9., 22:00:** Bibliothek verlassen; dann gehört mir «Wolfskunde. Fünfter Jahrgang». Nicht aufstehen heisst: Buch weg.
+- **Di 30.9., 05:30:** Magnus weckt mich.
+- **Di 30.9., 06:00:** Kaspar, Training («Morgen ist es nicht der Pfahl. Morgen bin ich es.»). Er trainiert mich jeden Morgen um 06:00 (Kaspar, So 28.9., 10:31; von Magnus bestätigt: «Was er sagt, sage ich»; Mo 29.9.: «bis das Maul kleiner wird», bei «Stopp» soll er mich anhalten).
+- **Di 30.9., 07:30:** Appell; 07:45 Kampftraining (Grey); 14:45 Wahlfach «Rudelrecht und Gericht»; 16:15 Tor (Magnus).
+- **Di 30.9., Gino:** «Morgen, Black» (Gino am Tor, 16:15). Luca-Schutzplan: Luca nirgends allein (Riley oder ein Black), Pietro hat ein Handy von Riley.
+- **Ab Mo 29.9.:** Akademie Monteluna, Herbstsemester läuft.
 - **So 5.10.:** Neumond, Gerichtstag der Rudel (laut Magnus: an jedem Neumond wird gerichtet).
 - **Ende Oktober (nach dem Vollmond 20.10.):** Herbstturnier in der Arena der Akademie (laut Magnus; Mannschaften nach Jahrgängen, manche Disziplinen ohne Regeln). Ob ich starte, hat Magnus nicht gesagt.
 - **Di 11.11.:** mein 16. Geburtstag.
-- **Offene Bezahlung (kein Termin):** Dass ich vor elf Uhr nicht im Zimmer geblieben bin (Balken, Bibliothek) und dass mich Kaspar erwischt hat, hat Magnus «gezählt». Wann das fällig wird, sagt er (So 28.9., 10:57 und 12:14).
+- **Offene Bezahlung (kein Termin):** Dass ich vor elf Uhr nicht im Zimmer geblieben bin (Balken, Bibliothek) und dass mich Kaspar erwischt hat, hat Magnus «gezählt». Wann das fällig wird, sagt er (So 28.9., 10:57 und 12:14). Am Mo 29.9. um 16:35 hat er vier andere Dinge bezahlen lassen (Wolf gerufen, Spuren weggemacht, eine Sekunde zu lang, sechs aus dem Auto); Balken und Bibliothek hat er dabei nicht genannt.
 
 ## 4. Hausaufgaben und Abgaben
 - *(erledigt, Lernzeit Mo 29.9.)* **Mathematik (Galli), bis Mi 1.10.:** Lösungsweg der Tafelaufgabe vom Mo 29.9., sauber auf Papier. (Fünf Zeilen, im Heft; abgeben am Mi.)
-- **Sprache und Literatur (Strand), bis Fr 3.10.:** eine Seite zu «Der Leuchtturmwärter»: Was sagt der Erzähler nicht, und woran merkt man es? *(Mo 29.9. in der Lernzeit angefangen: vier Sätze.)*
+- **Sprache und Literatur (Strand), bis Fr 3.10.:** eine Seite zu «Der Leuchtturmwärter»: Was sagt der Erzähler nicht, und woran merkt man es? *(Mo 29.9. in der Lernzeit angefangen: vier Sätze, dann nicht weiter.)*
+- **Mathematik:** Abgabe des Lösungswegs am Mi 1.10. (fünf Zeilen fertig im Heft, Mo 29.9.).
+- Stand Mo 29.9. abends: Keine weiteren Hausaufgaben. Lernjournal: sechs Einträge (Grey, Galli, Strand, Marchesi, Lenz, Nieri), siehe Abschnitt 7; Magnus liest alle. Ein Bericht von Nieri (Mensa, 12:05) ging ausserdem an Magnus.
 (Hausaufgaben macht man in der Lernzeit; zu Hause nur, was nicht fertig wird.)
 
 ## 5. Prüfungen
