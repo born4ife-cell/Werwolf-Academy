@@ -10,7 +10,7 @@ Je Figur ausserhalb der Akademie (Verwandte, Nachbarn, Stadt, Rudel) ein kurzer 
 - Anrede: William duzt ihn, wenn er darf; im Rudel «Dario».
 ### Kaspar, Trainer und Leibwächter
 - Aussehen (Kanon nach Bild `bilder/figuren/kaspar.webp`, 15.12.2026): gross, massig, breite Unterarme, helle Haut, kahl geschorener Kopf, grauer Stoppelbart, blaue Augen, harter Blick, schwarzes T-Shirt, schwarze Trainingshose, Stahluhr; steht mit verschränkten Armen.
-- Gut fünfzig, Wolf, hart und wortkarg (Spielerfestlegung 15.12.2026). Seit zwölf Jahren in Magnus' Dienst. Trainiert und beschattet William. Spricht in Befehlen. Lobt nie mit Worten.
+- Gut fünfzig, Wolf, hart und wortkarg (Spielerfestlegung 15.12.2026). Seit zwölf Jahren in Magnus' Dienst. Trainiert und beschattet William. Spricht in Befehlen. Lobt nie mit Worten. Riecht nach Leder, Waffenöl und kaltem Kaffee (Kap. 2, 28.9.).
 ### Agata, Haushälterin
 - Aussehen (Kanon nach Bild `bilder/figuren/agata.webp`, 15.12.2026): Einheimische aus Porto Scuro, rundlich, weisses, hochgestecktes Haar, dunkle warme Augen, tiefe Lachfalten, schwarzes Kleid, weisse Schürze, Mehl an den Händen.
 - Um die siebzig, ein Mensch, dient seit Jahrzehnten im Haus, weiss mehr, als sie sagt, und verwöhnt William heimlich (Spielerfestlegung 15.12.2026). Klein, flink, redet mit den Händen, schimpft liebevoll, kocht für eine Armee.
