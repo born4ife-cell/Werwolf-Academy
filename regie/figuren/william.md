@@ -4,7 +4,7 @@ Angelegt: 15.12.2026. Spielerlesbar. Nichts aus `geheim/`. Raffael spielt Willia
 
 ## 1. Kern
 - Name: William. Nachname vermutlich Black (OFFEN). Spitzname: OFFEN.
-- Alter: etwa 15 (Jungwolf). Geburtstag: OFFEN.
+- Alter: 15 (Jungwolf), wird am **11.11.** 16 (Spielerfestlegung 16.12.2026). Bis 25 minderjährig, also noch weit weg von der wölfischen Mündigkeit (Altersstufen: `regie/welt.md`).
 - Rolle: Sohn von Magnus Black, dem Alpha der Blacks.
 - Rudel, Rang: Jungwolf der Blacks, Sohn des Alphas.
 - Gaben: hat die **Mondmacht** der Blacks entwickelt (wie stark, wie kontrolliert: OFFEN); kann sich wie seine Mutter **als Mensch mimiken** (kein Wolf riecht ihn dann; magisches Silber fesselt ihn dann nicht). Weitere Gaben: OFFEN.

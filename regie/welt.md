@@ -76,6 +76,7 @@ Was nur die Spielleitung wissen darf (wer lügt, wer zur Gegenseite gehört, was
 - **Der Alpha ist zu 100 % verantwortlich** für Schutz und Wohlstand seines Rudels. Darum lebt der grösste Teil des Rudels unmittelbar dort, wo der Alpha lebt.
 - **Eigene Gesetze:** Jedes Rudel hat eigene Gesetze und Rituale; sie werden von den anderen Rudeln geachtet.
 - **Minderjährig bis 25** (Spielerfestlegung 15.12.2026): Bis 25, wenn das Gehirn ausgereift ist, gelten Wölfe als minderjährig und als **Leibeigentum ihrer Eltern**.
+- **Altersstufen** (Spielerfestlegung 16.12.2026): **Welpe** bis zum 14. Geburtstag; mit 14 wird ein Welpe zum **Jungwolf**; mit 21 zum **Anwärter**; mit 25 ist er ein erwachsener Wolf und mündig.
 - **Lebensdauer** (Spielerfestlegung 15.12.2026): Wölfe altern normal bis etwa 25 (bis das Gehirn ausgereift ist), danach nur noch sehr langsam. Ein Wolf kann über 200 Jahre alt werden; die meisten sterben vorher im Kampf. Menschen, die ihnen dienen, werden neben ihnen alt.
 - **Eltern haften:** Eltern werden für ihre Welpen mitbestraft.
 - **Stellvertreter:** Eine Strafe kann auf einen Stellvertreterwolf übertragen werden, wenn der Alpha den Handel akzeptiert. Dem Stellvertreter kann der Alpha dann je nach Vergehen zum Beispiel ein Ohr, die Zunge oder eine Hand abschneiden oder ihn töten.

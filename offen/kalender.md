@@ -46,6 +46,7 @@ Spielzeit ohne Jahreszahl. Herbstsemester der Akademie Monteluna (läuft schon s
 - **Ab Mo 29.9.:** Akademie Monteluna, Herbstsemester läuft schon.
 - **So 5.10.:** Neumond, Gerichtstag der Rudel (laut Magnus: an jedem Neumond wird gerichtet).
 - **Ende Oktober (nach dem Vollmond 20.10.):** Herbstturnier in der Arena der Akademie (laut Magnus; Mannschaften nach Jahrgängen, manche Disziplinen ohne Regeln). Ob ich starte, hat Magnus nicht gesagt.
+- **Di 11.11.:** mein 16. Geburtstag.
 - **Offene Bezahlung (kein Termin):** Dass ich vor elf Uhr nicht im Zimmer geblieben bin (Balken, Bibliothek) und dass mich Kaspar erwischt hat, hat Magnus «gezählt». Wann das fällig wird, sagt er (So 28.9., 10:57 und 12:14).
 
 ## 4. Hausaufgaben und Abgaben
