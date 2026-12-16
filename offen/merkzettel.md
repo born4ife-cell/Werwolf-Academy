@@ -13,9 +13,9 @@ Was ich auf keinen Fall vergessen will. Nur, was ich selbst weiss. Erledigtes wi
 - Das Bargeld (4'850 €) und die zwei Karten: vor allen. *(Jemand hat das Geld am So 28.9. gezählt: Dario, nach dem Geruch. Agata: «Alles in diesem Haus gehört dem Herrn, auch was in deinem Rucksack ist.» Ob Magnus davon weiss oder es angeordnet hat, hat er nicht gesagt. Das Geld ist noch da.)*
 - Mamas Nachnamen: vor allen ausser Magnus (er kennt ihn seit So 28.9.).
 - Dass ich einen ihrer Brüder getötet habe: vor allen.
-- **Dass ich Magnus' Kassette «L.» (Suche nach Mama) gelesen habe und was drinsteht:** Magnus hat es bemerkt («Heute hast du meine fünfzehn Jahre gelesen», So 28.9., 19:03). Den anderen gegenüber: nie erwähnen, weder Kassette noch dass mich jemand für tot erklärt hat.
+- **Dass ich Magnus' Kassette «L.» (Suche nach Mama) gelesen habe und was drinsteht:** Magnus hat es bemerkt («Heute hast du meine fünfzehn Jahre gelesen», So 28.9., 19:03). Den anderen gegenüber erwähne ich es nicht (meine Entscheidung), weder Kassette noch dass mich jemand für tot erklärt hat.
 - **Den Inhalt von Mamas zweitem Brief an mich** (`offen/aufzeichnungen/brief-mama-2.md`): Magnus hat nur die Aufschrift gelesen («Wenn du denkst, dass du deinen Vater hasst …»), nicht den Inhalt. Vor allen. Der Brief liegt umgedreht auf meinem Bett.
-- Dass ich meine Heilung nicht aufhalten kann und sie zu schnell ist: Magnus weiss es (So 28.9., 19:19) und hat verlangt, es niemandem zu zeigen, nicht einmal in der Arena (so tun, als wären die blauen Flecken noch da). Kaspar hat die rechte Hand gesehen, nicht die Heilung.
+- Dass ich meine Heilung nicht aufhalten kann und sie zu schnell ist: Magnus weiss es (So 28.9., 19:19) und hat verlangt, es niemandem zu zeigen, nicht einmal in der Arena (so tun, als wären die blauen Flecken noch da). Ob Kaspar die rechte Hand (Schiene) gesehen hat, weiss ich nicht sicher; am Schluss hat er kurz hingeschaut, nicht die Heilung.
 
 ## Versprechen und Abmachungen
 (mit Datum und Quelle; Überholtes als überholt markieren)

@@ -25,7 +25,7 @@ Spielzeit ohne Jahreszahl. Herbstsemester der Akademie Monteluna (läuft schon s
 | 14:45–16:15 | Lernzeit | Wahlfach | Lernzeit | Wahlfach | Lernzeit |
 
 ## 2. Feste Termine (Woche)
-- Mo–Fr 06:00 Kaspar (Training, Magnus' Anordnung; So 28.9.).
+- jeden Morgen 06:00 Kaspar (Training, Magnus' Anordnung; So 28.9.).
 - Mo–Fr 07:30 Appell; *(Wer mich bringt und holt: Mo 29.9. fährt Magnus mich; danach nicht gesagt.)*
 
 ## 3. Termine
@@ -33,14 +33,14 @@ Spielzeit ohne Jahreszahl. Herbstsemester der Akademie Monteluna (läuft schon s
 - *(erledigt)* So 28.9., 11:00: Schneider Bassi, Mass genommen; Kleider für heute an (schmale schwarze Hose, schwarzes Langarmhemd mit Manschetten, schwarze Turnschuhe). Uniform und Rest kommen bis Mo früh.
 - *(erledigt)* So 28.9., 12:05: Handy (altes Tastenhandy) bekommen, über Dario.
 - *(erledigt)* So 28.9.: meine eigenen Kleider gewaschen (Agata); seit 13:12 wieder bei mir.
-- *(erledigt)* So 28.9., 12:15 bis 13:10 und 12:30 bis 14:40: Bibliothek (mit Magnus, dann allein).
+- *(erledigt)* So 28.9., 12:15 bis 13:10 Bibliothek (mit Magnus, dann allein); 13:12 bis 16:45 Zimmer; 16:50 bis 19:03 Bibliothek.
 - *(erledigt)* So 28.9., 19:09: Abendessen unten; Magnus gibt Agata das Fläschchen mit seinem Blut (statt Tresor, laut Magnus, 19:10).
 - *(offen)* So 28.9., Abend: Agata sagt mir, wo sie das Fläschchen verwahrt (nur mir, nicht Magnus).
 - *(offen)* So 28.9., bis 22:00: Bibliothek (Lehrbücher, Wolfskunde, laut Magnus, 19:25), dann schlafen.
 
 ## 3a. Anstehend
 - **Mo 29.9., 05:30:** Magnus weckt mich.
-- **Mo 29.9., 06:00:** Kaspar, Training («Sechs Uhr, keine Minute zu spät»; Schuhe anziehen). Er trainiert mich ab jetzt jeden Morgen um 06:00 (Kaspar, So 28.9., 10:31; von Magnus bestätigt: «Was er sagt, sage ich»).
+- **Mo 29.9., 06:00:** Kaspar, Training («Sechs Uhr, keine Minute zu spät»). Er trainiert mich ab jetzt jeden Morgen um 06:00 (Kaspar, So 28.9., 10:31; von Magnus bestätigt: «Was er sagt, sage ich»).
 - **Mo 29.9., danach:** Magnus fährt mich zur Akademie; im Auto nennt er mir die Namen der Welpen seines Rudels.
 - **Mo 29.9., 07:30:** Appell im Kreuzgang. 07:45 Kampftraining (Grey, prüft mich am ersten Tag, laut Magnus). Uniform kommt bis Mo früh von Bassi. Laptop von der Akademie. Stundenplan bekomme ich am ersten Akademietag.
 - **Ab Mo 29.9.:** Akademie Monteluna, Herbstsemester läuft schon.
