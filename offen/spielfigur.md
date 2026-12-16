@@ -10,6 +10,7 @@ Deutsch, nur was William weiss. Stand: Sonntag, 28. September, ca. 19:27 (Ende K
 
 ## Was ich besitze
 - **Schreibzeug** (So 28.9., 15:10, von Agata): zwei dicke, leere karierte Hefte mit schwarzem Stoffeinband, fünf Bleistifte und ein Spitzer, zwei Kugelschreiber. *(Stand 19:27: Heft 1 und ein Bleistift liegen in der Bibliothek auf dem Lesetisch; Heft 1 ist beschrieben, Wortlaut `offen/aufzeichnungen/heft-william-1.md`.)*
+- **Fläschchen mit Magnus' Blut** (So 28.9., 19:52, Agata): Küche, Vorratskammer, oberstes Brett links hinter dem Mehlsack, kleine Blechdose mit rotem Deckel (Safran). Nur Agata und ich wissen es.
 - **Handy** (seit So 28.9., 12:15): altes schwarzes Tastenhandy von Magnus (über Dario), voll geladen, eine Nummer gespeichert: Magnus. Anrufen, Nachrichten, Lernjournal. Liegt seit 19:04 in der Bibliothek auf dem Tisch bei den Heften (Bassis Hose). Andere Nummern kommen nicht durch (Magnus, 19:22).
 - **Kleider von Bassi** (So 28.9.): an: schwarze schmale Hose, schwarzes Langarmhemd mit Manschetten, schwarze Turnschuhe. Bis Mo früh: Akademie-Uniform (dunkelgraue Hose, weisse Hemden, dunkelblauer Pullover mit Wappen), schwarze Lederschuhe, weitere Sachen.
 - **Zweiter Brief von Mama an mich** (Spielerfestlegung 15.12.2026): Umschlag «Wenn du denkst, dass du deinen Vater hasst, dann lies das hier.» Seit So 28.9., 10:15, im Hosenbund (aus dem Rucksack geholt), um 10:26 gelesen. Wortlaut: `offen/aufzeichnungen/brief-mama-2.md`. *(Stand 19:27: liegt umgedreht auf meinem Bett, Magnus hat die Aufschrift gelesen.)*
@@ -19,7 +20,7 @@ Deutsch, nur was William weiss. Stand: Sonntag, 28. September, ca. 19:27 (Ende K
 - *(überholt)* **Kleidung:** was ich trage, alles von Mama: schwarzer Hoodie, dunkelblaue Hose, alte Turnschuhe. Mama sagte, die Fasern verstecken meinen Geruch.
 - *(überholt: habe ich Magnus gegeben, er hat ihn gelesen)* **Zweiter Brief von Mama, für Magnus** (Spielerfestlegung 15.12.2026): eigener Umschlag im Rucksack, mit Blutsmagie verschlossen, ich durfte ihn nicht öffnen. Mama: Darin steht alles, was er «dringend über meine Erziehung» wissen muss.
 - **Kette mit Stein** von Mama (versteckt, wer oder was ich bin). *Seit So 28.9., 00:58, bei Magnus.*
-- **Fläschchen mit Magnus' Blut** (So 28.9., 19:10): hat Agata (Schürzentasche); sie sagt mir später, wo sie es versteckt.
+- *(überholt 19:52)* **Fläschchen mit Magnus' Blut** (So 28.9., 19:10): hat Agata (Schürzentasche); sie sagt mir später, wo sie es versteckt.
 - Kein Messer mehr (auf der Flucht weggeworfen).
 - Karte und Konto: `offen/aufzeichnungen/konto.md`.
 
@@ -56,7 +57,7 @@ Deutsch, nur was William weiss. Stand: Sonntag, 28. September, ca. 19:27 (Ende K
 
 ### Über die Rudel (Almanach der Linien, So 28.9., Wortlaut `offen/aufzeichnungen/almanach.md`)
 - Sieben grosse Linien: Black, Valerius, Morvan, Ferro, Draganov, Okafor, Lindqvist (Wappen, Gaben, Gebiete, Alphas im Kopf). Älteste des Rates: Zenobia. Öffentliche Kreuzungsverbote: Black–Morvan, Ferro–Draganov.
-- **Morvan:** Alpha Oriana Morvan (meine Grossmutter). Welpen: Cassian (Erbe), Severin, Lilith (aus der Linie getilgt), Ilan. → Der Älteste, der Mama getötet hat: Cassian. Den auf der Treppe habe ich getötet: Severin. Der Jüngste, der nichts getan hat: Ilan. (Reihenfolge nach Alter.)
+- **Morvan:** Alpha Oriana Morvan (meine Grossmutter). Welpen: sieben, darunter Cassian (Erbe), Severin, Lilith (aus der Linie getilgt), Ilan (die übrigen drei nennt der Almanach nicht). → Der Älteste, der Mama getötet hat: Cassian. Den auf der Treppe habe ich getötet: Severin. Der Jüngste, der nichts getan hat: Ilan. (Reihenfolge nach Alter.)
 - **Valerius** (Vertrag auf Magnus' Schreibtisch!): Alpha Aldric, Ratsmitglied, dreizehn Welpen, darunter Selena (älteste Tochter), Tiberio (jüngster Sohn).
 - **Ferro:** wild, Raserei, Bergland Nordosten; Gino Ferro = dritter Sohn des Alphas.
 

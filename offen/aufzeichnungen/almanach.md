@@ -10,7 +10,7 @@ Gelesen von William, So 28.9., ca. 17:48–18:55, in einem Zug, im Gehen, im Han
 
 > **Valerius.** Wappen: goldene Waage auf Weiss. Gabe: die Stimme (ein Valerius befiehlt einem Wolf niedrigeren Ranges, und der gehorcht für einen Atemzug). Gebiet: die Hauptstadt und das Tiefland. Menschenwelt: Gerichte, Ministerien, Kanzleien. Alpha: Aldric Valerius, Mitglied des Hohen Rates. Welpen: dreizehn, darunter Selena (älteste Tochter) und Tiberio (jüngster Sohn).
 
-> **Morvan.** Wappen: silberner Spiegel auf Schwarz. Gabe: Mimik (ein Morvan nimmt die Gabe dessen, den er berührt, während jener sie gebraucht). Gebiet: der Norden, die Küste und die Wälder dahinter. Menschenwelt: Reedereien, Familienvermögen, alte Banken. Alpha: Oriana Morvan. Gefährte: Aurel Morvan, gestorben. Welpen: Cassian (Erbe), Severin, Lilith (aus der Linie getilgt), Ilan.
+> **Morvan.** Wappen: silberner Spiegel auf Schwarz. Gabe: Mimik (ein Morvan nimmt die Gabe dessen, den er berührt, während jener sie gebraucht). Gebiet: der Norden, die Küste und die Wälder dahinter. Menschenwelt: Reedereien, Familienvermögen, alte Banken. Alpha: Oriana Morvan. Gefährte: Aurel Morvan, gestorben. Welpen: sieben, darunter Cassian (Erbe), Severin, Lilith (aus der Linie getilgt), Ilan. *(Angleichung an Spielerfestlegung 16.12.2026: sechs oder sieben Geschwister; die übrigen drei nennt der Almanach nicht.)*
 
 > **Ferro.** Wappen: eiserner Wolfszahn auf Rot. Gabe: die Raserei (im Kampf spüren sie kaum Schmerz). Gebiet: Bergland im Nordosten, die Pässe, die Häfen der Ostküste. Menschenwelt: Transport, Bau, Sicherheitsfirmen. Alpha: Ruggero Ferro. Welpen: elf, darunter Gino (dritter Sohn).
 
