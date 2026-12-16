@@ -101,3 +101,5 @@ Angelegt: 15.12.2026. Spielerlesbar. Nichts aus `geheim/`.
 - Spielerfestlegung 15.12.2026.
 
 - **Sein Wolf heisst Atrox** (lateinisch: der Schreckliche; im Spiel festgelegt, Kap. 4, 30.9.). Der Wolf hat sich ihm mit neunzehn genannt, im Winter. Wussten bisher nur Lilith und jetzt William.
+
+- **Strafe vor Zeugen** (Spielerfestlegung 16.12.2026): Magnus züchtigt William vor jedem und überall, wann immer er es für angemessen hält: vor Kaspar, Dario, Agata und den anderen im Haus, mitten in der Mensa vor allen Jungwölfen, in der Klasse, wenn William sich dort etwas erlaubt hat, das dort bestraft gehört, oder vor dem ganzen Rudel der Blacks, wenn er ein Zeichen setzen will (zum Beispiel, wem seine Strafen gehören). Ort und Publikum wählt er nach dem Vergehen, nicht nach Williams Scham.
