@@ -10,7 +10,7 @@ Was ich auf keinen Fall vergessen will. Nur, was ich selbst weiss. Erledigtes wi
 
 ## Was ich verheimliche (und vor wem)
 - Dass ich mich zum Menschen machen kann: vor allen ausser Magnus (er weiss es seit So 28.9., 19:13; er hat verboten, es irgendwem zu sagen, auch Kaspar und Agata nicht, und es vor anderen zu tun, bis er es erlaubt).
-- Das Bargeld (4'850 €) und die zwei Karten: vor allen. *(Magnus weiss seit So 28.9. vom Geld: «Ich hab's zählen lassen. Viertausendachthundertfünfzig.» Ich vermute, Dario hat gezählt (Geruch); Magnus hat es nicht gesagt. Ob Magnus die Karten kennt, weiss ich nicht. Das Geld hat er mir nicht weggenommen.)*
+- Das Bargeld (4'850 €) und die zwei Karten: vor allen. *(Jemand hat das Geld am So 28.9. gezählt: Dario, nach dem Geruch. Agata: «Alles in diesem Haus gehört dem Herrn, auch was in deinem Rucksack ist.» Ob Magnus davon weiss oder es angeordnet hat, hat er nicht gesagt. Das Geld ist noch da.)*
 - Mamas Nachnamen: vor allen ausser Magnus (er kennt ihn seit So 28.9.).
 - Dass ich einen ihrer Brüder getötet habe: vor allen.
 - **Dass ich Magnus' Kassette «L.» (Suche nach Mama) gelesen habe und was drinsteht:** Magnus hat es bemerkt («Heute hast du meine fünfzehn Jahre gelesen», So 28.9., 19:03). Den anderen gegenüber: nie erwähnen, weder Kassette noch dass mich jemand für tot erklärt hat.
