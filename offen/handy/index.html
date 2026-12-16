@@ -116,6 +116,9 @@ body{flex-direction:column;align-items:center}
 body.lap-on{height:100vh;height:100dvh;overflow:hidden}
 .phone.retro{--screen:#15181b;--panel:#1f2327;--panel2:#272c31;--fg:#e6e8ea;--muted:#9aa2a9;--line:#353b41;--accent:#c8ccd0;--out:#2f363c;--font:"Courier New",ui-monospace,monospace;font-family:var(--font);border-radius:18px}
 .phone.retro .app i{border-radius:3px;filter:grayscale(.7)}
+.phone.retro .scroll:has(> .grid){display:flex;flex-direction:column}
+.phone.retro .scroll:has(> .grid) .grid{margin-top:auto;padding-top:40px}
+.phone.retro .scroll:has(> .grid) .clock{padding-top:10px}
 .phone.retro .msg{border-radius:3px}
 .lap-on .phone{display:none}.lap-on .laptop{display:block}
 .lid{background:#1b1f23;border:1px solid #2e353b;border-radius:16px 16px 6px 6px;padding:10px}
