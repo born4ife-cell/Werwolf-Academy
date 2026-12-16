@@ -56,11 +56,11 @@ Spielzeit ohne Jahreszahl. Herbstsemester der Akademie Monteluna (läuft schon s
 - *(verpasst, Di 30.9.)* 13:00 Mathematik (Galli), 13:50 Naturwissenschaften (Ricci), 14:45 Wahlfach «Rudelrecht und Gericht» (Wunde, Magnus hat mich um 13:04 abgeholt). Keine Lernjournal-Einträge dafür.
 
 ## 3a. Anstehend
-- **Di 30.9., 16:00:** Arbeitszimmer, Gespräch mit Magnus (Narbe, das Mädchen mit meinem Blut, das vom Trainingsplatz; Magnus 13:27: «Um vier»). Das frühere «Gespräch am Abend» (Magnus, 30.9., 08:15: «danach entscheide ich») ist damit vorgezogen; ob abends noch etwas folgt, hat er nicht gesagt. Vorher: essen, eine Stunde schlafen (Magnus).
+- **Di 30.9., 16:00:** Arbeitszimmer, Gespräch mit Magnus (die siebte Striemen, das Mädchen mit meinem Blut, das, was auf dem Trainingsplatz passiert ist; Magnus 13:27: «Um vier»). Das frühere «Gespräch am Abend» (Magnus, 30.9., 08:15: «danach entscheide ich») ist damit vorgezogen; ob abends noch etwas folgt, hat er nicht gesagt. Vorher: essen, eine Stunde schlafen (Magnus).
 - **Di 30.9., 19:00:** Abendessen unten. **22:00:** Bibliothek, «Wolfskunde. Fünfter Jahrgang» (Magnus: «Das Buch morgen um zehn», Mo 29.9., 19:53; gehört mir, wenn ich um 22:00 draussen bin). Vor dem Schlafen dem Wolf sagen: Tür, Wache, und dass er an der Tür bleibt, auch wenn ich das Zimmer verlasse. Magnus schaut am Mi früh wieder nach den Striemen (05:30); sind sie weg, wird jeden Abend zurückgesetzt.
 - **Wunde (7. Striemen, geklebt, Marta 30.9.):** drei Tage (bis Fr 3.10.), nicht bewegen, nicht nass machen, bei Schmutz wieder zu Marta; was Marta wechselt, nehme ich mit zu Magnus. Heute nicht rennen, nicht sitzen (Marta).
 - **Mi 1.10., 05:30:** Magnus weckt mich / sieht nach. **06:00 Kaspar**, zwei Teile (der zweite, das Getroffenwerden, soll laut Magnus länger werden; trifft Kaspar meine «Lesart», sagt er es gleich). Er trainiert mich jeden Morgen (Kaspar, So 28.9.; «Morgen wieder sechs», 30.9.). Wie sehr ich bei Grey mitmache (Wunde), hat niemand gesagt.
-- **Mi 1.10.:** Mathe (Galli): Lösungsweg abgeben (siehe Abschnitt 4). Rucksack mit Heft 1 und Laptop: Verbleib seit 13:04 offen.
+- **Mi 1.10.:** Mathe (Galli): Lösungsweg abgeben (siehe Abschnitt 4). Rucksack mit Heft 1 und Laptop ist bei mir (zu Hause).
 - **Do 2.10., 14:45:** Wahlfach «Etikette und Rang zwischen den Rudeln».
 - **Fr 3.10.:** Strand: eine Seite zu «Der Leuchtturmwärter».
 - **Di 30.9., Gino:** «Morgen, Black» (Gino am Tor, 16:15, Mo 29.9.) war überholt: Das Duell hat heute früh stattgefunden (siehe oben). Luca-Schutzplan bleibt: Luca nirgends allein (Riley oder ein Black), Pietro hat ein Handy von Riley.
@@ -74,7 +74,7 @@ Spielzeit ohne Jahreszahl. Herbstsemester der Akademie Monteluna (läuft schon s
 - *(erledigt, Lernzeit Mo 29.9.)* **Mathematik (Galli), bis Mi 1.10.:** Lösungsweg der Tafelaufgabe vom Mo 29.9., sauber auf Papier. (Fünf Zeilen, im Heft; abgeben am Mi.)
 - **Sprache und Literatur (Strand), bis Fr 3.10.:** eine Seite zu «Der Leuchtturmwärter»: Was sagt der Erzähler nicht, und woran merkt man es? *(Mo 29.9. in der Lernzeit angefangen: vier Sätze, dann nicht weiter.)*
 - **Mathematik:** Abgabe des Lösungswegs am Mi 1.10. (fünf Zeilen fertig im Heft, Mo 29.9.).
-- Stand Di 30.9., 13:33: Keine weiteren Hausaufgaben (Mathe-Weg für Mi 1.10.: fünf Zeilen stehen in Heft 1, das im Rucksack liegt; Verbleib des Rucksacks seit 13:04 offen. Strand-Seite für Fr 3.10.: vier Sätze). Lernjournal: Mo 29.9. sechs Einträge (Grey, Galli, Strand, Marchesi, Lenz, Nieri), Di 30.9. vier Einträge (Grey, Strand, Marchesi, Lenz), siehe Abschnitt 7; Magnus liest alle. Ein Bericht von Nieri (Mensa, 12:05, Mo 29.9.) ging ausserdem an Magnus. Noten: noch keine.
+- Stand Di 30.9., 13:33: Keine weiteren Hausaufgaben (Mathe-Weg für Mi 1.10.: fünf Zeilen stehen in Heft 1, im Rucksack, der bei mir ist. Strand-Seite für Fr 3.10.: vier Sätze). Lernjournal: Mo 29.9. sechs Einträge (Grey, Galli, Strand, Marchesi, Lenz, Nieri), Di 30.9. vier Einträge (Grey, Strand, Marchesi, Lenz), siehe Abschnitt 7; Magnus liest alle. Ein Bericht von Nieri (Mensa, 12:05, Mo 29.9.) ging ausserdem an Magnus. Noten: noch keine.
 (Hausaufgaben macht man in der Lernzeit; zu Hause nur, was nicht fertig wird.)
 
 ## 5. Prüfungen
