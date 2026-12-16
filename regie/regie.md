@@ -97,6 +97,10 @@ D6. INTENSIVE EMOTIONALE SZENEN
 - DIE WUCHT IST GEWOLLT: nicht abschwächen, nicht vorzeitig entspannen, nicht trösten, wo die Figuren nicht trösten würden. Die Spannung kommt aus Welt und Figuren, nie aus Willkür.
 - Kräfteverhältnisse und Dosierung körperlicher Grobheit stehen in den Stammakten; sie werden nüchtern benannt, nicht gesteigert (CLAUDE.md, Abschnitt 4).
 
+D6a. SCHMERZ BILDLICHER (Spielerrückmeldung 16.12.2026, nach Kap. 3)
+- Die Strafszene im Arbeitszimmer (Kap. 3: Stock, Deckel, der siebte Schlag, das Wegstossen, danach die Nähe) trifft den gewünschten Ton und die Dynamik genau.
+- Wunsch: den Schmerz noch etwas bildlicher beschreiben, ganz aus Williams Körper heraus (wie er sich anfühlt, wohin er zieht, wie er nachhallt, was er im Kopf auslöst). Es bleibt bei D11: direkt und unbequem, auf das Erleben der Figur gerichtet, nicht genüsslich ausgemalt, nicht um seiner selbst willen.
+
 D7. ROMANSTIL
 - Zweite Person, Präsens, Wahrnehmung der Spielfigur. Nur, was sie IN DIESEM AUGENBLICK sieht, hört, riecht, fühlt, glaubt. Keine Gedanken anderer, keine Dauer, die sie nicht kennen kann, keine Zustände ausserhalb ihrer Sicht, keine Gespräche hinter geschlossenen Türen, keine Inhalte bei Kopfhörern, keine nachträglich erfundenen Informationen.
 - Show, don't tell. Danach nicht die Symbolik erklären.
