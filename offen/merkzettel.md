@@ -44,3 +44,5 @@ Was ich auf keinen Fall vergessen will. Nur, was ich selbst weiss. Erledigtes wi
 - So 28.9., ca. 16:46, Magnus (aus seinem Zimmer): Bis zum Abendessen darf ich im Haus herum. Nicht raus. Nicht in den Keller. Nicht auf die Balken.
 - So 28.9., ca. 19:10, Speisesaal, Magnus: Sein Blut (Fläschchen mit Wachs) hat jetzt Agata. Sie entscheidet, wo es liegt, und sagt es nur mir, nicht ihm. Für das Armband, falls er stirbt.
 - So 28.9., ca. 19:13, Speisesaal, Magnus: Dass ich mich zum Menschen machen kann, sage ich niemandem. Nicht Kaspar, nicht Agata. Nicht vor anderen machen, bis er es erlaubt. (Er weiss nicht, ob das leuchtet. Riechen tut man mich dann als Mensch.)
+- So 28.9., ca. 19:18, Speisesaal: Ich habe «Kastrationschip» gesagt, absichtlich. Magnus: sechs mit dem Gürtel, Hände auf dem Tisch, ohne ein Wort vorher.
+- So 28.9., ca. 19:19, Magnus: Meine Kraft: mit halbem Wolf die Eiche gespalten, «in deinem Alter konnte ich das nicht». Meine Heilung ist zu schnell, auch für junge Wölfe (Knochen sonst Tage, bei mir drei Stunden). Keinem zeigen, auch nicht in der Arena: so tun, als wären blaue Flecken noch da.
