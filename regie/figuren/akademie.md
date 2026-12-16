@@ -16,6 +16,7 @@ Je Lehrkraft, Mitschüler oder Personal ein kurzer Abschnitt: Name, Rolle, Ausse
 - Streng, präzise, liest Texte gegen den Strich, lässt laut lesen. Ein Gräuel für Ungeduldige.
 - Lernjournal: lang, genau, freundlich im Ton, unerbittlich in der Sache.
 ### Dottore Silvio Marchesi, Wolfskunde (Rudelrecht, Blutlinien, Etikette, Kontrolle des Wolfs, Magie)
+- Aussehen (Kanon nach Bild `bilder/figuren/marchesi.webp`, 16.12.2026): wirkt wie Ende sechzig, ostasiatischer Herkunft; weisses, nach hinten gestrichenes Haar, weisser Kinnbart, runde Drahtbrille, wache, freundlich-wissende Augen, feines Lächeln; dunkelgrauer Dreiteiler aus Tweed, cremefarbenes Hemd, Krawatte, goldene Uhrkette an der Weste.
 - Alter Wolf aus dem Rudel der Blacks. Erzählt gern, stellt Fangfragen, hält auf Form. Kennt die Rangordnung jedes Schülers.
 - Lernjournal: väterlich-belehrend, mit Zitaten aus dem Rudelrecht.
 ### Frau Viktoria Lenz, Menschenwelt und Macht (Wirtschaft, Recht, Politik, Tarnung)
@@ -38,8 +39,8 @@ Je Lehrkraft, Mitschüler oder Personal ein kurzer Abschnitt: Name, Rolle, Ausse
 - **Gino Ferro**, fünfter Jahrgang, sechzehn, Sohn des Alphas der Ferros, eines wilden, gewalttätigen Rudels aus dem Bergland im Nordosten. Liebt den Kampf. Hat vier Leute um sich. Aussehen (Kanon nach Bild `bilder/figuren/gino.webp`, 15.12.2026): sehr breit und muskulös, wirkt älter als sechzehn, olivbraune Haut, kurzes schwarzes Stoppelhaar, dunkle Augen, aggressives Grinsen; Uniformhemd mit hochgekrempelten Ärmeln, Krawatte locker.
 - **Chiara Vela**, sechster Jahrgang, siebzehn, Tochter von Dario (Beta der Blacks). Schweigsam, beobachtet viel (laut Magnus, 28.9.). Aussehen beim ersten Auftritt.
 - **Tommaso Vela**, dritter Jahrgang, dreizehn, Sohn von Dario. Laut, benutzt den Namen seines Vaters (laut Magnus, 28.9.). Aussehen beim ersten Auftritt.
-- **Viola**, fünfter Jahrgang (Williams), fünfzehn oder sechzehn, Tochter von Rocco, dem Anführer der Krieger der Blacks. Prügelt sich gern, kann was (laut Magnus, 28.9.). Aussehen beim ersten Auftritt.
-- **Tiberio Valerius**, fünfter Jahrgang, sechzehn, Sohn des Alphas der Valerius und jüngerer Bruder von Selena. Kalt, gepflegt, von oben herab. Aussehen (angepasst an seine Schwester, 15.12.2026; gilt, bis ein Bild kommt): sehr helle Haut, schlank, gross, dunkelrotes, glatt zurückgekämmtes Haar, bernsteinfarbene Augen (Erkennungszeichen der Valerius), Uniform tadellos, Siegelring.
+- **Viola**, fünfter Jahrgang (Williams), fünfzehn oder sechzehn, Tochter von Rocco, dem Anführer der Krieger der Blacks. Prügelt sich gern, kann was (laut Magnus, 28.9.). Aussehen (Kanon nach Bild `bilder/figuren/viola.webp`, 16.12.2026): kräftig gebaut, hellbraune Haut, dunkelbraune Augen, dichte, gerade Augenbrauen; schwarzes Haar eng am Kopf zu zwei Zöpfen geflochten; ruhiger, abschätzender Blick; Uniformpullover, Hemdärmel darunter umgeschlagen.
+- **Tiberio Valerius**, fünfter Jahrgang, sechzehn, Sohn des Alphas der Valerius und jüngerer Bruder von Selena. Kalt, gepflegt, von oben herab. Aussehen (Kanon nach Bild `bilder/figuren/tiberio.webp`, 16.12.2026): gross, schlank, sehr helle Haut ohne Sommersprossen; kupferrotes, an den Seiten kurzes, oben zurückgekämmtes Haar; hellbraune, fast bernsteinfarbene Augen; kühler, leicht herablassender Blick mit einem Hauch von Lächeln; tadellose Uniform, dunkelblauer Pullunder, weisses Hemd, gestreifte Krawatte in Dunkelrot und Marine.
 
 ## Personal
 - Krankenstation: **Schwester Marta**, Wölfin der Blacks, grob und schnell.
