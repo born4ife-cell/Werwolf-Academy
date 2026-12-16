@@ -145,3 +145,9 @@ Deutsch, nur was William weiss. Stand: Montag, 29. September, ca. 16:46 (Ende Ka
 | **Grey** (kein Kämpfer, aber): | Schaut auf Füsse, nicht auf Fäuste. Steht nie mit dem Rücken zum Ring. Sagt nie, was falsch war, wartet. | Sieht fast alles. | Hat heute einen halben Atemzug weggeschaut, als es im Nachbarring krachte. |
 - Mein Wolf heisst **Ferox** (er hat es mir selbst gesagt, Di 30.9.). Magnus' Wolf heisst **Atrox**; er hat es ihm mit neunzehn gesagt, im Winter. Wussten nur Mama und jetzt ich. «Sag es keinem. Weder meinen noch deinen. Kein Geheimnis zum Verstecken, aber auch keins zum Vorzeigen.»
 - Ferox sagt, er sei fast tausend Jahre alt. Magnus: «Ob das sein Gerede ist oder stimmt, weiss ich nicht. Atrox hat nie ein Alter gesagt. Nur einmal: Er war vor mir da.» Woher Wölfe kommen, weiss keiner wirklich, auch wenn manche Bücher darüber schreiben. «Wenn ein Tausendjähriger dich ausgesucht hat, musst du einen Tausendjährigen dazu bringen zu gehorchen.» «Auch ein Tausendjähriger Wolf hält sich in meinem Haus an meine Regeln. Sag ihm das.»
+
+
+## Körper, Stand Di 30.9., 15:55 (Kap. 5, gilt jetzt)
+- Linke Wange: Ohrfeige von Magnus (15:49), nicht heilen bis Mi früh.
+- Rücken: zwölf Gürtelstriemen quer zwischen Schulterblättern und Taille (15:53–15:55, Magnus, für «fester zuschlagen, Onkel»). Normal heilen.
+- Hintern: achtzehn Stockstriemen, siebte aufgeplatzt und verbunden (Marta), unverändert.
