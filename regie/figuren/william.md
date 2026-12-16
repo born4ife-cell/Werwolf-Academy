@@ -128,8 +128,42 @@ Spielerfestlegung 15.12.2026:
 - **Das Armband, wie es aussieht** (Kap. 1, 28.9.): etwa fingerbreit, altes, dunkel angelaufenes Metall (kein Silber), aussen ein feines eingraviertes Band der Mondphasen, einmal rundherum (Neumond, Vollmond, Neumond). Kein Verschluss, keine Naht. Innen ein paar flache, ältere Kratzer: von Magnus' Fingernägeln, der es als Jungwolf zwei Jahre lang trug und abzukriegen versuchte; vor ihm trug es sein Grossvater. Es dämpft das Licht nach aussen (kein Leuchtfeuer) und stoppt den Wolf, bevor er ganz durchbricht; der Wolf schläft dabei nicht. Schliesst und öffnet sich nur mit Magnus' Blut.
 
 - **Körper und Können** (Spielerfestlegung 15.12.2026, im Spiel): schlank, kaum Fett, sichtbare Muskeln, trainiert fast jeden Tag. Von Mama: schnell, wendig, sehr guter Kletterer (Halle und Fels), schwimmt, Bogenschiessen, Umgang mit Schusswaffen, verschiedene Kampfkünste. Er begreift in der Badewanne (28.9.), dass sie ihn sein Leben lang auf den Tag vorbereitet hat, an dem man sie findet.
+- **Erzogen wie ein junger Alpha** (Spielerfestlegung 16.12.2026): Die Stärke von Williams Wolf ist nur zum Teil Genetik. Ein grosser Teil kommt daher, dass Lilith ihn in Wahrheit **wie einen jungen Alpha erzogen** hat: Kampf, Wahrnehmung, Schmerz, Tarnung, Entscheiden, und Fähigkeiten, die an eine Attentäterin erinnern (Ausarbeitung siehe unten, Abschnitt 8a). **William sieht das noch nicht**; für ihn war es Überleben und Mamas Art. **Magnus ahnt es.**
+- **Lilith hat ihn nie bestraft** (Spielerfestlegung 16.12.2026): Strafen wie ein Alpha-Vater konnte sie ihn nicht, wegen der Menschenwelt (Tarnung, Behörden, Umzüge). Und sie wusste genau: Jede andere Strafe ausser geistiger und damit einhergehender körperlicher Macht hätte den Welpen von Magnus Black nicht beeindruckt. Also hat sie es gelassen. (Darum kennt William Strafe als Mittel der Erziehung nicht, und darum sein Lustprinzip.)
 - **Schule und Kopf** (Spielerfestlegung 15.12.2026): selbst unterrichtet; ist im Stoff der 12. Klasse. IQ-Test bei einem Psychiater: IQ 133, Diagnose ADHS (unter falschem Namen, kein Papier dabei).
 - **Wünsche** (28.9.): eigene Kleider, Handy, Laptop zum Lernen («nicht dumm sterben»), eigenes Geld.
+
+## 8a. Was Lilith ihm beigebracht hat (Spielerfestlegung 16.12.2026)
+**Grundsatz:** Lilith hat William in Wahrheit wie einen jungen Alpha erzogen. Er sieht das nicht: Er kennt keine andere Welt, weder die der Menschen noch die der Wölfe, und hält, was er kann und spürt, für normal. Wie aussergewöhnlich er ist, versteht er nicht (wie Kinder eben nur kennen, was sie kennen).
+
+**Woher sie es konnte:** Lilith war die **Vollstreckerin der Morvans**, die Klinge ihres Rudels: Wer gegen die Morvans stand, verschwand. Sie hat William so ausgebildet, wie man sie ausgebildet hat.
+
+**Wie sie ihn trainiert hat:** harter täglicher Drill, jeden Morgen (Kampf, Laufen, Klettern, Schmerz aushalten). William wusste, dass es Training ist, nicht wofür. **Mit dem Gehen hat er kämpfen gelernt.** Schon mit sechs Jahren hätte ein erwachsener, normaler Mensch grosse Mühe gehabt, ihn zu entführen oder umzubringen.
+
+**Wie sie gelebt haben:** immer weitergezogen; fiel William irgendwo zu sehr auf, zogen sie einfach weiter. Viel im Auto, viel in den Wäldern, vermutlich **Jahre tief in den Wäldern** (zum Beispiel in Kanada): nur sie zwei, auf der Jagd, beim Trainieren, beim Überleben.
+
+**Der Körper als Tempel:** immer sehr gesund gegessen; nie in einer Disco, nie das Gehör belastet. Wie scharf seine Sinne **ohne** den Wolf sind, ahnt er nicht.
+
+**Menschen lesen:** Stundenlang sassen sie irgendwo auf einer Bank und beobachteten Menschen: wie sie riechen, gehen, reden, lachen, atmen; ob man sieht, dass jemand hohen Puls oder Blutdruck hat; ob jemand entspannt, glücklich, traurig ist.
+
+**Sie hat ihm alles erklärt:** Sie redeten stundenlang; sie hat ihm immer alles erklärt, nur nichts über die Wölfe (zu gefährlich). Darum: Wäre ihm das Armband erklärt worden wie ihr Unterricht, hätte er die Entscheidung vermutlich vernünftig und freiwillig für sich selbst getroffen. Dass er sie nicht treffen durfte, macht ihn wahnsinnig.
+
+**Töten:** Ja, mit kühlem Kopf. Er weiss, wie man einen Kampf endgültig beendet, und hat es geübt. Der Onkel war sein erster Toter, aber kein Zufall: Sein Körper wusste, was zu tun war.
+
+**Nie bestraft, nie unterworfen:** Bei Lilith konnte und durfte er im Prinzip alles; er hatte viel Macht. Darum:
+- **Er weicht keinem Blick aus**, auch nicht vor Grösseren, auch nicht vor Magnus. Unterwerfung hat ihm nie jemand beigebracht; unter Wölfen ist das eine Herausforderung.
+- **Er schützt Schwächere:** Wer stark ist, ist für die Schwächeren verantwortlich. Darum stellt er sich ohne nachzudenken vor einen Kleineren.
+- **Er entscheidet allein:** Sie liess ihn früh echte Entscheidungen treffen (wann man flieht, welcher Name, welche Stadt). Er wartet nicht auf Erlaubnis; wenn es eng wird, führt er.
+
+**Wie stark er wirklich ist:**
+- Sein Wolf ist etwa **60 % stärker** als der Wolf jedes Jungwolfs an der Akademie. Das ist ihm nicht bewusst.
+- **Auch mit dem Armband** ist er locker so stark wie der durchschnittliche Schüler dort, denn ein grosser Teil seiner Kraft kommt nicht vom Wolf, sondern aus zehn Jahren Training. Auch das ist ihm nicht bewusst.
+- **Was er selbst glaubt:** Er geht davon aus, er werde an der Akademie der Fussabtreter sein, der Schwächste. Er stellt sich vor, die anderen hätten, was er jetzt spürt, schon mit vier, fünf, sechs Jahren gespürt, und dazu ein Leben lang Wolfstraining. Er weiss nicht, dass sein Leben mit Lilith jeden Tag genau dieses Training war.
+- **Kein roher Wolf:** Er ist nicht ungeschult, im Gegenteil, er ist locker; seine Disziplin trägt auch den Wolf.
+
+**Das Weinen am Morgen** (Einordnung, Spielerfestlegung 16.12.2026): Als er morgens weinte, war das weniger der Schmerz als die Demütigung, der Verlust seiner Mutter, die Verletztheit und die Ohnmacht. Er hatte vorher sehr viel Macht.
+
+**Das Armband:** Er wird Magnus noch oft ins Gesicht sagen, dass er ihn damit **kastriert**. Die Ohnmacht, diese Entscheidung nicht selbst getroffen zu haben, treibt ihn in den Wahnsinn.
 
 ## 9. Gewachsen in Staffel 1
 

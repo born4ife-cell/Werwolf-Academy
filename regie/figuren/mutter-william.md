@@ -4,7 +4,7 @@ Angelegt: 15.12.2026. Spielerlesbar. Name: **Lilith**. Den Nachnamen hat sie Wil
 
 ## 1. Kern
 - Herkunft: Elite; ihr Rudel gehört zu den reichsten, die es gibt.
-- Können: hervorragende Kämpferin, dazu viele andere Fähigkeiten.
+- Können: hervorragende Kämpferin, dazu viele andere Fähigkeiten. **Sie war die Vollstreckerin der Morvans** (Spielerfestlegung 16.12.2026), die Klinge ihres Rudels: Wer gegen die Morvans stand, verschwand. Sie war **mindestens so mächtig wie Magnus**; die beiden haben sich nichts geschenkt. Gerade darum galt das Kreuzungsverbot: Klar war, dass ein Nachkomme von ihnen viel zu mächtig wäre.
 - **Nachname, Rudel und Blutlinie: Morvan** (Festlegung der Spielleitung, 15.12.2026). Vollständiger Name: Lilith Morvan.
 - Blutlinie: die Linie der Mimik (Morvan); Kreuzungsverbot mit den Blacks.
 - Gaben: Mimik; dazu die seltene Gabe, **Menschen zu mimiken** (Tarnung als Mensch, kein Wolf riecht sie).
@@ -19,6 +19,7 @@ Angelegt: 15.12.2026. Spielerlesbar. Name: **Lilith**. Den Nachnamen hat sie Wil
 - Bereitete William schon sehr jung darauf vor, seinen Vater zu finden, wenn sie nicht mehr ist.
 - Schenkte ihm den Schlüssel zu einem Schliessfach (siehe `regie/figuren/william.md`).
 - Wurde entdeckt, als sein Wolf in der Pubertät durchbrach.
+- **Erzog William wie einen jungen Alpha** (Spielerfestlegung 16.12.2026), ohne es ihm zu sagen: Kampf, Sinne, Schmerz, Tarnung, Fähigkeiten einer Attentäterin (Stammakte William, 8a). **Bestraft hat sie ihn nie:** Wie ein Alpha-Vater konnte sie es wegen der Menschenwelt nicht, und jede andere Strafe als geistige und damit einhergehende körperliche Macht hätte den Welpen von Magnus Black nicht beeindruckt. Also liess sie es.
 
 ## Aussehen (Kanon nach Bild `bilder/figuren/lilith.webp`, 15.12.2026)
 - Dunkle, fast schwarze Haare, locker zurückgebunden, Strähnen im Gesicht; graugrüne Augen, ein paar Sommersprossen, wacher, prüfender Blick mit einem Mundwinkel, der fast lächelt; schwarze Jacke.
