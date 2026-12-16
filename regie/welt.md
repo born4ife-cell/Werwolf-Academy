@@ -11,6 +11,7 @@ Was nur die Spielleitung wissen darf (wer lügt, wer zur Gegenseite gehört, was
 - **Keine Kriminalfälle.** Es geht nicht um Ermittlungen wie in Criminal Minds, sondern um eine komplett eigene, fiktive Welt: die verborgene Welt der Werwolf-Rudel.
 - **Eine verborgene Welt:** Die Menschen leben ganz normal und wissen nicht, dass unter ihnen Rudel leben.
 - **Macht:** Die Mächtigsten der Mächtigen gehören alle zu irgendeinem Rudel. Wer in der Menschenwelt ganz oben steht, ist fast immer ein Wolf.
+- **Menschliche Regierungen** (Spielerfestlegung 16.12.2026): Regierungen, Regierungschefs, Räte und die reichsten Menschen sind entweder selbst Wölfe in diesen Positionen oder Menschen, die von Wölfen eingesetzt wurden und kontrolliert werden. Für die Menschheit ist beides unsichtbar. Rein fiktiv, ohne Bezug zu echten Ländern oder Personen. Die Politik der Menschenwelt spielt in der Geschichte kaum eine Rolle; es geht um die interne Wolfspolitik.
 - **Die Welt ist aufgeteilt:** Verschiedene Rudel mit verschiedenen Moralvorstellungen haben die Welt unter sich aufgeteilt.
 
 **OFFEN**
