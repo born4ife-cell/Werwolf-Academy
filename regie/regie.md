@@ -99,6 +99,7 @@ D6. INTENSIVE EMOTIONALE SZENEN
 
 D6a. SCHMERZ BILDLICHER (Spielerrückmeldung 16.12.2026, nach Kap. 3)
 - Die Strafszene im Arbeitszimmer (Kap. 3: Stock, Deckel, der siebte Schlag, das Wegstossen, danach die Nähe) trifft den gewünschten Ton und die Dynamik genau.
+- Ergänzung (16.12.2026): Raffael möchte auch Geräusch, Ausholen, das Wegbleiben der Luft, das Atmen und das Warten auf den nächsten Schlag stärker ausgemalt. Die Spielleitung nimmt diese Momente als Teil von Williams Erleben auf (ein, zwei Sätze an der Stelle, wo sie zählen), dehnt die Schläge aber nicht zu langen Abfolgen aus und verweilt nicht bei der Mechanik des Schlagens: William ist fünfzehn, und D11 gilt hier besonders.
 - Wunsch: den Schmerz noch etwas bildlicher beschreiben, ganz aus Williams Körper heraus (wie er sich anfühlt, wohin er zieht, wie er nachhallt, was er im Kopf auslöst). Es bleibt bei D11: direkt und unbequem, auf das Erleben der Figur gerichtet, nicht genüsslich ausgemalt, nicht um seiner selbst willen.
 
 D7. ROMANSTIL
