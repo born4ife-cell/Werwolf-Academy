@@ -30,3 +30,5 @@ Wesen, wie sie zu Magnus stand.
 
 ## Was sie William über seinen Vater erzählt hat (Spielerfestlegung 16.12.2026)
 Fast nichts: den Namen, wie man ihn findet, und den Schwur. Kein Wort darüber, wer er ist oder warum sie ging.
+
+- **Erinnerung Williams** (Spielerfestlegung 16.12.2026, Kap. 4): Am Meer, auf einem Steg, beide mit einem Eis, Williams Beine baumeln knapp über dem Wasser. Lilith: «Wir sind keine Bittsteller. Wir betteln nie. Wenn wir verhandeln, dann weil wir etwas haben.» «Es gibt mehr Wege zu verhandeln als Worte und Fäuste, William.» «Verhandlungsraum ist jeder im Raum.» Sinn: Sorge dafür, dass jemand als Gewinner schlechter aussieht, als er es als Verlierer täte, dass sich Gewinnen nicht lohnt.
