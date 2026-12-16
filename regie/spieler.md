@@ -21,6 +21,8 @@ Raffael ist selbst sehr harmoniebedürftig und weiss das. Es fällt ihm schwer, 
 - Aktive Beteiligung an der Gefahr: die Spielfigur selbst am Ort des Geschehens, handelnd, entdeckend, befreiend.
 - Humor in den Figuren, Wärme, die zeigt, was auf dem Spiel steht.
 
+- Lagen, in denen jede Option einen echten Preis hat und William trotzdem klug wählen muss (Kap. 4: «grosses Kino, genau das, was ich mir gewünscht habe», 16.12.2026).
+
 ## Was ihn stört
 - Ein Hauptstrang, der hypothetisch bleibt oder zu langsam drängt.
 - Therapie- und Pädagogiksprache im Dialog.
