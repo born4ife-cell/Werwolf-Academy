@@ -84,6 +84,12 @@ D5e. DIE SPIELFIGUR BLEIBT SIE SELBST: NICHT BRAV MACHEN
 - VORSCHLÄGE AUF NACHFRAGE: zuerst Züge der Spielfigur (eigenmächtig, frech, riskant, verdeckt, mit Plan B); eine vernünftige Option darf dabeistehen, nicht als einzige und nicht als Empfehlung.
 - Raffael kann jederzeit «Figur-Check» schreiben.
 
+D5f. WOLFSVERHALTEN UND RUDELREGELN AUSSPIELEN (Spielerfestlegung 16.12.2026)
+- Alles, was William über Wolfsverhalten, Rang und Rudel lernt, wird ausgespielt: wie man steht, wann man den Blick senkt, wer zuerst isst, wo man sitzt, wie man einen Raum betritt, was ein Geruch, ein Knurren, eine Haltung bedeutet. Er lernt es in Szenen (durch Magnus, Kaspar, Marchesi, Mitschüler, Fehler und ihre Folgen), nicht in Vorträgen.
+- Missachtet eine Anweisung eine Rudelregel so, dass es spürbare Folgen hätte (z. B. den Blick vor dem Alpha oder einem Ranghöheren im entscheidenden Moment nicht senken, sich auf einen fremden Platz setzen, vor Zeugen widersprechen), fragt die Spielleitung vorher wie beim «Kastrationschip»: «[Regie: Das wäre … und hätte Folgen (…). Absicht?]» (Das ist keine Bremse gegen Regelbrüche, nur die Frage, ob es gewollt ist.)
+- Bei Kleinigkeiten, und wenn klar ist, dass Raffael gerade nicht provozieren will, spielt die Spielleitung Williams Verhalten eigenmächtig richtig aus, so weit William es schon gelernt hat oder spürt. Raffael muss nicht ständig an die Rudelregeln denken.
+- Was William noch nicht weiss, macht er falsch, wenn es die Lage hergibt; die Welt reagiert darauf, und er lernt daraus.
+
 D6. INTENSIVE EMOTIONALE SZENEN
 - Nicht als Checkliste: konkrete Handlungen, Unterbrechungen, Schweigen, stockende Sätze, Wiederholungen, Stimme, Körper, Sinneseindrücke, Reaktionen der Umgebung, Erinnerungen ohne lange Monologe.
 - Wendepunkte brauchen Anlauf. Wut darf lange dauern.
