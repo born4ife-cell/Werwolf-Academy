@@ -94,7 +94,7 @@ Angelegt: 15.12.2026. Spielerlesbar. Nichts aus `geheim/`. Raffael spielt Willia
 - Zu den Brüdern der Mutter (seinen Onkeln): Sie haben seine Mutter vor seinen Augen getötet und wollten ihn erst erforschen oder als Waffe benutzen, dann töten.
 
 ## 5. Sprache und Körper
-- **Heilt sehr schnell** (Spielerfestlegung 15.12.2026, Kap. 2): Am So 28.9. waren drei Stunden nach Gürtel, Eiche und Armband-Verbrennung Hintern, Haut unter dem Armband und die rechte Hand (Knochen hinter dem Ringfinger) schon so gut wie heil. Schneller als bei Wölfen üblich (`regie/welt.md`: Striemen in Stunden bis Tagen, Brüche in Tagen).
+- **Heilt sehr schnell** (Spielerfestlegung 15.12.2026, Kap. 2): Am So 28.9. waren drei Stunden nach Gürtel, Eiche und Armband-Verbrennung Hintern, Haut unter dem Armband und die rechte Hand (Knochen hinter dem Ringfinger) schon so gut wie heil. Schneller als bei Wölfen üblich (`regie/welt.md`: Striemen in Stunden bis Tagen, Brüche in Tagen). **Selbst für einen Wolf viel zu schnell, trotz des Armbands** (Spielerfestlegung 15.12.2026). Das macht Magnus Sorgen: es könnte auffallen.
 - **Schmerz zeigt er nicht** (Spielerfestlegung 15.12.2026): Lilith hat mit ihm fünfzehn Jahre lang trainiert, Schmerz zu ertragen. Er humpelt nicht, krümmt sich nicht, egal wie gross der Schmerz ist; er geht aufrecht und mit glattem Gesicht. Höchstens Kiefer, Atem, Augen verraten etwas.
 
 ## 6. Regeln und Gewohnheiten
