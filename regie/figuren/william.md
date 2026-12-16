@@ -90,7 +90,7 @@ Angelegt: 15.12.2026. Spielerlesbar. Nichts aus `geheim/`. Raffael spielt Willia
 ## 4. Beziehungen
 - Zu Magnus Black (Vater): Lilith hat William schon sehr jung darauf vorbereitet, ihn zu finden. Magnus nimmt ihn sofort als sein Blut an, behandelt ihn aber hart, weil er weiss, dass ein schwacher Junge in dieser Welt stirbt. Nach aussen muss William sagen, Magnus sei sein Onkel bzw. ein entfernter Verwandter, bei dem er lebt, um die Akademie zu besuchen. Er darf niemandem sagen, dass Magnus sein Vater ist (Lebensgefahr).
 - Schwur, den Lilith ihn gelehrt hat: «Blut von meinem Blut, Knochen von meinem Knochen, Wolf von meinem Wolf.»
-- Zur Mutter **Lilith** (getötet von ihren Brüdern; ihren Nachnamen hat sie ihm nie gesagt, er erfuhr ihn erst bei ihrem Tod): Sie hat ihm sehr viel beigebracht, vor allem das Tarnen als Mensch. Weiteres OFFEN.
+- Zur Mutter **Lilith** (getötet von ihren Brüdern; ihren Nachnamen hat sie ihm nie gesagt, er erfuhr ihn erst bei ihrem Tod): Sie hat ihm sehr viel beigebracht, vor allem das Tarnen als Mensch (siehe 8a). Über seinen Vater hat sie ihm fast nichts erzählt: nur den Namen, wie man ihn findet, und den Schwur (Spielerfestlegung 16.12.2026).
 - Zu den Brüdern der Mutter (seinen Onkeln): Sie haben seine Mutter vor seinen Augen getötet und wollten ihn erst erforschen oder als Waffe benutzen, dann töten.
 
 ## 5. Sprache und Körper

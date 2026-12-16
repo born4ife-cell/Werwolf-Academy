@@ -116,15 +116,17 @@ Was nur die Spielleitung wissen darf (wer lügt, wer zur Gegenseite gehört, was
   - **Neumond:** Gedanken **aufnehmen**, also anderen abziehen.
   - **Geheim:** Davon weiss nur der Hohe Rat. Die gewöhnlichen Wölfe wissen es nicht, weil es zu beängstigend wäre. *(Raffael sagte «die normalen Menschen»; da Menschen ohnehin nichts von den Wölfen wissen, ist hier wohl gemeint: niemand ausserhalb des Rates. Bei Bedarf korrigieren.)*
 - Die Blacks herrschen dort, wo eine der grössten Akademien für junge Wölfe liegt.
-- **OFFEN:** Wie stark ist die Mondmacht zwischen Neumond und Vollmond (zunehmend, abnehmend)? Was kostet sie? Ab welchem Alter erwacht sie, und wie unkontrolliert ist sie bei Jungwölfen?
+- **Zwischen den Spitzen** (Spielerfestlegung 16.12.2026): Die Grundkraft der Mondmacht ist immer da; Vollmond und Neumond fügen ihre besondere Seite hinzu.
+- **OFFEN:** Was kostet die Mondmacht? Ab welchem Alter erwacht sie, und wie unkontrolliert ist sie bei Jungwölfen?
 
 ### Blutlinie der Mutter: Morvan (Name von der Spielleitung festgelegt, 15.12.2026; Gaben: Spielerfestlegung 15.12.2026)
 - **Gabe: Mimik.** Sie können jede beliebige Fähigkeit kopieren, der sie begegnen; dazu müssen sie nur die Person berühren, die diese Fähigkeit gerade ausübt. Danach gehört ihnen die Fähigkeit.
+- **Wie lange Kopiertes hält** (Spielerfestlegung 16.12.2026): für immer. Aber jede Kopie kostet: Kraft, Lebenszeit oder Kontrolle. Wer zu viel nimmt, verliert sich.
 - **Kreuzungsverbot:** Zwischen der Blutlinie Black und dieser Blutlinie gilt ein Kreuzungsverbot des Hohen Rates.
 - **Seltene Gabe: Menschen mimiken** (Spielerfestlegung 15.12.2026). Wer sie hat, kann sich als Mensch tarnen, so dass kein Rudelmitglied, egal welchen Rudels, den Wolf in ihm riecht. In dieser Tarnung fesselt magisches Silber ihn nicht. Williams Mutter hatte diese Gabe, William hat sie auch.
 - **Ein alter Schwur:** «Blut von meinem Blut, Knochen von meinem Knochen, Wolf von meinem Wolf» (Wortlaut ungefähr; genaue Fassung legt die Spielleitung fest). Lilith hat ihn William beigebracht; es ist ein alter Schwur zwischen ihr und Magnus. *(Ob er nur zwischen Lilith und Magnus galt oder allgemein unter Wölfen bekannt ist: OFFEN.)*
 - **Die Familie der Mutter** gehört zu den reichsten Rudeln, die es gibt, zur Elite. Name der Blutlinie und des Rudels = Liliths Nachname: legt die Spielleitung bei der Vorbereitung fest; William kennt ihn seit dem Tod seiner Mutter.
-- Sie vollstreckt das Kreuzungsverbot selbst: Die Mutter hat mehrere Brüder (Anzahl OFFEN); sie haben sie getötet.
+- Sie vollstreckt das Kreuzungsverbot selbst: Die Mutter hat mehrere Brüder (sechs oder sieben Geschwister; die drei, die William kennt, sind die ältesten und gefährlichsten Brüder; den Rest legt die Spielleitung fest, (Spielerfestlegung 16.12.2026)); sie haben sie getötet.
 - **OFFEN:** *(Raffaels Nachricht brach hier ab: «Und dann können sie diese Fähigkeit …»)* Behalten sie die Fähigkeit für immer, oder nur eine Zeit lang? Wie viele können sie gleichzeitig halten? Was kostet das Kopieren? Wie heisst die Blutlinie, und gibt es sie noch?
 - **Kreuzungsverbote:** Der Rat kann verbieten, dass sich bestimmte Blutlinien kreuzen. Wölfe aus Blutlinie A und Blutlinie B dürfen dann keine Welpen miteinander zeugen, weil diese zu mächtig wären und das Machtgefüge gefährden würden.
 - **Strafe:** Kommt heraus, dass aus einer verbotenen Verbindung eine Schwangerschaft entstanden ist, werden die Mutter und das Kind beseitigt, also ermordet. Meist trifft es auch den Vater: Ist keiner der Eltern für die Weltordnung unverzichtbar mächtig, werden alle drei getötet.

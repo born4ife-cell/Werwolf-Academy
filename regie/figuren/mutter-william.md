@@ -8,7 +8,7 @@ Angelegt: 15.12.2026. Spielerlesbar. Name: **Lilith**. Den Nachnamen hat sie Wil
 - **Nachname, Rudel und Blutlinie: Morvan** (Festlegung der Spielleitung, 15.12.2026). Vollständiger Name: Lilith Morvan.
 - Blutlinie: die Linie der Mimik (Morvan); Kreuzungsverbot mit den Blacks.
 - Gaben: Mimik; dazu die seltene Gabe, **Menschen zu mimiken** (Tarnung als Mensch, kein Wolf riecht sie).
-- Familie: mehrere Brüder (Anzahl OFFEN; grosse Familien und Mehrlinge sind bei Wölfen normal).
+- Familie: sechs oder sieben Geschwister (Spielerfestlegung 16.12.2026); die drei Brüder aus dem Almanach sind die ältesten und gefährlichsten. Den Rest legt die Spielleitung fest.
 - **Tot.** Von ihren Brüdern getötet, als William etwa 15 oder 16 war; William sah es.
 
 ## 8. Vorgeschichte (Spielerfestlegung 15.12.2026)
@@ -26,4 +26,7 @@ Angelegt: 15.12.2026. Spielerlesbar. Name: **Lilith**. Den Nachnamen hat sie Wil
 - Dunkle, fast schwarze Haare, locker zurückgebunden, Strähnen im Gesicht; graugrüne Augen, ein paar Sommersprossen, wacher, prüfender Blick mit einem Mundwinkel, der fast lächelt; schwarze Jacke.
 
 ## OFFEN
-Wesen, wie sie zu Magnus stand, was sie William über seinen Vater erzählt hat.
+Wesen, wie sie zu Magnus stand.
+
+## Was sie William über seinen Vater erzählt hat (Spielerfestlegung 16.12.2026)
+Fast nichts: den Namen, wie man ihn findet, und den Schwur. Kein Wort darüber, wer er ist oder warum sie ging.
