@@ -9,6 +9,7 @@ Deutsch, nur was William weiss. Stand: Sonntag, 28. September, ca. 01:38 (Ende K
 - Mamas Nachname, den ich nie wissen durfte: **Morvan**. Ich habe ihn gehört, als ihre Brüder sie so nannten.
 
 ## Was ich besitze
+- **Kleider von Bassi** (So 28.9.): an: schwarze schmale Hose, schwarzes Langarmhemd mit Manschetten, schwarze Turnschuhe. Bis Mo früh: Akademie-Uniform (dunkelgraue Hose, weisse Hemden, dunkelblauer Pullover mit Wappen), schwarze Lederschuhe, weitere Sachen.
 - **Zweiter Brief von Mama an mich** (Spielerfestlegung 15.12.2026): Umschlag «Wenn du denkst, dass du deinen Vater hasst, dann lies das hier.» Seit So 28.9., 10:15, im Hosenbund (aus dem Rucksack geholt), um 10:26 gelesen. Wortlaut: `offen/aufzeichnungen/brief-mama-2.md`.
 - **Rucksack** (steht seit So 28.9. in der Küche; *Kasten und zweiter Brief sind nicht mehr drin, sie sind bei Magnus*): ursprünglich der Kasten (in ein Tuch gewickelt), Mamas Brief, Magnus' Pullover im Vakuumbeutel (einmal geöffnet, mit Klebeband wieder zu), Bargeld 4'850 € (unter dem Innenfutter), zwei Karten auf falsche Namen (im Portemonnaie), eine halbe Flasche Wasser, ein Schokoriegel, ein Ersatz-T-Shirt.
 - **Handy:** keins. *(Spielerfestlegung 15.12.2026: Als ich am 24.9. nach Hause kam, kurz bevor ihre Brüder mich überwältigten, hat Mama mir in der Wohnung das Handy aus der Hand genommen und auf den Boden geschmettert, damit niemand gefunden wird, der uns je geholfen hat.)*
@@ -52,6 +53,7 @@ Deutsch, nur was William weiss. Stand: Sonntag, 28. September, ca. 01:38 (Ende K
 - Wölfe sind Leute, die schneller und stärker sind und sich für etwas Besseres halten.
 
 ## Aktueller Zustand, verbindlich
+- So 28.9., ca. 11:39: grosse Halle, allein mit Magnus. Neue Kleider an: schwarze schmale Hose, schwarzes langärmliges Hemd mit Manschetten (Armband bedeckt), schwarze Turnschuhe. Der Rest (Uniform, Hemden, Pullover, Lederschuhe) kommt bis morgen früh. Magnus' T-Shirt und Hose liegen im kleinen Salon.
 - So 28.9., ca. 11:00: grosse Halle, beim Schneider Bassi, Magnus daneben. Mamas zweiter Brief liegt umgedreht auf meinem Bett (Magnus hat die Aufschrift gesehen). Nach aussen: Neffe, Magnus redet.
 - So 28.9., ca. 10:52: in meinem Zimmer. Habe in der Bibliothek ein Gerichtsbuch des Rudels gelesen und zurückgestellt (Wortlaut `offen/aufzeichnungen/rudelbuch-auszug.md`).
 - So 28.9., ca. 10:32: unten in der grossen Halle vor dem Kamin, über Balken und Kaminsims runtergesprungen. Brief in der Hand bzw. im Hosenbund. Kaspar oben auf der Galerie.

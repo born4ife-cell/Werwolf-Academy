@@ -28,7 +28,7 @@ Spielzeit ohne Jahreszahl. Herbstsemester der Akademie Monteluna (läuft schon s
 - Mo–Fr 07:30 Appell; *(Wer mich bringt und holt, hat Magnus noch nicht gesagt.)*
 
 ## 3. Termine
-- So 28.9.: neue Kleider und ein altes Handy (laut Magnus). **11:00 kommt der Schneider** ins Haus (Magnus, 10:03): lange Ärmel, Manschetten.
+- So 28.9.: neue Kleider und ein altes Handy (laut Magnus). *(erledigt)* 11:00 Schneider Bassi: Kleider für heute an; Uniform und Rest kommen bis Mo früh.
 - So 28.9.: meine eigenen Kleider gewaschen (Agata, laut Magnus).
 - Ab Mo 29.9.: Akademie Monteluna (laut Magnus: «ab Montag Akademie»; Laptop kommt von dort).
 
