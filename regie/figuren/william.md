@@ -200,6 +200,7 @@ Spielerfestlegung 15.12.2026:
 - **Den Wolf wegschicken** (Kap. 4, 29.9., gespielt): Mit Bild und Laut zugleich (die gutturalen Laute, nicht Wörter) kann William den Wolf zurückschicken; am 29.9. rollte er sich in die hinterste Ecke zurück.
 - **Er hat Magnus «im Kopf» gespürt** (Spielerfestlegung 16.12.2026, Kap. 4, 29.9., ca. 19:40): mitten in der Strafe, plötzlich, ohne zu wissen wie und seit wann: Magnus war drin und hat zugeschaut. William weiss nicht, was das ist.
 
+- **Eine Erinnerung teilen** (Spielerfestlegung 16.12.2026, Kap. 5, Di 30.9., ca. 16:08, Arbeitszimmer): An Magnus geschmiegt zog William ihn in eine seiner Erinnerungen hinein, und Magnus erlebte sie ganz durch ihn mit (Bilder, Stimme, Gefühl). Es irritierte William selbst. Was das genau ist und wann es geht, ist offen (keine Weltregel).
 - **Schlaf** (Spielerfestlegung 16.12.2026, Kap. 5): William braucht normalerweise nur fünf bis sechs Stunden Schlaf pro 24 Stunden. Kein reflexhaftes «geh schlafen», schon gar nicht kurz nach einem Schlaf.
 
 ## 10. Quellen
