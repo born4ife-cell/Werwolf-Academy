@@ -114,7 +114,7 @@ Je Lehrkraft mit Gewicht eine Stammakte oder ein Abschnitt in `regie/figuren/aka
 - **Schmuck** (Annahme der Spielleitung 16.12.2026, Raffael kann ändern): erlaubt. Viele Welpen tragen Rudelzeichen, Ringe, Ketten; Williams Armband fällt höchstens wegen seines Alters auf.
 - **Umkleide** (Annahme der Spielleitung 16.12.2026): eine gemeinsame Umkleide pro Jahrgang, nach Geschlecht getrennt. Jeder sieht jeden.
 - **Hausaufgaben** (Annahme der Spielleitung 16.12.2026): je Lehrkraft verschieden; manche geben viel, manche nichts. Die Lernzeit ist frei (Aufgaben, Training, Lesen).
-- **Abholen** (Spielerfestlegung 16.12.2026): entscheidet allein Magnus (wann, wer); William hat dabei nichts zu sagen.
+- **Bringen und Abholen** (Spielerfestlegung 16.12.2026): Magnus oder Dario bringen und holen William. In der ersten Woche (ab Mo 29.9.) immer Magnus; ab der zweiten Woche hat Magnus meistens Wichtigeres zu tun, dann meist Dario. Wann und wer, entscheidet allein Magnus; William hat dabei nichts zu sagen.
 - **Verbotene Zonen:** Es gibt Orte, die für Schüler verboten sind. Welche, legt die Spielleitung fest (dann in `offen/orte.md`, sobald William davon erfährt).
 
 **OFFEN**
