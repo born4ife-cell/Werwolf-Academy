@@ -119,6 +119,9 @@ Was nur die Spielleitung wissen darf (wer lügt, wer zur Gegenseite gehört, was
 - **Kreuzungsverbote:** Der Rat kann verbieten, dass sich bestimmte Blutlinien kreuzen. Wölfe aus Blutlinie A und Blutlinie B dürfen dann keine Welpen miteinander zeugen, weil diese zu mächtig wären und das Machtgefüge gefährden würden.
 - **Strafe:** Kommt heraus, dass aus einer verbotenen Verbindung eine Schwangerschaft entstanden ist, werden die Mutter und das Kind beseitigt, also ermordet. Meist trifft es auch den Vater: Ist keiner der Eltern für die Weltordnung unverzichtbar mächtig, werden alle drei getötet.
 
+### Grosse Linien (Festlegung der Spielleitung im Spiel, Kap. 2, 28.9.; Raffael kann ändern)
+Aus dem «Almanach der Linien» in Magnus' Bibliothek (Wortlaut `offen/aufzeichnungen/almanach.md`): Black (Mondmacht; Porto Scuro, Küste, Monteluna), Valerius (die Stimme; Hauptstadt, Gerichte; Alpha Aldric, Ratsmitglied), Morvan (Mimik; Norden; Alpha Oriana), Ferro (Raserei; Bergland Nordosten; Alpha Ruggero), Draganov (Fernfährte; östliche Ebene; Alpha Vera Draganova), Okafor (Heilhand; Länder südlich des Meeres; Alpha Adaeze Okafor), Lindqvist (Nachtauge; Inseln, Nordmeer; Alpha Henrik Lindqvist). Älteste des Hohen Rates: Zenobia. Öffentliche Kreuzungsverbote: Black–Morvan, Ferro–Draganov; weitere kennen nur die betroffenen Alphas. Kleine Häuser stehen nicht einzeln im Almanach.
+
 **OFFEN**
 - **Der innere Wolf:** Was ist er genau? Was spürt man von ihm, was kann er (Sinne, Kraft, Schnelligkeit, Heilung, Instinkt, Ausstrahlung von Rang)? Was kann er nicht? Wie zeigt er sich von aussen (Augen, Stimme, Haltung, nichts Sichtbares)? (Wichtig für «Wissen prüfen»: Was ein Wolf wahrnehmen kann, steht hier, mehr nicht.)
 - **Gefühl und Wolf:** Was passiert, wenn der innere Wolf durchbricht (Wut, Angst, Gefahr)? Was ist Kontrollverlust, und welche Folgen hat er für andere? Ab welchem Alter erwacht der Wolf, und wie unkontrolliert ist er bei Welpen und Jungwölfen?
