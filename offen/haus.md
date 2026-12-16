@@ -21,7 +21,7 @@ Grundriss und feste Einrichtung, **verbindlich**. William kennt davon zu Beginn 
 
 - **Bad bei Magnus' Schlafzimmer** (Kap. 1): weisse Fliesen, freistehende Wanne auf Füssen, grosser Spiegel über einem Steinwaschbecken, ein Holzhocker, Handtücher auf einer Stange.
 
-- **Williams Zimmer** (Ostflügel OG, neben Magnus' Schlafzimmer, früher unbenutzt; Kap. 1): roch nach langer Zeit geschlossen (Staub, altes Holz, Meer). Grosses Bett aus dunklem Holz mit vier Pfosten; ein Ohrensessel und eine Kommode (Tücher abgenommen, liegen auf dem Boden). Eine ganze Wand Fenster aufs Meer, kein Ausgang nach draussen. Einzige Tür: zum Gang. Die Bettwäsche ist frisch (jemand hat sie all die Jahre gewechselt).
+- **Williams Zimmer** (Ostflügel OG, neben Magnus' Schlafzimmer, früher unbenutzt; Kap. 1): roch nach langer Zeit geschlossen (Staub, altes Holz, Meer). Grosses Bett aus dunklem Holz mit vier Pfosten und Baldachinstangen oben (Spielerfestlegung 15.12.2026); ein Ohrensessel und eine Kommode (Tücher abgenommen, liegen auf dem Boden). Eine ganze Wand Fenster aufs Meer, kein Ausgang nach draussen. Einzige Tür: zum Gang. Die Bettwäsche ist frisch (jemand hat sie all die Jahre gewechselt).
 
 ## Lage und Gelände (Festlegung der Spielleitung, 15.12.2026)
 - Auf dem Hügel nördlich über der Stadt. Zufahrt von der Stadt her: Serpentinen, schwarzes Eisentor mit Kamera, Kiesallee mit Zypressen (ca. 300 m).
