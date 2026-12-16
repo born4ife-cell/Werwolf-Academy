@@ -56,6 +56,7 @@ Deutsch, nur was William weiss. Stand: Sonntag, 28. September, ca. 01:38 (Ende K
 - Wölfe sind Leute, die schneller und stärker sind und sich für etwas Besseres halten.
 
 ## Aktueller Zustand, verbindlich
+- So 28.9., ca. 12:52: Hintern, Haut unter dem Armband und rechte Hand sind schon so gut wie heil (Schiene und Stoffstreifen noch dran).
 - So 28.9., ca. 12:30: Bibliothek, allein am Lesetisch. Magnus hat mir ein Buch hingelegt («Von den Rudeln und ihrem Recht») und ist für zwanzig Minuten raus. Altes Tastenhandy in der Hosentasche (eine Nummer: Magnus), nicht angeschaut.
 - So 28.9., ca. 11:39: grosse Halle, allein mit Magnus. Neue Kleider an: schwarze schmale Hose, schwarzes langärmliges Hemd mit Manschetten (Armband bedeckt), schwarze Turnschuhe. Der Rest (Uniform, Hemden, Pullover, Lederschuhe) kommt bis morgen früh. Magnus' T-Shirt und Hose liegen im kleinen Salon.
 - So 28.9., ca. 11:00: grosse Halle, beim Schneider Bassi, Magnus daneben. Mamas zweiter Brief liegt umgedreht auf meinem Bett (Magnus hat die Aufschrift gesehen). Nach aussen: Neffe, Magnus redet.
