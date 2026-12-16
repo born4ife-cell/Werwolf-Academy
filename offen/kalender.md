@@ -35,6 +35,8 @@ Spielzeit ohne Jahreszahl. Herbstsemester der Akademie Monteluna (läuft schon s
 - So 28.9., 19:00: Abendessen unten, Magnus ruft. Bis dahin im Zimmer, drei Fragen vorbereiten.
 - So 28.9., Abend: Magnus legt Blut für das Armband in den Tresor, zeigt mir und Agata, wo (laut Magnus, 13:07).
 - So 28.9., Nachmittag: Bibliothek mit Magnus (laut Magnus, 12:10).
+- So 28.9., bis 22:00: Bibliothek (Lehrbücher, Wolfskunde), dann schlafen (Magnus).
+- Mo 29.9., 05:30: Magnus weckt mich. 06:00 Kaspar (Training). Danach Akademie.
 - Ab Mo 29.9.: jeden Morgen um 06:00 (laut Kaspar, So 28.9., 10:31: «Ab morgen schau ich dich an. Jeden Morgen um sechs.» Magnus hat dazu noch nichts gesagt).
 
 - Ende Oktober (nach dem Vollmond 20.10.): Herbstturnier in der Arena der Akademie (laut Magnus).
