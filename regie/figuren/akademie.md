@@ -45,3 +45,5 @@ Je Lehrkraft, Mitschüler oder Personal ein kurzer Abschnitt: Name, Rolle, Ausse
 ## Personal
 - Krankenstation: **Schwester Marta**, Wölfin der Blacks, grob und schnell.
 - Hausmeister: **Bepi**, Mensch, alt, weiss von nichts und sieht alles.
+
+- **Danilo Costa** (Festlegung der Spielleitung beim ersten Auftritt, Kap. 4, 30.9.), sechster Jahrgang, siebzehn, Rudel der Blacks (mittleres Haus). Sitzt oben am Tisch der Blacks, Wortführer des sechsten Jahrgangs. Gross, breite Schultern, bewegt sich langsam und ohne Überflüssiges; kurz geschorenes schwarzes Haar, dichte Brauen, alte weisse Narbe schräg über der linken Braue, dunkelbraune Augen, blinzelt selten. Uniform korrekt, Ärmel unten, legt Messer und Gabel parallel hin. Tiefe, nicht laute Stimme.
