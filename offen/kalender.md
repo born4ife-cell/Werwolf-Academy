@@ -22,10 +22,11 @@ Spielzeit ohne Jahreszahl. Herbstsemester der Akademie Monteluna (läuft schon s
 | 11:10–11:55 | Wolfskunde (Marchesi) | Menschenwelt und Macht (Lenz) | Naturwissenschaften (Ricci) | Menschenwelt und Macht (Lenz) | Wolfskunde: Kontrolle (Marchesi) |
 | 13:00–13:45 | Menschenwelt und Macht (Lenz) | Mathematik (Galli) | Wolfskunde: Kontrolle (Marchesi) | Geschichte (Nieri) | Menschenwelt und Macht (Lenz) |
 | 13:50–14:35 | Geschichte (Nieri) | Naturwissenschaften (Ricci) | Sprache und Literatur (Strand) | Mathematik (Galli) | Naturwissenschaften (Ricci) |
-| 14:45–16:15 | Lernzeit | Wahlfach | Lernzeit | Wahlfach | Lernzeit |
+| 14:45–16:15 | Lernzeit | Wahlfach: Rudelrecht und Gericht | Lernzeit | Wahlfach: Etikette und Rang zwischen den Rudeln | Lernzeit |
 
 ## 2. Feste Termine (Woche)
 - jeden Morgen 06:00 Kaspar (Training, Magnus' Anordnung; So 28.9.).
+- Mo–Fr 16:15 abholen am Tor; diese Woche (ab 29.9.) jeden Tag Magnus (laut Magnus, 29.9.). Nicht bei anderen einsteigen. Mittags nicht in die Stadt (Magnus, bis auf Weiteres).
 - Mo–Fr 07:30 Appell; *(Wer mich bringt und holt: Mo 29.9. fährt Magnus mich; danach nicht gesagt.)*
 
 ## 3. Termine
