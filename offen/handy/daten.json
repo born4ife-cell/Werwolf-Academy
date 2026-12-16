@@ -1,9 +1,9 @@
 {
   "_hinweis": "Datenfelder: CLAUDE.md 6b und regie/oberflaechen.md. Die Jahreszahl in Datumsfeldern ist nur technisch (Wochentage); angezeigt wird sie nie.",
   "jetzt": {
-    "datum": "2025-09-29",
-    "uhrzeit": "16:46",
-    "wochentag": "Montag",
+    "datum": "2025-09-30",
+    "uhrzeit": "13:33",
+    "wochentag": "Dienstag",
     "akku": 100
   },
   "kontakte": [
@@ -135,7 +135,10 @@
       }
     ]
   },
-  "anrufe": [],
+  "anrufe": [
+    {"geraet": "normal", "mit": "magnus", "richtung": "aus", "status": "beendet", "datum": "2025-09-30", "uhrzeit": "08:12", "dauer": 4},
+    {"geraet": "normal", "mit": "magnus", "richtung": "aus", "status": "beendet", "datum": "2025-09-30", "uhrzeit": "12:43", "dauer": 3}
+  ],
   "mails": [],
   "kalender": [
     {"datum": "2025-09-29", "von": "06:00", "bis": "", "titel": "Training mit Kaspar, jeden Morgen (Magnus' Anordnung)", "wer": "kyle"},
@@ -143,7 +146,12 @@
     {"datum": "2025-09-29", "von": "16:15", "bis": "", "titel": "Abholung am Tor, diese Woche jeden Tag Magnus (Mo–Fr)", "wer": "kyle"},
     {"datum": "2025-10-05", "von": "", "bis": "", "titel": "Neumond: Gerichtstag der Rudel", "wer": "kyle"},
     {"datum": "", "von": "", "bis": "", "titel": "Herbstturnier in der Arena (Ende Oktober, nach dem Vollmond; Tag noch offen)", "wer": "kyle"},
-    {"datum": "2025-11-11", "von": "", "bis": "", "titel": "Mein 16. Geburtstag", "wer": "gemeinsam"}
+    {"datum": "2025-11-11", "von": "", "bis": "", "titel": "Mein 16. Geburtstag", "wer": "gemeinsam"},
+    {"datum": "2025-09-30", "von": "16:00", "bis": "", "titel": "Gespräch mit Magnus (Arbeitszimmer)", "wer": "kyle"},
+    {"datum": "2025-10-01", "von": "06:00", "bis": "", "titel": "Training mit Kaspar", "wer": "kyle"},
+    {"datum": "2025-10-01", "von": "", "bis": "", "titel": "Mathematik (Galli): Abgabe Lösungsweg", "wer": "kyle"},
+    {"datum": "2025-10-03", "von": "", "bis": "", "titel": "Sprache und Literatur (Strand): eine Seite", "wer": "kyle"},
+    {"datum": "2025-10-03", "von": "", "bis": "", "titel": "Wunde: drei Tage (bis Fr 3.10.), nicht nass machen", "wer": "kyle"}
   ],
   "hausaufgaben": [
     {"fach": "Mathematik", "aufgabe": "Lösungsweg der Tafelaufgabe vom Mo 29.9., sauber auf Papier.", "faellig": "2025-10-01 23:59", "lehrkraft": "Professor Galli", "erledigt": true, "stand": "Lösungsweg im Heft fertig, abgeben am Mittwoch."},
@@ -155,7 +163,11 @@
     {"datum": "2025-09-29", "uhrzeit": "11:05", "fach": "Sprache und Literatur", "lehrkraft": "Frau Dr. Strand", "text": "Erster Tag. William hat sich ohne Murren in unsere Lektüre («Der Leuchtturmwärter») eingefunden und flüssig vorgelesen, mit einem sicheren Gefühl für Pausen. Auf die Frage, was der Wärter seiner Tochter verschweigt, gab er eine knappe, treffende Antwort, die er auf Nachfrage nicht ausführen wollte. Das Ausführen ist aber das Fach. Bis Freitag eine Seite: Was sagt der Erzähler nicht, und woran merkt man es?", "gelesen": {"mom": true, "dad": true}},
     {"datum": "2025-09-29", "uhrzeit": "11:55", "fach": "Wolfskunde", "lehrkraft": "Dottore Marchesi", "text": "Ein aufmerksamer Neuling. Auf meine Frage, warum der Jüngere vor dem Älteren den Blick senkt, antwortete er mit dem Buch und nicht mit einer eigenen Meinung, was in seinem Alter klug ist. Willkommen im Haus.", "gelesen": {"mom": true, "dad": true}},
     {"datum": "2025-09-29", "uhrzeit": "13:45", "fach": "Menschenwelt und Macht", "lehrkraft": "Frau Lenz", "text": "Fallstudie Fischereigenossenschaft. Black hat die ganze Stunde geschwiegen und dann in einem Satz den einzigen Plan geliefert, bei dem niemand merkt, dass es eine Übernahme war. Ich will mehr davon hören, und zwar früher.", "gelesen": {"mom": true, "dad": true}},
-    {"datum": "2025-09-29", "uhrzeit": "14:35", "fach": "Geschichte", "lehrkraft": "Herr Nieri", "text": "Die Pax Lunaris und die Grenzziehung im Norden. Aufmerksam, hat mitgeschrieben. Hat mich auf einen Fehler im Datum an der Tafel hingewiesen, höflich. Das Datum stimmte tatsächlich nicht.", "gelesen": {"mom": true, "dad": true}}
+    {"datum": "2025-09-29", "uhrzeit": "14:35", "fach": "Geschichte", "lehrkraft": "Herr Nieri", "text": "Die Pax Lunaris und die Grenzziehung im Norden. Aufmerksam, hat mitgeschrieben. Hat mich auf einen Fehler im Datum an der Tafel hingewiesen, höflich. Das Datum stimmte tatsächlich nicht.", "gelesen": {"mom": true, "dad": true}},
+    {"datum": "2025-09-30", "uhrzeit": "09:15", "fach": "Kampftraining", "lehrkraft": "Meister Grey", "text": "Erstes Blut bei ihm, Sieger Ferro. Hat einen vermeidbaren Tritt auf einer alten Wunde genommen. Nach dem Grund gefragt: kurz, um das Suchen des Gegners mit einem Treffer zu beenden. Nicht gelogen, nicht alles. Ferro ist unmittelbar danach selbst eingeknickt, dieselbe Art Schwäche wie gestern. Ursache unklar. Beobachten. Krankenstation.", "gelesen": {"mom": false, "dad": true}},
+    {"datum": "2025-09-30", "uhrzeit": "10:15", "fach": "Sprache und Literatur", "lehrkraft": "Frau Dr. Strand", "text": "William hat heute auf ärztliche Anweisung stehend an der Rückwand gearbeitet. Auf meine Frage, warum der Wärter das Licht auch in der Nacht anzündet, in der er weiss, dass kein Schiff kommt, hat er zum ersten Mal nicht nur geantwortet, sondern ausgeführt: drei klar gebaute Sätze, mit einer Stelle aus dem Text belegt. Genau so geht das Fach. Die Seite bis Freitag erwarte ich mit Interesse.", "gelesen": {"mom": false, "dad": true}},
+    {"datum": "2025-09-30", "uhrzeit": "11:05", "fach": "Wolfskunde", "lehrkraft": "Dottore Marchesi", "text": "Thema: der Stellvertreter im Rudelrecht. Auf meine Fangfrage, ob der Stellvertreter die Schuld übernimmt oder nur die Strafe, hat Black die richtige Unterscheidung getroffen und sie mit dem siebten Kapitel begründet. «Die Strafe wandert, die Schuld bleibt im Haus.» Haltung tadellos, den ganzen Morgen. Haltung ist die halbe Lektion.", "gelesen": {"mom": false, "dad": true}},
+    {"datum": "2025-09-30", "uhrzeit": "11:55", "fach": "Menschenwelt und Macht", "lehrkraft": "Frau Lenz", "text": "Fallstudie Hafenkonzession. Diesmal früh gesprochen, wie verlangt: den Beamten nicht bestechen, sondern dem Konkurrenten die Bestechung nachweisen und ihn damit aus dem Rennen nehmen. Billiger, sauberer, niemand kann es uns anhängen. So.", "gelesen": {"mom": false, "dad": true}}
   ],
   "konto": {
     "karte": "keine Karte",
