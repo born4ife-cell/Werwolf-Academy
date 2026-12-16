@@ -33,3 +33,16 @@ Feste Orte der Welt, **verbindlich** (Festlegung der Spielleitung bei der Vorber
 - **Sanmarco**: grosse Stadt im Norden, Postfach in der Hauptpost.
 
 ## Aktueller Zustand, verbindlich
+- **Mo 29.9., Ende Kapitel 3 (was William über die Akademie weiss, von Magnus, Riley und eigenem Gang):**
+  - **Torhaus und Vorhof:** Mauer des alten Klosters, Glockenturm, Kiesfläche vor dem Eingang; hier steige ich aus und hier warte ich um 16:15 am Tor.
+  - **Turm, Zimmer der Rektorin** (Altbau).
+  - **Kreuzgang:** Appell 07:30, fünfter Jahrgang östliche Reihe.
+  - **Umkleide Fünftklässler (Jungen):** neben der Arena, Weg vom Kreuzgang durch den Altbau, hinter dem alten Gebäude eine Treppe hinunter, links, unter einem Steinbogen; die zweite Tür (die erste ist die der Sechstklässler). Niedrige Steindecke, hohe schmale Fenster, Holzbänke, nummerierte Fächer mit Eisenhaken; mein Fach: dritter von links, «BLACK». Das Fach neben der Tür ist zugig, niemand nimmt es. Gewöhnlich ist zwischen etwa 07:35 und 07:45 kein Erwachsener da (laut Riley).
+  - **Arena:** Sandkreis, Grey in der Mitte.
+  - **Mensa** (altes Refektorium): lange Tische; der Tisch der Blacks, Mitte für mich, oben die Älteren, unten die Jüngsten; Fensterplätze.
+  - **Altbau-Bibliothek:** Lernzeit Mo/Mi/Fr 14:45 bis 16:15 mit Aufsicht.
+  - **Wohnheim** (laut Riley, nicht gesehen): Zweitklässler im dritten Stock, Fünftklässler im vierten; Aufsicht macht nur um 22:00 und um 00:00 Rundgänge, dazwischen zwei Stunden ohne.
+  - **Hintere Steintreppe von der Mensa zum Wohnheim:** eine Lampe seit drei Wochen kaputt (laut Riley, sein Zigarettenplatz).
+  - **Dusche und Toilette morgens 06:30:** zweiter Jahrgang ohne Aufsicht (laut Riley).
+  - **Arena, Sand harken (Dienst):** nach Riley eine Gefahrenstelle für Luca.
+  - **Krankenstation (Schwester Marta):** Ferros verletzter Mann wurde dorthin geschickt.

@@ -18,7 +18,9 @@ Versteck: Rucksack, unter dem Innenfutter am Boden, mit Gummiband gebündelt.
 
 *(Die Bar am Hafen war teuer, weil William für die Frage nach dem Weg zum Haus oben auf dem Hügel einen Zwanziger hingelegt hat.)*
 
-**Bargeldbestand jetzt: 4'850.00 €**
+**Bargeldbestand bis Mo 29.9. früh: 4'850.00 €**
+
+**Stand Mo 29.9.: Bargeld und Karten sind aus dem Rucksack weg; ich habe nicht gefragt, wo sie sind.**
 
 ## Karten (heimlich, von Mama, noch nie benutzt)
 - Karte auf **Elena Varga** (Mamas Name auf der Flucht).
