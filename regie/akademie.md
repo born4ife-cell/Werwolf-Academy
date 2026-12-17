@@ -143,4 +143,5 @@ Je Lehrkraft mit Gewicht eine Stammakte oder ein Abschnitt in `regie/figuren/aka
 ## Spielerfestlegungen (laufend)
 *(mit Datum)*
 
+- **Handys der Alpha-Welpen** (Spielerfestlegung 17.12.2026): Ein Alpha darf seinen Welpen jederzeit anrufen und ihn auch aus dem Unterricht abrufen. Darum gilt: Jeder direkte Abkömmling eines Alphas legt sein Handy vor jeder Lektion **laut gestellt** in ein Fach neben der Tür und geht ran, wenn es klingelt. Die Lehrkraft unterbricht dafür. **William** gilt dafür als Sonderfall wie bei der Züchtigung (Magnus hat es so geregelt, obwohl er offiziell nur der Neffe ist): Auch er legt das Handy ins Fach und geht ran, wenn Magnus anruft. Die Mitschüler sehen das.
 - **Wer das Lernjournal liest** (Spielerfestlegung 16.12.2026): nur Magnus. Dario (Beta) liest es nicht. (Die zweite Lesebestätigung auf der Handy-Seite bleibt unbenutzt.)
