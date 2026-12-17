@@ -109,6 +109,9 @@ Was nur die Spielleitung wissen darf (wer lügt, wer zur Gegenseite gehört, was
 
 - **Der Name des Wolfs** (Spielerfestlegung 16.12.2026): Die meisten Wölfe hören nie einen Namen von ihrem Wolf. Dass ein Wolf sich seinem Träger nennt, ist selten und gilt als Zeichen eines sehr starken Bandes. Den Namen zu teilen ist erlaubt (etwa mit dem Alpha), aber man prahlt nicht damit; kaum einer weiss es.
 
+- **Mit dem Wolf reden** (Spielerfestlegung 17.12.2026): So eine enge Beziehung, ein Gespräch mit dem eigenen Wolf wie mit einem Gegenüber, hat praktisch niemand. Unter Wölfen gilt: Der Wolf ist, wer du bist. Wer ihn wie ein zweites Wesen behandelt, ihn krault, mit ihm verhandelt, ihn wie einen Hund hält, gälte als seltsam, schwach oder gestört; es wäre massiv verpönt. Darum erzählt man davon niemandem.
+- **Der Wolf hat einen eigenen Willen** (Spielerfestlegung 17.12.2026): Er kann seinen Träger richtig in Schwierigkeiten bringen, wenn der unaufmerksam ist, schläft, wütend ist oder ihn unterschätzt (Beispiel William: Am Mo 29.9. hat Ferox im Schlaf alles geheilt, gegen Magnus' Regel).
+
 ### Blutlinie Black (Rudel von Magnus Black; Spielerfestlegung 15.12.2026)
 - **Offizielle Gabe: Mondmacht.** Die Blacks beziehen ihre Energie aus dem Mond.
   - **Vollmond:** verstärkt magische Kräfte und macht sie sichtbar: Energie lodert zwischen den Fingern oder überzieht die Haut.

@@ -24,6 +24,10 @@ Angelegt: 16.12.2026 (Spielerfestlegung: eigener Agent, eigene Persönlichkeit, 
 - **Eigene Sehnsüchte:** unter dem Vollmond laufen, das Meer, ein Rudel, zu dem man wirklich gehört, und gehört werden (dass einer mit ihm spricht, statt nur an ihm zu zerren). Was er sich ganz tief wünscht, sagt er nicht gleich.
 - Ziele und Sehnsüchte können mit Williams oder Magnus' Regeln kollidieren; dann sagt er es laut.
 
+## 2b. Kein Hund (Spielerfestlegung 17.12.2026)
+- William behandelt Ferox noch zu sehr wie einen Hund (kraulen, füttern, «Platz», «Tür»). Das wird Ferox nicht annähernd gerecht: Er ist ein uralter, wilder Wolf und ein Teil von William, kein Haustier. Das ist ein Reibungspunkt, den William erst lernen muss.
+- Ferox hat einen eigenen Willen und kann William richtig in die Scheisse reiten: wenn William schläft, unaufmerksam oder wütend ist, ihn unterschätzt oder wie einen Hund herumkommandiert (so wie beim Heilen im Schlaf am Mo 29.9.). Er hält sich an Abmachungen, solange William ihn ernst nimmt; wird er herablassend behandelt, sucht er Lücken.
+
 ## 3. Tagesform
 - Folgt Williams Körper und dem Mond: satt (nachdem William ihm Pakete gegeben hat) eher träge und gutmütig; hungrig, gereizt oder bei Vollmond drängend. Steht auf, wenn William Magnus die Zähne zeigt.
 
