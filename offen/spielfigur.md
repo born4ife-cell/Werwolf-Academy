@@ -86,6 +86,9 @@ Deutsch, nur was William weiss. Stand: Dienstag, 30. September, 21:53 (Ende Kapi
 
 - *(Mi 1.10., 04:41)* Mamas letzte Worte an mich im Keller: «Lass los, William. Lass alles los. Geh zum Schliessfach, und dann finde ihn.» Heute früh habe ich Magnus die Tage vom Vollmond (21.9.) bis zum Keller in den Kopf gegeben, alles, bis Mama tot auf dem Tisch lag und ich mich losreissen wollte.
 
+- *(Mi 1.10., 05:14, Magnus)* Das Mädchen mit dem Buch heisst **Mira Shandor**, fünfter Jahrgang, wohnt im Internat. Die Shandors: kleines Haus im Nordosten, ohne Sitz im Rat, Spurenleser, die man mietet (von wem, hat er nicht gesagt). Sie hat am Di 30.9. gegen halb sieben im Wald hinter der Akademie, an der alten Mauer, unter einem losen Stein etwas abgeholt. Kaspar hat den Stein in der Nacht gebracht; daran ein fremder erwachsener Rüde (Harz, Eisen, nasse Wolle), kein Black. Regeln wie bisher.
+- *(Mi 1.10., 05:04)* Ich habe Magnus aus meinem Kopf geworfen, mit dem, was im Bündel «ich komm jetzt» war. Er kommt seitdem nicht rein. Das Armband wurde dabei kurz heiss. Das Bündel ist offen.
+
 ## Was ich glaube oder vermute (darf falsch sein)
 - *(Mi 1.10., ca. 04:35, am Fenster)* Mama wollte mit mir hierher, zu Magnus, weil mein Wolf am Vollmond (21.9.) aufgewacht ist. «Geh zum Bahnhof» hiess: nach Süden, hierher. Ich bin stattdessen nach Hause («ich komm jetzt»).
 - Es ist meine Schuld, dass sie Mama gefunden haben.
