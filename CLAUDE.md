@@ -160,7 +160,10 @@ Jede Figur hat drei Ebenen: ein **unmittelbares Ziel**, ein **emotionales Motiv*
 | `riley` | Opus | Riley Marchetti |
 | `kaspar` | Opus | Kaspar (Trainer und Leibwächter) |
 | `ferox` | Opus | Ferox, Williams innerer Wolf (spricht nur mit William; sehr gesprächig, gibt Tipps, gefragt und ungefragt; Spielerfestlegung 16.12.2026) |
-| *(weitere bei Bedarf)* | Opus | Je ein Agent für jede Figur mit Gewicht. Vorlage `regie/vorlagen/agent-figur.md`. Dario, Agata und Selena spielt vorerst `umfeld`, Luca und die Mitschüler `akademie`. |
+| `dario` | Opus | Dario Black (Magnus' Bruder, Beta) |
+| `serafina` | Opus | Serafina Costa (Magnus' Schwester, Bürgermeisterin) |
+| `danilo` | Opus | Danilo Costa (Magnus' Neffe, Chef der Blacks an der Akademie) |
+| *(weitere bei Bedarf)* | Opus | Je ein Agent für jede Figur mit Gewicht. Vorlage `regie/vorlagen/agent-figur.md`. Agata und Selena spielt vorerst `umfeld`, Luca und die Mitschüler `akademie`. |
 
 **Warum so verteilt:** Opus spielt, wer lügen, verbergen, verführen oder unter der Oberfläche handeln muss. Sonnet spielt Figuren mit wenig Verborgenem und erledigt die Buchhaltung.
 **Aufstufen:** Wird eine Sonnet-Figur zentral (grosses Geheimnis, Gegenspieler) oder sagt Raffael, eine Figur wirke flach, bekommt sie einen eigenen Opus-Agent; im Logbuch notieren.
