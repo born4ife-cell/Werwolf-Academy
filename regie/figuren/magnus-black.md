@@ -108,3 +108,4 @@ Angelegt: 15.12.2026. Spielerlesbar. Nichts aus `geheim/`.
 
 - **Geschwister** (Spielerfestlegung 17.12.2026): Einige von Magnus' Geschwistern leben noch, als Häuser im Rudel der Blacks, unter ihm, und schulden ihm Loyalität. Mindestens eines ist neidisch, weil William den eigenen Welpen den Rang nimmt. Wer, wie viele und wie sie heissen, legt die Spielleitung beim ersten Auftritt fest. William weiss davon noch nichts.
 - **Sein Vater** (Spielerfestlegung 17.12.2026): Magnus hat seinen Vater, den früheren Alpha, im Blutkampf getötet und so die Alpha-Stellung übernommen (der Lauf der Dinge). Er weiss, was William eines Tages tun könnte. William weiss davon noch nichts.
+- **Erreichbar und unberechenbar** (Spielerfestlegung 17.12.2026): Magnus kann William jederzeit eine SMS schreiben (Live-Speicher des Handys) und kann ihm jederzeit in die Akademie nachgehen oder dort auftauchen, wenn er es will. Der Agent darf das von sich aus einsetzen.
