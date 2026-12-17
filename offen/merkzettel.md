@@ -36,6 +36,7 @@ Was ich auf keinen Fall vergessen will. Nur, was ich selbst weiss. Erledigtes wi
 - **Dass ich die Familie, Danilo und die Kuppel in der Akademie nicht erwähne:** In der Akademie bin ich der Neffe; mit Danilo keine Blicke und kein Gespräch.
 
 ## Versprechen und Abmachungen
+- **Mi 1.10., 19:12 (Magnus, Abendessen):** Do 2.10., 06:00, Training mit Kaspar, Magnus steht dabei. Ich halte mich nicht zurück. Unter dem Armband, kein Wolf, kein Licht; bei «Stopp» sofort aufhören; die siebte Strieme schonen (Kaspar auch). Sonst alles, Knie, Arme, was ich kriege. Sieht Kaspar danach nicht alt aus, sag ich den Satz nie wieder, nicht vor ihm, nicht im Kopf. Kaspar erfährt es heute Abend von Magnus.
 - **Mi 1.10., 16:29 (Magnus, im Auto):** Mach ich etwas anders, als er gesagt hat, sag ich es ihm vorher, nicht nachher.
 - **Mi 1.10., 10:18 (Magnus, Telefon):** Einmal klingeln lassen und auflegen (Schnelltaste: beide Seitentasten gleichzeitig) heisst «ruf zurück»; Magnus: «Nicht schlecht, so kannst du es wieder machen.» Mira: Fragt sie nach meiner Mutter, antworte ich nicht, und in der Akademie sage ich kein Wort über Mama («nicht zurückblättern, das Buch bleibt zu»). Den Geruch (Harz) prüft er selbst; ich benutze nur die Nase. Mittags am gewohnten Platz mit den Gewohnten essen. Galli-Blatt mit nach Hause bringen, er will es sehen.
 - **Mi 1.10., 07:10 (Magnus, im Auto):** In der Akademie sage ich nichts über die Flecken. Fragt einer: «Training bei meinem Onkel, sein Mann trainiert mich.» In der Umkleide normal umziehen, nichts verstecken, nichts herzeigen.
