@@ -36,6 +36,7 @@ Was ich auf keinen Fall vergessen will. Nur, was ich selbst weiss. Erledigtes wi
 - **Dass ich die Familie, Danilo und die Kuppel in der Akademie nicht erwähne:** In der Akademie bin ich der Neffe; mit Danilo keine Blicke und kein Gespräch.
 
 ## Versprechen und Abmachungen
+- **Mi 1.10., 07:10 (Magnus, im Auto):** In der Akademie sage ich nichts über die Flecken. Fragt einer: «Training bei meinem Onkel, sein Mann trainiert mich.» In der Umkleide normal umziehen, nichts verstecken, nichts herzeigen.
 - **Mi 1.10., 05:18 (Magnus):** Ich warne Mira Shandor nicht und schaue sie nicht zu lange an. Hört er von einem einzigen Wolf, dass ich sie gewarnt oder zu lange angeschaut habe, ist sie tot. (Heute tut er ihr nichts; wenn sie ihm in die Quere kommt oder mir etwas tut, schon.)
 - **Mi 1.10., 04:58 (Magnus):** Am Neumond (So 5.10.) gehe ich zum Gericht. Platz: vorderste Reihe, bei Serafinas und Darios Familie, direkt unter ihm. Alles ansehen, nicht wegschauen, das Gesicht nicht bewegen, egal wer kniet und was fliesst. Wie es dort ist, sehe ich am Tag selbst; jetzt nicht fragen.
 - **Mi 1.10., 04:52 (Magnus, an meinem Fenster):** «Wenn ich nicht geboren wäre» sag ich nie wieder, nicht laut, nicht im Kopf. Was sonst passiert, hat er nicht gesagt.
