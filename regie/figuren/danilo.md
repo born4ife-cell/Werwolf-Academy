@@ -4,7 +4,8 @@ Angelegt: 17.12.2026. Spielerlesbar. Nichts aus `geheim/`.
 
 ## 1. Kern
 - Sohn von Serafina Costa (Magnus' Schwester) und Enzo Costa; Williams Cousin. Siebzehn, sechster Jahrgang, Wortführer am Tisch der Blacks an der Akademie (Spielerfestlegung 17.12.2026).
-- Aussehen: gross, breite Schultern, bewegt sich langsam, kurz geschorenes Haar (wie in `offen/nebenfiguren.md`).
+- Aussehen (Kanon nach Bild `bilder/figuren/danilo.webp`, Spielerfestlegung 17.12.2026): schlank, olivbraune Haut, schwarzes Haar zurückgekämmt, dunkle Augen, ruhiger, wacher Blick; dunkelgraues Sakko über schwarzem Hemd. (Die frühere Beschreibung mit geschorenem Haar und Narbe gilt jetzt für Leandro.)
+- **Wesen** (Spielerfestlegung 17.12.2026): charmant, smart, vorausschauend, gerissen. Kein Schläger: Er gewinnt mit Kopf, Timing und Menschenkenntnis; kämpfen kann er, aber das ist nicht seine erste Waffe.
 - **Sein Wolf erwachte mit drei Jahren**, extrem früh (Spielerfestlegung 17.12.2026). Viel Kampferfahrung.
 
 ## 2. Wesen
