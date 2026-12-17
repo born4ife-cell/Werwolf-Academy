@@ -101,7 +101,7 @@ Spielzeit ohne Jahreszahl. Herbstsemester der Akademie Monteluna (läuft schon s
 
 ## 4. Hausaufgaben und Abgaben
 - **Würfelsumme (Magnus, Mi 1.10., 16:20 im Auto):** die Summe der ersten n Kubikzahlen allgemein für n beweisen, ohne Zeichnung, nur der Beweis, eine Seite; **erst Magnus zeigen, dann Galli.** Noch nicht geschrieben.
-- **Galli-Blatt (7. Jahrgang, bekommen Mi 1.10., 10:15):** alle acht Aufgaben gelöst (Mi 16:42 bis 17:31), die sechste (Vorzeichenfehler in der vorletzten Zeile) neu geschrieben (19:30 bis 19:38, neues Blatt, Zeile frei an der Stelle, wo das Vorzeichen zurückkehrt); Magnus hat alles gelesen («Gut», 19:39). Vor der Abgabe an Galli noch einmal zu Magnus (Termin hat Galli keinen genannt). *(Vorher, Mi 1.10., 16:20: Hälfte vor dem Abendessen, Rest morgen: überholt, ich habe alles gelöst.)*
+- **Galli-Blatt (7. Jahrgang, bekommen Mi 1.10., 10:15):** alle acht Aufgaben gelöst (Mi 16:42 bis 17:31), die sechste (Vorzeichenfehler in der vorletzten Zeile) neu geschrieben (19:30 bis 19:38, neues Blatt, Zeile frei an der Stelle, wo das Vorzeichen zurückkehrt); Magnus hat alles gelesen («Gut», 19:39). Vor der Abgabe an Galli noch einmal zu Magnus (Termin hat Galli keinen genannt). **Abgegeben Do 2.10., 13:52.** *(Vorher, Mi 1.10., 16:20: Hälfte vor dem Abendessen, Rest morgen: überholt, ich habe alles gelöst.)*
 - *(erledigt, Mi 1.10., 19:39, Magnus hat gesehen)* Die Strand-Seite als Kopie zeigen: «Der letzte Absatz ist gut. Der erste Satz ist zu lang, den nächsten halbier» (gilt ab jetzt für künftige Texte; abgegeben ist sie schon).
 - **Naturwissenschaften (Ricci), bis Fr 3.10.:** verpasste Stunde vom Di 30.9. nachholen (Blatt, im Rucksack).
 - *(erledigt, abgegeben Mi 1.10., 09:33)* Mathe-Lösungsweg (Galli).
@@ -118,6 +118,8 @@ Spielzeit ohne Jahreszahl. Herbstsemester der Akademie Monteluna (läuft schon s
 ## 6. Noten
 
 ## 7. Lernjournal (wortgenau)
+- **Do 2.10., 14:35, Mathematik, Professor Galli:** Das Blatt aus dem siebten Jahrgang: acht von acht. Die sechste sichtlich neu geschrieben, die Stelle, an der das Vorzeichen kippt, eigens begründet. So sieht ein Weg aus. Nächste Woche ein Blatt aus dem achten.
+- **Do 2.10., 13:45, Geschichte, Herr Nieri:** Die Pax Lunaris, dritter Teil: der Bruch. Heute ruhig, hat mitgeschrieben, nicht gemeldet. Auf direkte Frage nach dem Jahr des Bruchs richtig geantwortet.
 - **Do 2.10., 11:55, Menschenwelt und Macht, Frau Lenz:** Fallstudie Weingut im Konkurs. Black hat wieder bis kurz vor Schluss geschwiegen, gegen die Abmachung. Dann der eine Satz: nicht das Weingut kaufen, sondern die Schulden. Richtig. Zu spät.
 - **Do 2.10., 11:05, Wolfskunde, Dottore Marchesi:** Thema: der Blick zwischen Rudeln, wann man ihn hält und wann man ihn gibt. Black hat zugehört und mitgeschrieben und auf meine Frage, wer bei einer Begegnung im Gang zuerst wegschaut, ohne Zögern richtig geantwortet. Im Kopf schien er an einem anderen Ort zu sein. Die Haltung hat darunter nicht gelitten.
 - **Do 2.10., 10:15, Naturwissenschaften, Frau Dr. Ricci:** Hebelgesetz, Versuch mit Gewichten. Messungen korrekt, Rechnung korrekt, alles in der halben Zeit. Die andere Hälfte war er sichtbar woanders. Auf Nachfrage war er sofort wieder da und wusste, wo wir sind. Das Blatt vom Dienstag erwarte ich morgen.
