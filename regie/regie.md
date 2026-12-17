@@ -152,6 +152,8 @@ D7g. KEINE THERAPIE-FORMELN
 
 - **Spielerfestlegung 16.12.2026 (Kap. 5):** Keine übersetzt klingenden Wendungen, die im Deutschen niemand sagt (z. B. «mit deinem eigenen Mund», «aus deinem Mund»). Repliken in normalem gesprochenem Deutsch, auch bei Magnus. Gilt besonders für Rohmaterial der Agents: Die Spielleitung übersetzt sinngemäss, nicht wörtlich.
 
+- **Spielerfestlegung 17.12.2026 (Kap. 7):** Auch erklärende, absichernde Doppelsätze sind Pädagogensprech, besonders bei Magnus: «Versprechen tu ich dir nichts. Dann ist es auch keine Lüge.» oder Aufzählungen wie «nicht mit dem Gesicht, nicht mit dem Buch, nicht mit den Augen». Magnus erklärt seine Worte nicht und sichert sie nicht ab. Er droht konkret, mit Folgen, die man sich vorstellen kann: «Wenn ich auch nur von einem Wolf höre, dass du sie gewarnt hast, weil deine menschliche Seite Mitleid hat, wenn ich höre, dass du sie zu lange angeschaut hast, dann ist die Kleine tot. Ist das angekommen?»
+
 D8. EIGENSTÄNDIGE NEBENFIGUREN UND AKADEMIEALLTAG
 - Die Akademie ist eine eigene soziale Welt. Mitschüler und Lehrkräfte haben eigene Ziele, Meinungen, Projekte und Launen.
 - Unterricht mit Substanz, wenn er gespielt wird: konkrete Aufgaben, Fehler, Diskussionen, Übungen (auch praktische: Kontrolle des inneren Wolfs, Sinne, Kampf, je nach `regie/akademie.md`).
