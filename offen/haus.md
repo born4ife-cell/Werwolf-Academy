@@ -57,7 +57,8 @@ Grundriss und feste Einrichtung, **verbindlich**. William kennt davon zu Beginn 
 - WLAN im ganzen Haupthaus («ANW-BLK», Passwort nur Magnus und Dario). Mobilfunk gut, ausser im Keller.
 
 ## Aktueller Zustand, verbindlich
-- **Di 30.9., 17:50 (gilt jetzt):** Bibliothek: William am Fensterregal (Rudelrecht/Wölfe), steht, liest «Vom Wolf und seinem Gefährten» (altes, dünnes Büchlein, Lederrücken, ohne Verfasser). Williams Zimmer: Laptop auf der Kommode (zu), Rucksack mit Heft 1 am Sessel, Hemd und Pullover am Boden. Magnus im Arbeitszimmer.
+- **Di 30.9., 18:12 (Ende Kapitel 5, gilt jetzt):** Bibliothek: William liegt bäuchlings auf dem Teppich vor dem kalten Kamin (Steinboden) und schläft ein; das Büchlein «Vom Wolf und seinem Gefährten» am Fensterregal. Die grosse Uhr hat um 18:00 geschlagen. Williams Zimmer: Laptop auf der Kommode (zu), Rucksack mit Heft 1 am Sessel, Hemd und Pullover der Uniform am Boden, Kleiderschrank mit Heft 2 und Mamas zweitem Brief, Bad mit frischen Handtüchern (vier weisse, zwei Badetücher; Wäsche von Rosa). Arbeitszimmer: der Gürtel liegt auf dem Schreibtisch (seit 15:55). Küche: Agata beim Abendessen (19:00). Wäscherei (Westflügel): Rosa hat die Laken gefaltet (16:16). Magnus im Haus (zuletzt im Arbeitszimmer).
+- *(überholt, 18:12)* **Di 30.9., 17:50 (gilt jetzt):** Bibliothek: William am Fensterregal (Rudelrecht/Wölfe), steht, liest «Vom Wolf und seinem Gefährten» (altes, dünnes Büchlein, Lederrücken, ohne Verfasser). Williams Zimmer: Laptop auf der Kommode (zu), Rucksack mit Heft 1 am Sessel, Hemd und Pullover am Boden. Magnus im Arbeitszimmer.
 - *(überholt, 17:50)* Eintrag 16:13.
 - **Di 30.9., 16:13 (gilt jetzt):** Wäscherei (Westflügel): Rosa faltet Laken, William kommt dazu. Magnus im Arbeitszimmer (Gürtel auf dem Schreibtisch). Williams Zimmer: Hemd und Pullover der Uniform am Boden, Rucksack am Sessel.
 - *(überholt, 16:13)* Eintrag 15:37.

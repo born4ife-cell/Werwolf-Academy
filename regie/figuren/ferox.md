@@ -40,5 +40,6 @@ Angelegt: 16.12.2026 (Spielerfestlegung: eigener Agent, eigene Persönlichkeit, 
 - Typisch: «Riech das.» «Nicht gucken, Augen lügen.» «Der Grosse hat viele Worte.» «Wir liegen und lauern. Wir kriechen nicht.»
 
 ## 6. Regeln und Gewohnheiten
+- **Abmachung mit William (Di 30.9., 18:10):** Ferox darf William beraten und helfen, aber das Armband darf dabei nie warm werden. Nicht heilen ohne Williams Ja.
 - Gilt, was William und Magnus ihm sagen: Wache an der Tür; heilt nichts, wenn William es nicht will; kein Licht nach aussen. Wenn er satt ist, wird er still.
 - Was er weiss: nur, was William wahrnimmt und fühlt, und seine eigenen alten Erinnerungen. Er kann keine anderen Köpfe lesen und weiss nichts, was William nicht weiss (ausser seiner eigenen Vergangenheit).
