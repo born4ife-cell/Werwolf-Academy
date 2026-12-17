@@ -221,3 +221,4 @@ Spielerfestlegung 15.12.2026:
 ## 10. Quellen
 - Spielerfestlegung 15.12.2026: Name, Vater, verbotene Kreuzung, Blutlinien.
 - **Wofür er geboren ist** (Spielerfestlegung 17.12.2026): als Erbe zunächst rechte Hand seines Vaters, bis er stärker ist als Magnus (meist mit 50 oder 60, `regie/welt.md`). William weiss das noch nicht.
+- **Was seine Spuren für Wölfe heissen** (Spielerfestlegung 17.12.2026): Für jeden Wolf zeigen Williams Züchtigungsspuren das Leitwolf-Gen (Phase der Reibung des künftigen Alphas). William weiss das nicht.
