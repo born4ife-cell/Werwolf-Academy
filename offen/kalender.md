@@ -101,6 +101,7 @@ Spielzeit ohne Jahreszahl. Herbstsemester der Akademie Monteluna (läuft schon s
 ## 6. Noten
 
 ## 7. Lernjournal (wortgenau)
+- **Mi 1.10., 09:15, Kampftraining, Meister Grey:** Zugeschaut, wie angeordnet. Auf Nachfrage genau beschrieben, was er gesehen hat: Füsse, Rhythmus, wann ich eingreife. Nichts Falsches gesagt. Nicht alles. Sitzt, als wäre nichts. Morgen wieder Bank.
 *(Kapitel 5, Di 30.9., 13:33 bis 18:12: keine neuen Einträge. Die Lektionen um 13:00, 13:50 und 14:45 habe ich verpasst.)*
 - **Di 30.9., 10:15, Sprache und Literatur, Frau Dr. Strand:** William hat heute auf ärztliche Anweisung stehend an der Rückwand gearbeitet. Auf meine Frage, warum der Wärter das Licht auch in der Nacht anzündet, in der er weiss, dass kein Schiff kommt, hat er zum ersten Mal nicht nur geantwortet, sondern ausgeführt: drei klar gebaute Sätze, mit einer Stelle aus dem Text belegt. Genau so geht das Fach. Die Seite bis Freitag erwarte ich mit Interesse.
 - **Di 30.9., 11:05, Wolfskunde, Dottore Marchesi:** Thema: der Stellvertreter im Rudelrecht. Auf meine Fangfrage, ob der Stellvertreter die Schuld übernimmt oder nur die Strafe, hat Black die richtige Unterscheidung getroffen und sie mit dem siebten Kapitel begründet. «Die Strafe wandert, die Schuld bleibt im Haus.» Haltung tadellos, den ganzen Morgen. Haltung ist die halbe Lektion.
