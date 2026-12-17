@@ -39,6 +39,7 @@ Was ich auf keinen Fall vergessen will. Nur, was ich selbst weiss. Erledigtes wi
 - **Dass ich die Familie, Danilo und die Kuppel in der Akademie nicht erwähne:** In der Akademie bin ich der Neffe; mit Danilo keine Blicke und kein Gespräch.
 
 ## Versprechen und Abmachungen
+- **Do 2.10., 16:27 (Kap. 8), Magnus:** Benutzt jemand die Stimme gegen mich, klingle ich ihm noch in derselben Stunde einmal, auch mitten im Unterricht. Heute Abend nach dem Essen eine Stunde in der Bibliothek: Ich darf alles fragen, er antwortet (oder sagt, dass er nicht antwortet). Bis heute Abend: eine Lüge bauen, wo ich «auf dem Land» herkomme (nicht der Norden), und den Namen, wer Lorenzo gesagt haben kann, wo es mir wehtut. Riley vom Tisch fernhalten, auf meine Art. «Lenz» ist gezählt.
 - **Do 2.10., 06:50 (Kap. 8), Magnus:** Ab heute Abend darf ich heilen, was Kaspar mir im Training macht, alles, vor dem Schlafen, vor ihm. Was Magnus mir draufgemacht hat (Striemen, Ohrfeigen), bleibt und heilt normal. Den «Schleck» im Oberschenkel heute früh hat er gemerkt: «Das ist gezählt.»
 - **Do 2.10., 06:27 (Kap. 8), Magnus:** Auf dem Trainingsplatz gegen Kaspar gebe ich ab jetzt jeden Morgen alles. Draussen bin ich der Neffe.
 - **Do 2.10., 06:25 (Kap. 8), Magnus:** Einen Schub nie wieder allein wegschicken. Der nächste kommt, wenn Magnus danebensteht. Spüre ich ihn kommen: einmal klingeln.
