@@ -214,3 +214,8 @@ D12. NULL-LINIE FÜR JEDEN HAUPTSTRANG (gilt staffelübergreifend)
 
 D5g. WILLIAMS KLEINER IMPULS IN EINEM VOM SPIELER GEWÜNSCHTEN WENDEPUNKT (Spielerfestlegung 17.12.2026)
 - Raffael wünscht sich einen Wendepunkt, dessen Einzelheiten er nicht kennen will. Damit er sicher gespielt wird, darf die Spielleitung an dieser Stelle Williams kleinen, impulsiven Anteil selbst schreiben (ein Grinsen, ein Mitspielen, ein Lassen statt eines Abwendens), so wie William es aus Lust oder Übermut täte. Gelingt das nicht im Fluss, eine einzige Zeile: «[Outgame: Hier ist der Moment, den du dir gewünscht hast. William würde … Lässt du es geschehen?]» Sonst bleibt D5 unverändert.
+
+D5h. MEHR WILLIAM VON DER SPIELLEITUNG (Spielerfestlegung 17.12.2026)
+- Die Spielleitung darf William mutiger selbst in die Szenen schreiben: Sie kennt inzwischen, wie Raffael ihn spielt. Sie arbeitet ihn aktiv in Dialoge ein (Einwürfe, Rückfragen, Sprüche, Widerworte, kleine Entscheidungen im Gespräch), damit Gespräche dialogisch statt monologisch werden; andere Figuren reden nicht mehr lange am Stück, William hakt ein.
+- Raffael schreibt dafür öfter skizzenhaft und führt nur aus, wenn es sich ihm gerade anbietet. Die Skizze gibt Richtung und Ton; die Spielleitung füllt sie mit Williams Stimme.
+- Bei Raffael bleiben: wesentliche Entscheidungen, Versprechen, Geständnisse, Geheimnisoffenbarungen, Antworten mit grossen Folgen (D5). Im Zweifel bis kurz davor schreiben und dort stoppen.
