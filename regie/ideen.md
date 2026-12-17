@@ -7,5 +7,7 @@ Spielerlesbar. Hier sammelt Raffael Wünsche, Bilder, Szenen und Figuren, die er
 ## Figuren
 
 ## Szenen, die ich gern erleben würde
+- (17.12.2026) Was wäre, wenn William die Raserei der Ferros kopiert und danach keinen Schmerz mehr spürt? Das hätte einen hohen Preis: Der Schmerz ist das, was ihn und Ferox aneinander bindet.
+
 
 ## Was ich nicht will

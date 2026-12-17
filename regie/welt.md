@@ -116,6 +116,8 @@ Was nur die Spielleitung wissen darf (wer lügt, wer zur Gegenseite gehört, was
 - **Schübe beim späten Erwachen** (Festlegung der Spielleitung 17.12.2026, Raffael kann ändern): Wölfe, die mit ihrem Wolf aufwachsen, entwickeln sich langsam und fast unmerklich. Bei einem späten Erwachen kommt die Entwicklung in **Schüben**: sprunghaft, über Nacht, oft nach einem Auslöser. Unter Wölfen spricht niemand von «Stufen»; man sagt höchstens, einer sei «nachgerutscht».
 - **Was Schübe auslöst** (ebenda): der Mond (Voll- und Neumond), Todesangst oder Blutgefahr, grosser Schmerz, ein Bruch mit sich selbst (eine Grenze, über die man geht), und **Vertrauen**: wenn der Träger seinen Wolf näher lässt, statt ihn wegzusperren. Meist zeigt sich der Schub danach, im oder nach dem Schlaf. Jeder Schub hat einen Preis: Er bringt mehr Kraft und mehr Wolf, also auch mehr, was man halten muss.
 
+- **Raserei und Schmerz bei den Ferros** (Spielerfestlegung 17.12.2026): In der Raserei spüren Ferros keinen Schmerz. Darum fehlt ihnen, was Wolf und Träger sonst aneinander bindet (Schmerz und Wolf sitzen im selben Urhirn); die meisten Ferros haben ein schlechtes Verhältnis zu ihrem Wolf. Er reisst sie mit, statt mit ihnen zu gehen.
+
 ### Blutlinie Black (Rudel von Magnus Black; Spielerfestlegung 15.12.2026)
 - **Offizielle Gabe: Mondmacht.** Die Blacks beziehen ihre Energie aus dem Mond.
   - **Vollmond:** verstärkt magische Kräfte und macht sie sichtbar: Energie lodert zwischen den Fingern oder überzieht die Haut.
