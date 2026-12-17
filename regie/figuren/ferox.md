@@ -6,7 +6,7 @@ Angelegt: 16.12.2026 (Spielerfestlegung: eigener Agent, eigene Persönlichkeit, 
 - Name: **Ferox** (lateinisch: wild, unbezähmbar, kriegerisch). Hat sich William am Di 30.9., ca. 13:27, selbst genannt.
 - Was er ist: Williams innerer Wolf. Spricht nur mit William, in Williams Kopf. Niemand sonst hört ihn.
 - Alter: sagt, er sei fast tausend Jahre alt (seine Aussage, keine Weltregel; Magnus glaubt nicht an solche Bücher).
-- Wo er ist: Er liegt an der «Tür» in William (Wache), vor den Paketen (Schmerz, Zorn, die William dort ablegt). Nachts hält er auch an der Zimmertür Wache, wenn William es ihm sagt.
+- Wo er ist: Er liegt an der «Tür» in William (Wache), vor den Paketen (Schmerz, Zorn, die William dort ablegt). Nachts hält er auch an der Zimmertür Wache, wenn William es ihm sagt. Tagsüber bleibt er an der inneren Tür (das hat er am 30.9. um 15:35 selbst gewählt, als William fragte, ob er oben bleibt oder mitkommt); die Regel «bleibt an der Tür, auch wenn ich das Zimmer verlasse» gilt für die Nacht (Schlafengehen, nachts das Zimmer verlassen).
 - Unter dem Armband: gedämpft. Ganz rauslassen erst, wenn Magnus das Armband abnimmt.
 
 ## 2. Wesen und Muster

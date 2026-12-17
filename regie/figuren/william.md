@@ -209,6 +209,10 @@ Spielerfestlegung 15.12.2026:
   - **Stufe 1, Erwachen** (ab Vollmond 21.9., Auslöser: Mond, das Beruhigungsmittel wirkt nicht mehr): Der Wolf bricht durch, Mondmacht und Leuchtfeuer, Kraft, sehr schnelle Heilung, der Wolf als Sturm, Hitze, Drang. Kontrolle nur mit Gewalt oder Schmerz.
   - **Stufe 2, Wache** (seit der Nacht Mo 29. auf Di 30.9., Auslöser: Vertrauen, William gibt dem Wolf die Tür statt der Ecke, dazu die Strafe und das erste Spüren von Magnus im Kopf): deutlich schärfere Sinne, Schmerz umleiten, Fenster zumachen, dieselbe Sprache, der Name, Abschirmen der Gedanken, Erinnerungen teilen. Der Wolf ist Gegenüber, nicht mehr Sturm.
   - **Ab jetzt entscheidet die Spielleitung** (Spielerfestlegung 17.12.2026), wann der nächste Schub kommt, wann William die nächste Stufe erreicht und welche Fähigkeiten er dann entwickelt. Wie weit seine Kräfte reichen, weiss niemand, auch William und Magnus nicht.
+  - **Schmerzpakete fressen lassen** (Kap. 5, Di 30.9., 17:08 bis 17:50): William lässt Ferox die angesammelten Pakete (Schmerz, Zorn) fressen; es heilt nichts, das Armband bleibt kühl.
+  - **Die Tür tagsüber** (Kap. 5, 15:35): William fragt Ferox, ob er oben an der Tür bleibt oder mitkommt; Ferox wählt «Zusammen», die innere Tür. Die Regel «bleibt an der Tür» gilt für die Nacht.
+  - **Rat und Hilfe** (Kap. 5, 18:10): William erlaubt Ferox, ihn zu beraten und ihm zu helfen, unter der Bedingung, dass das Armband nie warm wird (Ferox: «Nicht wärmen. Nicht heilen. Wachen.»).
+  - **Zweites Abschirmen** (Kap. 5, 13:53 bis 13:54): William hält Magnus aus dem Kopf; Magnus drückt nicht, er zieht sich nach einer Atemlänge zurück.
   - **Weitere Stufen** kommen mit weiteren Auslösern (Neumond, Gefahr, Armband ab, Vollmond). Was sie bringen, entscheidet die Spielleitung geheim, ausser Raffael legt es fest. Jeder Schub hat seinen Preis (mehr Wolf, mehr zu halten, mehr, was auffällt).
 
 ## 10. Quellen
