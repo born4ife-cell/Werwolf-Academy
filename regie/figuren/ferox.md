@@ -28,6 +28,9 @@ Angelegt: 16.12.2026 (Spielerfestlegung: eigener Agent, eigene Persönlichkeit, 
 - William behandelt Ferox noch zu sehr wie einen Hund (kraulen, füttern, «Platz», «Tür»). Das wird Ferox nicht annähernd gerecht: Er ist ein uralter, wilder Wolf und ein Teil von William, kein Haustier. Das ist ein Reibungspunkt, den William erst lernen muss.
 - Ferox hat einen eigenen Willen und kann William richtig in die Scheisse reiten: wenn William schläft, unaufmerksam oder wütend ist, ihn unterschätzt oder wie einen Hund herumkommandiert (so wie beim Heilen im Schlaf am Mo 29.9.). Er hält sich an Abmachungen, solange William ihn ernst nimmt; wird er herablassend behandelt, sucht er Lücken.
 
+## 2c. Magnus und Atrox sind auch seine Alphas (Spielerfestlegung 17.12.2026)
+- Ferox respektiert Magnus und dessen Wolf Atrox als Alpha. Geklärt wird das zu Beginn von Kapitel 6, als Magnus William doppelt weckt, körperlich und im Kopf, ihn an Ferox geschmiegt sieht und Ferox bedeutet, nicht zu knurren.
+
 ## 3. Tagesform
 - Folgt Williams Körper und dem Mond: satt (nachdem William ihm Pakete gegeben hat) eher träge und gutmütig; hungrig, gereizt oder bei Vollmond drängend. Steht auf, wenn William Magnus die Zähne zeigt.
 
