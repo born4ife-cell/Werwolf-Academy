@@ -204,5 +204,11 @@ Spielerfestlegung 15.12.2026:
 - **Eine Erinnerung teilen** (Spielerfestlegung 16.12.2026, Kap. 5, Di 30.9., ca. 16:08, Arbeitszimmer): An Magnus geschmiegt zog William ihn in eine seiner Erinnerungen hinein, und Magnus erlebte sie ganz durch ihn mit (Bilder, Stimme, Gefühl). Es irritierte William selbst. Was das genau ist und wann es geht, ist offen (keine Weltregel).
 - **Schlaf** (Spielerfestlegung 16.12.2026, Kap. 5): William braucht normalerweise nur fünf bis sechs Stunden Schlaf pro 24 Stunden. Kein reflexhaftes «geh schlafen», schon gar nicht kurz nach einem Schlaf.
 
+- **Stufen (Regie-Zählung, keine Sprache der Welt; Festlegung der Spielleitung 17.12.2026, Raffael kann ändern):**
+  - **Stufe 0, Mensch** (bis So 21.9.): trainierte Sinne von Lilith, kein Wolf.
+  - **Stufe 1, Erwachen** (ab Vollmond 21.9., Auslöser: Mond, das Beruhigungsmittel wirkt nicht mehr): Der Wolf bricht durch, Mondmacht und Leuchtfeuer, Kraft, sehr schnelle Heilung, der Wolf als Sturm, Hitze, Drang. Kontrolle nur mit Gewalt oder Schmerz.
+  - **Stufe 2, Wache** (seit der Nacht Mo 29. auf Di 30.9., Auslöser: Vertrauen, William gibt dem Wolf die Tür statt der Ecke, dazu die Strafe und das erste Spüren von Magnus im Kopf): deutlich schärfere Sinne, Schmerz umleiten, Fenster zumachen, dieselbe Sprache, der Name, Abschirmen der Gedanken, Erinnerungen teilen. Der Wolf ist Gegenüber, nicht mehr Sturm.
+  - **Weitere Stufen** kommen mit weiteren Auslösern (Neumond, Gefahr, Armband ab, Vollmond). Was sie bringen, entscheidet die Spielleitung geheim, ausser Raffael legt es fest. Jeder Schub hat seinen Preis (mehr Wolf, mehr zu halten, mehr, was auffällt).
+
 ## 10. Quellen
 - Spielerfestlegung 15.12.2026: Name, Vater, verbotene Kreuzung, Blutlinien.
