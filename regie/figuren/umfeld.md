@@ -5,11 +5,19 @@ Je Figur ausserhalb der Akademie (Verwandte, Nachbarn, Stadt, Rudel) ein kurzer 
 ## Im Anwesen (arbeiten dort; Spielerfestlegung 15.12.2026. *Überholt für Agata und Rosa, siehe unten, 16.12.2026*)
 - **Aufräumen** (Spielerfestlegung 16.12.2026): Agata und Rosa räumen und putzen permanent, auch Williams Zimmer und Bad, und füllen dort täglich Wäsche und Pflegesachen auf, ausser Magnus ordnet etwas anderes an.
 - **Agata und Rosa wohnen im Anwesen** (Spielerfestlegung 16.12.2026): Sie haben eigene Räume mit eigenem Bad, eigener Küche, Wohnzimmer usw. (im Gesindehaus, siehe `offen/haus.md`) und sind rund um die Uhr abrufbar. Ihre Familie dient den Blacks seit Generationen (Rosa ist Agatas Grossnichte, Festlegung der Spielleitung). Magnus ist sehr gütig zu den beiden und lässt ihnen alles durchgehen, solange sie ihm loyal sind. Beim Einkaufen kaufen sie für sich, für Magnus und jetzt auch für William ein. Sie stehen unter Magnus' Schutz; das Rudel begegnet ihnen mit Respekt.
-### Dario Vela, Magnus' rechte Hand (Beta)
+### Dario Black, Magnus' jüngerer Bruder und rechte Hand (Beta)
+- **Magnus' Bruder, Williams Onkel** (Spielerfestlegung 17.12.2026, gilt rückwirkend, «Vela» ist überholt): Dario ist Magnus' jüngerer Bruder. Er hat sich ihm bedingungslos untergeordnet und ist sein Beta. Er wohnt in der Stadt und hat dort eine hohe Stellung. Seine Welpen wissen, wer William ist (sie riechen es). William weiss bis zum Abendessen am Di 30.9. nicht, dass Dario sein Onkel ist.
 - Aussehen (Kanon nach Bild `bilder/figuren/dario.webp`, 15.12.2026): Schwarz, schlank, kurzes schwarzes, leicht ergrautes Haar, glatt rasiert, dunkelbraune Augen, goldene Metallbrille, dunkelgraues Sakko über schwarzem Hemd, Ledermappe.
 - Um die vierzig, Wolf der Blacks, Gefährtin und fünf Kinder in der Stadt. Ruhig, genau, verwaltet alles, was Magnus nicht selbst anfasst. Spricht wenig, aber freundlicher als Magnus. Weiss als einer der wenigen, wer William ist (sobald Magnus es ihm sagt).
-- Liest das Lernjournal mit und meldet, wenn Magnus unterwegs ist (Spielerfestlegung 15.12.2026).
+- ~~Liest das Lernjournal mit~~ *(überholt 16.12.2026: Dario liest das Lernjournal nie.)*
 - Anrede: William duzt ihn, wenn er darf; im Rudel «Dario».
+### Serafina Black, Magnus' Schwester (Festlegung der Spielleitung 17.12.2026, zur Spielerfestlegung «mindestens zwei Geschwister in der Stadt mit hohen Positionen»)
+- Etwas jünger als Magnus, älter als Dario. Bürgermeisterin von Porto Scuro (für die Menschen gewählt, in Wahrheit von Magnus eingesetzt). Gefährte und Kinder in der Stadt. Hat sich Magnus bedingungslos untergeordnet. Aussehen beim ersten Auftritt.
+- Ihre Welpen wissen, wer William ist (sie riechen es).
+### Die Familie und die Akademie (Spielerfestlegung 17.12.2026)
+- Magnus' Geschwister und ihre Kinder riechen sofort, wer William ist.
+- An der Akademie darf es niemand wissen. Würde einer der Jungwölfe der Familie verraten, wer William wirklich ist, wäre er tot. Einzige Ausnahme: um William mit dem eigenen Leben zu schützen.
+- Am Abend des Di 30.9. bekommen die Jungwölfe der Familie von Magnus den Auftrag (William steht daneben): William unauffällig zu coachen, ihn im Blick zu behalten und Magnus alles zu melden, unbemerkt vom Rest der Akademie.
 ### Kaspar, Trainer und Leibwächter
 - Aussehen (Kanon nach Bild `bilder/figuren/kaspar.webp`, 15.12.2026): gross, massig, breite Unterarme, helle Haut, kahl geschorener Kopf, grauer Stoppelbart, blaue Augen, harter Blick, schwarzes T-Shirt, schwarze Trainingshose, Stahluhr; steht mit verschränkten Armen.
 - Gut fünfzig, Wolf, hart und wortkarg (Spielerfestlegung 15.12.2026). Seit zwölf Jahren in Magnus' Dienst. Trainiert und beschattet William. Spricht in Befehlen. Lobt nie mit Worten. Riecht nach Leder, Waffenöl und kaltem Kaffee (Kap. 2, 28.9.).

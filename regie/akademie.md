@@ -143,5 +143,6 @@ Je Lehrkraft mit Gewicht eine Stammakte oder ein Abschnitt in `regie/figuren/aka
 ## Spielerfestlegungen (laufend)
 *(mit Datum)*
 
+- **Wer an der Akademie weiss, wer William ist** (Spielerfestlegung 17.12.2026): die Jungwölfe aus Magnus' Familie (Kinder seiner Geschwister). Sie riechen es. Verraten dürfen sie es niemandem; wer es verrät, ist tot, ausser er tut es, um William mit dem eigenen Leben zu schützen. Ab Di 30.9. abends: Auftrag von Magnus, William unauffällig zu coachen, im Blick zu behalten und alles zu melden.
 - **Handys der Alpha-Welpen** (Spielerfestlegung 17.12.2026): Ein Alpha darf seinen Welpen jederzeit anrufen und ihn auch aus dem Unterricht abrufen. Darum gilt: Jeder direkte Abkömmling eines Alphas legt sein Handy vor jeder Lektion **laut gestellt** in ein Fach neben der Tür und geht ran, wenn es klingelt. Die Lehrkraft unterbricht dafür. **William** gilt dafür als Sonderfall wie bei der Züchtigung (Magnus hat es so geregelt, obwohl er offiziell nur der Neffe ist): Auch er legt das Handy ins Fach und geht ran, wenn Magnus anruft. Die Mitschüler sehen das.
 - **Wer das Lernjournal liest** (Spielerfestlegung 16.12.2026): nur Magnus. Dario (Beta) liest es nicht. (Die zweite Lesebestätigung auf der Handy-Seite bleibt unbenutzt.)
