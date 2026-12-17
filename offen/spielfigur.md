@@ -89,6 +89,8 @@ Deutsch, nur was William weiss. Stand: Dienstag, 30. September, 21:53 (Ende Kapi
 - *(Mi 1.10., 05:14, Magnus)* Das Mädchen mit dem Buch heisst **Mira Shandor**, fünfter Jahrgang, wohnt im Internat. Die Shandors: kleines Haus im Nordosten, ohne Sitz im Rat, Spurenleser, die man mietet (von wem, hat er nicht gesagt). Sie hat am Di 30.9. gegen halb sieben im Wald hinter der Akademie, an der alten Mauer, unter einem losen Stein etwas abgeholt. Kaspar hat den Stein in der Nacht gebracht; daran ein fremder erwachsener Rüde (Harz, Eisen, nasse Wolle), kein Black. Regeln wie bisher.
 - *(Mi 1.10., 05:04)* Ich habe Magnus aus meinem Kopf geworfen, mit dem, was im Bündel «ich komm jetzt» war. Er kommt seitdem nicht rein. Das Armband wurde dabei kurz heiss. Das Bündel ist offen.
 
+- *(Mi 1.10., Abend)* Mir ist ein Gespräch mit Mama wieder eingefallen (Madrid, auf dem Flachdach): Machtkämpfe nur anfangen, wenn ich sicher bin, dass ich sie beenden kann; Hochmut kommt vor dem Fall, das kann ich mir nicht leisten; «für dich ist in keiner Möglichkeit ein einfacheres Leben vorbereitet, du wirst immer den härtesten Weg gehen müssen». Damals hab ich nicht verstanden, was sie meint.
+
 ## Was ich glaube oder vermute (darf falsch sein)
 - *(Mi 1.10., ca. 04:35, am Fenster)* Mama wollte mit mir hierher, zu Magnus, weil mein Wolf am Vollmond (21.9.) aufgewacht ist. «Geh zum Bahnhof» hiess: nach Süden, hierher. Ich bin stattdessen nach Hause («ich komm jetzt»).
 - Es ist meine Schuld, dass sie Mama gefunden haben.
