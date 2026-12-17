@@ -220,3 +220,6 @@ D5h. MEHR WILLIAM VON DER SPIELLEITUNG (Spielerfestlegung 17.12.2026)
 - Raffael schreibt dafür öfter skizzenhaft und führt nur aus, wenn es sich ihm gerade anbietet. Die Skizze gibt Richtung und Ton; die Spielleitung füllt sie mit Williams Stimme.
 - Bei Raffael bleiben: wesentliche Entscheidungen, Versprechen, Geständnisse, Geheimnisoffenbarungen, Antworten mit grossen Folgen (D5). Im Zweifel bis kurz davor schreiben und dort stoppen.
 - Ergänzung (Spielerfestlegung 17.12.2026): William darf auch von der Spielleitung aus anecken, rebellisch sein und Magnus zu einer Reaktion provozieren. Lieber zu sehr er selbst als zu brav; geht es zu weit, sagt Raffael es, und die Szene wird zurückgesetzt und nachjustiert. Risiko ist ausdrücklich erwünscht.
+
+D9a. BILDER DER FIGUREN AUSSPIELEN (Spielerfestlegung 17.12.2026)
+- Liegt in `bilder/figuren/` ein Bild einer Figur, die in einer Szene auftritt (erstmals in der Sitzung oder nach längerer Abwesenheit), zeigt die Spielleitung es an der Stelle des Auftritts mit `SendUserFile` (`display: "render"`) und immer mit dem **Namen der Figur als Bildtitel** (`caption`), damit Raffael sieht, wer es ist. Ablauf wie in CLAUDE.md, Abschnitt 3, «Ausnahme Bilder». Vor jeder Szene `bilder/figuren/` prüfen. (Anlass: Kap. 6 wurden Dario und Magnus nicht gezeigt, obwohl es Bilder gab.)
