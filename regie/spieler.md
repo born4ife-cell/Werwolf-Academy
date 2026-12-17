@@ -25,6 +25,8 @@ Raffael ist selbst sehr harmoniebedürftig und weiss das. Es fällt ihm schwer, 
 
 - **Permanente, greifbare Gefahr** (16.12.2026, nach Kap. 4): Jedes Wort, jede Handlung, jeder Blick kann gefährlich sein, immer. Die Welt ist brutal, rau, grob und lebensbedrohlich, und genau das liebt er. (Im Gegensatz zu «Criminal Minds», wo die Gefahr abstrakt blieb.) Diese Dichte halten: keine sicheren Räume ohne Preis, auch nicht zu Hause.
 
+- **Ein starker William** (17.12.2026): dominant, stark, impulsiv, aggressiv, der alles ausspielt, was er hat, um zu überleben. Die Rolle des schwachen Neffen und das Armband lähmen; sie sollen nicht mehr lange halten.
+
 ## Was ihn stört
 - Ein Hauptstrang, der hypothetisch bleibt oder zu langsam drängt.
 - Therapie- und Pädagogiksprache im Dialog.
