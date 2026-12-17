@@ -31,6 +31,7 @@ Was ich auf keinen Fall vergessen will. Nur, was ich selbst weiss. Erledigtes wi
 - **Das Mädchen mit meinem Blut:** dass ich sie gerochen habe und Magnus angerufen habe, weiss nur Magnus. Riley sage ich nichts, ich tue so, als hätte ich nichts bemerkt.
 
 ## Versprechen und Abmachungen
+- **Handy in der Akademie (ab Mi 1.10.):** Vor jeder Lektion laut gestellt ins Fach neben der Tür. Wenn Magnus anruft, gehe ich ran, auch mitten im Unterricht. (Regel für Alpha-Welpen; für mich als Sonderfall.)
 - **Mit Ferox (Di 30.9., 18:10):** Er darf mich ab jetzt beraten und mir helfen, aber das Armband darf dabei nie warm werden. (Weiter: nichts heilen, wenn ich es nicht will.)
 - **Mit Rosa (Di 30.9., 16:14):** Wenn ich im Zimmer bin (und nackt schlafe), hänge ich ein Handtuch an die Türklinke. Dann kommt sie nicht rein.
 - **Erinnerung teilen (Magnus, 16:08/16:10):** Das, was ich eben gemacht habe (ihn in eine Erinnerung mitnehmen), mit keinem anderen. Nur mit ihm. Er will alle sehen, auch die schlechten. Eine pro Abend, nicht alle auf einmal.
