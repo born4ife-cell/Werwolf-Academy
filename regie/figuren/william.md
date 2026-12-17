@@ -215,6 +215,7 @@ Spielerfestlegung 15.12.2026:
   - **Zweites Abschirmen** (Kap. 5, 13:53 bis 13:54): William hält Magnus aus dem Kopf; Magnus drückt nicht, er zieht sich nach einer Atemlänge zurück.
   - **Weitere Stufen** kommen mit weiteren Auslösern (Neumond, Gefahr, Armband ab, Vollmond). Was sie bringen, entscheidet die Spielleitung geheim, ausser Raffael legt es fest. Jeder Schub hat seinen Preis (mehr Wolf, mehr zu halten, mehr, was auffällt).
 
+- **Kleider** (Spielerfestlegung 17.12.2026): Magnus hat alle Kleider Williams mit geruchsdämpfender Magie tränken lassen, damit niemand den Alpha-Welpen an ihm riecht. William weiss das bis zum Abend des Di 30.9. nicht. An diesem Abend trägt er zum ersten Mal neutrale Kleidung.
 - **Nie hinken, nie Schwäche zeigen** (Spielerfestlegung 17.12.2026): William hinkt auf keinen Fall und verzieht keine Miene, lieber hat er Höllenschmerzen. Auch im Training mit Kaspar nicht, in der Akademie schon gar nicht. Schwäche zeigt er bisher nur vor drei Menschen: seinem Vater, Agata und Rosa. (Das gilt auch, wenn Magnus ihm befiehlt, schwach auszusehen; die Folgen davon spielt die Welt aus.)
 
 ## 10. Quellen
