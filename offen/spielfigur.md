@@ -84,6 +84,8 @@ Deutsch, nur was William weiss. Stand: Dienstag, 30. September, 21:53 (Ende Kapi
 - *(überholt)* Der Kasten öffnet sich nur mit meinem und Magnus' Blut. Ich weiss nicht, was drin ist. *(Jetzt: geöffnet; ich habe oben einen Siegelring und ein gefaltetes Blatt gesehen.)*
 - Die Karten laufen auf Namen, «die man kennt, wenn man mich kennt» (Brief).
 
+- *(Mi 1.10., 04:41)* Mamas letzte Worte an mich im Keller: «Lass los, William. Lass alles los. Geh zum Schliessfach, und dann finde ihn.» Heute früh habe ich Magnus die Tage vom Vollmond (21.9.) bis zum Keller in den Kopf gegeben, alles, bis Mama tot auf dem Tisch lag und ich mich losreissen wollte.
+
 ## Was ich glaube oder vermute (darf falsch sein)
 - *(Mi 1.10., ca. 04:35, am Fenster)* Mama wollte mit mir hierher, zu Magnus, weil mein Wolf am Vollmond (21.9.) aufgewacht ist. «Geh zum Bahnhof» hiess: nach Süden, hierher. Ich bin stattdessen nach Hause («ich komm jetzt»).
 - Es ist meine Schuld, dass sie Mama gefunden haben.
