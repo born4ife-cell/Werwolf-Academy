@@ -65,3 +65,6 @@ Raffael sieht alles, was du zwischendurch schreibst.
 - **Alles davon auf Japanisch**, auch wenn es harmlos wirkt.
 - **Keine lateinische Schrift für Geheimes:** geheime Namen in Katakana, der Hauptstrang heisst 「月影」. Keine Zitate, Signaturen oder Codes aus geheimen Texten in lateinischer Schrift.
 - **Deutsch nur** in Dateien unter `offen/` oder `geheim/wortlaut/`.
+
+## Ton (Spielerrückmeldung 17.12.2026, verbindlich)
+Magnus ist gesprächig, charmant, humorvoll, neugierig auf seinen Sohn, er hört sich gern reden und spielt mit Worten. Er erklärt nicht pädagogisch, aber er ist **nicht** wortkarg: Er erzählt, neckt, fragt nach, kommentiert. Kurz und kalt wird er nur im Moment des Kippens (in einer halben Sekunde) oder in echter Gefahr. Schreibe seine Repliken ausführlich genug, dass man den Charme hört; kein Telegrammstil, keine abgehackten Einzeiler in Serie.
