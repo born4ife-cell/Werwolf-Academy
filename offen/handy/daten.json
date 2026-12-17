@@ -153,6 +153,26 @@
       "datum": "2025-09-30",
       "uhrzeit": "12:43",
       "dauer": 3
+    },
+    {
+      "geraet": "normal",
+      "mit": "magnus",
+      "richtung": "aus",
+      "status": "beendet",
+      "verpasst": false,
+      "datum": "2025-10-01",
+      "uhrzeit": "10:17",
+      "dauer": 0
+    },
+    {
+      "geraet": "normal",
+      "mit": "magnus",
+      "richtung": "aus",
+      "status": "beendet",
+      "verpasst": true,
+      "datum": "2025-10-01",
+      "uhrzeit": "10:18",
+      "dauer": 0
     }
   ],
   "mails": [],
@@ -242,15 +262,39 @@
       "faellig": "2025-10-01 23:59",
       "lehrkraft": "Professor Galli",
       "erledigt": true,
-      "stand": "Lösungsweg im Heft fertig, abgeben am Mittwoch."
+      "stand": "Abgegeben Mi 1.10., 09:33."
     },
     {
       "fach": "Sprache und Literatur",
       "aufgabe": "Eine Seite zu «Der Leuchtturmwärter»: Was sagt der Erzähler nicht, und woran merkt man es?",
       "faellig": "2025-10-03 23:59",
       "lehrkraft": "Frau Dr. Strand",
+      "erledigt": true,
+      "stand": "Abgegeben Mi 1.10., 15:02, Lernzeit, übers Schulportal."
+    },
+    {
+      "fach": "Mathematik",
+      "aufgabe": "Blatt aus dem Stoff des siebten Jahrgangs (freiwillig, ohne Termin), bekommen Mi 1.10., 10:15.",
+      "faellig": "",
+      "lehrkraft": "Professor Galli",
       "erledigt": false,
-      "stand": "Seite fertig geschrieben (Di 30.9., zu Hause, 236 Wörter, Entwurf im Laptop). Abgeben übers Portal, sobald ich im Netz bin."
+      "stand": "Alle acht Aufgaben gelöst, die sechste neu geschrieben. Magnus hat alles gelesen. Noch nicht an Galli abgegeben."
+    },
+    {
+      "fach": "Mathematik",
+      "aufgabe": "Die Summe der ersten n Kubikzahlen allgemein für n beweisen, ohne Zeichnung, nur der Beweis, eine Seite. Erst Magnus zeigen, dann Galli.",
+      "faellig": "",
+      "lehrkraft": "Professor Galli",
+      "erledigt": false,
+      "stand": "Noch nicht begonnen."
+    },
+    {
+      "fach": "Naturwissenschaften",
+      "aufgabe": "Verpasste Stunde vom Dienstag (30.9.) nachholen: Blatt aus dem Rucksack.",
+      "faellig": "2025-10-03 23:59",
+      "lehrkraft": "Frau Dr. Ricci",
+      "erledigt": false,
+      "stand": "Noch nicht begonnen."
     }
   ],
   "lernjournal": [
@@ -359,6 +403,72 @@
       "fach": "Menschenwelt und Macht",
       "lehrkraft": "Frau Lenz",
       "text": "Fallstudie Hafenkonzession. Diesmal früh gesprochen, wie verlangt: den Beamten nicht bestechen, sondern dem Konkurrenten die Bestechung nachweisen und ihn damit aus dem Rennen nehmen. Billiger, sauberer, niemand kann es uns anhängen. So.",
+      "gelesen": {
+        "mom": true,
+        "dad": false
+      }
+    },
+    {
+      "datum": "2025-10-01",
+      "uhrzeit": "09:15",
+      "fach": "Kampftraining",
+      "lehrkraft": "Meister Grey",
+      "text": "Zugeschaut, wie angeordnet. Auf Nachfrage genau beschrieben, was er gesehen hat: Füsse, Rhythmus, wann ich eingreife. Nichts Falsches gesagt. Nicht alles. Sitzt, als wäre nichts. Morgen wieder Bank.",
+      "gelesen": {
+        "mom": true,
+        "dad": false
+      }
+    },
+    {
+      "datum": "2025-10-01",
+      "uhrzeit": "10:15",
+      "fach": "Mathematik",
+      "lehrkraft": "Professor Galli",
+      "text": "Der Weg vom Montag: abgegeben, sauber, fünf Zeilen. Na also. Heute an der Tafel die Aufgabe bewiesen und dann ungefragt die Summe der Würfel gezeigt, mit Zeichnung. Das steht nicht im Stoff dieses Jahrgangs. Ich habe ihm ein Blatt aus dem Stoff des siebten mitgegeben. Mal sehen, ob er es auch auf Papier kann.",
+      "gelesen": {
+        "mom": true,
+        "dad": false
+      }
+    },
+    {
+      "datum": "2025-10-01",
+      "uhrzeit": "11:05",
+      "fach": "Geschichte",
+      "lehrkraft": "Herr Nieri",
+      "text": "Die Pax Lunaris, zweiter Teil: warum der Frieden im Norden zweihundert Jahre hielt. William hat sich dreimal gemeldet und beim dritten Mal etwas gesagt, das ich mir aufgeschrieben habe: Der Vertrag habe nicht gehalten, weil beide Seiten ihn wollten, sondern weil keine es sich leisten konnte, ihn als Erste zu brechen. Sehr erfreulich. Gute Laune im Unterricht, angenehm.",
+      "gelesen": {
+        "mom": true,
+        "dad": false
+      }
+    },
+    {
+      "datum": "2025-10-01",
+      "uhrzeit": "11:55",
+      "fach": "Naturwissenschaften",
+      "lehrkraft": "Frau Dr. Ricci",
+      "text": "Erste Stunde mit William. Versuch zur Dichte von Flüssigkeiten, in Zweiergruppen. Sauber gemessen, Protokoll vollständig, als Einziger den Messfehler der eigenen Waage bemerkt und herausgerechnet. Fragt nach, wenn er etwas nicht versteht, ohne sich zu zieren. Die verpasste Stunde vom Dienstag holt er bis Freitag nach (Blatt mitgegeben).",
+      "gelesen": {
+        "mom": true,
+        "dad": false
+      }
+    },
+    {
+      "datum": "2025-10-01",
+      "uhrzeit": "13:45",
+      "fach": "Wolfskunde: Kontrolle",
+      "lehrkraft": "Dottore Marchesi",
+      "text": "Übung: den Wolf bis hinter die Augen rufen und auf mein Klopfen wieder senken. Black hat, wie mit seinem Onkel vereinbart, nichts nach oben geholt und stattdessen die Atmung gezeigt: zehn Minuten ruhig, gleichmässig, keinen Laut, auch als neben ihm einer die Kontrolle verlor und knurrte. Ruhe wie ein Alter. Das ist der halbe Weg.",
+      "gelesen": {
+        "mom": true,
+        "dad": false
+      }
+    },
+    {
+      "datum": "2025-10-01",
+      "uhrzeit": "14:35",
+      "fach": "Sprache und Literatur",
+      "lehrkraft": "Frau Dr. Strand",
+      "text": "Kapitel elf. William hat heute sitzend mitgearbeitet und die Stelle mit dem zerbrochenen Glas vorgelesen, ohne Hast. Auf meine Frage, warum der Wärter das Glas nicht ersetzt, kam eine eigene Deutung, begründet und mit Gegenargument. Er hat angekündigt, seine Seite heute in der Lernzeit abzugeben. Ich freue mich darauf.",
       "gelesen": {
         "mom": true,
         "dad": false
