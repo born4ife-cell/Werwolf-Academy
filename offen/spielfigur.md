@@ -85,6 +85,7 @@ Deutsch, nur was William weiss. Stand: Dienstag, 30. September, 21:53 (Ende Kapi
 - Die Karten laufen auf Namen, «die man kennt, wenn man mich kennt» (Brief).
 
 ## Was ich glaube oder vermute (darf falsch sein)
+- *(Mi 1.10., ca. 04:35, am Fenster)* Mama wollte mit mir hierher, zu Magnus, weil mein Wolf am Vollmond (21.9.) aufgewacht ist. «Geh zum Bahnhof» hiess: nach Süden, hierher. Ich bin stattdessen nach Hause («ich komm jetzt»).
 - Es ist meine Schuld, dass sie Mama gefunden haben.
 - Magnus wird mich entweder rauswerfen, umbringen oder irgendwas dazwischen. *(Stand 19:27: Er hat mich bisher bestraft, aber nicht rausgeworfen, und er antwortet auf meine Fragen.)*
 - Wölfe sind Leute, die schneller und stärker sind und sich für etwas Besseres halten.
