@@ -36,6 +36,7 @@ Was ich auf keinen Fall vergessen will. Nur, was ich selbst weiss. Erledigtes wi
 - **Dass ich die Familie, Danilo und die Kuppel in der Akademie nicht erwähne:** In der Akademie bin ich der Neffe; mit Danilo keine Blicke und kein Gespräch.
 
 ## Versprechen und Abmachungen
+- **Mi 1.10., 04:52 (Magnus, an meinem Fenster):** «Wenn ich nicht geboren wäre» sag ich nie wieder, nicht laut, nicht im Kopf. Was sonst passiert, hat er nicht gesagt.
 - **Handy in der Akademie (ab Mi 1.10.):** Vor jeder Lektion laut gestellt ins Fach neben der Tür. Wenn Magnus anruft, gehe ich ran, auch mitten im Unterricht. (Regel für Alpha-Welpen; für mich als Sonderfall.)
 - **Mit Ferox (Di 30.9., 18:10):** Er darf mich ab jetzt beraten und mir helfen, aber das Armband darf dabei nie warm werden. (Weiter: nichts heilen, wenn ich es nicht will.)
 - **Mit Rosa (Di 30.9., 16:14):** Wenn ich im Zimmer bin (und nackt schlafe), hänge ich ein Handtuch an die Türklinke. Dann kommt sie nicht rein.
