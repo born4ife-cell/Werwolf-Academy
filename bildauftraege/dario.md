@@ -1,9 +1,9 @@
-# Bildvorschlag: Dario Vela
+# Bildvorschlag: Dario Black
 
-Vorschlag der Spielleitung (15.12.2026, divers überarbeitet), Raffael kann ändern. Nur Aussehen.
+Vorschlag der Spielleitung (17.12.2026, neu: Dario ist Schwarz, wie in `offen/nebenfiguren.md`), Raffael kann ändern. Nur Aussehen. Das alte Bild `bilder/figuren/dario.webp` gilt als überholt, bis das neue da ist.
 
-Mittelgross, schlank, sehr gepflegt, nordafrikanischer Herkunft, warme olivbraune Haut. Kurzes, an den Schläfen ergrautes schwarzes Haar, gepflegter kurzer Bart, ruhige dunkelbraune Augen, dünne Brille. Dunkelgrauer Anzug ohne Krawatte.
+Schwarz, schlank, mittelgross, wirkt um die vierzig. Kurzes schwarzes Haar, an den Schläfen leicht ergraut, glatt rasiert. Goldene Brille, ruhige dunkle Augen. Dunkelgraues Sakko über schwarzem Hemd, ohne Krawatte, Ledermappe. Sehr gepflegt, leise, genau.
 
-> Photorealistic portrait of a slim, well-groomed North African man around forty with warm olive-brown skin: short black hair greying at the temples, a neat short beard, calm dark brown eyes behind thin wire glasses. Wearing a charcoal grey suit with an open collar, no tie, holding a leather folder. Quiet, precise, attentive expression. Old manor study with bookshelves in the background, soft daylight. No text, no logos.
+> Photorealistic portrait of a slim, very well-groomed Black man who looks around forty, deep brown skin, short black hair slightly greying at the temples, clean-shaven, calm dark eyes behind thin gold-rimmed glasses. Wearing a charcoal grey jacket over a black shirt, no tie, holding a leather folder. Quiet, precise, attentive expression, perfectly composed. Old stone manor hall with tall windows in the background, soft evening light. No text, no logos.
 
-Wenn das Bild da ist: in `bilder/figuren/dario.webp` ablegen; dann gilt das Aussehen auf dem Bild als Kanon.
+Wenn das Bild da ist: in `bilder/figuren/dario.webp` ablegen (ersetzt das alte); dann gilt das Aussehen auf dem Bild als Kanon.
