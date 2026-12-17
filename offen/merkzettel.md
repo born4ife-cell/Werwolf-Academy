@@ -39,6 +39,7 @@ Was ich auf keinen Fall vergessen will. Nur, was ich selbst weiss. Erledigtes wi
 - **Dass ich die Familie, Danilo und die Kuppel in der Akademie nicht erwähne:** In der Akademie bin ich der Neffe; mit Danilo keine Blicke und kein Gespräch.
 
 ## Versprechen und Abmachungen
+- **Do 2.10., ca. 16:25 (Kap. 8), im Auto:** Für «Bis heute» (mein Leben eine Lüge) zwei mit dem Gürtel auf die linke Handfläche. Damit erledigt. Magnus: «Was du nicht weisst, besorgst du dir. Frag mich. Das ist dein Job, nicht meiner.»
 - **Do 2.10., 16:46 (Kap. 8), Magnus:** Wenn ich Kaspar eine Woche lang jeden Morgen in den Dreck lege, «reden wir drüber» (ob er morgens nicht mehr kommt). Kein Versprechen. Heute (Do 2.10.) zählt als Tag 1, hat er angenommen. Sieben Tage, auch Samstag und Sonntag.
 - **Do 2.10., 16:43 (Kap. 8), Magnus:** Danilo kommt am Samstag zum Training, nach Kaspar, hier im Anwesen.
 - **Do 2.10., 16:35 (Kap. 8), Magnus:** Das mit Danilos Tür: niemandem sagen (Danilo nicht, Riley nicht). In der Akademie mit den Köpfen der Häuser (Danilo, Tiberio, Gino, Viola) keine Sekunde Blickkontakt. Passiert es doch: vor der Tür stehen bleiben, nicht aufmachen. Ab heute bei der Übung um neun dazu: «nicht öffnen». Der Segelohrige heisst Ettore, jüngster aus dem Haus Fanti.
