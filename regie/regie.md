@@ -210,3 +210,7 @@ D12. NULL-LINIE FÜR JEDEN HAUPTSTRANG (gilt staffelübergreifend)
 - GEGENSPIELER MIT TIEFE: immer Agent `gegenseite` auf Opus.
 - DAS ECHTE LEBEN GREIFT EIN: regelmässig, gerade in unpassenden Momenten.
 - Darstellung nach D11.
+
+
+D5g. WILLIAMS KLEINER IMPULS IN EINEM VOM SPIELER GEWÜNSCHTEN WENDEPUNKT (Spielerfestlegung 17.12.2026)
+- Raffael wünscht sich einen Wendepunkt, dessen Einzelheiten er nicht kennen will. Damit er sicher gespielt wird, darf die Spielleitung an dieser Stelle Williams kleinen, impulsiven Anteil selbst schreiben (ein Grinsen, ein Mitspielen, ein Lassen statt eines Abwendens), so wie William es aus Lust oder Übermut täte. Gelingt das nicht im Fluss, eine einzige Zeile: «[Outgame: Hier ist der Moment, den du dir gewünscht hast. William würde … Lässt du es geschehen?]» Sonst bleibt D5 unverändert.
