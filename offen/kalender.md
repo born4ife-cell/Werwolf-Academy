@@ -89,6 +89,7 @@ Spielzeit ohne Jahreszahl. Herbstsemester der Akademie Monteluna (läuft schon s
 - **Offene Bezahlung (kein Termin):** Dass ich vor elf Uhr nicht im Zimmer geblieben bin (Balken, Bibliothek) und dass mich Kaspar erwischt hat, hat Magnus «gezählt». Wann das fällig wird, sagt er (So 28.9., 10:57 und 12:14). Am Mo 29.9. um 16:35 hat er vier andere Dinge bezahlen lassen (Wolf gerufen, Spuren weggemacht, eine Sekunde zu lang, sechs aus dem Auto); Balken und Bibliothek hat er dabei nicht genannt.
 
 ## 4. Hausaufgaben und Abgaben
+- **Magnus (Mi 1.10., im Auto):** Galli-Blatt (7. Jg.) heute vor dem Abendessen zur Hälfte, Rest morgen; vor dem Abgeben schaut er es an. Dazu: die Würfelsumme allgemein für n beweisen, ohne Zeichnung, eine Seite, erst ihm zeigen, dann Galli. Die Strand-Seite heute Abend als Kopie zeigen.
 - **Naturwissenschaften (Ricci), bis Fr 3.10.:** verpasste Stunde vom Di 30.9. nachholen (Blatt, im Rucksack).
 - *(erledigt, abgegeben Mi 1.10., 09:33)* Mathe-Lösungsweg (Galli).
 - **Mathematik (Galli), freiwillig/ohne Termin:** ein Blatt aus dem Stoff des siebten Jahrgangs (bekommen Mi 1.10., 10:15, im Rucksack).
