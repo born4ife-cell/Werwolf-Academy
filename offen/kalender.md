@@ -118,6 +118,7 @@ Spielzeit ohne Jahreszahl. Herbstsemester der Akademie Monteluna (läuft schon s
 ## 6. Noten
 
 ## 7. Lernjournal (wortgenau)
+- **Do 2.10., 09:15, Kampftraining, Meister Grey:** Zweiter Tag Bank. Drei Dinge gesehen, alle drei richtig. Das dritte hatte ich selbst noch nicht. Morgen in den Kreis.
 - **Mi 1.10., 14:35, Sprache und Literatur, Frau Dr. Strand:** Kapitel elf. William hat heute sitzend mitgearbeitet und die Stelle mit dem zerbrochenen Glas vorgelesen, ohne Hast. Auf meine Frage, warum der Wärter das Glas nicht ersetzt, kam eine eigene Deutung, begründet und mit Gegenargument. Er hat angekündigt, seine Seite heute in der Lernzeit abzugeben. Ich freue mich darauf.
 - **Mi 1.10., 13:45, Wolfskunde: Kontrolle, Dottore Marchesi:** Übung: den Wolf bis hinter die Augen rufen und auf mein Klopfen wieder senken. Black hat, wie mit seinem Onkel vereinbart, nichts nach oben geholt und stattdessen die Atmung gezeigt: zehn Minuten ruhig, gleichmässig, keinen Laut, auch als neben ihm einer die Kontrolle verlor und knurrte. Ruhe wie ein Alter. Das ist der halbe Weg.
 - **Mi 1.10., 11:55, Naturwissenschaften, Frau Dr. Ricci:** Erste Stunde mit William. Versuch zur Dichte von Flüssigkeiten, in Zweiergruppen. Sauber gemessen, Protokoll vollständig, als Einziger den Messfehler der eigenen Waage bemerkt und herausgerechnet. Fragt nach, wenn er etwas nicht versteht, ohne sich zu zieren. Die verpasste Stunde vom Dienstag holt er bis Freitag nach (Blatt mitgegeben).
