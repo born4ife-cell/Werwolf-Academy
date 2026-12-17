@@ -11,8 +11,8 @@ Je Figur ausserhalb der Akademie (Verwandte, Nachbarn, Stadt, Rudel) ein kurzer 
 - Um die vierzig, Wolf der Blacks, Gefährtin und fünf Kinder in der Stadt. Ruhig, genau, verwaltet alles, was Magnus nicht selbst anfasst. Spricht wenig, aber freundlicher als Magnus. Weiss als einer der wenigen, wer William ist (sobald Magnus es ihm sagt).
 - ~~Liest das Lernjournal mit~~ *(überholt 16.12.2026: Dario liest das Lernjournal nie.)*
 - Anrede: William duzt ihn, wenn er darf; im Rudel «Dario».
-### Serafina Black, Magnus' Schwester (Festlegung der Spielleitung 17.12.2026, zur Spielerfestlegung «mindestens zwei Geschwister in der Stadt mit hohen Positionen»)
-- Etwas jünger als Magnus, älter als Dario. Bürgermeisterin von Porto Scuro (für die Menschen gewählt, in Wahrheit von Magnus eingesetzt). Gefährte und Kinder in der Stadt. Hat sich Magnus bedingungslos untergeordnet. Aussehen beim ersten Auftritt.
+### Serafina Costa (geborene Black), Magnus' Schwester (Festlegung der Spielleitung 17.12.2026, zur Spielerfestlegung «mindestens zwei Geschwister in der Stadt mit hohen Positionen»)
+- Etwas jünger als Magnus, älter als Dario. Bürgermeisterin von Porto Scuro (für die Menschen gewählt, in Wahrheit von Magnus eingesetzt). Gefährte aus dem Haus Costa, Kinder in der Stadt; einer ihrer Söhne ist Danilo Costa (sechster Jahrgang, Chef des Black-Rudels an der Akademie). Hat sich Magnus bedingungslos untergeordnet. Aussehen beim ersten Auftritt.
 - Ihre Welpen wissen, wer William ist (sie riechen es).
 ### Die Familie und die Akademie (Spielerfestlegung 17.12.2026)
 - Magnus' Geschwister und ihre Kinder riechen sofort, wer William ist.
