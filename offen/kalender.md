@@ -89,6 +89,8 @@ Spielzeit ohne Jahreszahl. Herbstsemester der Akademie Monteluna (läuft schon s
 - **Offene Bezahlung (kein Termin):** Dass ich vor elf Uhr nicht im Zimmer geblieben bin (Balken, Bibliothek) und dass mich Kaspar erwischt hat, hat Magnus «gezählt». Wann das fällig wird, sagt er (So 28.9., 10:57 und 12:14). Am Mo 29.9. um 16:35 hat er vier andere Dinge bezahlen lassen (Wolf gerufen, Spuren weggemacht, eine Sekunde zu lang, sechs aus dem Auto); Balken und Bibliothek hat er dabei nicht genannt.
 
 ## 4. Hausaufgaben und Abgaben
+- *(erledigt, abgegeben Mi 1.10., 09:33)* Mathe-Lösungsweg (Galli).
+- **Mathematik (Galli), freiwillig/ohne Termin:** ein Blatt aus dem Stoff des siebten Jahrgangs (bekommen Mi 1.10., 10:15, im Rucksack).
 - *(erledigt, Lernzeit Mo 29.9.)* **Mathematik (Galli), bis Mi 1.10.:** Lösungsweg der Tafelaufgabe vom Mo 29.9., sauber auf Papier. (Fünf Zeilen, im Heft; abgeben am Mi.)
 - **Sprache und Literatur (Strand), bis Fr 3.10.:** eine Seite zu «Der Leuchtturmwärter»: Was sagt der Erzähler nicht, und woran merkt man es? *(Mo 29.9. in der Lernzeit angefangen: vier Sätze, dann nicht weiter. **Stand Di 30.9., 17:02: fertig geschrieben**, Entwurf im Laptop, 236 Wörter; ich schätze ihn auf etwa 85 %. Noch nicht abgegeben: dazu muss ich in der Schule ins Netz.)*
 - **Mathematik:** Abgabe des Lösungswegs am Mi 1.10. (fünf Zeilen fertig im Heft, Mo 29.9.; Heft 1 im Rucksack, der bei mir im Zimmer ist).
@@ -101,6 +103,7 @@ Spielzeit ohne Jahreszahl. Herbstsemester der Akademie Monteluna (läuft schon s
 ## 6. Noten
 
 ## 7. Lernjournal (wortgenau)
+- **Mi 1.10., 10:15, Mathematik, Professor Galli:** Der Weg vom Montag: abgegeben, sauber, fünf Zeilen. Na also. Heute an der Tafel die Aufgabe bewiesen und dann ungefragt die Summe der Würfel gezeigt, mit Zeichnung. Das steht nicht im Stoff dieses Jahrgangs. Ich habe ihm ein Blatt aus dem Stoff des siebten mitgegeben. Mal sehen, ob er es auch auf Papier kann.
 - **Mi 1.10., 09:15, Kampftraining, Meister Grey:** Zugeschaut, wie angeordnet. Auf Nachfrage genau beschrieben, was er gesehen hat: Füsse, Rhythmus, wann ich eingreife. Nichts Falsches gesagt. Nicht alles. Sitzt, als wäre nichts. Morgen wieder Bank.
 *(Kapitel 5, Di 30.9., 13:33 bis 18:12: keine neuen Einträge. Die Lektionen um 13:00, 13:50 und 14:45 habe ich verpasst.)*
 - **Di 30.9., 10:15, Sprache und Literatur, Frau Dr. Strand:** William hat heute auf ärztliche Anweisung stehend an der Rückwand gearbeitet. Auf meine Frage, warum der Wärter das Licht auch in der Nacht anzündet, in der er weiss, dass kein Schiff kommt, hat er zum ersten Mal nicht nur geantwortet, sondern ausgeführt: drei klar gebaute Sätze, mit einer Stelle aus dem Text belegt. Genau so geht das Fach. Die Seite bis Freitag erwarte ich mit Interesse.
