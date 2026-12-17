@@ -97,6 +97,9 @@ Was nur die Spielleitung wissen darf (wer lügt, wer zur Gegenseite gehört, was
 - **Einmal im Leben:** Wölfe sind sehr loyal und paaren sich in der Regel einmal im Leben. Zerbricht die Partnerschaft, bleiben sie allein; für Alphas ist das normal. Der Partner heisst **Gefährte / Gefährtin**.
 - **Magie verrät:** Wer seine magische Gabe benutzt, leuchtet in der Welt der Wölfe wie ein Leuchtfeuer und kann gerochen und gefunden werden (auch durch Tarnung hindurch, wie bei William).
 - **Magische Fasern:** Kleidung mit eingewobenen magischen Fasern kann den Wolfsgeruch unterdrücken.
+- **Viele Welpen, wenige Erwachsene** (Spielerfestlegung 17.12.2026): Acht bis zwanzig Kinder sind bei Wölfen normal; dass am Ende nur drei oder vier erwachsen werden, ist auch normal.
+- **Geschwistermord** (Spielerfestlegung 17.12.2026): kommt nicht selten vor, in der direkten Alpha-Linie ist er sogar normal, weil nur einer Alpha werden kann. Die anderen ordnen sich bedingungslos unter oder der Alpha tötet sie; dazwischen gibt es nichts.
+- **Nur ein Welpe** (Spielerfestlegung 17.12.2026): Ein Alpha mit einem einzigen Welpen, wie Magnus mit William, ist eine absolute Seltenheit, so gut wie unbekannt, und sehr riskant, auch für den Alpha (kein zweiter Erbe, alles hängt an einem). Magnus ist darin eine Ausnahme.
 - **Grosse Familien:** In einem Rudel kann ein Elternpaar locker 13 oder 14 Kinder haben. Mehrlinge sind nicht ungewöhnlich.
 - **Magisches Silber** fesselt auch die stärksten Wölfe. Es fesselt nur den Wolf: Wer zum Menschen werden kann (seltene Mimik, siehe unten), kann sich daraus befreien. Normale Wölfe haben diese Chance nicht.
 - **Den Wolf unterdrücken:** Ein innerer Wolf lässt sich eine Zeit lang unterdrücken (vielleicht auch mit Medikamenten, OFFEN), in der Pubertät bricht er sich aber zwangsläufig Bahn.
