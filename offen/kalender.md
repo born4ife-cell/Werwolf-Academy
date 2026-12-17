@@ -118,6 +118,7 @@ Spielzeit ohne Jahreszahl. Herbstsemester der Akademie Monteluna (läuft schon s
 ## 6. Noten
 
 ## 7. Lernjournal (wortgenau)
+- **Do 2.10., 16:15, Wahlfach: Etikette und Rang zwischen den Rudeln, Dottore Marchesi:** Übung: der Blick zwischen Häusern. Black hat gegen Valerius nachgegeben und es nach dem Buch richtig begründet: Der Sohn eines Alphas geht dem Neffen vor. Wie er nachgegeben hat, steht in keinem Buch. Darauf kommen wir zurück.
 - **Do 2.10., 14:35, Mathematik, Professor Galli:** Das Blatt aus dem siebten Jahrgang: acht von acht. Die sechste sichtlich neu geschrieben, die Stelle, an der das Vorzeichen kippt, eigens begründet. So sieht ein Weg aus. Nächste Woche ein Blatt aus dem achten.
 - **Do 2.10., 13:45, Geschichte, Herr Nieri:** Die Pax Lunaris, dritter Teil: der Bruch. Heute ruhig, hat mitgeschrieben, nicht gemeldet. Auf direkte Frage nach dem Jahr des Bruchs richtig geantwortet.
 - **Do 2.10., 11:55, Menschenwelt und Macht, Frau Lenz:** Fallstudie Weingut im Konkurs. Black hat wieder bis kurz vor Schluss geschwiegen, gegen die Abmachung. Dann der eine Satz: nicht das Weingut kaufen, sondern die Schulden. Richtig. Zu spät.
