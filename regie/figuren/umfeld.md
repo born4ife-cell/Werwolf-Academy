@@ -17,6 +17,7 @@ Je Figur ausserhalb der Akademie (Verwandte, Nachbarn, Stadt, Rudel) ein kurzer 
 ### Die Familie und die Akademie (Spielerfestlegung 17.12.2026)
 - Magnus' Geschwister und ihre Kinder riechen sofort, wer William ist.
 - An der Akademie darf es niemand wissen. Würde einer der Jungwölfe der Familie verraten, wer William wirklich ist, wäre er tot. Einzige Ausnahme: um William mit dem eigenen Leben zu schützen.
+- Die Geschwister und die Jungwölfe der Familie haben die Aufgabe, William im Notfall mit ihrem Leben zu schützen. Alle, die zum Abendessen kommen, haben Magnus den Blutschwur geleistet. Ob Magnus ihnen sagt, wer Williams Mutter ist, entscheidet sein Agent.
 - Am Abend des Di 30.9. bekommen die Jungwölfe der Familie von Magnus den Auftrag (William steht daneben): William unauffällig zu coachen, ihn im Blick zu behalten und Magnus alles zu melden, unbemerkt vom Rest der Akademie.
 ### Kaspar, Trainer und Leibwächter
 - Aussehen (Kanon nach Bild `bilder/figuren/kaspar.webp`, 15.12.2026): gross, massig, breite Unterarme, helle Haut, kahl geschorener Kopf, grauer Stoppelbart, blaue Augen, harter Blick, schwarzes T-Shirt, schwarze Trainingshose, Stahluhr; steht mit verschränkten Armen.
