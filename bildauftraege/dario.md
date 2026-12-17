@@ -1,6 +1,6 @@
 # Bildvorschlag: Dario Black
 
-Vorschlag der Spielleitung (17.12.2026, neu: italienische Züge, als jüngerer Bruder von Magnus erkennbar; Spielerfestlegung 17.12.2026), Raffael kann ändern. Nur Aussehen. Das alte Bild `bilder/figuren/dario.webp` gilt als überholt, bis das neue da ist.
+Vorschlag der Spielleitung (17.12.2026, neu: italienische Züge, als jüngerer Bruder von Magnus erkennbar; Spielerfestlegung 17.12.2026), Raffael kann ändern. Nur Aussehen. Neues Bild seit 17.12.2026 in `bilder/figuren/dario.webp` (Kanon).
 
 Italiener, schlank, mittelgross, wirkt um die vierzig. Mediterrane, hell-olive Haut. Kurzes schwarzes Haar, an den Schläfen leicht ergraut, glatt rasiert. Etwas von Magnus in Kinn und Augenpartie, aber feiner, schmaler. Goldene Brille, ruhige dunkle Augen. Dunkelgraues Sakko über schwarzem Hemd, ohne Krawatte, Ledermappe. Sehr gepflegt, leise, genau.
 
