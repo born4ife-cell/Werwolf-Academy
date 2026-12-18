@@ -3,7 +3,8 @@
 Spielerlesbar. Angelegt 18.12.2026 (Spielerfestlegung): Jede Strafe oder Folge, die Magnus (oder eine andere Autorität) William androht oder «zählt», steht hier, mit Datum, Wortlaut (sinngemäss) und Stand. **Was hier offen steht, findet statt.** Die Spielleitung liest die Liste vor jeder Szene mit Magnus und am Ende jedes Spieltags; der `chronist` prüft sie am Kapitelende. Erledigtes wandert nach unten ins Archiv (mit Datum, wie es bezahlt wurde). Was William nicht weiss, steht nicht hier.
 
 ## Offen
-- **Do 2.10., 20:08 (Kap. 9), Bibliothek:** Sieben Minuten zu spät, ohne Bescheid (Handy wäre in der Tasche gewesen): Fr 3.10. stehe ich um 05:53 im Lichtkreis auf dem Trainingsplatz, vor Kaspar.
+- **Fr 3.10., 05:54 (Kap. 10), Trainingsplatz:** Schmerzpunkte an mir selbst gesperrt, ohne es vorher zu sagen: pro gesperrte Leitung ein Hieb mit dem Gürtel auf die rechte Handfläche, nach dem Training, wenn alles wieder offen ist, vor dem Heilen.
+- **Fr 3.10., 05:54 (Kap. 10), Bedingungen fürs Training:** Restliche Punkte laut drücken (wo, die wievielte), die schon gedrückten von vorn nennen. Riecht Magnus innen Blut, sagt er Stopp, auch wenn ich gewinne: dann zählt es, als hätte Kaspar mich hingelegt, die sieben Morgen fangen bei eins an. Kaspar erfährt nichts. Nach dem Stopp, noch im Kreis: alle Punkte in derselben Reihenfolge laut wieder öffnen, Magnus prüft jeden mit dem Daumen; jeder, der noch zu ist, zählt doppelt. Dann jeden Treffer nennen und sagen, wie weh er hätte tun müssen. Dann heilen, vor ihm.
 - **So 28.9. (Kap. 2), Magnus:** Dass ich vor elf nicht im Zimmer geblieben bin (Balken, Bibliothek) und mich Kaspar erwischt hat: «gezählt». Wann und womit, sagt er. Seither nicht genannt.
 - **Do 2.10., 06:5x (Kap. 8), Magnus, Dusche:** Der eine Schleck im Oberschenkel (Ferox, vor der Erlaubnis): «Ist gezählt.» Wann, sagt er.
 
@@ -35,6 +36,7 @@ Spielerlesbar. Angelegt 18.12.2026 (Spielerfestlegung): Jede Strafe oder Folge, 
 - **Mi 1.10., 16:29:** Mache ich etwas anders, als er gesagt hat, sage ich es vorher, nicht nachher.
 
 ## Archiv (erledigt)
+- *(Kap. 10, Fr 3.10., 05:53)* Sieben Minuten zu spät (Do 20:07): um 05:53 im Lichtkreis gestanden, vor Kaspar. «Bezahlt.»
 - *(Kap. 9, Do 2.10., 20:10)* «Jackpot»: sechs mit dem Gürtel auf die Innenseite des linken Unterarms, Bibliothek, Arm selbst bei «zwei» gehoben.
 - *(Kap. 9, Do 2.10., 18:47)* Ricci und Marchesi: je sechs mit dem Gürtel, links (auf die offenen Striemen) und rechts, Arbeitszimmer, seine Hand unter meiner.
 - *(Kap. 9, Do 2.10., 16:53)* «Ab jetzt zähle ich» (16:50): ich habe sofort alles erzählt, «dann kostet es nichts».
