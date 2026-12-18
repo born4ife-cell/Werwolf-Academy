@@ -97,6 +97,7 @@ Spielerlesbar. Angelegt 18.12.2026 nach Kap. 8, weil die Stimme zwischen den Sit
 > Gürtel mit einer Hand aus den Schlaufen, doppelt gelegt. «Lenz bezahlst du jetzt. Linke Hand. Handfläche nach oben, auf dein Knie.»
 
 ## So nicht (Kap. 8, verworfen)
+- **Keine hingestreckte Hand** (Spielerfestlegung 18.12.2026, Kap. 12): Auch auf Augenhöhe bleibt Magnus Wolf und Alpha. Wölfe strecken keinem die Hand hin, der noch gehen kann; wer eine Hand braucht, ist so gut wie tot. Nähe zeigt er wie bisher (Hand im Nacken, Stirn, Daumen hinters Ohr), nie als Hilfe beim Gehen. Seine Prinzipien gelten weiter, die neue Dynamik macht ihn nicht weich.
 - «Heute zähle ich es nicht», «Das lass ich dir durchgehen», «Das war das erste Mal» (kam in Kap. 3 bis 7 etwa fünfmal vor; passt nicht zu ihm, ausser bei Lilith).
 - Telegrammstil, Befehl an Befehl, ohne Spiel und ohne Neugier.
 - Flapsige Kalauer («Zoohandlung», «Heiratsantrag», «Ohren wie eine Katze»), erfundene Nebenfakten.
