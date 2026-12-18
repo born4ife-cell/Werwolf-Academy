@@ -4,7 +4,7 @@
   "datum": "2025-10-03",
   "uhrzeit": "18:25",
   "wochentag": "Freitag",
-  "akku": 100
+  "akku": 86
  },
  "kontakte": [
   {
@@ -265,7 +265,7 @@
    "datum": "2025-10-05",
    "von": "",
    "bis": "",
-   "titel": "Neumond: Gerichtstag der Rudel",
+   "titel": "Neumond: Gerichtstag der Rudel (vorderste Reihe)",
    "wer": "kyle"
   },
   {
@@ -312,13 +312,6 @@
   },
   {
    "datum": "2025-10-03",
-   "von": "",
-   "bis": "",
-   "titel": "Wunde: drei Tage (bis Fr 3.10.), nicht nass machen",
-   "wer": "kyle"
-  },
-  {
-   "datum": "2025-10-03",
    "von": "05:53",
    "bis": "",
    "titel": "Lichtkreis auf dem Trainingsplatz (vor Kaspar)",
@@ -353,10 +346,38 @@
    "wer": "kyle"
   },
   {
-   "datum": "2025-10-04",
-   "von": "nachmittags",
+   "datum": "2025-10-03",
+   "von": "21:00",
    "bis": "",
-   "titel": "Training mit Magnus (falls Kreis wie besprochen)",
+   "titel": "Tür (an der Tür: Magnus drückt, ich halte)",
+   "wer": "kyle"
+  },
+  {
+   "datum": "2025-10-04",
+   "von": "06:00",
+   "bis": "",
+   "titel": "Kaspar (dritter der sieben Morgen)",
+   "wer": "kyle"
+  },
+  {
+   "datum": "2025-10-04",
+   "von": "16:00",
+   "bis": "17:00",
+   "titel": "Training mit Magnus (Trainingsplatz, Lichtkreis, eine Stunde)",
+   "wer": "kyle"
+  },
+  {
+   "datum": "2025-10-04",
+   "von": "Abend",
+   "bis": "",
+   "titel": "Leere Halle mit Magnus (nur wir zwei)",
+   "wer": "kyle"
+  },
+  {
+   "datum": "2025-10-06",
+   "von": "",
+   "bis": "",
+   "titel": "Kampftraining: Greys Kreis (Montag)",
    "wer": "kyle"
   }
  ],
