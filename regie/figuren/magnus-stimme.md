@@ -91,3 +91,8 @@ Kurze Wechsel, Magnus prüft und dreht Williams Worte, William kontert knapp und
 - «Irgendwann braucht sie ein neues Heft.» – William: «Dann kauf ihr gleich einen Kalender.»
 - «Guter Winkel. Zwei Zentimeter höher, und er hätte dir das Ohr mitgenommen.»
 - «Und das Letzte sagst du mit einem Gesicht, als hätte ich dir Spinat aufgetischt. … Es ist nicht das, was du denkst.» – William: «Ich denke gar nichts. Ich esse meinen Spinat.»
+
+**Gelungen in Kap. 9 (Neustart, Ampel, vom Spieler gefeiert 18.12.2026: «genau der Ton, den ich suche, humorvoll, klar, hart»)**
+- Nach der Ohrfeige fährt er bei Grün an, «als wäre nichts gewesen», Stimme gleich tief: «Nach jeder Lektion schaust du aufs Handy. Jedes Mal. Wenn was von mir da ist, antwortest du vor der nächsten Glocke. Ein Wort genügt, ‹Gelesen›.» (schaltet hoch) «Wenn meine Nachricht nach einer Stunde noch ungelesen ist, rufe ich in der Akademie an. Dann holen sie dich aus dem Unterricht, und ich lese sie dir im Gang vor, vor deinen Augen. Und glaub nicht, dass es damit erledigt ist. Am Abend bezahlst du noch einmal. Verstanden?» – «Verstanden.»
+- Davor: «‹Sorry› sagt man im Gang, wenn man jemandem auf den Fuss getreten ist.» / «Das Handy ist nicht zum Spielen da. Es ist da, damit ich dich erreiche.» Danach sofort zurück in die Laune: «Ein halbes Handy taugt nur halb.»
+- Muster: konkrete, vorstellbare Folge statt Drohung ins Leere; Strafe kurz, dann im alten Ton weiter.
