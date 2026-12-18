@@ -6,9 +6,6 @@ Spielerlesbar. Angelegt 18.12.2026 (Spielerfestlegung): Jede Strafe oder Folge, 
 - **So 28.9. (Kap. 2), Magnus:** Dass ich vor elf nicht im Zimmer geblieben bin (Balken, Bibliothek) und mich Kaspar erwischt hat: «gezählt». Wann und womit, sagt er. Seither nicht genannt.
 - **Do 2.10., 06:5x (Kap. 8), Magnus, Dusche:** Der eine Schleck im Oberschenkel (Ferox, vor der Erlaubnis): «Ist gezählt.» Wann, sagt er.
 
-- **Do 2.10., ca. 16:22 (Kap. 9), Magnus, Auto:** Lernjournal Ricci («andere Hälfte woanders») und Marchesi («im Kopf an einem anderen Ort»): je sechs mit dem Gürtel auf die Handfläche, links Ricci, rechts Marchesi, **heute 18:45 im Arbeitszimmer**, vor dem Essen.
-- **Do 2.10., ca. 16:23 (Kap. 9), Magnus, Auto:** Lenz (geschwiegen gegen die Abmachung, «zu spät»): **jetzt**, im Auto, Gürtel auf die linke Handfläche (Anzahl nicht gesagt).
-
 ## Bedingungen (gelten, solange nichts anderes gesagt ist; treten ein, sobald es passiert)
 - **Mi 1.10., 19:03:** Ändere ich etwas, das Marta oder Magnus angeordnet haben (Tape u. Ä.), ohne vorher zu fragen: «Nächstes Mal zählt es.»
 - **Mi 1.10., 04:52:** «Wenn ich nicht geboren wäre» / «Ich bin schuld», nie wieder, im Mund und im Kopf. Was beim Brechen passiert, hat Magnus nicht gesagt.
@@ -20,7 +17,6 @@ Spielerlesbar. Angelegt 18.12.2026 (Spielerfestlegung): Jede Strafe oder Folge, 
 - **Do 2.10., 06:25:** Einen Schub nie wieder allein wegschicken (was beim Brechen passiert, hat Magnus nicht gesagt; Folge nicht genannt).
 - **Do 2.10., 07:10:** Von heute früh keinem etwas sagen (Schub, Bad, Mama; nicht Kaspar, Danilo, Riley). Folge nicht genannt.
 - **So 28.9., 13:04:** Vom Sterben reden: «Ein drittes Mal hör ich mir das nicht an.»
-- **Do 2.10., Auto (Kap. 9):** An Kaspar denken darf ich den ganzen Tag, aber nicht anmerken lassen; kein Lernjournal-Eintrag mehr darüber. Lenz: am Montag in den ersten zehn Minuten ein Satz (eine Frage reicht).
 - **Mi 1.10., 16:29:** Mache ich etwas anders, als er gesagt hat, sage ich es vorher, nicht nachher.
 
 ## Archiv (erledigt)
