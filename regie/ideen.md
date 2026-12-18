@@ -11,3 +11,6 @@ Spielerlesbar. Hier sammelt Raffael Wünsche, Bilder, Szenen und Figuren, die er
 
 
 ## Was ich nicht will
+
+## Nach der Staffel
+- (18.12.2026) Spielbare Vorlage für andere bauen (zuerst für eine Freundin): Spielstand zurückgesetzt, Persönliches entfernt, Hauptfigur frei gestaltbar (Name, Alter, Geschlecht, Charakter), Bindungen der Figuren an William allgemein formuliert, eigener Hauptstrang pro Spieler (oder Raffaels, nach Entscheid), eigene Grenzen in `regie/spieler.md`, eigene Handy-Seite, Einrichtungsanleitung. Erst nach Staffelende, damit nichts gespoilert wird.
