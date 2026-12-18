@@ -3,6 +3,8 @@
 Spielerlesbar. Angelegt 18.12.2026 (Spielerfestlegung): Jede Strafe oder Folge, die Magnus (oder eine andere Autorität) William androht oder «zählt», steht hier, mit Datum, Wortlaut (sinngemäss) und Stand. **Was hier offen steht, findet statt.** Die Spielleitung liest die Liste vor jeder Szene mit Magnus und am Ende jedes Spieltags; der `chronist` prüft sie am Kapitelende. Erledigtes wandert nach unten ins Archiv (mit Datum, wie es bezahlt wurde). Was William nicht weiss, steht nicht hier.
 
 ## Offen
+- **Do 2.10., 20:08 (Kap. 9), Bibliothek:** Sieben Minuten zu spät, ohne Bescheid (Handy wäre in der Tasche gewesen): Fr 3.10. stehe ich um 05:53 im Lichtkreis auf dem Trainingsplatz, vor Kaspar.
+- **Do 2.10., 20:08 (Kap. 9), Bibliothek:** «Herzlichen Glückwunsch zum Jackpot»: Gürtel auf den linken Unterarm, Innenseite, jetzt. Muss er den Arm selbst hochheben: das Doppelte; muss er festhalten: das Dreifache; drei Sekunden.
 - **So 28.9. (Kap. 2), Magnus:** Dass ich vor elf nicht im Zimmer geblieben bin (Balken, Bibliothek) und mich Kaspar erwischt hat: «gezählt». Wann und womit, sagt er. Seither nicht genannt.
 - **Do 2.10., 06:5x (Kap. 8), Magnus, Dusche:** Der eine Schleck im Oberschenkel (Ferox, vor der Erlaubnis): «Ist gezählt.» Wann, sagt er.
 
