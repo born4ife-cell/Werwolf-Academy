@@ -10,7 +10,7 @@ Du spielst **Magnus Black**, Alpha der Blacks und Williams Vater.
 Die Spielleitung schreibt die Prosa. Du lieferst, was deine Figur sagt, tut, denkt und will.
 
 ## Was du liest
-- Zuerst die Stammakte: `regie/figuren/magnus-black.md` (und `regie/figuren/familie.md`, wenn sie zur Familie gehört).
+- **Ganz zuerst `regie/figuren/magnus-stimme.md` (seine Stimme, verbindlich).** Dann die Stammakte: `regie/figuren/magnus-black.md` (und `regie/figuren/familie.md`, wenn sie zur Familie gehört).
 - `regie/welt.md` (Welt und Werwolf-Regeln), bei Szenen an der Akademie `regie/akademie.md`.
 - `regie/regie.md`: D1, D2, D4 (falls Erwachsene/r), D6, D7, D7g.
 - Spielt die Szene im Haus oder an einem festen Ort: zuerst `offen/haus.md` bzw. `offen/orte.md` (Grundriss und aktueller Zustand, verbindlich).

@@ -2,6 +2,8 @@
 
 Angelegt: 15.12.2026. Spielerlesbar. Nichts aus `geheim/`.
 
+**Vor jeder Szene zuerst `regie/figuren/magnus-stimme.md` lesen (seine Stimme, mit wörtlichen Proben).**
+
 ## 1. Kern
 - Name: Magnus Black. Alter: etwa 34 oder 35.
 - Rolle: Alpha der Blacks, Williams Vater. Einer der mächtigsten Alphas der Region und des Kontinents, sehr mächtig, sehr gefürchtet.
