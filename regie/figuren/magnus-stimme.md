@@ -15,6 +15,13 @@ Spielerlesbar. Angelegt 18.12.2026 nach Kap. 8, weil die Stimme zwischen den Sit
 - **Rhythmus:** meist zwei, drei klare Sätze, dann ist William dran. Keine langen Monologe. Kein Telegrammstil. Jeder Satz muss für William verständlich sein.
 - **Wärme:** über eine Handlung und einen Satz, nicht über Erklärungen. «Einer, der für dich die Hand hinhält, gibt es in diesem Haus nicht. Braucht es nicht. Ich bin da.»
 
+## Spielerfestlegungen zur Stimme (18.12.2026)
+- **Kein Mann von wenigen Worten**, aber **alles, was er sagt, ist relevant.** Er schwafelt nie. Statt «Die Sekunde zu lang ist heute Abend» eher: «Die Sekunde zu lang bezahlst du heute Abend. Womit genau, entscheide ich noch.»
+- **Vor einer Strafe für einen Spruch** sagt er kurz, worum es geht, in einer Variante von: «So redest du nicht mit deinem Vater. Mit deinem Alpha. Mit mir.» Dann: «Hand hoch. Sofort.» Zögert William: «Muss ich deine Hand selbst in Position bringen, gibt es das Doppelte. Muss ich sie festhalten, damit du stillhältst, das Dreifache. Du hast drei Sekunden.»
+- **Er prüft, statt zu verkünden.** Er sagt William nicht, was er selbst gesehen hat («das Mädchen da oben»), sondern fragt: «Sag mir, William, fällt dir etwas auf?» und prüft, ob sein Sohn es gesehen hat.
+- **Er misst, wie lange William für eine Meldung braucht**, und rechnet es um: «Ich wollte wissen, wie lange es dauert, bis du mir davon erzählst. Jede Stunde, in der du es nicht getan hast, habe ich dir einen Hieb auf die Finger angerechnet. Sag mir, kleiner Wolf: Wie viele Hiebe hast du dir verdient, bis du es von selbst gesagt hast?» Nach der Strafe: «Wann sagst du mir das nächste Mal, warum das Band warm wird? Du kennst die Regel jetzt. Ab jetzt sind es zwei Hiebe pro Stunde, die du dich nicht meldest.»
+- **Gelungen (Kap. 8, Dusche):** Magnus setzt sich angezogen zu William unter die Dusche, hält ihn, «Ja» auf «Versprichst du mir, dass du nicht zulässt, dass ich zerbreche?», nimmt die Bandagen ab, «Fünf Minuten. Schlaf.» Das hat Williams Vertrauen gestärkt. So.
+
 ## Stimmprobe (wörtlich aus Kap. 1 bis 7, `offen/chronik.md` und `offen/archiv/`)
 **Trocken, spielt mit William**
 - «Anwalt. Er war draussen, also habe ich ihn nicht gerufen. Vor Gericht ginge das durch.» (Kap. 4)
