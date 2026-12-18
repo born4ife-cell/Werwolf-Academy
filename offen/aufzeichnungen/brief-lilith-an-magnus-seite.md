@@ -1,6 +1,6 @@
 # Mamas Brief an Magnus (eine Seite)
 
-Gefunden Fr 3.10., ca. 06:55 (Kap. 10), in meinem Tresor neben Mamas erstem Brief, in einem Umschlag mit seinem Namen. Magnus hat ihn hineingelegt. Nur eine Seite aus einem längeren Brief: oben rechts «2», der Satz am Anfang und der am Ende sind abgeschnitten. Mamas Handschrift, blaue Tinte, das Papier oft gefaltet.
+Gefunden Fr 3.10., ca. 06:55 (Kap. 10), in meinem Tresor neben Mamas erstem Brief, in einem Umschlag mit seinem Namen. Magnus hat ihn hineingelegt (Ferox: «Der Grosse war heute Nacht da, hat den Kasten aufgemacht und was reingelegt»). Nur eine Seite aus einem längeren Brief: oben rechts «2», der Satz am Anfang und der am Ende sind abgeschnitten. Mamas Handschrift, blaue Tinte, das Papier oft gefaltet.
 
 **Umschlag**, Mamas Handschrift: «Magnus»
 
