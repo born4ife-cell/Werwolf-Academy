@@ -44,6 +44,12 @@ Spielerlesbar. Angelegt 18.12.2026 (Spielerfestlegung). Gilt für jeden Chat, de
 - **Offen, noch zu entscheiden (Raffael):** Der William im Buch könnte früher einlenken, mitspielen und sich an Magnus wenden als im Spiel. Erst ausprobieren, dann festlegen; bis dahin bleibt Williams Haltung wie gespielt.
 - **Wie gekürzt wird, steht in der Rückmeldung** (Abschnitt 7): welche Szenen gerafft oder weggelassen wurden.
 
+## 4b. Zwei Fassungen (Spielerfestlegung 18.12.2026)
+
+- **Private Fassung** (`roman/kapitel-NN.md`, Deutsch): nah am Spiel, mit allem, was Raffael beim Spielen etwas gegeben hat.
+- **Veröffentlichungsfassung** (`roman/veroeffentlichung/kapitel-NN.md`, Deutsch; später Englisch): Strafen zwischen Vater und Sohn nur dort, wo sich etwas entscheidet. Ständiges Nachsetzen fällt weg. Die Härte liegt in der Welt, in Kaspar, im Kampf, im Rudel; die Szenen mit Magnus und Kaspar bleiben sonst weitgehend, wie sie sind. Magnus wird dadurch nicht weicher: Er droht konkret, packt, hält fest, zählt, lacht.
+- **Muster Kap. 1:** Es bleiben die Ohrfeige in der Küche (der Kipp-Moment, der Magnus erklärt) und ein Schlag auf dem Trainingsplatz nach Williams Täuschung; danach drückt Magnus ihn nur noch nieder, bis er aufgibt. Weg fallen die weiteren Schläge auf dem Trainingsplatz, die zweite Ohrfeige im Schlafzimmer (stattdessen packt er ihn am T-Shirt: «So redest du nicht mit deinem Vater. Das ist heute das zweite Mal. Beim dritten Mal gibt es den Gürtel.») und der Klaps in der Wanne (er zieht ihn nur an den Haaren aus dem Wasser).
+
 ## 5. Magnus
 
 - **Messlatte ist Kapitel 10** (Spielerfestlegung 18.12.2026; `regie/figuren/magnus-stimme.md`, oben und in den Abschnitten «Gelungen in Kap. …»). Stimme, Wortwahl, Witz, Kälte, Bewegungen, Blicke, Pausen, Rhythmus, wie er kippt: so wie dort.
