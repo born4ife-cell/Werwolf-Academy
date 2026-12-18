@@ -38,6 +38,7 @@ Deutsch, nur was William weiss. Stand: Donnerstag, 2. Oktober, 16:17 (Ende Kapit
 - Karte und Konto: `offen/aufzeichnungen/konto.md`.
 
 ## Was ich weiss
+- **Do 2.10., 16:52 (Kap. 9, Magnus):** Der Fünftklässler mit den grossen Ohren (Blacks, bei Lorenzo) heisst Ettore, der Jüngste der Familie Fanti. Tiberio Valerius hat heute die Stimme gegen mich benutzt; Magnus rechnet damit, dass Tiberio es seinem Vater erzählt.
 ### Über meine Familie
 - **Magnus Black** ist mein Vater. Er wohnt im grossen Haus über Porto Scuro. Laut Mamas Brief weiss er von Anfang an, dass es mich gibt; sie haben es zusammen so entschieden. Er hat Bilder von mir bekommen, meinen Namen kannte er nicht. *(rückwirkend, 18.12.2026)*
 - Mama hat mich seit ich klein war darauf vorbereitet, ihn zu finden, wenn sie nicht mehr da ist.
