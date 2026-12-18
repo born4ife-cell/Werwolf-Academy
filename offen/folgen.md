@@ -14,7 +14,9 @@ Spielerlesbar. Angelegt 18.12.2026 (Spielerfestlegung): Jede Strafe oder Folge, 
 - **Mi 1.10., 04:52:** «Wenn ich nicht geboren wäre» / «Ich bin schuld», nie wieder, im Mund und im Kopf. Was beim Brechen passiert, hat Magnus nicht gesagt.
 - **So 28.9. ff.:** Hand gegen Magnus heben, nie, auch allein nicht. Mimik ohne seine Erlaubnis: die Peitsche, bis ich wund bin (Stammakte).
 - **Mi 1.10., 16:34:** Ohne Bandagen und Handschuhe boxen: nie. Was dann passiert, hat er nicht gesagt.
-- **Do 2.10., 06:50:** Kaspars Treffer heile ich nur abends vor dem Schlafen vor Magnus; was Magnus mir draufgemacht hat, heilt normal.
+- *(überholt ab Fr 3.10., Kap. 9, 16:37)* **Do 2.10., 06:50:** Kaspars Treffer heile ich nur abends vor dem Schlafen vor Magnus; was Magnus mir draufgemacht hat, heilt normal.
+- **Do 2.10., 16:37 (Kap. 9), Auto:** Heute Abend heile ich Kaspars Treffer vor dem Schlafen vor Magnus. **Ab morgen (Fr 3.10.):** direkt nach dem Training, auf der Stelle, vor Magnus; keine Spur von Kaspar mit in die Akademie. Was Magnus mir draufmacht (heute Wange, beide Handflächen, heute Abend die Handflächen), heilt normal.
+- **Do 2.10., 16:38 (Kap. 9), Auto, wegen Di 30.9. am Feuer (Tommaso, Matteo):** Gehe ich wieder dazwischen, vollziehe ich die Strafe selbst, wie es meinem Rang entspricht (im Haus als sein Sohn). Tue ich es nicht, tut er es: zuerst am Kleineren, dann an mir. Kann ich es nicht, halte ich mich raus.
 - **Mi 1.10. (Kap. 7), Auto, 07:10:** Töte ich Kaspar im Training, richtet mich Magnus am Sonntag in der Halle.
 - **Mi 1.10., 05:18:** Warne ich das Mädchen (Mira) aus Mitleid oder schaue ich sie zu lange an, stirbt sie («Hört er von einem einzigen Wolf …, stirbt die Kleine»).
 - **Do 2.10., 06:25:** Einen Schub nie wieder allein wegschicken (was beim Brechen passiert, hat Magnus nicht gesagt; Folge nicht genannt).
