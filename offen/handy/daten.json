@@ -25,6 +25,27 @@
           "uhrzeit": "09:19",
           "text": "Gelesen. Morgen Kreis. Regeln wie besprochen.",
           "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2025-10-03",
+          "uhrzeit": "07:33",
+          "text": "Meldung. Fr 3.10., 07:31, Kreuzgang, Appell. Tiago (Black, 5. Jahrgang, Reihe hinter mir) hat einen Furz von geschätzt vier Sekunden Dauer abgelassen. Ziel: eine Nase, die dir gehört. Getroffen. Folgen: Augen tränen, Wolf beleidigt. Der Täter zeigt keine Reue. Vorschlag: Neumond.",
+          "gelesen": true
+        },
+        {
+          "von": "magnus",
+          "datum": "2025-10-03",
+          "uhrzeit": "07:34",
+          "text": "Neu. Angenommen. Die Nase verbuche ich als Kriegsschaden. Jetzt Gino.",
+          "gelesen": true
+        },
+        {
+          "von": "ich",
+          "datum": "2025-10-03",
+          "uhrzeit": "09:18",
+          "text": "Gelesen.",
+          "gelesen": true
         }
       ]
     }
