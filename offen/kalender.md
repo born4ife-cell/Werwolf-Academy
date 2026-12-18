@@ -95,7 +95,7 @@ Spielzeit ohne Jahreszahl. Herbstsemester der Akademie Monteluna (läuft schon s
 - *(erledigt)* Fr 3.10., 05:53: Lichtkreis auf dem Trainingsplatz, vor Kaspar («Bezahlt»; sieben Minuten zu spät, Do 20:07).
 - *(erledigt)* Fr 3.10., 06:00 bis 06:06: Kaspar (der zweite von sieben Morgen, gewonnen); danach Punkte öffnen, Preis acht (acht Gürtelhiebe rechte Handfläche, 06:10), heilen vor Magnus (06:15), Gespräch mit Magnus (bis 06:36); 06:38 Dusche; 06:57 Küche; 07:00 Fahrt (vorn).
 - *(erledigt)* Fr 3.10., 07:30 Appell; 07:45 bis 07:48 Kreis gegen Gino (Grey; wie besprochen); 07:50 bis 09:15 Pratzen mit Viola; Handy (Magnus 07:34 gelesen, «Gelesen.»).
-- *(Lernjournal, Kapitel 10: bis Stand 09:30 keine neuen Einträge.)*
+- *(Lernjournal, Kapitel 10: bis Stand 09:30 keine neuen Einträge. Kapitel 11: Grey 09:15, eingetragen beim Kapitelstart.)*
 
 ## 3a. Anstehend
 - **Fr 3.10., 09:30:** Mathematik (Galli): Beweis der Würfelsumme abgeben (Magnus hat ihn mir 07:13 in der Mappe zurückgegeben). **10:20** Sprache und Literatur (Strand); **11:10** Wolfskunde: Kontrolle (Marchesi); **13:00** Menschenwelt und Macht (Lenz); **13:50** Naturwissenschaften (Ricci): neu geschriebenes Blatt abgeben (liegt in der Mappe); **14:45** Lernzeit. Nach jeder Lektion aufs Handy.
@@ -147,6 +147,7 @@ Spielzeit ohne Jahreszahl. Herbstsemester der Akademie Monteluna (läuft schon s
 ## 6. Noten
 
 ## 7. Lernjournal (wortgenau)
+- **Fr 3.10., 09:15, Kampftraining, Meister Grey:** Kreis gegen Ferro. Den ersten Treffer genommen, den zweiten nicht. Ferro ist über sein eigenes Knie gefallen, zum dritten Mal in fünf Tagen. Danach Pratzen mit Viola, sauber. Glück, nennt man das.
 - **Do 2.10., 16:15, Wahlfach: Etikette und Rang zwischen den Rudeln, Dottore Marchesi:** Übung: der Blick zwischen Häusern. Black hat gegen Valerius nachgegeben und es nach dem Buch richtig begründet: Der Sohn eines Alphas geht dem Neffen vor. Wie er nachgegeben hat, steht in keinem Buch. Darauf kommen wir zurück.
 - **Do 2.10., 14:35, Mathematik, Professor Galli:** Das Blatt aus dem siebten Jahrgang: acht von acht. Die sechste sichtlich neu geschrieben, die Stelle, an der das Vorzeichen kippt, eigens begründet. So sieht ein Weg aus. Nächste Woche ein Blatt aus dem achten.
 - **Do 2.10., 13:45, Geschichte, Herr Nieri:** Die Pax Lunaris, dritter Teil: der Bruch. Heute ruhig, hat mitgeschrieben, nicht gemeldet. Auf direkte Frage nach dem Jahr des Bruchs richtig geantwortet.
