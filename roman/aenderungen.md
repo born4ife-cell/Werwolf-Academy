@@ -53,11 +53,19 @@ Spielerlesbar. Angelegt 18.12.2026. Zusammengetragen aus `regie/` und `offen/` (
 ### R11. Aussehen nach Bild
 - **Gilt:** Hat eine Figur ein Bild in `bilder/figuren/`, gilt ihr Aussehen auf dem Bild, auch wenn sie früher im Spiel anders beschrieben wurde.
 
+## Querverweise zwischen Romankapiteln (Spielerfestlegung 18.12.2026)
+
+Was die Romanfassung eines früheren Kapitels neu einführt und ein späteres Kapitel beim Umschreiben wissen muss. Vor jedem Kapitel lesen.
+
+### Q1. «…dass ich dich umbringen will» (Roman Kap. 1 → Kap. 10)
+- **Roman Kap. 1** (erste Nacht, auf dem Weg zum Trainingsplatz): Magnus verrät William einen Satz aus Mamas Brief an ihn: «Sie hat geschrieben, du würdest mich so weit bringen, dass ich dich umbringen will. Wahrscheinlich in der ersten Woche.» … «Sie hat sich verschätzt. Du hast keine Stunde gebraucht.» (Im Spiel sagte er dort etwas anderes; die Romanfassung nimmt den heutigen Wortlaut der Briefseite, `offen/aufzeichnungen/brief-lilith-an-magnus-seite.md`.)
+- **Folge für Roman Kap. 10:** Dort liest William diese Briefseite selbst und fragt Magnus später, ob er ihn schon umbringen wollte. Im Roman kennt William den Satz bereits seit der ersten Nacht. Beim Umschreiben von Kap. 10: Das Lesen als **Wiedererkennen** erzählen (er hat den Satz schon aus Magnus' Mund gehört, jetzt sieht er ihn in ihrer Schrift), und die Frage an Magnus als Rückgriff auf die erste Nacht (z. B. «Du hast gesagt, ich hätte keine Stunde gebraucht. Und seither?»). Nicht so tun, als wäre es neu. Gemeint ist natürlich nicht, dass Magnus ihn wirklich umbringen will.
+
 ## Bearbeitungsstand
 
 | Romankapitel | Fertig am | Eingearbeitet bis | Offen / nachbessern |
 |---|---|---|---|
-| 1 | 18.12.2026 | R11 | Offen: R10-Satz «Einmal lass ich es dir durchgehen» (Küche, Ausweichen bei der Frage nach den Verfolgern) ersetzt durch «Bei mir funktioniert es nicht»; die Folge (keine Strafe dafür) bleibt. Raffael entscheidet, ob dort eine Strafe hingehört. |
+| 1 | 18.12.2026 (überarbeitet nach Raffaels Notizen, `roman/ueberarbeitung-kapitel-01.md`) | R11 | Offen: R10-Satz «Einmal lass ich es dir durchgehen» (Küche, Ausweichen bei der Frage nach den Verfolgern) ersetzt durch «Bei mir funktioniert es nicht»; die Folge (keine Strafe dafür) bleibt. Raffael entscheidet, ob dort eine Strafe hingehört. |
 | 2 | | | |
 | 3 | | | |
 | 4 | | | |
@@ -66,6 +74,6 @@ Spielerlesbar. Angelegt 18.12.2026. Zusammengetragen aus `regie/` und `offen/` (
 | 7 | | | |
 | 8 | | | |
 | 9 | | | |
-| 10 | | | |
+| 10 | | | Q1 beachten (Briefsatz «umbringen» ist William seit Roman Kap. 1 bekannt). |
 
 «Eingearbeitet bis» = letzte Nummer R…, die beim Schreiben schon in der Liste stand. Kommt später eine neue dazu, die das Kapitel betrifft, wird sie unter «Offen» vermerkt.

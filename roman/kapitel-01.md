@@ -12,7 +12,7 @@ Vier Meter.
 
 Ich springe.
 
-Die Landung geht in die Knie, weich, und als ich mich aufrichte, tut nichts weh. Vor sieben Tagen hätte ich mir dabei beide Knöchel gebrochen. Vor sieben Tagen war ich noch jemand, der sich die Knöchel bricht. Ich denke nicht weiter darüber nach. Das mache ich seit Mittwoch so mit allem, was ich nicht weiter denken will: Ich lege es neben mich und gehe weiter.
+Die Landung geht in die Knie, weich, und als ich mich aufrichte, tut nichts weh. Vor einer Woche hätte ich mir dabei beide Knöchel gebrochen. Vor einer Woche war ich noch jemand, der sich die Knöchel bricht. Ich denke nicht weiter darüber nach. Das mache ich seit Mittwoch so mit allem, was ich nicht weiter denken will: Ich lege es neben mich und gehe weiter.
 
 Der Garten auf dieser Seite der Mauer ist verwildert. Nicht so, wie Gärten verwildern, wenn einer im Sommer keine Lust hatte. So, wie etwas verwildert, wenn sich zwanzig Jahre lang niemand darum gekümmert hat. Steineichen, die ihre Äste über den Weg gelegt haben, ein Brunnen ohne Wasser, an dessen Rand das Regenwasser in einer schwarzen Pfütze steht, Statuen auf Sockeln, denen die Köpfe fehlen. Eine hält noch die Hand ausgestreckt, als wollte sie mir etwas zeigen. Ich gehe an ihr vorbei. Rosmarin streift meine Hose, und für einen Moment riecht die ganze Nacht nach Harz und nassem Stein.
 
@@ -86,7 +86,11 @@ Dann verändert sich die Luft.
 
 Es ist kein Geruch, den ich benennen könnte. Es ist ein Druck. Er geht von ihm aus und breitet sich in der Halle aus, dicht und schwer, wie wenn vor einem Gewitter plötzlich alles still wird, die Vögel, der Wind, die Insekten, als würde die ganze Welt den Kopf einziehen. Die Haare in meinem Nacken stellen sich auf, einzeln, eins nach dem anderen. Meine Kopfhaut zieht sich zusammen.
 
-Und irgendwo hinten in mir, unter den Rippen, da, wo vor sechs Tagen die Wohnungstür aus dem Rahmen gegangen ist, regt sich etwas und hebt den Kopf.
+Und dann regt sich etwas in mir.
+
+Nicht im Bauch, nicht in den Muskeln. Tiefer. Irgendwo hinter allem, wo sonst nur ich bin, in meinem Kopf, in dem, was Mama Seele genannt hat, wenn sie dachte, ich schlafe schon. Ich sehe es vor meinem inneren Auge, so deutlich wie die Halle vor mir, und ich will es nicht sehen: etwas Dunkles, das dort hinten liegt und jetzt den Kopf hebt.
+
+Zum ersten Mal habe ich es vor sechs Tagen gespürt. Sonntagnacht in Varnholm, Vollmond. Mama hatte geschrieben, ich soll drinbleiben, egal was. Ich wollte raus. Die Wohnungstür klemmte, wie immer, und ich habe einmal daran gezogen. Ein Ruck, mit der blossen Hand. Und dann stand ich da und hatte die Tür in der Hand, mit Scharnieren und einem Stück Rahmen dran, und auf dem Boden lagen Splitter. Die muss wurmstichig gewesen sein, habe ich gedacht, mitten in der Nacht, mit dem Licht zwischen meinen Fingern. Das denke ich heute noch. Meistens.
 
 Es hat keine Angst.
 
@@ -106,7 +110,7 @@ Es kommt tief aus dem Bauch, kurz und echt, und hallt von den Steinwänden zurü
 
 «Leichter loswerden.» Er schüttelt den Kopf. «Du kennst die Preise. Gut. Und du hast recht: Diesen Vertrag kauft dir niemand ab. Ich hätte ihn auch nicht gekauft. Ich soll ihn unterschreiben, das ist etwas anderes.»
 
-Das Lachen hängt ihm noch im Gesicht, als er einen Schritt auf mich zu macht. Jetzt trennt uns nur noch eine Armlänge, und ich muss den Kopf heben, um ihm in die Augen zu sehen. Er lässt mich sehen, wie viel grösser er ist. Er stellt es aus wie etwas, das man nicht zu erklären braucht. Der Druck in der Luft wird dichter. Er legt sich mir auf die Schultern und in den Nacken, schwer wie nasse Kleider, und das Ding unter meinen Rippen streckt sich ihm entgegen, statt sich zu ducken.
+Das Lachen hängt ihm noch im Gesicht, als er einen Schritt auf mich zu macht. Jetzt trennt uns nur noch eine Armlänge, und ich muss den Kopf heben, um ihm in die Augen zu sehen. Er lässt mich sehen, wie viel grösser er ist. Er stellt es aus wie etwas, das man nicht zu erklären braucht. Der Druck in der Luft wird dichter. Er legt sich mir auf die Schultern und in den Nacken, schwer wie nasse Kleider, und das in mir drin, das ich vor meinem inneren Auge sehe, streckt sich ihm entgegen, statt sich zu ducken.
 
 Dann ist das Lachen weg.
 
@@ -196,7 +200,7 @@ Der Kasten ist kleiner, als er sich auf dem Rücken angefühlt hat. Dunkles Holz
 
 *Du stichst dich mit der Nadel in den Finger und lässt einen Tropfen durch das Loch laufen. Dann gibst du sie deinem Vater, und er macht dasselbe.*
 
-Mama hat das gesagt, an dem Abend, als sie mir den Schlüssel gegeben hat, in einer Küche, in der es nach Zwiebeln roch und in der die Glühbirne flackerte. Mit dieser Stimme, die keine Fragen zuliess. Ich war elf und fand es albern. Ich habe gefragt, ob mein Vater auch einen Geheimgruss hat, und sie hat mich angesehen, bis ich aufgehört habe zu grinsen.
+Mama hat das am Dienstag gesagt. Zwei Tage nach der Tür, einen Tag, bevor sie kamen. In unserer Küche in Varnholm, in der es nach Zwiebeln roch und in der die Glühbirne flackerte, der Rucksack gepackt neben der Tür, weil sie gesagt hatte, er bleibt gepackt. Sie hat mir den Schlüssel in die Hand gedrückt und meine Finger darum zugemacht, mit dieser Stimme, die keine Fragen zuliess. Ich habe gefragt, ob mein Vater auch einen Geheimgruss hat. Ich wollte, dass sie lacht. Sie hat mich angesehen, bis ich aufgehört habe zu grinsen.
 
 Ich ziehe die Nadel aus dem Maul des Wolfs und steche mir in den linken Daumen. Es brennt kurz und hell, ein winziger, heller Punkt Schmerz, der mir bis in den Ellbogen fährt. Ich halte ihm die Nadel hin, zwischen zwei Fingern, und lasse den Tropfen, der sich gebildet hat, auf das Loch fallen. Er verschwindet darin, als hätte das Holz Durst gehabt.
 
@@ -370,9 +374,9 @@ Dann schweigt er und wartet darauf, dass ich esse.
 
 Ich esse.
 
-Ich stopfe das Brot in mich hinein, den Käse, den Schinken, alles durcheinander, als hätte ich seit Tagen nichts gegessen. So ungefähr stimmt das auch. Ein Schokoriegel in Sanmarco, am Bahnhofskiosk, mit Münzen bezahlt, die ich einzeln abgezählt habe. Ein halbes Sandwich an einer Raststätte, das mir ein Lastwagenfahrer hingeschoben hat, ohne etwas zu fragen. Wasser aus Bahnhofstoiletten. Essen stand ziemlich weit unten auf der Liste. Ganz oben stand: weiter. Und darunter: nicht anhalten. Nicht denken.
+Ich stopfe das Brot in mich hinein, den Käse, den Schinken, alles durcheinander, als hätte ich seit Tagen nichts gegessen. So ungefähr stimmt das auch. Geld hätte ich genug gehabt, viertausendachthundertfünfzig Euro im Futter des Rucksacks. Ich habe an Kiosken gestanden, an Raststätten, vor Sandwiches in Glasvitrinen, und es ging nicht. Jedes Mal, wenn ich etwas essen wollte, war der Keller wieder da, der Geruch nach Teer und Blut, und mein Hals hat einfach zugemacht. Ein paar Bissen Brot in Sanmarco, den Rest habe ich auf einer Bank liegen lassen. Wasser. Mehr nicht. Der Schokoriegel liegt immer noch im Rucksack, ungeöffnet. Ganz oben auf der Liste stand: weiter. Und darunter: nicht anhalten. Nicht denken.
 
-*Ich hoffe, du hast gegessen, bevor du es aufgemacht hast.*
+Jetzt geht es auf einmal. Ich weiss nicht, warum. Vielleicht, weil er dasteht.
 
 Er sieht mir mit verschränkten Armen dabei zu, sagt nichts und schneidet noch eine Scheibe Brot ab, die er auf das Brett legt, bevor ich die letzte aufgegessen habe.
 
@@ -456,7 +460,7 @@ Jemand ist da, der nicht da sein dürfte. Nicht in dem Keller. In meinem Kopf. W
 
 «Nein!» Ich höre mich schreien. «Geh da raus!»
 
-Meine Hände packen die Kante der Arbeitsfläche, und unter meinen Fingern knackt der Marmor, hell und trocken wie ein Ast, auf den man im Wald tritt. Der Hocker schrammt nach hinten über den Boden, ein Kreischen von Holz auf Stein. Unter meinen Rippen reisst etwas an der Kette, an der es seit sechs Tagen hängt, und die Luft um mich herum wird schwer, und diesmal kommt das Gewicht von mir.
+Meine Hände packen die Kante der Arbeitsfläche, und unter meinen Fingern knackt der Marmor, hell und trocken wie ein Ast, auf den man im Wald tritt. Der Hocker schrammt nach hinten über den Boden, ein Kreischen von Holz auf Stein. In mir drin, hinter meinen Augen, wo ich es sehe, ohne hinzuschauen, reisst etwas an der Kette, an der es seit sechs Tagen hängt, und die Luft um mich herum wird schwer, und diesmal kommt das Gewicht von mir.
 
 Er ist schneller.
 
@@ -828,7 +832,7 @@ Er beugt sich ein Stück zu mir herunter, gerade so weit, dass seine Stimme mich
 
 Dann richtet er sich wieder auf und wartet. Seine Hände hängen locker herunter. Er nimmt keine Deckung. Der Druck lässt nicht nach.
 
-Unter meinen Rippen, in meinem Bauch, an der Stelle, die seit Varnholm keine Ruhe gibt, wirft sich etwas gegen die Gitterstäbe.
+In mir drin, ganz hinten in meinem Kopf, an der Stelle, die seit Varnholm keine Ruhe gibt, sehe ich es: Es wirft sich gegen Gitterstäbe, die nur ich sehen kann.
 
 «Ich hasse Käfige.» Es kommt als Knurren aus mir heraus. Dann schreie ich es. «Ich HASSE Käfige!»
 
@@ -900,13 +904,13 @@ Noch eine Pause. Die Hand an meinem Hals wird ein wenig schwerer.
 
 «Ausser von mir.»
 
-Er bleibt so. Er bewegt sich nicht. Unter ihm wirft sich das Ding in mir gegen ihn, wieder und wieder, und er nimmt jeden Stoss hin, ohne auch nur zu blinzeln.
+Er bleibt so. Er bewegt sich nicht. Unter ihm, in mir drin, wo nur ich es sehe, wirft sich das Ding gegen ihn, wieder und wieder, und er nimmt jeden Stoss hin, ohne auch nur zu blinzeln.
 
 «Lass mich los», fauche ich.
 
 Ich stemme mich gegen ihn. Nicht mit den Armen, die kommen nicht hoch. Mit dem anderen. Mit dem, was da drin ist, diesem … diesem Ding. Diesem *Wolf*.
 
-Zum ersten Mal habe ich das Wort in meinem Kopf, ohne es gleich wegzuschieben, und er ist genau da. Er knurrt. Er schnappt. Er wirft sich gegen die Wand aus Gewicht, die über mir liegt, und jedes Mal, wenn er dagegenkracht, kracht es in mir mit. Ich will raus. Ich will frei sein. Ich will etwas zerreissen, irgendetwas, irgendwen, ganz egal, wen.
+Zum ersten Mal habe ich das Wort in meinem Kopf, ohne es gleich wegzuschieben, und er ist genau da, vor meinem inneren Auge, so nah wie Magnus über mir. Er knurrt. Er schnappt. Er wirft sich gegen die Wand aus Gewicht, die über mir liegt, und jedes Mal, wenn er dagegenkracht, kracht es in mir mit. Ich will raus. Ich will frei sein. Ich will etwas zerreissen, irgendetwas, irgendwen, ganz egal, wen.
 
 Das Licht an meinen Händen flackert. Es wird heller, dann dunkler, dann wieder heller, wie eine Glühbirne kurz bevor sie durchbrennt.
 
@@ -1114,7 +1118,7 @@ Es sollte hart sein, kalt, alt. Aber es fühlt sich an wie warmes Wachs, und er 
 
 Es ist schwer. Viel schwerer, als es aussieht.
 
-Und das in mir drin ist auf einmal weit weg.
+Und das in mir drin, in meinem Kopf, ist auf einmal weit weg.
 
 Es ist nicht weg. Ich spüre es noch, es ist noch da. Aber es ist, als wäre zwischen ihm und mir eine dicke Wand hochgezogen worden, aus Stein, aus diesem Haus. Sein Knurren kommt gedämpft bei mir an, wie Wasser, das man durch eine Mauer rauschen hört, wie Meer hinter einem Fenster.
 
