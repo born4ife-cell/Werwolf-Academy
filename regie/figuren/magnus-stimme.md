@@ -44,6 +44,13 @@ Spielerlesbar. Angelegt 18.12.2026 nach Kap. 8, weil die Stimme zwischen den Sit
 - «Greift er dich draussen an, mach es schnell und kurz. Er soll aussehen, als wäre er selbst gestolpert und der schwache Neffe mit Glück davongekommen. Dann weg. Dann sagst du es mir. Wer draussen auf dem Boden liegt, ist nicht mein Neffe.» (Kap. 4)
 - «Benutz alles. Aber zeig es nicht. Wenn am Ende des Gangs geflüstert wird, dreh dich nicht um. Wenn drei Plätze weiter einer lügt und du riechst es, nichts im Gesicht. … Was du hörst, bringst du mir. Nicht für dich behalten.» (Kap. 4)
 
+**Gelungen in Kap. 8 (Auto, Neufassung vom 18.12.2026, vom Spieler gelobt)**
+- «Sag mir, William. Fällt dir etwas auf?» … «Seit wann?» … «Und was schaut sie sich an? Mich oder dich?»
+- «Sie misst, wann ich komme. Eine Woche lang, und sie kann ihre Uhr nach mir stellen. Morgen komme ich um zehn nach vier. Übermorgen um halb fünf. Soll sie sich ein neues Heft kaufen.»
+- «Richtig. Und den letzten Punkt sagst du mit einem Gesicht, als hätte ich dir Spinat aufgetischt.»
+- «Galli hat an diesem Haus drei Generationen unterrichtet. Von meinem Vater hat er geschrieben, er rechne wie ein Metzger. Von mir, ich sei zu faul für meinen Kopf. Du bist der Erste, der von ihm einen ganzen Satz Anerkennung bekommt. Bild dir nichts darauf ein. Freu dich im Stillen.»
+- «Ich hab nichts gegen die Lüge. Ich hab etwas gegen eine Lüge, die keinen Boden hat.» … «Dann hast du gut gelogen und ich hab einen schönen Abend gehabt.»
+
 **Lob, Wärme, Offenheit**
 - «In Ordnung ist zu wenig. Erstklassig. Er glaubt, er hat es selbst entschieden, in zehn Jahren auch noch.» (Kap. 6)
 - «Einer, der für dich die Hand hinhält, gibt es in diesem Haus nicht. Braucht es nicht. Ich bin da.» (Kap. 2)
