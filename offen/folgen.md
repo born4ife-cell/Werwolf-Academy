@@ -3,6 +3,7 @@
 Spielerlesbar. Angelegt 18.12.2026 (Spielerfestlegung): Jede Strafe oder Folge, die Magnus (oder eine andere Autorität) William androht oder «zählt», steht hier, mit Datum, Wortlaut (sinngemäss) und Stand. **Was hier offen steht, findet statt.** Die Spielleitung liest die Liste vor jeder Szene mit Magnus und am Ende jedes Spieltags; der `chronist` prüft sie am Kapitelende. Erledigtes wandert nach unten ins Archiv (mit Datum, wie es bezahlt wurde). Was William nicht weiss, steht nicht hier.
 
 ## Offen
+- **Fr 3.10., 07:13 (Kap. 10), Tor der Akademie:** Riccis Blatt in der Bibliothek liegen gelassen (Magnus hat es mitgebracht und mir am Tor durchs Fenster gegeben, zusammen mit dem Beweis für Galli): «Deins kostet. Heute Abend.» Womit, sagt er dann.
 - **So 28.9. (Kap. 2), Magnus:** Dass ich vor elf nicht im Zimmer geblieben bin (Balken, Bibliothek) und mich Kaspar erwischt hat: «gezählt». Wann und womit, sagt er. Seither nicht genannt.
 - **Do 2.10., 06:5x (Kap. 8), Magnus, Dusche:** Der eine Schleck im Oberschenkel (Ferox, vor der Erlaubnis): «Ist gezählt.» Wann, sagt er.
 
