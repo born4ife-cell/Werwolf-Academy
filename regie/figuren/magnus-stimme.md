@@ -83,3 +83,11 @@ Spielerlesbar. Angelegt 18.12.2026 nach Kap. 8, weil die Stimme zwischen den Sit
 - Flapsige Kalauer («Zoohandlung», «Heiratsantrag», «Ohren wie eine Katze»), erfundene Nebenfakten.
 - Lange Monologe, in denen William nur zuhört.
 - Erklärende, absichernde Sätze und Pädagogensprech (siehe Stammakte).
+
+## Gelungen in Kap. 9 (Neustart, Auto am Tor, vom Spieler gelobt 18.12.2026: «Genau so wünsch ich mir Dialogszenen»)
+Kurze Wechsel, Magnus prüft und dreht Williams Worte, William kontert knapp und trocken.
+- William: «… wann der Herr Alpha-Wolf hier vorfährt, um seinen verprügelten Neffen abzuholen.» – Magnus (echtes Lachen): «Der Herr Alpha-Wolf holt seinen verprügelten Neffen ab. Das würde ich gern im Protokoll des Rates lesen. Kein Wort falsch.»
+- «Gespürt, hast du gesagt. Hast du hochgeschaut?» – «Nein.» – «Gut.» … «Und wen schaut sie an? Mich oder dich?» – «Die Uhr.»
+- «Irgendwann braucht sie ein neues Heft.» – William: «Dann kauf ihr gleich einen Kalender.»
+- «Guter Winkel. Zwei Zentimeter höher, und er hätte dir das Ohr mitgenommen.»
+- «Und das Letzte sagst du mit einem Gesicht, als hätte ich dir Spinat aufgetischt. … Es ist nicht das, was du denkst.» – William: «Ich denke gar nichts. Ich esse meinen Spinat.»
