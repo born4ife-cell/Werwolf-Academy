@@ -1,6 +1,6 @@
 # Brief von Mama (aus dem Postfach in Sanmarco)
 
-Gelesen am Donnerstag, 25. September, im Wartesaal des Bahnhofs von Sanmarco. Ein Blatt, beidseitig, ihre Handschrift, blaue Tinte. Exakter Wortlaut:
+Gelesen am Donnerstag, 25. September, im Wartesaal des Bahnhofs von Sanmarco. Ein Blatt, beidseitig, ihre Handschrift, blaue Tinte. Exakter Wortlaut *(rückwirkend geändert, Spielerfestlegung 18.12.2026: Magnus wusste von William; so stand es immer im Brief)*:
 
 > William,
 >
@@ -8,7 +8,7 @@ Gelesen am Donnerstag, 25. September, im Wartesaal des Bahnhofs von Sanmarco. Ei
 >
 > Du weisst, was du tun sollst, wir haben es oft genug geübt. Jetzt ist es kein Spiel mehr.
 >
-> Geh nach Porto Scuro. Das Haus über der Stadt gehört Magnus Black. Er ist dein Vater. Er weiss nicht, dass es dich gibt. Ich habe es ihm nie gesagt, weil es euch beide umgebracht hätte. Er wird mich dafür hassen. Das darf er.
+> Geh nach Porto Scuro. Das Haus über der Stadt gehört Magnus Black. Er ist dein Vater. Er weiss, dass es dich gibt, von Anfang an. Wir haben es zusammen so entschieden, dass du bei mir aufwächst und er dort bleibt, weil es euch beide sonst umgebracht hätte. Er hat jedes Bild von dir, das ich ihm schicken konnte. Deinen Namen kennt er nicht, den habe ich nie aufgeschrieben. Sag ihn ihm selbst.
 >
 > Der Pullover ist von ihm. Wenn du seine Spur brauchst, mach den Beutel auf, und nur dann. Der Geruch hält nicht ewig.
 >

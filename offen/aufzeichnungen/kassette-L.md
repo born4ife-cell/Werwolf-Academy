@@ -1,6 +1,6 @@
 # Kassette «L.» (Bibliothek, unterstes Fach des Kassettenregals)
 
-Geöffnet von William, So 28.9., ca. 17:27–17:45. Flache Holzkassette, kein Schloss, Deckel klemmt leicht. Inhalt, so wie William ihn gesehen hat. Wortlaut der Stellen, die er gelesen hat, exakt.
+Geöffnet von William, So 28.9., ca. 17:27–17:45. Flache Holzkassette, kein Schloss, Deckel klemmt leicht. Inhalt, so wie William ihn gesehen hat. *(Letzte Notizbuchseite rückwirkend angepasst, Spielerfestlegung 18.12.2026.)* Wortlaut der Stellen, die er gelesen hat, exakt.
 
 **1. Eine gefaltete Landkarte des Kontinents**, abgegriffen, an den Knicken fast durchgerissen. Mit Bleistift sind Dutzende Städte eingekreist, die meisten davon durchgestrichen, manche zweimal. Neben vielen Kreisen kleine Zahlen (Jahre? Monate?). Im Norden, um ein grosses, schraffiertes Gebiet herum, besonders viele Kreise, dicht an dicht, und an dessen Rand in der steilen Schrift: «nicht weiter».
 
@@ -16,8 +16,8 @@ Darunter, in der steilen Schrift, mit Bleistift: «Warum nicht?» Und zweimal un
 
 **3. Ein schmales Notizbuch**, in schwarzes Leder gebunden, die steile Handschrift, Einträge mit Monat, ohne Jahr, über viele Seiten, kurz, oft nur ein Wort oder ein Ort. William hat die letzte beschriebene Seite gelesen:
 
-> Erntemonat. Nordküste. Nichts.
-> Weinmonat. Bescheid aus dem Archiv des Rates. L. tot, vor fünfzehn Jahren. Fieber. Kind (Junge) ebenso. Abschrift aus dem Totenregister der Morvan, mit Siegel. Ihr Haar. Ihre Spange.
+> Erntemonat. Nordküste. Nichts. Seit dem Frühling kein Brief.
+> Weinmonat. Bescheid aus dem Archiv des Rates. L. tot, im Sommer. Feuer. Kind (Junge) ebenso. Abschrift aus dem Totenregister der Morvan, mit Siegel. Ihr Haar. Ihre Spange.
 > Ihr Geruch.
 > Suche eingestellt.
 
