@@ -35,6 +35,15 @@ Spielerlesbar. Angelegt 18.12.2026 (Spielerfestlegung). Gilt für jeden Chat, de
 - **Heilung und sichtbare Spuren** (Spielerfestlegung 18.12.2026): Wölfe heilen schnell. Eine Ohrfeige vom Abend ist am nächsten Morgen weg (Kap. 1, Magnus selbst). Bleiben Spuren in einem späteren Kapitel tagelang sichtbar, muss es dafür einen Grund im Text geben (er schlägt regelmässig nach, oder die Verletzung war schwerer). Beim Umschreiben jedes Kapitels prüfen.
 - **Rückwirkende Änderungen** aus `roman/aenderungen.md` werden eingearbeitet, als hätte es nie etwas anderes gegeben. Änderungen **im Spiel** (eine Regel wird später ersetzt, eine Wunde heilt, ein Gegenstand wandert) werden **nicht** vorweggenommen.
 
+## 4a. Auswahl und Verdichtung (Spielerfestlegung 18.12.2026, wird erprobt)
+
+- **Richtwert:** etwa 10'000 bis 12'000 Wörter pro Kapitel (Kap. 1 hat ca. 17'000 und bleibt so). Zuerst an einem Kapitel testen, dann festlegen.
+- **Nicht alles, was beim Spielen Spass gemacht hat, braucht der Roman.** Leitfrage für jede Szene: Ist sie massgeblich, bewegt sie William, Magnus oder die Geschichte weiter?
+- **Strafen zwischen Vater und Sohn:** Kap. 1 hat gezeigt, wie das läuft. Spätere Prügelszenen nicht jedes Mal ausspielen: Wiederholungen raffen (ein Satz, eine Folge), ausgespielt werden nur die Strafen, an denen sich etwas entscheidet. Beispiele, die massgeblich sind: Kap. 11, William zu Magnus: Er soll ruhig mit dem Stock kommen, lieber gewinne er den Kampf ehrenhaft und werde vor allen gezüchtigt, als feige zu verlieren. Die Strafzeremonie bei Neumond und andere Momente, in denen es um grosse Themen geht (Rang, Rudelrecht, Ehre, Gehorsam).
+- **Kaspar:** Die Szenen mit Kaspar sind sehr wichtig (Williams Weg aus der Ohnmacht) und bleiben voll erhalten.
+- **Offen, noch zu entscheiden (Raffael):** Der William im Buch könnte früher einlenken, mitspielen und sich an Magnus wenden als im Spiel. Erst ausprobieren, dann festlegen; bis dahin bleibt Williams Haltung wie gespielt.
+- **Wie gekürzt wird, steht in der Rückmeldung** (Abschnitt 7): welche Szenen gerafft oder weggelassen wurden.
+
 ## 5. Magnus
 
 - **Messlatte ist Kapitel 10** (Spielerfestlegung 18.12.2026; `regie/figuren/magnus-stimme.md`, oben und in den Abschnitten «Gelungen in Kap. …»). Stimme, Wortwahl, Witz, Kälte, Bewegungen, Blicke, Pausen, Rhythmus, wie er kippt: so wie dort.
