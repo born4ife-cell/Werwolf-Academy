@@ -95,6 +95,7 @@ Deutsch, nur was William weiss. Stand: Donnerstag, 2. Oktober, 20:58 (Ende Kapit
 - *(Mi 1.10., Abend)* Mir ist ein Gespräch mit Mama wieder eingefallen (Madrid, auf dem Flachdach): Machtkämpfe nur anfangen, wenn ich sicher bin, dass ich sie beenden kann; Hochmut kommt vor dem Fall, das kann ich mir nicht leisten; «für dich ist in keiner Möglichkeit ein einfacheres Leben vorbereitet, du wirst immer den härtesten Weg gehen müssen». Damals hab ich nicht verstanden, was sie meint.
 
 ## Was ich glaube oder vermute (darf falsch sein)
+- **Fr 3.10., 16:39 (Kap. 11):** Ich glaube, ich könnte das Armband lösen, wenn ich es wirklich will, mit einem einzigen Wollen. Es hat keine Macht mehr über mich. Was heute im Arbeitszimmer aus mir kam (Augen, Zähne, Hände, Luft), war nicht Ferox und nicht die Magie der Blacks, sondern ich. Probiert habe ich es nicht.
 - *(Mi 1.10., ca. 04:35, am Fenster)* Mama wollte mit mir hierher, zu Magnus, weil mein Wolf am Vollmond (21.9.) aufgewacht ist. «Geh zum Bahnhof» hiess: nach Süden, hierher. Ich bin stattdessen nach Hause («ich komm jetzt»).
 - Es ist meine Schuld, dass sie Mama gefunden haben.
 - Magnus wird mich entweder rauswerfen, umbringen oder irgendwas dazwischen. *(Stand 19:27: Er hat mich bisher bestraft, aber nicht rausgeworfen, und er antwortet auf meine Fragen.)*
