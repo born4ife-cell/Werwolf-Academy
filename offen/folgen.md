@@ -7,6 +7,7 @@ Spielerlesbar. Angelegt 18.12.2026 (Spielerfestlegung): Jede Strafe oder Folge, 
 - **Do 2.10., 06:5x (Kap. 8), Magnus, Dusche:** Der eine Schleck im Oberschenkel (Ferox, vor der Erlaubnis): «Ist gezählt.» Wann, sagt er.
 
 ## Bedingungen (gelten, solange nichts anderes gesagt ist; treten ein, sobald es passiert)
+- **Do 2.10., 16:23 (Kap. 9), Auto, Magnus:** Nach jeder Lektion schaue ich aufs Handy, jedes Mal. Hat er geschrieben, antworte ich vor der nächsten Glocke, ein Wort reicht («Gelesen»). Ist seine Nachricht nach einer Stunde ungelesen, ruft er in der Akademie an, holt mich aus dem Unterricht und liest sie mir im Gang vor; am Abend bezahle ich noch einmal (womit, sagt er dann).
 - **Mi 1.10., 19:03:** Ändere ich etwas, das Marta oder Magnus angeordnet haben (Tape u. Ä.), ohne vorher zu fragen: «Nächstes Mal zählt es.»
 - **Mi 1.10., 04:52:** «Wenn ich nicht geboren wäre» / «Ich bin schuld», nie wieder, im Mund und im Kopf. Was beim Brechen passiert, hat Magnus nicht gesagt.
 - **So 28.9. ff.:** Hand gegen Magnus heben, nie, auch allein nicht. Mimik ohne seine Erlaubnis: die Peitsche, bis ich wund bin (Stammakte).
@@ -20,5 +21,6 @@ Spielerlesbar. Angelegt 18.12.2026 (Spielerfestlegung): Jede Strafe oder Folge, 
 - **Mi 1.10., 16:29:** Mache ich etwas anders, als er gesagt hat, sage ich es vorher, nicht nachher.
 
 ## Archiv (erledigt)
+- *(Kap. 9, Do 2.10., 16:23)* SMS von 09:19 sieben Stunden nicht gelesen: im Auto vorlesen müssen, eine Ohrfeige rechts. Nicht heilen bis Fr früh.
 - *(Kap. 6, Di 30.9.)* Verliere ich gegen Danilo, achtzehn neu vor allen: nicht eingetreten, ich habe gewonnen.
 - *(Kap. 6, Di 30.9., Abendessen)* Verstösse gegen die Benimmregeln am Tisch (elf Regeln; «Hose runter, achtzehn mit dem Stock auf die alten Striemen, auch am Tisch, zusätzlich zu den sechs»): nicht fällig geworden, keine Regel gebrochen.

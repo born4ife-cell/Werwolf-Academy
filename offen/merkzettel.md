@@ -44,6 +44,7 @@ Was ich auf keinen Fall vergessen will. Nur, was ich selbst weiss. Erledigtes wi
 - **Dass ich die Familie, Danilo und die Kuppel in der Akademie nicht erwähne:** In der Akademie bin ich der Neffe; mit Danilo keine Blicke und kein Gespräch.
 
 ## Versprechen und Abmachungen
+- **Do 2.10., 16:23 (Kap. 9, Magnus, Auto):** Nach jeder Lektion aufs Handy schauen. Schreibt er, vor der nächsten Glocke antworten, ein Wort reicht. Nach einer Stunde ungelesen: Anruf in der Akademie, er liest es mir im Gang vor, abends zahle ich noch mal. Ohrfeige rechts von 16:23: nicht heilen bis Fr früh. Handy heute Abend laden.
 - **Do 2.10., 07:10 (Kap. 8, Magnus, Auto und Tor):** Von heute früh sage ich keinem etwas (Schub, Bad, Mama; nicht Kaspar, Danilo, Riley). Kommt Lorenzo am Mittag wieder: lassen. Magnus durchs Fenster am Tor: «Der Neffe hinkt.» (Ich hinke danach nicht, nie; Magnus hat bis 16:17 nichts dazu gesagt.)
 - **Do 2.10., 09:19 (Kap. 8), SMS von Magnus: «Gelesen. Morgen Kreis. Regeln wie besprochen.»** Gemeint sind die Arena-Regeln (Di 30.9., 05:32): kein Wolf, kein Licht, nichts brechen, normal heilen, schwach aussehen, nicht verlieren. Treffer in der Arena heilen normal; die Heil-Erlaubnis von Do 06:50 gilt nur für Kaspars Schläge.
 - **Offene Frage (Do 2.10., 04:00):** Punkte am Sandsack nur mit Bandagen und nur antippen: Magnus hat die Bandagen gesehen und «gut» gesagt, mehr nicht. Ob das erlaubt ist (Mi 16:34: nie ohne Bandagen und Handschuhe schlagen), ist nicht geklärt.
