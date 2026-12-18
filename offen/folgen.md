@@ -3,12 +3,11 @@
 Spielerlesbar. Angelegt 18.12.2026 (Spielerfestlegung): Jede Strafe oder Folge, die Magnus (oder eine andere Autorität) William androht oder «zählt», steht hier, mit Datum, Wortlaut (sinngemäss) und Stand. **Was hier offen steht, findet statt.** Die Spielleitung liest die Liste vor jeder Szene mit Magnus und am Ende jedes Spieltags; der `chronist` prüft sie am Kapitelende. Erledigtes wandert nach unten ins Archiv (mit Datum, wie es bezahlt wurde). Was William nicht weiss, steht nicht hier.
 
 ## Offen
-- **Do 2.10., 16:47 (Kap. 9), Hof, Auto:** Ich habe am Türgriff gezogen: «auch abgerechnet, heute Abend, nicht jetzt».
-- **Do 2.10., 16:30 (Kap. 9), Magnus, Auto am Strassenrand:** Ricci und Marchesi (beide: im Kopf woanders): heute Abend, 18:45, Arbeitszimmer, vor dem Essen, Gürtel, je sechs auf die Handfläche, links für Ricci, rechts für Marchesi.
 - **So 28.9. (Kap. 2), Magnus:** Dass ich vor elf nicht im Zimmer geblieben bin (Balken, Bibliothek) und mich Kaspar erwischt hat: «gezählt». Wann und womit, sagt er. Seither nicht genannt.
 - **Do 2.10., 06:5x (Kap. 8), Magnus, Dusche:** Der eine Schleck im Oberschenkel (Ferox, vor der Erlaubnis): «Ist gezählt.» Wann, sagt er.
 
 ## Bedingungen (gelten, solange nichts anderes gesagt ist; treten ein, sobald es passiert)
+- **Do 2.10., 18:48 (Kap. 9), Arbeitszimmer (für den Türgriff im Auto):** Im Auto sitze ich ab jetzt hinten rechts, mit Kindersicherung, bis er es aufhebt. Gilt auch, wenn Dario fährt.
 - **Do 2.10., 16:57 (Kap. 9), Magnus, Freitreppe (Zusage):** Lege ich Kaspar sieben Morgen hintereinander hin (im Licht, unter dem Armband, bei «Stopp» stopp), kommt danach um sechs nicht mehr Kaspar; wer dann kommt, sagt er dann. Heute früh (Do 2.10.) war der erste. Lege ich mich an einem Morgen hin, fängt es bei eins an. Kaspar erfährt nichts davon.
 - **Do 2.10., 16:52 (Kap. 9), Magnus, Freitreppe:** Benutzt jemand die Stimme gegen mich: noch in derselben Stunde einmal klingeln, auch aus dem Unterricht, vom Klo, vom Gang. Draussen beim nächsten Mal sofort senken, ohne Atemzug Widerstand, nicht nicken.
 - **Do 2.10., 16:49 (Kap. 9), Magnus, Hof:** Rufe ich ihn (wie angedroht) jede Stunde an, nimmt er ab; aber dann muss ich jedes Mal etwas bringen, das er noch nicht weiss. «Ein leerer Anruf wird teuer.»
@@ -29,6 +28,7 @@ Spielerlesbar. Angelegt 18.12.2026 (Spielerfestlegung): Jede Strafe oder Folge, 
 - **Mi 1.10., 16:29:** Mache ich etwas anders, als er gesagt hat, sage ich es vorher, nicht nachher.
 
 ## Archiv (erledigt)
+- *(Kap. 9, Do 2.10., 18:47)* Ricci und Marchesi: je sechs mit dem Gürtel, links (auf die offenen Striemen) und rechts, Arbeitszimmer, seine Hand unter meiner.
 - *(Kap. 9, Do 2.10., 16:53)* «Ab jetzt zähle ich» (16:50): ich habe sofort alles erzählt, «dann kostet es nichts».
 - *(Kap. 9, Do 2.10., 16:47)* Armband 07:38 (Danilos Kopf), erst 16:44 gebracht: neun Stunden plus eins fürs «Armbändchen» = zehn mit dem kurz gewickelten Gürtel auf die Fingerrücken der rechten Hand, im Auto im Hof, selbst gezählt.
 - *(Kap. 9, Do 2.10., 16:35)* «Du spinnst» / «Lass meine Hände in Ruhe»: sechs mit dem Gürtel auf die rechte Handfläche, im Auto.

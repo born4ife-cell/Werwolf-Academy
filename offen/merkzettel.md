@@ -44,6 +44,7 @@ Was ich auf keinen Fall vergessen will. Nur, was ich selbst weiss. Erledigtes wi
 - **Dass ich die Familie, Danilo und die Kuppel in der Akademie nicht erwähne:** In der Akademie bin ich der Neffe; mit Danilo keine Blicke und kein Gespräch.
 
 ## Versprechen und Abmachungen
+- **Do 2.10., 18:48 (Kap. 9, Magnus):** Im Auto ab jetzt hinten rechts, Kindersicherung, bis er es aufhebt (auch bei Dario). Ricci-Blatt: Fehler auf Seite 2 selbst finden, nach dem Essen alles neu auf ein frisches Blatt.
 - **Do 2.10., 16:57 (Kap. 9, Magnus):** Kaspar sieben Morgen am Stück hinlegen (Licht, Armband, Stopp ist Stopp), dann kommt er nicht mehr. Stand: 1 von 7 (Do). Einmal verloren: zurück auf null. Kaspar weiss es nicht. «Wert bin ich es schon, seit der Küche. Was fehlt, ist seine Vorbereitung, nicht ich.»
 - **Do 2.10., 16:52 (Kap. 9, Magnus):** Stimme gegen mich: in derselben Stunde einmal klingeln. Draussen sofort senken, nicht nicken (Stolz nur vor ihm). Der mit den Ohren heisst Ettore, jüngster der Fantis: nichts tun. Mira (Fenster, Nase): nichts tun, Magnus übernimmt. Heute Abend: Gino und «schwach aussehen» für den Kreis morgen.
 - **Do 2.10., 16:45 (Kap. 9, Magnus, Hof):** Danilos Kopf: keinem ein Wort (nicht Kaspar, Riley, Danilo). In der Akademie den Kindern der Hausoberhäupter nicht in die Augen schauen (Danilo, Tiberio, Gino, Viola); passiert es doch: vor der Tür stehen bleiben, nicht aufmachen. Heute 21:00 an der Tür: dazu üben, nicht reinzugehen. Danilo hat nach Magnus' Urteil nichts gemerkt.
