@@ -38,6 +38,7 @@ Deutsch, nur was William weiss. Stand: Donnerstag, 2. Oktober, 16:17 (Ende Kapit
 - Karte und Konto: `offen/aufzeichnungen/konto.md`.
 
 ## Was ich weiss
+- **Do 2.10., 20:26 (Kap. 9, Magnus):** Jemand hat einmal mein Blut aus der Arena mitgenommen; für wen, weiss auch Magnus noch nicht. Diese Person will wissen, was ich bin. Tiberios Vater sitzt im Rat; gewinne ich morgen sauber vor dreissig Leuten, reicht ein Brief mit zwei Zeilen: «Der schwache Neffe der Blacks ist nicht schwach.» Magnus: «Ich lüge dich nicht an. Ich verspreche nichts. Manches sage ich noch nicht.»
 - **Meine Tarngeschichte Castelnero (Magnus, Do 2.10., 20:13, auswendig lernen):** Mama hiess dort Nora Rinaldi. Haus: das letzte am oberen Weg, über der Kirche, mit dem Feigenbaum vor der Tür, heute leer. Grossmutter: Ada Rinaldi, gestorben vor vier Jahren. Mama ist mit siebzehn weggegangen, vor sechzehn Jahren, im Herbst, und mit mir zurückgekommen, als ich klein war; dann wieder weg. Der alte Mann, der das Dorf führt, bekommt von Magnus einen Brief (Kaspar bringt ihn Fr früh).
 - **Do 2.10., 16:52 (Kap. 9, Magnus):** Der Fünftklässler mit den grossen Ohren (Blacks, bei Lorenzo) heisst Ettore, der Jüngste der Familie Fanti. Tiberio Valerius hat heute die Stimme gegen mich benutzt; Magnus rechnet damit, dass Tiberio es seinem Vater erzählt.
 ### Über meine Familie
