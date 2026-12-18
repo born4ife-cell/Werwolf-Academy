@@ -5,7 +5,6 @@ Spielerlesbar. Angelegt 18.12.2026 (Spielerfestlegung): Jede Strafe oder Folge, 
 ## Offen
 - **Do 2.10., 16:30 (Kap. 9), Magnus, Auto am Strassenrand:** Ricci und Marchesi (beide: im Kopf woanders): heute Abend, 18:45, Arbeitszimmer, vor dem Essen, Gürtel, je sechs auf die Handfläche, links für Ricci, rechts für Marchesi.
 - **Do 2.10., 16:32 (Kap. 9), Magnus, Auto:** Ich habe am Türgriff gezogen, um abzuhauen: «Das wird später abgerechnet, nicht jetzt.» Wann und womit, sagt er.
-- **Do 2.10., 16:32 (Kap. 9), Magnus, Auto:** «Spinnst du» und «Lass meine Hände in Ruhe»: sechs zusätzlich auf die rechte Handfläche, nach Lenz, jetzt im Auto.
 - **So 28.9. (Kap. 2), Magnus:** Dass ich vor elf nicht im Zimmer geblieben bin (Balken, Bibliothek) und mich Kaspar erwischt hat: «gezählt». Wann und womit, sagt er. Seither nicht genannt.
 - **Do 2.10., 06:5x (Kap. 8), Magnus, Dusche:** Der eine Schleck im Oberschenkel (Ferox, vor der Erlaubnis): «Ist gezählt.» Wann, sagt er.
 
@@ -24,6 +23,7 @@ Spielerlesbar. Angelegt 18.12.2026 (Spielerfestlegung): Jede Strafe oder Folge, 
 - **Mi 1.10., 16:29:** Mache ich etwas anders, als er gesagt hat, sage ich es vorher, nicht nachher.
 
 ## Archiv (erledigt)
+- *(Kap. 9, Do 2.10., 16:35)* «Du spinnst» / «Lass meine Hände in Ruhe»: sechs mit dem Gürtel auf die rechte Handfläche, im Auto.
 - *(Kap. 9, Do 2.10., 16:34)* Lenz: zwölf mit dem Gürtel auf die linke Handfläche (sechs, verdoppelt, weil er die Hand hinlegen musste), im Auto, ich habe stillgehalten und laut gezählt.
 - *(Kap. 9, Do 2.10., 16:23)* SMS von 09:19 sieben Stunden nicht gelesen: im Auto vorlesen müssen, eine Ohrfeige rechts. Nicht heilen bis Fr früh.
 - *(Kap. 6, Di 30.9.)* Verliere ich gegen Danilo, achtzehn neu vor allen: nicht eingetreten, ich habe gewonnen.
