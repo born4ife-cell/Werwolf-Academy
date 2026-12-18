@@ -147,8 +147,11 @@ Spielzeit ohne Jahreszahl. Herbstsemester der Akademie Monteluna (läuft schon s
 ## 5. Prüfungen
 
 ## 6. Noten
+- **Sprache und Literatur (Strand), Seite «Der Leuchtturmwärter»:** 84 %, Rang 4 von 31 (zurück Fr 3.10., 11:04). Kommentar: Deutung trägt, letzter Absatz eigener Gedanke («notiert»), aber kein einziger Beleg; mit Zitaten über neunzig. Meine Schätzung war 85 %.
 
 ## 7. Lernjournal (wortgenau)
+- **Fr 3.10., 11:55, Wolfskunde: Kontrolle, Dottore Marchesi:** Übung: den Wolf unten halten, während der Nachbar ihn reizt (Geruch von Blut auf einem Tuch, dann Knurren am Ohr). Black hat gehalten, die ganze Zeit, ohne Licht in den Augen und ohne den Kiefer zu zeigen. Valerius als sein Reizender hat sich Mühe gegeben, mehr als nötig. «Wer reizt, verrät, was ihn selbst reizt.» Darauf achten wir nächste Woche.
+- **Fr 3.10., 11:05, Sprache und Literatur, Frau Dr. Strand:** Kapitel zwölf. William hat die erste Seite vorgelesen, ruhig, mit richtigen Pausen, auch an der Stelle mit dem Brief, an der die meisten stolpern. Danach hat er sich nicht mehr gemeldet, auf Nachfrage aber genau geantwortet. Die Seite zum «Leuchtturmwärter» ist zurück: 84 %. Eine kluge Deutung ohne einen einzigen Beleg. Das Denken ist da, das Handwerk kommt noch.
 - **Fr 3.10., 10:15, Mathematik, Professor Galli:** Die Summe der Würfel, allgemein bewiesen: eine Seite, ohne Bild, ohne Naht. Auf die Frage, wo das Bild geblieben ist, hat er mir meinen eigenen Satz vom Montag zurückgegeben. Verdient. Nebenbei den Druckfehler in Aufgabe siebzehn gefunden, der seit dreiundzwanzig Jahren im Buch steht. Das Blatt aus dem achten Jahrgang hat er heute bekommen, nicht erst nächste Woche.
 - **Fr 3.10., 09:15, Kampftraining, Meister Grey:** Kreis gegen Ferro. Den ersten Treffer genommen, den zweiten nicht. Ferro ist über sein eigenes Knie gefallen, zum dritten Mal in fünf Tagen. Danach Pratzen mit Viola, sauber. Glück, nennt man das.
 - **Do 2.10., 16:15, Wahlfach: Etikette und Rang zwischen den Rudeln, Dottore Marchesi:** Übung: der Blick zwischen Häusern. Black hat gegen Valerius nachgegeben und es nach dem Buch richtig begründet: Der Sohn eines Alphas geht dem Neffen vor. Wie er nachgegeben hat, steht in keinem Buch. Darauf kommen wir zurück.
