@@ -159,3 +159,5 @@ Spielzeit ohne Jahreszahl. Herbstsemester der Akademie Monteluna (läuft schon s
 - **Mo 29.9., 11:55, Wolfskunde, Dottore Marchesi:** Ein aufmerksamer Neuling. Auf meine Frage, warum der Jüngere vor dem Älteren den Blick senkt, antwortete er mit dem Buch und nicht mit einer eigenen Meinung, was in seinem Alter klug ist. Willkommen im Haus.
 - **Mo 29.9., 13:45, Menschenwelt und Macht, Frau Lenz:** Fallstudie Fischereigenossenschaft. Black hat die ganze Stunde geschwiegen und dann in einem Satz den einzigen Plan geliefert, bei dem niemand merkt, dass es eine Übernahme war. Ich will mehr davon hören, und zwar früher.
 - **Mo 29.9., 14:35, Geschichte, Herr Nieri:** Die Pax Lunaris und die Grenzziehung im Norden. Aufmerksam, hat mitgeschrieben. Hat mich auf einen Fehler im Datum an der Tafel hingewiesen, höflich. Das Datum stimmte tatsächlich nicht.
+
+- **So 5.10., morgens, vor der Halle (Kap. 10, Magnus):** Neumond. Magnus nimmt mir die gefährlichen Teile der Erinnerung von heute früh aus dem Kopf.
