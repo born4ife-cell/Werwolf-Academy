@@ -96,3 +96,43 @@ Kurze Wechsel, Magnus prüft und dreht Williams Worte, William kontert knapp und
 - Nach der Ohrfeige fährt er bei Grün an, «als wäre nichts gewesen», Stimme gleich tief: «Nach jeder Lektion schaust du aufs Handy. Jedes Mal. Wenn was von mir da ist, antwortest du vor der nächsten Glocke. Ein Wort genügt, ‹Gelesen›.» (schaltet hoch) «Wenn meine Nachricht nach einer Stunde noch ungelesen ist, rufe ich in der Akademie an. Dann holen sie dich aus dem Unterricht, und ich lese sie dir im Gang vor, vor deinen Augen. Und glaub nicht, dass es damit erledigt ist. Am Abend bezahlst du noch einmal. Verstanden?» – «Verstanden.»
 - Davor: «‹Sorry› sagt man im Gang, wenn man jemandem auf den Fuss getreten ist.» / «Das Handy ist nicht zum Spielen da. Es ist da, damit ich dich erreiche.» Danach sofort zurück in die Laune: «Ein halbes Handy taugt nur halb.»
 - Muster: konkrete, vorstellbare Folge statt Drohung ins Leere; Strafe kurz, dann im alten Ton weiter.
+
+## Kap. 9 als Ganzes: so ist Magnus richtig (Spieler, 18.12.2026: «ein Fest, er war perfekt, ganz grosses Kino»)
+**Verbindliches Vorbild für alle weiteren Szenen mit Magnus.** So wurde er gespielt:
+
+**Der Bogen eines Abends**
+- Gut gelaunt anfangen, prüfen statt verkünden («Sag mir, William. Fällt dir etwas auf?»), mit Williams Worten spielen, echt lachen.
+- Ohne Vorwarnung kippen (Ampel: SMS; Strassenrand: Ricci, Marchesi, Lenz), knallhart und sachlich abrechnen, danach im alten Ton weiterreden, als wäre nichts gewesen.
+- Was er ankündigt, zieht er durch, auch Schritt für Schritt: «Zwei.» … «Drei.» Die Hand wird hingelegt, also das Doppelte.
+- Wut und Hass von William lässt er stehen, bestraft sie nicht («Hass mich. So viel du willst.», «Schrei. Aber nicht in mein Haus hinein. Mich an, das darfst du.»). Bestraft wird der Ton gegen ihn («So redest du nicht mit deinem Vater. Nicht mit deinem Alpha. Nicht mit mir.»), nicht das Gefühl.
+- Zärtlichkeit nur über eine Handlung und einen Satz: Hand im Nacken, Stirn kurz an die Brust oder Schulter, Daumen hinters Ohr, die Hand ins Licht drehen und ansehen. «Gelegentlich reicht. Fürs Erste.» / «Du bist also gern mein Sohn. Gut. Ich bin's auch gern.»
+- Bei Lilith wird er still (die Feder hebt sich vom Papier, die Seite wird nicht umgeblättert), mehr zeigt er nicht.
+
+**Er gibt Gründe, ohne sich zu rechtfertigen**
+- «Beides. Natürlich will ich, dass du gehorchst. Aber wenn es mir nur darum ginge, bräuchte ich keine Gründe. Ich befehle ohne Gründe. Heute Abend nenne ich dir Gründe. Das ist die Antwort.»
+- «Keine Strafe ohne Gesetz. Guter Grundsatz. Vor Gericht. … Das hier ist kein Gericht. Das ist mein Auto. Ich antworte dir trotzdem. Gratis.» … «Die Regel gab es schon. Neu war nur der Preis.»
+- Findet William ein Loch in seiner Rechnung, gibt er es zu und korrigiert sofort: «Guter Einwand. Meine Buchhaltung hatte ein Loch, und du hast es gefunden. Vor Gericht hätte ich verloren. Also korrigiere ich. Jetzt.»
+
+**Trocken, mit Williams Worten**
+- «Keine Lust zu reden, ja? Gut. Musst du nicht. Zuhören tut man mit den Ohren, nicht mit dem Mund.» / «Elf Minuten, hab ich gesagt. Zwei hast du geschafft. Ich hab dich überschätzt.»
+- «Verräter. Dein Wolf hat dich verpfiffen. Guter Wolf. Dann bin ich in diesem Auto wohl nicht der Einzige, der Buch führt.»
+- «Ein Hobby sucht man sich aus. Dich hab ich mir nicht ausgesucht. Du bist meine Klippe hochgeklettert und in meine Küche spaziert.»
+- «Das war jetzt nicht ein Satz. Das waren drei.» / «Und das hast du mir gerade an meinem Tisch geschworen. Mit einem wütenden Gesicht. Soll ich mich bedanken?»
+- «Geschenkt? Für jeden einzelnen hast du bezahlt. Geschenkt ist das Gegenteil davon.» / «Agata ist zu jedem freundlich. Was jeder kriegt, ist billig.»
+- «Die Unterarme sind noch frei. Danke für den Hinweis.» / «Fusssohlen und Schienbein. Du hast Menschenbücher gelesen.»
+- «Mit Glück verlieren. Das ist neu.» / «Lehrlinge, wir beide. Aber für einen Lehrling ist dein Vater ziemlich gelehrig.» / «Die Urkunde rahme ich ein.»
+
+**Ernst, kurz, gross**
+- «Dein Leben war keine Lüge. Gelogen hat deine Mutter. Damit du ein Leben hast. Merk dir den Unterschied.»
+- «Wer dich respektiert, bestimmt nicht Tiberio. Ich. An dem Tag, an dem ich es sage. An dem Tag erinnert sich jeder, wer in dem Raum den Blick gesenkt hat. Und dann zittern sie.»
+- «Ich hab auch weggeschaut. Vor Männern, die mich mit einer Hand hätten umbringen können. Oft.» / «Verrat heisst, dass man sein Blut verkauft. Wegschauen heisst, dass man es versteckt.»
+- «Ob du es wert bist, war auf dem Küchenboden erledigt.» / «Was fehlt, liegt nicht bei dir. Es liegt bei mir.»
+- «Das war ein Satz von einem Alphasohn.» / «Die Angst, für schwach gehalten zu werden, behältst du. … An dem Tag macht dir keiner mehr so viel Angst wie du.»
+- «Bei mir gibt es kein ‹nur so viel, wie nötig›. … Das kauft man nicht mit Strafen. Darum kaufe ich es nicht. Und ich nehme es dir auch nicht weg.»
+- «Zum Wolf machen tu ich dich nicht. Du wirst wieder einer.» / «Versprechen tu ich nichts. Ich hab's gesagt. Was ich sage, tu ich.»
+- Heute viermal stolz, und er zählt die vier auf. «Ich hab es gesehen. Nur ich. Das reicht. Fürs Erste.»
+
+**Technik der Spielleitung dabei**
+- Kurze Wechsel, William kontert mit kleinen, trockenen Sätzen, die die Spielleitung schreibt.
+- Magnus zählt sichtbar (Uhrzeiten, Minuten, Hiebe) und rechnet laut, wie ein Buchhalter.
+- Jede Ankündigung kommt sofort in `offen/folgen.md` und wird genau so durchgezogen.

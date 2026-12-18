@@ -1,9 +1,9 @@
 {
   "_hinweis": "Datenfelder: CLAUDE.md 6b und regie/oberflaechen.md. Die Jahreszahl in Datumsfeldern ist nur technisch (Wochentage); angezeigt wird sie nie.",
   "jetzt": {
-    "datum": "2025-09-30",
-    "uhrzeit": "13:33",
-    "wochentag": "Dienstag",
+    "datum": "2025-10-02",
+    "uhrzeit": "20:58",
+    "wochentag": "Donnerstag",
     "akku": 100
   },
   "kontakte": [
@@ -261,6 +261,48 @@
       "bis": "",
       "titel": "Wunde: drei Tage (bis Fr 3.10.), nicht nass machen",
       "wer": "kyle"
+    },
+    {
+      "datum": "2025-10-03",
+      "von": "05:53",
+      "bis": "",
+      "titel": "Lichtkreis auf dem Trainingsplatz (vor Kaspar)",
+      "wer": "kyle"
+    },
+    {
+      "datum": "2025-10-03",
+      "von": "06:00",
+      "bis": "",
+      "titel": "Kaspar",
+      "wer": "kyle"
+    },
+    {
+      "datum": "2025-10-03",
+      "von": "07:45",
+      "bis": "",
+      "titel": "Arena: Kreis (Grey)",
+      "wer": "kyle"
+    },
+    {
+      "datum": "2025-10-03",
+      "von": "13:50",
+      "bis": "",
+      "titel": "Ricci-Blatt abgeben",
+      "wer": "kyle"
+    },
+    {
+      "datum": "2025-10-03",
+      "von": "16:10",
+      "bis": "",
+      "titel": "Abholung (hinten rechts)",
+      "wer": "kyle"
+    },
+    {
+      "datum": "2025-10-04",
+      "von": "nachmittags",
+      "bis": "",
+      "titel": "Training mit Magnus (falls Kreis wie besprochen)",
+      "wer": "kyle"
     }
   ],
   "hausaufgaben": [
@@ -293,16 +335,16 @@
       "aufgabe": "Die Summe der ersten n Kubikzahlen allgemein für n beweisen, ohne Zeichnung, nur der Beweis, eine Seite. Erst Magnus zeigen, dann Galli.",
       "faellig": "",
       "lehrkraft": "Professor Galli",
-      "erledigt": false,
-      "stand": "Noch nicht begonnen."
+      "erledigt": true,
+      "stand": "Fertig Do 2.10., 18:37, eine Seite, Induktion. Magnus hat es um 18:45 gelesen. Geht an Galli."
     },
     {
       "fach": "Naturwissenschaften",
       "aufgabe": "Verpasste Stunde vom Dienstag (30.9.) nachholen: Blatt aus dem Rucksack.",
-      "faellig": "2025-10-03 09:30",
+      "faellig": "2025-10-03 13:50",
       "lehrkraft": "Frau Dr. Ricci",
-      "erledigt": false,
-      "stand": "Noch nicht begonnen."
+      "erledigt": true,
+      "stand": "Fertig Do 2.10., 18:22; Fehler in Aufgabe 5 (Einheiten) selbst gefunden, um 19:57 alles neu geschrieben. Abgabe Fr 3.10., 13:50."
     }
   ],
   "lernjournal": [
