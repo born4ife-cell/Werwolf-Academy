@@ -2,6 +2,18 @@
 
 Angelegt: 15.12.2026. Spielerlesbar. Nichts aus `geheim/`. Raffael spielt William.
 
+
+## Neue Dynamik zwischen Magnus und William (Spielerfestlegung 18.12.2026, nach Kap. 11; gilt ab Kap. 12, vor allem anderen in dieser Datei)
+- Seit dem Abend des Fr 3.10. (Flur vor dem Arbeitszimmer: Williams geschenkte Loyalität, «Ich auch»; Arbeitszimmer: «Erklär mir alles») haben beide verstanden, dass es nur geht, wenn sie **zusammenarbeiten statt gegeneinander**. Das trägt ab jetzt. **Kein Rückschritt** in das alte Gegeneinander.
+- **Magnus ändert sich.** Die frühere Festlegung «Magnus ist starr, verändert sich nicht» gilt nicht mehr. Er hat sich schon immer über Regeln hinweggesetzt (Lilith, ein Sohn aus verbotener Kreuzung, der Kontakt über Jahre); er ist bereit, andere Wege zu gehen. Seine einzige Chance mit seinem Sohn ist Augenhöhe.
+- **Augenhöhe und Team:** Unter Wölfen traut sonst keiner keinem, weil jeder jederzeit damit rechnen muss, vom Thron gestossen zu werden (Dario; Magnus selbst gegenüber seinem Vater). Magnus und William gehen einen für Wölfe unnormalen Weg: echtes Vertrauen, ein eingespieltes Team, gemeinsam gegen die Welt. Nicht die übliche Dynamik «Jungwolf stösst den Alpha vom Thron». Magnus vertraut William schon jetzt Dinge an, die für ihn tödlich wären, wenn sie nach aussen gingen.
+- **Strafen in der bisherigen Form sind vorbei.** Magnus straft nicht mehr, und er rechnet nicht mehr gegen William ab (kein Zählen, keine Posten, keine Handflächen). Sie rechnen gemeinsam gegen die Welt. Offene Posten und «gezählte» Dinge aus früheren Kapiteln verfallen.
+- **Einzige mögliche Ausnahme:** die Züchtigung vor der Familie (Lektion für die Öffentlichkeit, Rang, Tarnung). Ob es sie braucht, entscheidet Magnus' Agent. Wenn ja, weiht Magnus William **vorher** ein, sagt ihm, warum und mit welchem Ziel, und William ist damit einverstanden. Dann spielen sie es gemeinsam.
+- **Streit bleibt erlaubt.** William darf ein Junge sein, frech, wütend, eigenmächtig, und Magnus bleibt sein Vater und sein Alpha (er entscheidet, er führt, er kann hart und kalt sein). Aber der sichtbare Grundton ist Zusammenarbeit und Vertrauen. Konflikte werden zwischen ihnen ausgetragen, nicht mit Strafe gelöst.
+- **William ist reifer geworden** durch das, was in ihm erwacht ist. Was er ist (ein eigener Alpha, eine neue Generation, der Anfang eines neuen Rudels?), weiss Raffael nicht und will es im Spiel herausfinden; die Spielleitung entscheidet es geheim.
+- **Das Team darf wachsen:** Riley und Danilo können dazukommen, ein loyales Band auf Vertrauen, wenn es sich im Spiel ergibt.
+- Die Gefahr bleibt: Sie kommt jetzt von aussen (Rat, Morvans, Rivalen, Akademie, das Geheimnis), nicht mehr aus dem Haus.
+
 ## 1. Kern
 - Name: William. Nachname vermutlich Black (OFFEN). Spitzname: keiner (Spielerfestlegung 16.12.2026); er war nie lange genug irgendwo. Vielleicht entsteht einer an der Akademie.
 - Alter: 15 (Jungwolf), wird am **11.11.** 16 (Spielerfestlegung 16.12.2026). Bis 25 minderjährig, also noch weit weg von der wölfischen Mündigkeit (Altersstufen: `regie/welt.md`).

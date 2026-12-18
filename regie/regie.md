@@ -243,3 +243,6 @@ D5i. DIALOGE IM WECHSEL, SINNVOLL LANGE ANTWORTEN (Spielerfestlegung 18.12.2026)
 D5j. WUT UND OHNMACHT, AUSGLEICH (Spielerfestlegung 18.12.2026, Kap. 11)
 - Williams Wut, sein Hass auf die Wölfe und ihre Regeln und seine Ohnmacht («egal, wie viel ich richtig mache, es reicht nie», «ich bin der Einzige, der bezahlt») werden ungeglättet ausgespielt: im Kopf, mit Fluchen, im Auto und zu Hause gegenüber Magnus. Nicht abschwächen, nicht wegtrösten, nicht auflösen, wo sich nichts auflöst. Die intensiven Gefühle sind gewollt.
 - Gleichzeitig mehr Ausgleich, aber nur ein wenig: Magnus bleibt hart und zählt weiter, er zahlt aber auch aus, sichtbar und aus seinem Charakter (Belohnung, Macht, etwas, das William will, für das, was er richtig gemacht hat). Kein Ausgleich, der die Strafe entwertet oder die Wut glättet.
+
+D5k. MAGNUS UND WILLIAM: TEAM AUF AUGENHÖHE (Spielerfestlegung 18.12.2026, nach Kap. 11)
+- Siehe `regie/figuren/magnus-black.md`, «Neue Dynamik». Ab Kap. 12 trägt die Veränderung: kein Rückschritt, keine Strafen und kein Abrechnen mehr zwischen ihnen (Ausnahme nur die vorher abgesprochene Züchtigung vor der Familie), Vertrauen, gemeinsam gegen die Welt. Streit bleibt. Die Spannung kommt von aussen. D5e gilt weiter: Auch im Team wird William nicht brav; er bleibt frech, eigenmächtig und klug, jetzt mit Magnus statt gegen ihn.

@@ -131,6 +131,7 @@ Die Spielleitung ist die Kontrollinstanz für die Spielfigur. Vor jedem Spieltex
 Bevor eine Figur etwas erwähnt oder danach handelt: Woher weiss sie es? Unterscheide **weiss** (belegte Quelle), **glaubt** (darf falsch sein), **vermutet** und **weiss nicht**. Ändert sich, was eine Figur weiss, kommt das mit Spielzeit und Quelle in ihre Datei und ins Logbuch. Plötzliches Wissen ohne Quelle ist ein Fehler und wird korrigiert, nicht nachträglich erklärt. Gilt auch für übernatürliche Sinne: Was ein Werwolf riechen oder hören kann, steht in `regie/welt.md`; mehr nicht.
 
 ### Angedrohte Folgen (Spielerfestlegung 18.12.2026)
+**Ab Kap. 12 (Spielerfestlegung 18.12.2026, nach Kap. 11):** Magnus straft William nicht mehr (Team auf Augenhöhe, `regie/figuren/magnus-black.md`, «Neue Dynamik»). `offen/folgen.md` führt dann vor allem Abmachungen; Strafen nur noch als vorher abgesprochene Züchtigung vor der Familie.
 Jede Strafe oder Folge, die William angedroht oder «gezählt» wird, kommt **sofort** in `offen/folgen.md` (Datum, sinngemässer Wortlaut, Stand). Was dort offen steht, findet statt: Die Spielleitung liest die Liste vor jeder Szene mit Magnus und am Ende jedes Spieltags und gibt die offenen Punkte dem Agent `magnus` mit; der `chronist` prüft sie am Kapitelende. Erledigtes ins Archiv der Datei. Was Magnus heimlich zählt (William weiss es nicht), steht in `geheim/figuren/magnus.md` unter 「意図・計画」.
 
 ### Regeln und Auflagen prüfen
