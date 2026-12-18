@@ -4,7 +4,8 @@ Spielerlesbar. Angelegt 18.12.2026 (Spielerfestlegung): Jede Strafe oder Folge, 
 
 ## Offen
 - **Do 2.10., 16:30 (Kap. 9), Magnus, Auto am Strassenrand:** Ricci und Marchesi (beide: im Kopf woanders): heute Abend, 18:45, Arbeitszimmer, vor dem Essen, Gürtel, je sechs auf die Handfläche, links für Ricci, rechts für Marchesi.
-- **Do 2.10., 16:30 (Kap. 9), Magnus, Auto:** Lenz (geschwiegen gegen die Abmachung, zu spät): jetzt im Auto, Gürtel, linke Hand.
+- **Do 2.10., 16:30 (Kap. 9), Magnus, Auto:** Lenz (geschwiegen gegen die Abmachung, zu spät): jetzt im Auto, Gürtel, linke Hand, sechs. Lege ich die Hand nicht selbst hin: das Doppelte; muss er sie festhalten: das Dreifache (drei Sekunden, 16:32).
+- **Do 2.10., 16:32 (Kap. 9), Magnus, Auto:** «Spinnst du» und «Lass meine Hände in Ruhe»: sechs zusätzlich auf die rechte Handfläche, nach Lenz, jetzt im Auto.
 - **So 28.9. (Kap. 2), Magnus:** Dass ich vor elf nicht im Zimmer geblieben bin (Balken, Bibliothek) und mich Kaspar erwischt hat: «gezählt». Wann und womit, sagt er. Seither nicht genannt.
 - **Do 2.10., 06:5x (Kap. 8), Magnus, Dusche:** Der eine Schleck im Oberschenkel (Ferox, vor der Erlaubnis): «Ist gezählt.» Wann, sagt er.
 
