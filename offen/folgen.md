@@ -12,6 +12,13 @@ Spielerlesbar. Angelegt 18.12.2026 (Spielerfestlegung): Jede Strafe oder Folge, 
 - **So 28.9. ff.:** Hand gegen Magnus heben, nie, auch allein nicht. Mimik ohne seine Erlaubnis: die Peitsche, bis ich wund bin (Stammakte).
 - **Mi 1.10., 16:34:** Ohne Bandagen und Handschuhe boxen: nie. Was dann passiert, hat er nicht gesagt.
 - **Do 2.10., 06:50:** Kaspars Treffer heile ich nur abends vor dem Schlafen vor Magnus; was Magnus mir draufgemacht hat, heilt normal.
+- **Mi 1.10. (Kap. 7), Auto, 07:10:** Töte ich Kaspar im Training, richtet mich Magnus am Sonntag in der Halle.
+- **Mi 1.10., 05:18:** Warne ich das Mädchen (Mira) aus Mitleid oder schaue ich sie zu lange an, stirbt sie («Hört er von einem einzigen Wolf …, stirbt die Kleine»).
+- **Do 2.10., 06:25:** Einen Schub nie wieder allein wegschicken (was beim Brechen passiert, hat Magnus nicht gesagt; Folge nicht genannt).
+- **Do 2.10., 07:10:** Von heute früh keinem etwas sagen (Schub, Bad, Mama; nicht Kaspar, Danilo, Riley). Folge nicht genannt.
+- **So 28.9., 13:04:** Vom Sterben reden: «Ein drittes Mal hör ich mir das nicht an.»
+- **Mi 1.10., 16:29:** Mache ich etwas anders, als er gesagt hat, sage ich es vorher, nicht nachher.
 
 ## Archiv (erledigt)
 - *(Kap. 6, Di 30.9.)* Verliere ich gegen Danilo, achtzehn neu vor allen: nicht eingetreten, ich habe gewonnen.
+- *(Kap. 6, Di 30.9., Abendessen)* Verstösse gegen die Benimmregeln am Tisch (elf Regeln; «Hose runter, achtzehn mit dem Stock auf die alten Striemen, auch am Tisch, zusätzlich zu den sechs»): nicht fällig geworden, keine Regel gebrochen.

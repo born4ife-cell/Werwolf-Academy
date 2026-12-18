@@ -26,10 +26,10 @@ Angelegt: 15.12.2026. Spielerlesbar. Name: **Lilith**. Den Nachnamen hat sie Wil
 - Dunkle, fast schwarze Haare, locker zurückgebunden, Strähnen im Gesicht; graugrüne Augen, ein paar Sommersprossen, wacher, prüfender Blick mit einem Mundwinkel, der fast lächelt; schwarze Jacke.
 
 ## OFFEN
-Wesen, wie sie zu Magnus stand.
+Wesen; wie sie zu Magnus stand: siehe Abschnitt «Lilith und Magnus» unten.
 
 ## Was sie William über seinen Vater erzählt hat (Spielerfestlegung 16.12.2026)
-Fast nichts: den Namen, wie man ihn findet, und den Schwur. Kein Wort darüber, wer er ist oder warum sie ging.
+Fast nichts: den Namen, wie man ihn findet, und den Schwur. Kein Wort darüber, wer er ist oder warum sie getrennt lebten.
 
 - **Erinnerung Williams** (Spielerfestlegung 16.12.2026, Kap. 4): Am Meer, auf einem Steg, beide mit einem Eis, Williams Beine baumeln knapp über dem Wasser. Lilith: «Wir sind keine Bittsteller. Wir betteln nie. Wenn wir verhandeln, dann weil wir etwas haben.» «Es gibt mehr Wege zu verhandeln als Worte und Fäuste, William.» «Verhandlungsraum ist jeder im Raum.» Sinn: Sorge dafür, dass jemand als Gewinner schlechter aussieht, als er es als Verlierer täte, dass sich Gewinnen nicht lohnt.
 
@@ -42,5 +42,5 @@ Fast nichts: den Namen, wie man ihn findet, und den Schwur. Kein Wort darüber, 
 ## Lilith und Magnus (Spielerfestlegung 18.12.2026, rückwirkend, ersetzt Gegenteiliges)
 - Sie hat Magnus nie verraten und ist nie vor ihm weggelaufen. Sie floh vor ihrer eigenen Familie, mit Magnus' Einverständnis; beide wollten es so. Plan: zurückkommen, wenn Magnus Alpha ist und die Lage es erlaubt. Sie haben nie aufgehört, sich zu lieben.
 - Über einen Mittelsmann schrieb sie ihm und schickte Bilder. Ort und Williams Namen verriet sie nie.
-- Seit dem Frühling vor gut einem Jahr riss der Kontakt ab; beide bekamen einen gefälschten Beweis für den Tod des anderen. Als Williams Wolf erwachte (21.9.), fand sie heraus, dass Magnus lebt, und wollte William zu ihm bringen (Williams Glaube aus Kap. 7 stimmt).
+- Seit dem Frühling letzten Jahres riss der Kontakt ab; beide bekamen einen gefälschten Beweis für den Tod des anderen. Als Williams Wolf erwachte (21.9.), fand sie heraus, dass Magnus lebt, und wollte William zu ihm bringen (Williams Glaube aus Kap. 7 stimmt).
 - Ihr erster Brief an William sagt es so (`offen/aufzeichnungen/brief-mama.md`, rückwirkend angepasst).

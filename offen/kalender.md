@@ -25,13 +25,13 @@ Spielzeit ohne Jahreszahl. Herbstsemester der Akademie Monteluna (läuft schon s
 | 14:45–16:15 | Lernzeit | Wahlfach: Rudelrecht und Gericht | Lernzeit | Wahlfach: Etikette und Rang zwischen den Rudeln | Lernzeit |
 
 ## 2. Feste Termine (Woche)
-- jeden Morgen 06:00 Kaspar (Training, Magnus' Anordnung; So 28.9.). Seit Di 30.9.: er schlägt selbst; zwei Teile (Abwehr und Angriff mit «Stopp»; Getroffenwerden, den zweiten Teil länger). **Seit Do 2.10.: jeden Morgen alles, täglich, auch Sa und So** (Kaspar: «Morgen, sechs»; Magnus, 06:27). Ab Do 2.10. abends darf ich heilen, was Kaspar mir macht (vor dem Schlafen, vor Magnus; was Magnus mir gemacht hat, heilt normal).
+- jeden Morgen 06:00 Kaspar (Training, Magnus' Anordnung; So 28.9.). Seit Di 30.9.: er schlägt selbst; zwei Teile (Abwehr und Angriff mit «Stopp»; Getroffenwerden, den zweiten Teil länger). **Seit Do 2.10.: jeden Morgen alles, jeden Morgen um sechs** (Kaspar: «Morgen, sechs»; Magnus, 06:27); Wochenende nicht ausdrücklich gesagt. Ab Do 2.10. abends darf ich heilen, was Kaspar mir macht (vor dem Schlafen, vor Magnus; was Magnus mir gemacht hat, heilt normal).
 - Mo–Fr 16:15 abholen am Tor; diese Woche (ab 29.9.) jeden Tag Magnus (laut Magnus, 29.9.). Nicht bei anderen einsteigen. Mittags nicht in die Stadt (Magnus, bis auf Weiteres).
 - Mo–Fr 07:30 Appell; Mo 29.9. hat Magnus mich gefahren (07:00 ab Haus) und um 16:15 am Tor geholt. Diese Woche jeden Tag er (laut Magnus, 29.9.); wer ab der zweiten Woche fährt, hat er nicht gesagt.
 - Mo–Fr 07:45–09:15 Kampftraining (Grey); Lernzeit Mo/Mi/Fr 14:45–16:15 in der alten Bibliothek mit Aufsicht.
 - Training mit Danilo (Magnus, Di 30.9., 21:29): nur im Haus, nicht in der Arena der Akademie; Zeiten legt Magnus fest (06:00 bleibt vorerst Kaspar). Armband nimmt Magnus ab, wenn er es braucht; die kleine Kuppel zeigt er Danilo und mir.
-- Abendessen im Haus 19:00 (unten, Magnus ruft nur einmal); 22:00 Bibliothek verlassen (laut Magnus, täglich; dann gehört mir das Wolfskunde-Buch).
-- Jeden Abend vor dem Schlafen (Magnus, Di 30.9.): Ferox an die Tür schicken (und ihm sagen, dass er dort bleibt); dann drückt Magnus in meinen Kopf, ich halte; dazu eine Erinnerung pro Abend, nur mit ihm. Jeden Morgen 05:30 prüft er Striemen und Rücken, solange etwas da ist; ob abends zurückgesetzt wird, entscheidet er.
+- Abendessen im Haus 19:00 (unten, Magnus ruft nur einmal); 22:00 Bibliothek verlassen (nur So 28.9. angeordnet; dann gehört mir das Wolfskunde-Buch).
+- Jeden Abend vor dem Schlafen (Magnus, Di 30.9.): Ferox an die Tür schicken (und ihm sagen, dass er dort bleibt); dann drückt Magnus in meinen Kopf, ich halte; dazu eine Erinnerung pro Abend, nur mit ihm. Mi 1.10. 05:07 geprüft, seither nicht festgelegt (Striemen und Rücken); ob abends zurückgesetzt wird, entscheidet er.
 
 ## 3. Termine
 ### Erledigt (Kapitel 2, So 28.9.)
@@ -109,7 +109,7 @@ Spielzeit ohne Jahreszahl. Herbstsemester der Akademie Monteluna (läuft schon s
 
 ## 4. Hausaufgaben und Abgaben
 - **Würfelsumme (Magnus, Mi 1.10., 16:20 im Auto):** die Summe der ersten n Kubikzahlen allgemein für n beweisen, ohne Zeichnung, nur der Beweis, eine Seite; **erst Magnus zeigen, dann Galli.** Noch nicht geschrieben (Stand Do 2.10., 16:17).
-- **Galli-Blatt (7. Jahrgang, bekommen Mi 1.10., 10:15):** alle acht Aufgaben gelöst (Mi 16:42 bis 17:31), die sechste (Vorzeichenfehler in der vorletzten Zeile) neu geschrieben (19:30 bis 19:38, neues Blatt, Zeile frei an der Stelle, wo das Vorzeichen zurückkehrt); Magnus hat alles gelesen («Gut», 19:39). Vor der Abgabe an Galli noch einmal zu Magnus (Termin hat Galli keinen genannt). **Abgegeben Do 2.10., 13:52.** *(Vorher, Mi 1.10., 16:20: Hälfte vor dem Abendessen, Rest morgen: überholt, ich habe alles gelöst.)*
+- **Galli-Blatt (7. Jahrgang, bekommen Mi 1.10., 10:15):** alle acht Aufgaben gelöst (Mi 16:42 bis 17:31), die sechste (Vorzeichenfehler in der vorletzten Zeile) neu geschrieben (19:30 bis 19:38, neues Blatt, Zeile frei an der Stelle, wo das Vorzeichen zurückkehrt); Magnus hat alles gelesen («Gut», 19:39). Magnus hat es Mi 19:39 gelesen (Termin hat Galli keinen genannt). **Abgegeben Do 2.10., 13:52.** *(Vorher, Mi 1.10., 16:20: Hälfte vor dem Abendessen, Rest morgen: überholt, ich habe alles gelöst.)*
 - *(erledigt, Mi 1.10., 19:39, Magnus hat gesehen)* Die Strand-Seite als Kopie zeigen: «Der letzte Absatz ist gut. Der erste Satz ist zu lang, den nächsten halbier» (gilt ab jetzt für künftige Texte; abgegeben ist sie schon).
 - **Naturwissenschaften (Ricci), bis Fr 3.10.:** verpasste Stunde vom Di 30.9. nachholen (Blatt, im Rucksack). **Stand Do 2.10., 16:17: noch nicht gemacht** (Ricci am Do 10:15: «Das Blatt vom Dienstag erwarte ich morgen»).
 - *(erledigt, abgegeben Mi 1.10., 09:33)* Mathe-Lösungsweg (Galli).
