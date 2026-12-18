@@ -14,6 +14,7 @@ Spielerlesbar. Angelegt 18.12.2026 (Spielerfestlegung): Jede Strafe oder Folge, 
 - **Do 2.10., 06:5x (Kap. 8), Magnus, Dusche:** Der eine Schleck im Oberschenkel (Ferox, vor der Erlaubnis): «Ist gezählt.» Wann, sagt er.
 
 ## Bedingungen (gelten, solange nichts anderes gesagt ist; treten ein, sobald es passiert)
+- **Fr 3.10., 16:45 (Kap. 11), Arbeitszimmer:** Das Armband nicht abzumachen versuchen. Nie. Nicht einen Finger breit, auch nicht nachts allein, «nur ein bisschen». Erfährt er, dass ich es versucht habe («ich merke es»): ab dem nächsten Morgen keine Akademie, kein Riley, kein Samstag; hier, mit ihm, jeden Tag, bis er weiss, was ich bin, «wochenlang, wenn's sein muss». Abmachen tut es sein Blut: wann er es sagt, vor ihm, draussen, nachts.
 - **Fr 3.10., 16:17 (Kap. 11), Auto:** Macht mein Körper wieder etwas von selbst (zuheilen u. Ä.): merken, wann, wo, woran ich gedacht habe, was zuerst warm wurde. Nicht aufschreiben, abends Magnus sagen. Vor der Haustür Gesicht zurück; vor Agata darf es kaputt sein, steht Darios Wagen im Hof, nicht. Folge nicht genannt.
 - **Fr 3.10., 16:17 (Kap. 11), Auto:** «Pass auf, was darunter übrig bleibt»: «Das bezahlst du nicht. Nicht heute nicht. Gar nicht.»
 - **Fr 3.10., 16:15 (Kap. 11), Auto:** Bei Riccis Wiederholung nächste Woche den Schnitt nicht aufmachen, egal was rauskommt: «Die Zahlen lese ich. Was ich dabei denke, ist nicht deine Arbeit.»
@@ -48,6 +49,7 @@ Spielerlesbar. Angelegt 18.12.2026 (Spielerfestlegung): Jede Strafe oder Folge, 
 - **Mi 1.10., 16:29:** Mache ich etwas anders, als er gesagt hat, sage ich es vorher, nicht nachher.
 
 ## Archiv (erledigt)
+- *(Kap. 11, Fr 3.10., 16:44)* «Das Armband kann mich am Arsch lecken» (das Armband ist von seinem Grossvater, er hat es zwei Jahre getragen): eine Ohrfeige links, sofort, «nicht im Buch».
 - *(überholt 20:33, Kap. 9; ins Archiv Kap. 10)* Do 2.10., 20:19: Sauber gewonnen → Strafe im Sand vor allen (Stock, SMS «Gewinne»). Ersetzt durch die neue Fassung (Do 2.10., 20:33, steht oben unter «Bedingungen»).
 - *(überholt ab Fr 3.10., Kap. 9, 16:37; ins Archiv Kap. 10)* **Do 2.10., 06:50:** Kaspars Treffer heile ich nur abends vor dem Schlafen vor Magnus; was Magnus mir draufgemacht hat, heilt normal.
 - *(Kap. 10, Fr 3.10., 07:48)* Kreis gegen Gino: wie besprochen gemacht (Fall 2). Folge: Samstag Magnus im Lichtkreis (steht oben unter «Bedingungen», Stand «findet statt»).
