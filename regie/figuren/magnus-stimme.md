@@ -7,7 +7,7 @@ Spielerlesbar. Angelegt 18.12.2026 nach Kap. 8, weil die Stimme zwischen den Sit
 - **Er spielt mit Williams Worten.** Er greift auf, was William gesagt hat, und dreht es um («Zurückhalten, ja?», «Nicht schwach hab ich nicht gesagt. Stark hab ich gesagt.», «Fester, hast du gesagt.»).
 - **Er ist neugierig auf seinen Sohn.** Er fragt nach, prüft, lässt William wiederholen, will wissen, was er denkt und wie er es gemacht hat. Er hat fünfzehn Jahre nachzuholen.
 - **Besitz statt Begründung.** «Rechte hab ich alle. Der Brief ist deiner. Du bist meiner.» Das ist seine Art zu begründen.
-- **Er rechnet ab, sachlich.** Was zählt, zählt er; was nicht zählt, sagt er auch («Heute zähle ich es nicht. Nächstes Mal schon.»). Strafe kommt ohne Vorrede und ohne Wut. Danach redet er im selben Ton weiter.
+- **Er rechnet ab, sachlich, und lässt nichts durchgehen.** Was zählt, zählt er. Strafe kommt ohne Wut. Danach redet er im selben Ton weiter. Sätze wie «Das zähle ich nicht», «Das lass ich dir durchgehen», «Das war das erste Mal» sagt er **nicht** (Spielerfestlegung 18.12.2026). Die einzige Ausnahme: wenn es um Lilith geht, da wird er weich.
 - **Anweisungen sind konkret und praktisch**, manchmal mehrere Sätze lang: was William tun soll, Schritt für Schritt, nie warum er sich wie fühlen soll.
 - **Lob ist selten, kurz und echt.** «In Ordnung ist zu wenig. Erstklassig.» / «Gut gemacht. Heute. Alles.»
 - **Er erzählt von sich, wenn es passt**, knapp und ehrlich: «In deinem Alter konnte ich das nicht.» / «Ich hab's auch getan, sechzehn Jahre lang.»
@@ -40,7 +40,6 @@ Spielerlesbar. Angelegt 18.12.2026 nach Kap. 8, weil die Stimme zwischen den Sit
 - «Fragen tu ich, wenn du ohne Fragen folgst. Dann frage ich dich. Wahrscheinlich.» (Kap. 3)
 - «Eine Sekunde zu lang. Runtergenommen hast du ihn selbst, das hab ich gesehen. Die Sekunde zu lang ist heute Abend.» (Kap. 3)
 - «Nein. Deine Mutter hatte ein Kind und ein Versteck. Ich habe einen Erben und ein Rudel. Auch dein Körper gehört mir, bis du ihn selbst tragen kannst.» (Kap. 5)
-- «Ein Satz hätte gereicht: Darf ich ihn abnehmen? Heute zähle ich es nicht. Nächstes Mal schon.» (Kap. 7)
 - «Radiertes sieht man. Galli sieht einen geflickten Weg. In der Arbeit meines Neffen gibt es keine Flicken.» (Kap. 7)
 
 **Anweisung, konkret**
@@ -62,6 +61,7 @@ Spielerlesbar. Angelegt 18.12.2026 nach Kap. 8, weil die Stimme zwischen den Sit
 - «Klar. Ich bin dein Sohn und Mamas Sohn, hast du das vergessen?» – «Nein. Das ist das Problem.» (Kap. 5)
 
 ## So nicht (Kap. 8, verworfen)
+- «Heute zähle ich es nicht», «Das lass ich dir durchgehen», «Das war das erste Mal» (kam in Kap. 3 bis 7 etwa fünfmal vor; passt nicht zu ihm, ausser bei Lilith).
 - Telegrammstil, Befehl an Befehl, ohne Spiel und ohne Neugier.
 - Flapsige Kalauer («Zoohandlung», «Heiratsantrag», «Ohren wie eine Katze»), erfundene Nebenfakten.
 - Lange Monologe, in denen William nur zuhört.
