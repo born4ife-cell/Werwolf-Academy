@@ -3,6 +3,7 @@
 Spielerlesbar. Angelegt 18.12.2026 (Spielerfestlegung): Jede Strafe oder Folge, die Magnus (oder eine andere Autorität) William androht oder «zählt», steht hier, mit Datum, Wortlaut (sinngemäss) und Stand. **Was hier offen steht, findet statt.** Die Spielleitung liest die Liste vor jeder Szene mit Magnus und am Ende jedes Spieltags; der `chronist` prüft sie am Kapitelende. Erledigtes wandert nach unten ins Archiv (mit Datum, wie es bezahlt wurde). Was William nicht weiss, steht nicht hier.
 
 ## Offen
+- **Do 2.10., 16:50 (Kap. 9), Magnus, Freitreppe:** Ich habe gesagt, dass es noch mehr gibt. «Ab jetzt zähle ich. Ab diesem Satz.» Bezahle «solange es billig ist». Was ich weglasse oder aufschiebe, kostet ab 16:50; den Preis bestimmt er dann.
 - **Do 2.10., 16:47 (Kap. 9), Hof, Auto:** Ich habe am Türgriff gezogen: «auch abgerechnet, heute Abend, nicht jetzt».
 - **Do 2.10., 16:30 (Kap. 9), Magnus, Auto am Strassenrand:** Ricci und Marchesi (beide: im Kopf woanders): heute Abend, 18:45, Arbeitszimmer, vor dem Essen, Gürtel, je sechs auf die Handfläche, links für Ricci, rechts für Marchesi.
 - **So 28.9. (Kap. 2), Magnus:** Dass ich vor elf nicht im Zimmer geblieben bin (Balken, Bibliothek) und mich Kaspar erwischt hat: «gezählt». Wann und womit, sagt er. Seither nicht genannt.
