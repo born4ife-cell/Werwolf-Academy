@@ -192,3 +192,5 @@ Deutsch, nur was William weiss. Stand: Donnerstag, 2. Oktober, 20:58 (Ende Kapit
 - Linke Wange: Ohrfeige von Magnus (15:49), nicht heilen bis Mi früh.
 - Rücken: zwölf Gürtelstriemen quer zwischen Schulterblättern und Taille (15:53–15:55, Magnus, für «fester zuschlagen, Onkel»). Normal heilen.
 - Hintern: achtzehn Stockstriemen, siebte aufgeplatzt und verbunden (Marta), unverändert.
+
+- **Do 2.10., 21:13 (Kap. 10):** Kaspars Treffer von heute früh (Bauch, linke Rippe, linker Oberschenkel, unter dem Schlüsselbein, rechter Oberschenkel, Kinn) sind vor Magnus geheilt, Stelle für Stelle durch Ferox, ohne Fehler. Was Magnus mir gemacht hat, ist noch da und heilt normal (Handflächen bis morgen früh fast wie neu, die zwei offenen am Rand links etwas länger).
