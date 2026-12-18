@@ -32,6 +32,7 @@ Spielerlesbar. Angelegt 18.12.2026 (Spielerfestlegung). Gilt für jeden Chat, de
 - **Erlaubt:** Dialoge straffen und glätten (der Sinn bleibt), Wiederholungen streichen, Routine raffen, Szenen verbinden, Übergänge schreiben, Atmosphäre und Wahrnehmung ergänzen, Williams Gedanken ausschreiben, wo sie im Spiel nur angedeutet waren.
 - **Weg fallen:** Raffaels Eingaben als solche, Outgame, Regiefragen, Handy-Links und -Hinweise, Werkzeugzeilen, Orts- und Zeitköpfe der Spielantworten (stattdessen im Text verankern, wo nötig).
 - **Handy:** Nachrichten, die William liest, kommen wörtlich in den Text (als abgesetzter Block). Was er nicht liest, bleibt weg.
+- **Heilung und sichtbare Spuren** (Spielerfestlegung 18.12.2026): Wölfe heilen schnell. Eine Ohrfeige vom Abend ist am nächsten Morgen weg (Kap. 1, Magnus selbst). Bleiben Spuren in einem späteren Kapitel tagelang sichtbar, muss es dafür einen Grund im Text geben (er schlägt regelmässig nach, oder die Verletzung war schwerer). Beim Umschreiben jedes Kapitels prüfen.
 - **Rückwirkende Änderungen** aus `roman/aenderungen.md` werden eingearbeitet, als hätte es nie etwas anderes gegeben. Änderungen **im Spiel** (eine Regel wird später ersetzt, eine Wunde heilt, ein Gegenstand wandert) werden **nicht** vorweggenommen.
 
 ## 5. Magnus
