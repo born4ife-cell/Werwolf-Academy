@@ -25,7 +25,7 @@ Spielzeit ohne Jahreszahl. Herbstsemester der Akademie Monteluna (läuft schon s
 | 14:45–16:15 | Lernzeit | Wahlfach: Rudelrecht und Gericht | Lernzeit | Wahlfach: Etikette und Rang zwischen den Rudeln | Lernzeit |
 
 ## 2. Feste Termine (Woche)
-- jeden Morgen 06:00 Kaspar (Training, Magnus' Anordnung; So 28.9.). Seit Di 30.9.: er schlägt selbst; zwei Teile (Abwehr und Angriff mit «Stopp»; Getroffenwerden, den zweiten Teil länger).
+- jeden Morgen 06:00 Kaspar (Training, Magnus' Anordnung; So 28.9.). Seit Di 30.9.: er schlägt selbst; zwei Teile (Abwehr und Angriff mit «Stopp»; Getroffenwerden, den zweiten Teil länger). **Seit Do 2.10.: jeden Morgen alles, täglich, auch Sa und So** (Kaspar: «Morgen, sechs»; Magnus, 06:27). Ab Do 2.10. abends darf ich heilen, was Kaspar mir macht (vor dem Schlafen, vor Magnus; was Magnus mir gemacht hat, heilt normal).
 - Mo–Fr 16:15 abholen am Tor; diese Woche (ab 29.9.) jeden Tag Magnus (laut Magnus, 29.9.). Nicht bei anderen einsteigen. Mittags nicht in die Stadt (Magnus, bis auf Weiteres).
 - Mo–Fr 07:30 Appell; Mo 29.9. hat Magnus mich gefahren (07:00 ab Haus) und um 16:15 am Tor geholt. Diese Woche jeden Tag er (laut Magnus, 29.9.); wer ab der zweiten Woche fährt, hat er nicht gesagt.
 - Mo–Fr 07:45–09:15 Kampftraining (Grey); Lernzeit Mo/Mi/Fr 14:45–16:15 in der alten Bibliothek mit Aufsicht.
@@ -78,10 +78,18 @@ Spielzeit ohne Jahreszahl. Herbstsemester der Akademie Monteluna (läuft schon s
 - *(erledigt)* Mi 1.10., 16:32: Zimmer neu eingerichtet (Belohnung), Tresor mit zwei Fingerabdrücken. 16:42 bis 17:31 Galli-Blatt (alle acht Aufgaben); 17:35 bis 18:20 Sandsack; 19:00 Abendessen; 19:21 siebte angesehen (kein Tape nötig); 19:30 bis 19:38 sechste Aufgabe neu geschrieben; 19:41 das Feuer bei Dario gezeigt; 21:00 Tür/Zumachen (Magnus drückt, ich halte), Tresor gefüllt; 21:15 bis 21:40 Bad; 22:05 eingeschlafen.
 - *(ausgefallen)* Mi 1.10., 22:00 Bibliothek: ich war nicht dort. Erinnerung für heute Abend: das Feuer bei Dario (19:41) hat sie ersetzt.
 
+### Erledigt (Kapitel 8, Do 2.10., 04:00 bis 16:17)
+- *(erledigt)* Do 2.10., 04:00 bis 05:56: allein am Sandsack (Bandagen, Handschuhe), 05:30 auf dem Platz; 05:50 Magnus.
+- *(erledigt)* Do 2.10., 06:00 bis 06:19: Kaspar, Magnus stand dabei, ich habe mich nicht zurückgehalten (unter dem Armband, kein Wolf, kein Licht); Kaspar «Windschatten», «Morgen, sechs». 06:20 bis 06:31 Gespräch mit Magnus (Schub, Oberschenkel); 06:34 bis 06:52 Bad; 07:05 Agata (Brot); 07:10 Fahrt; 07:20 Tor; 07:30 Appell; 07:41 Umkleide (Gino).
+- *(erledigt)* Do 2.10., 07:45 bis 09:15 Kampftraining (Grey, Bank, zweiter Tag); 09:30 Naturwissenschaften (Ricci); 10:20 Wolfskunde (Marchesi); 11:10 Menschenwelt und Macht (Lenz); 12:03 Mensa (Lorenzo); 13:00 Geschichte (Nieri); 13:50 Mathematik (Galli; Galli-Blatt abgegeben 13:52); 14:45 bis 16:15 Wahlfach «Etikette und Rang zwischen den Rudeln» (Marchesi); 16:15 Tor, 16:17 Magnus' Wagen.
+- *(Lernjournal, Kapitel 8: sieben Einträge am Do 2.10., siehe Abschnitt 7; Grey, Ricci, Marchesi, Lenz, Nieri, Galli, Marchesi Wahlfach.)*
+
 ## 3a. Anstehend
-- **Do 2.10., 06:00:** Kaspar, **Magnus steht dabei, ich halte mich nicht zurück** (Magnus, Mi 1.10., 19:12): unter dem Armband, kein Wolf, kein Licht; bei «Stopp» sofort aufhören; die siebte schonen (Kaspar auch); sonst alles, Knie, Arme, was ich kriege. Sieht Kaspar danach nicht alt aus, sage ich den Satz nie wieder. Danach 07:00 Fahrt (Magnus), wieder nur Zuschauen in der Arena (zweiter Tag).
-- **Do 2.10., Stundenplan:** 07:45 Kampftraining (Zuschauen); 09:30 Naturwissenschaften (Ricci, das Blatt zur verpassten Stunde ist bis Fr fällig); 10:20 Wolfskunde (Marchesi); 11:10 Menschenwelt und Macht (Lenz); 13:00 Geschichte (Nieri); 13:50 Mathematik (Galli); **14:45 Wahlfach «Etikette und Rang zwischen den Rudeln»**; 16:15 Abholung (Magnus).
-- **Fr 3.10.:** Ricci-Blatt (verpasste Stunde vom Di 30.9.) fällig; die Wunde (siebte) ist nach den drei Tagen frei (Marta). Ob Magnus für diesen Abend etwas angesagt hat, steht nicht fest.
+- *(erledigt, Kapitel 8)* **Do 2.10., 06:00:** Kaspar, Magnus stand dabei, ich habe mich nicht zurückgehalten. Zuschauen in der Arena (zweiter Tag) war heute. Stundenplan Do 2.10. erledigt (siehe oben); Wahlfach «Etikette und Rang zwischen den Rudeln» war.
+- **Do 2.10., Abend (nach 16:17):** Heimfahrt mit Magnus (das Gespräch im Auto steht aus); heute Abend vor dem Schlafen: Kaspars Schläge heilen, vor Magnus (alles); Ferox an die Tür, Magnus drückt, ich halte, eine Erinnerung.
+- **Fr 3.10., 06:00:** Kaspar (alles), auch Sa 4.10. und So 5.10.
+- **Fr 3.10., 07:45:** Kampftraining, «Morgen in den Kreis» (Grey, Lernjournal Do 2.10.); ob und gegen wen, weiss ich nicht. Gino: «Das Knie kriege ich im Kreis zurück. Nicht heute.»
+- **Fr 3.10., 09:30:** Ricci-Blatt (verpasste Stunde vom Di 30.9.) abgeben; **noch nicht gemacht** (Ricci erwartet es am Fr). Die Wunde (siebte) ist nach den drei Tagen frei (Marta). Ob Magnus für diesen Abend etwas angesagt hat, steht nicht fest.
 - **Sa 4.10., Abend:** Magnus zeigt mir die leere Halle, nur wir zwei (mein Preis, am Mi 1.10., 05:02 bezahlt): wer wo steht, was dort liegt, was geschehen kann, wohin ich sehe. Genaue Uhrzeit hat er nicht genannt.
 - **So 5.10., Neumond (Gericht der Rudel):** Ich gehe hin, vorderste Reihe neben Serafinas und Darios Familie, unter Magnus. Alles ansehen, nicht wegschauen, das Gesicht nicht bewegen, wer auch kniet und was auch fliesst; danach als Erstes zu Magnus. Wie es dort ist, sehe ich am Tag.
 - **Wunde (7. Striemen, geklebt, Marta 30.9.):** drei Tage (bis Fr 3.10.), nicht bewegen, nicht nass machen, bei Schmutz wieder zu Marta; was Marta wechselt, nehme ich mit zu Magnus. Die nächsten zwei Tage in der Arena nur zuschauen (nichts aufschreiben). Im Kampf (20:53 bis 21:25) hat das Tape gehalten.
@@ -90,8 +98,8 @@ Spielzeit ohne Jahreszahl. Herbstsemester der Akademie Monteluna (läuft schon s
 - *(erledigt, Kapitel 7)* **Mi 1.10., Akademie:** 07:30 Appell; 07:45 Kampftraining (nur zuschauen); 09:30 Mathe (Galli), Lösungsweg abgeben; 10:20 Geschichte (Nieri); 11:10 Naturwissenschaften (Ricci); 13:00 Wolfskunde: Kontrolle (Marchesi); 13:50 Sprache und Literatur (Strand); 14:45 Lernzeit. Mit Danilo keine Blicke und kein Gespräch (Neffe und Cousin), bis Magnus es ändert.
 - **Sa 11.10.:** die Feier («der 11.», Serafina: «bleibt, wie er war»; Selena Valerius, Tiberios Schwester).
 - *(erledigt, Kapitel 7: Lösungsweg abgegeben 09:33, im Portal nachgesehen)* **Mi 1.10.:** Mathe (Galli): Lösungsweg abgeben (siehe Abschnitt 4). Rucksack mit Heft 1 und Laptop ist bei mir (zu Hause, in meinem Zimmer, am Sessel). In der Schule im Netz nachsehen, was für die verpassten Stunden (Galli 13:00, Ricci 13:50, Wahlfach 14:45) aufgegeben wurde. Ob ich beim Abendessen nach dem WLAN-Passwort gefragt habe: nicht festgehalten, das Passwort habe ich weiter nicht.
-- **Do 2.10., 14:45:** Wahlfach «Etikette und Rang zwischen den Rudeln».
-- **Fr 3.10.:** Strand: eine Seite zu «Der Leuchtturmwärter».
+- *(erledigt, Kapitel 8)* **Do 2.10., 14:45:** Wahlfach «Etikette und Rang zwischen den Rudeln» (Marchesi; Lernjournal 16:15).
+- *(erledigt, abgegeben Mi 1.10., 15:02)* **Fr 3.10.:** Strand: eine Seite zu «Der Leuchtturmwärter».
 - **Di 30.9., Gino:** «Morgen, Black» (Gino am Tor, 16:15, Mo 29.9.) war überholt: Das Duell hat heute früh stattgefunden (siehe oben). Luca-Schutzplan bleibt: Luca nirgends allein (Riley oder ein Black), Pietro hat ein Handy von Riley.
 - **Ab Mo 29.9.:** Akademie Monteluna, Herbstsemester läuft.
 - **So 5.10.:** Neumond, Gerichtstag der Rudel (laut Magnus: an jedem Neumond wird gerichtet).
@@ -100,10 +108,10 @@ Spielzeit ohne Jahreszahl. Herbstsemester der Akademie Monteluna (läuft schon s
 - **Offene Bezahlung (kein Termin):** Dass ich vor elf Uhr nicht im Zimmer geblieben bin (Balken, Bibliothek) und dass mich Kaspar erwischt hat, hat Magnus «gezählt». Wann das fällig wird, sagt er (So 28.9., 10:57 und 12:14). Am Mo 29.9. um 16:35 hat er vier andere Dinge bezahlen lassen (Wolf gerufen, Spuren weggemacht, eine Sekunde zu lang, sechs aus dem Auto); Balken und Bibliothek hat er dabei nicht genannt.
 
 ## 4. Hausaufgaben und Abgaben
-- **Würfelsumme (Magnus, Mi 1.10., 16:20 im Auto):** die Summe der ersten n Kubikzahlen allgemein für n beweisen, ohne Zeichnung, nur der Beweis, eine Seite; **erst Magnus zeigen, dann Galli.** Noch nicht geschrieben.
+- **Würfelsumme (Magnus, Mi 1.10., 16:20 im Auto):** die Summe der ersten n Kubikzahlen allgemein für n beweisen, ohne Zeichnung, nur der Beweis, eine Seite; **erst Magnus zeigen, dann Galli.** Noch nicht geschrieben (Stand Do 2.10., 16:17).
 - **Galli-Blatt (7. Jahrgang, bekommen Mi 1.10., 10:15):** alle acht Aufgaben gelöst (Mi 16:42 bis 17:31), die sechste (Vorzeichenfehler in der vorletzten Zeile) neu geschrieben (19:30 bis 19:38, neues Blatt, Zeile frei an der Stelle, wo das Vorzeichen zurückkehrt); Magnus hat alles gelesen («Gut», 19:39). Vor der Abgabe an Galli noch einmal zu Magnus (Termin hat Galli keinen genannt). **Abgegeben Do 2.10., 13:52.** *(Vorher, Mi 1.10., 16:20: Hälfte vor dem Abendessen, Rest morgen: überholt, ich habe alles gelöst.)*
 - *(erledigt, Mi 1.10., 19:39, Magnus hat gesehen)* Die Strand-Seite als Kopie zeigen: «Der letzte Absatz ist gut. Der erste Satz ist zu lang, den nächsten halbier» (gilt ab jetzt für künftige Texte; abgegeben ist sie schon).
-- **Naturwissenschaften (Ricci), bis Fr 3.10.:** verpasste Stunde vom Di 30.9. nachholen (Blatt, im Rucksack).
+- **Naturwissenschaften (Ricci), bis Fr 3.10.:** verpasste Stunde vom Di 30.9. nachholen (Blatt, im Rucksack). **Stand Do 2.10., 16:17: noch nicht gemacht** (Ricci am Do 10:15: «Das Blatt vom Dienstag erwarte ich morgen»).
 - *(erledigt, abgegeben Mi 1.10., 09:33)* Mathe-Lösungsweg (Galli).
 - **Mathematik (Galli), freiwillig/ohne Termin:** ein Blatt aus dem Stoff des siebten Jahrgangs (bekommen Mi 1.10., 10:15): siehe oben, Galli-Blatt (alle acht gelöst, Magnus hat gesehen).
 - *(erledigt, Lernzeit Mo 29.9.)* **Mathematik (Galli), bis Mi 1.10.:** Lösungsweg der Tafelaufgabe vom Mo 29.9., sauber auf Papier. (Fünf Zeilen, im Heft; abgeben am Mi.)
