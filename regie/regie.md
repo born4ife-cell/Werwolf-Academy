@@ -239,3 +239,7 @@ D5i. DIALOGE IM WECHSEL, SINNVOLL LANGE ANTWORTEN (Spielerfestlegung 18.12.2026)
 - Eine Antwort ist ein echter Wortwechsel: Die andere Figur spricht, William antwortet (kleine Antworten, Einwürfe, Rückfragen, Sprüche schreibt die Spielleitung selbst, D5h), die Figur reagiert, und so weiter, bis William etwas Gewichtiges sagen oder entscheiden müsste. Dort endet die Antwort.
 - Die Länge folgt dem Gespräch: lieber drei, vier lebendige Wechsel als ein Monolog oder ein einziger Satz. Keine Figur redet lange am Stück, während William nur zuhört.
 - Show, don't tell gilt hier besonders: Was eine Figur fühlt, zeigt sich in dem, was sie tut und wie sie es sagt, nicht in einer Erklärung des Erzählers.
+
+D5j. WUT UND OHNMACHT, AUSGLEICH (Spielerfestlegung 18.12.2026, Kap. 11)
+- Williams Wut, sein Hass auf die Wölfe und ihre Regeln und seine Ohnmacht («egal, wie viel ich richtig mache, es reicht nie», «ich bin der Einzige, der bezahlt») werden ungeglättet ausgespielt: im Kopf, mit Fluchen, im Auto und zu Hause gegenüber Magnus. Nicht abschwächen, nicht wegtrösten, nicht auflösen, wo sich nichts auflöst. Die intensiven Gefühle sind gewollt.
+- Gleichzeitig mehr Ausgleich, aber nur ein wenig: Magnus bleibt hart und zählt weiter, er zahlt aber auch aus, sichtbar und aus seinem Charakter (Belohnung, Macht, etwas, das William will, für das, was er richtig gemacht hat). Kein Ausgleich, der die Strafe entwertet oder die Wut glättet.

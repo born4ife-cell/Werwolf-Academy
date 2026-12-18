@@ -37,3 +37,4 @@ Raffael ist selbst sehr harmoniebedürftig und weiss das. Es fällt ihm schwer, 
 
 ## Warum es für ihn mehr ist als Unterhaltung
 Er arbeitet mit Kindern, auch mit stark dysregulierten, und erkennt sich in Figuren mit ADHS und schwieriger Kindheit wieder. Das Spiel wirkt für ihn wie eine Aufstellung und zugleich wie Training. Darum zählt psychologische Glaubwürdigkeit mehr als alles andere. Er ist stabil und will nicht geschont werden.
+- (18.12.2026, Kap. 11) Die Ohnmacht, die William erlebt, kennt Raffael aus seiner eigenen Kindheit und Jugend; die Wut dazu konnte er damals nicht fühlen. Im Spiel holt er sie nach. Darum: Wut und Ohnmacht in voller Stärke, nicht glätten (`regie/regie.md`, D5j).
