@@ -7,6 +7,7 @@ Spielerlesbar. Angelegt 18.12.2026 (Spielerfestlegung): Jede Strafe oder Folge, 
 - **Do 2.10., 06:5x (Kap. 8), Magnus, Dusche:** Der eine Schleck im Oberschenkel (Ferox, vor der Erlaubnis): «Ist gezählt.» Wann, sagt er.
 
 ## Bedingungen (gelten, solange nichts anderes gesagt ist; treten ein, sobald es passiert)
+- **Do 2.10., 19:02 (Kap. 9), Speisesaal:** In der Akademie: nur das Nötige, so viel ich will. Zu Hause, ihm gegenüber: nie nur das Nötige, ich sage alles (schreien, «ich hasse dich» erlaubt). «Das kauft man nicht mit Strafen. Darum kaufe ich es nicht und nehme es dir auch nicht weg.» Was passiert, wenn ich es nicht tue, hat er nicht gesagt.
 - **Do 2.10., 18:50 (Kap. 9), Arbeitszimmer:** Zur Akademie und zurück laufe ich nicht allein. Gefahren wird mit dem Auto, das Magnus bestimmt (ab nächster Woche Dario), ich hinten rechts. Mit Dario: nichts fragen, nichts sagen, auch nicht übers Wetter. Riecht mir etwas komisch: sofort einmal klingeln, auch aus dem Auto.
 - **Do 2.10., 18:48 (Kap. 9), Arbeitszimmer (für den Türgriff im Auto):** Im Auto sitze ich ab jetzt hinten rechts, mit Kindersicherung, bis er es aufhebt. Gilt auch, wenn Dario fährt.
 - **Do 2.10., 16:57 (Kap. 9), Magnus, Freitreppe (Zusage):** Lege ich Kaspar sieben Morgen hintereinander hin (im Licht, unter dem Armband, bei «Stopp» stopp), kommt danach um sechs nicht mehr Kaspar; wer dann kommt, sagt er dann. Heute früh (Do 2.10.) war der erste. Lege ich mich an einem Morgen hin, fängt es bei eins an. Kaspar erfährt nichts davon.
