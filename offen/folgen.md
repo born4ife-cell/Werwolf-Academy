@@ -7,6 +7,7 @@ Spielerlesbar. Angelegt 18.12.2026 (Spielerfestlegung): Jede Strafe oder Folge, 
 - **Do 2.10., 06:5x (Kap. 8), Magnus, Dusche:** Der eine Schleck im Oberschenkel (Ferox, vor der Erlaubnis): «Ist gezählt.» Wann, sagt er.
 
 ## Bedingungen (gelten, solange nichts anderes gesagt ist; treten ein, sobald es passiert)
+- **Fr 3.10., 06:32 (Kap. 10), Trainingsplatz:** Alles von heute früh (die Erinnerungen, der Mann, Frey) ganz nach hinten, Tür zu, heute nicht aufmachen. Keinem etwas sagen, auch Danilo, Riley, Kaspar und Agata nicht. Frey in Ruhe lassen, auch im Kopf, bis Magnus es geprüft hat. Folge nicht genannt.
 - **Do 2.10., 21:22 (Kap. 10), mein Zimmer:** Hass und Rache (auch gegen den Rat): in diesem Zimmer so viel ich will, draussen kein Wort, nicht im Gesicht, nicht im Kopf. Folge laut Magnus: Schaut mir jemand in den Kopf und es liegt vorne, liege ich auf dem Tisch, «und diesmal komme ich zu spät».
 - **Do 2.10., 21:10 (Kap. 10), mein Zimmer, Heilen:** Heilt Ferox aus Versehen etwas mit, das Magnus mir gemacht hat: Magnus macht es neu, an derselben Stelle, mit demselben Mittel. Heilen nur Stelle für Stelle, ich sage Ferox jede einzeln.
 - *(überholt 20:33)* Do 2.10., 20:19: Sauber gewonnen → Strafe im Sand vor allen (Stock, SMS «Gewinne»). Ersetzt durch die neue Fassung darunter.
