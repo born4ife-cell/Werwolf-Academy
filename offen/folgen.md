@@ -9,6 +9,7 @@ Spielerlesbar. Angelegt 18.12.2026 (Spielerfestlegung): Jede Strafe oder Folge, 
 - **Do 2.10., 06:5x (Kap. 8), Magnus, Dusche:** Der eine Schleck im Oberschenkel (Ferox, vor der Erlaubnis): «Ist gezählt.» Wann, sagt er.
 
 ## Bedingungen (gelten, solange nichts anderes gesagt ist; treten ein, sobald es passiert)
+- **Do 2.10., 16:49 (Kap. 9), Magnus, Hof:** Rufe ich ihn (wie angedroht) jede Stunde an, nimmt er ab; aber dann muss ich jedes Mal etwas bringen, das er noch nicht weiss. «Ein leerer Anruf wird teuer.»
 - **Do 2.10., 16:48 (Kap. 9), Magnus, Hof:** Wird das Armband warm und ich sage es ihm nicht: zwei Hiebe auf die Finger für jede Stunde, in der ich es nicht sage.
 - **Do 2.10., 16:23 (Kap. 9), Auto, Magnus:** Nach jeder Lektion schaue ich aufs Handy, jedes Mal. Hat er geschrieben, antworte ich vor der nächsten Glocke, ein Wort reicht («Gelesen»). Ist seine Nachricht nach einer Stunde ungelesen, ruft er in der Akademie an, holt mich aus dem Unterricht und liest sie mir im Gang vor; am Abend bezahle ich noch einmal (womit, sagt er dann).
 - **Mi 1.10., 19:03:** Ändere ich etwas, das Marta oder Magnus angeordnet haben (Tape u. Ä.), ohne vorher zu fragen: «Nächstes Mal zählt es.»
