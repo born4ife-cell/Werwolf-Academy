@@ -136,3 +136,10 @@ Kurze Wechsel, Magnus prüft und dreht Williams Worte, William kontert knapp und
 - Kurze Wechsel, William kontert mit kleinen, trockenen Sätzen, die die Spielleitung schreibt.
 - Magnus zählt sichtbar (Uhrzeiten, Minuten, Hiebe) und rechnet laut, wie ein Buchhalter.
 - Jede Ankündigung kommt sofort in `offen/folgen.md` und wird genau so durchgezogen.
+
+## Gelungen in Kap. 10 (Tor der Akademie, Fr 3.10., 07:13, vom Spieler gefeiert 18.12.2026: «ganz grosses Kino, erste Klasse, genau das macht Magnus aus»)
+Nach einem sehr emotionalen Morgen (Erinnerungen an Lilith, Tränen, Nähe) steigt William aus, das Gesicht schon auf «schwacher Neffe». Magnus lässt die Scheibe herunter, hält ihm wortlos die Mappe hin, nicht weit, William muss einen Schritt zurück. Darin der Beweis (lag bei Magnus) und Riccis Blatt, das William in der Bibliothek vergessen hatte. Die Spielleitung hat das vergessene Blatt aus den Dateien geholt, Spieler und William hatten es beide vergessen.
+> «Das eine war meins. Das andere deins.» (Blick auf die Mappe) «Deins kostet. Heute Abend.»
+Scheibe hoch, weg, bevor William etwas sagen kann.
+- Muster: Er hat es nicht vergessen, er hat es mitgenommen, er schenkt nichts, auch nicht nach der grössten Nähe. Kein Wort über den Morgen. Trocken, knapp, Besitz («meins», «deins») als Begründung. Die Rechnung wird nicht sofort, sondern für den Abend angesagt.
+- Vorbild auch für die Spielleitung: offene Dinge aus den Dateien (Abgaben, Gegenstände, Termine) aktiv wieder ins Spiel holen.
