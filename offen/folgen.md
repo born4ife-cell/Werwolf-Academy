@@ -5,7 +5,6 @@ Spielerlesbar. Angelegt 18.12.2026 (Spielerfestlegung): Jede Strafe oder Folge, 
 ## Offen
 - **So 28.9. (Kap. 2), Magnus:** Dass ich vor elf nicht im Zimmer geblieben bin (Balken, Bibliothek) und mich Kaspar erwischt hat: «gezählt». Wann und womit, sagt er. Seither nicht genannt.
 - **Do 2.10., 06:5x (Kap. 8), Magnus, Dusche:** Der eine Schleck im Oberschenkel (Ferox, vor der Erlaubnis): «Ist gezählt.» Wann, sagt er.
-- **Do 2.10., ca. 16:20 (Kap. 8), Magnus, Auto:** Bei Lenz bis kurz vor Schluss geschwiegen, gegen die Abmachung, und erwischt (Lernjournal): «Das bezahlst du heute Abend. Womit genau, entscheide ich noch.» → **heute Abend, Do 2.10.**
 
 ## Bedingungen (gelten, solange nichts anderes gesagt ist; treten ein, sobald es passiert)
 - **Mi 1.10., 19:03:** Ändere ich etwas, das Marta oder Magnus angeordnet haben (Tape u. Ä.), ohne vorher zu fragen: «Nächstes Mal zählt es.»

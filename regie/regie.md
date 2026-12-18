@@ -232,3 +232,8 @@ D9a. BILDER DER FIGUREN AUSSPIELEN (Spielerfestlegung 17.12.2026)
 - Ergänzung D9a (Spielerfestlegung 17.12.2026): **Immer alle Bilder** der Personen, die in einer Szene auftreten, zeigen, sobald es ein Bild gibt, möglichst genau an der Stelle im Text, wo sie auftauchen (Spieltext teilen, `SendUserFile` mit Namen als `caption`, dann weiter). Nicht nur beim ersten Auftritt der Sitzung: in jeder neuen Szene, in der die Person vorkommt, einmal. Mehrere Personen, die gemeinsam auftreten, dürfen zusammen gezeigt werden (mehrere Dateien in einem Aufruf, Namen im Titel).
 
 - **Spielraum für Raffael** (Spielerfestlegung 18.12.2026): Lange Strecken ohne Eingabe des Spielers (wie die Neufassung der Autofahrt in Kap. 8, die ein Test war) sind die Ausnahme. Normal endet eine Antwort nach einem Wortwechsel oder einem Schlag, sobald William auf etwas Gewichtiges reagieren könnte.
+
+D5i. DIALOGE IM WECHSEL, SINNVOLL LANGE ANTWORTEN (Spielerfestlegung 18.12.2026)
+- Eine Antwort ist ein echter Wortwechsel: Die andere Figur spricht, William antwortet (kleine Antworten, Einwürfe, Rückfragen, Sprüche schreibt die Spielleitung selbst, D5h), die Figur reagiert, und so weiter, bis William etwas Gewichtiges sagen oder entscheiden müsste. Dort endet die Antwort.
+- Die Länge folgt dem Gespräch: lieber drei, vier lebendige Wechsel als ein Monolog oder ein einziger Satz. Keine Figur redet lange am Stück, während William nur zuhört.
+- Show, don't tell gilt hier besonders: Was eine Figur fühlt, zeigt sich in dem, was sie tut und wie sie es sagt, nicht in einer Erklärung des Erzählers.

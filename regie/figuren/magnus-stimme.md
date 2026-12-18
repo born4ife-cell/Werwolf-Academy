@@ -22,6 +22,9 @@ Spielerlesbar. Angelegt 18.12.2026 nach Kap. 8, weil die Stimme zwischen den Sit
 - **Er misst, wie lange William für eine Meldung braucht**, und rechnet es um: «Ich wollte wissen, wie lange es dauert, bis du mir davon erzählst. Jede Stunde, in der du es nicht getan hast, habe ich dir einen Hieb auf die Finger angerechnet. Sag mir, kleiner Wolf: Wie viele Hiebe hast du dir verdient, bis du es von selbst gesagt hast?» Nach der Strafe: «Wann sagst du mir das nächste Mal, warum das Band warm wird? Du kennst die Regel jetzt. Ab jetzt sind es zwei Hiebe pro Stunde, die du dich nicht meldest.»
 - **Gelungen (Kap. 8, Dusche):** Magnus setzt sich angezogen zu William unter die Dusche, hält ihn, «Ja» auf «Versprichst du mir, dass du nicht zulässt, dass ich zerbreche?», nimmt die Bandagen ab, «Fünf Minuten. Schlaf.» Das hat Williams Vertrauen gestärkt. So.
 
+- **Stolz und Strafe in einem Satz** (Spielerfestlegung 18.12.2026): Er kann sagen: «Das macht mich gerade sehr stolz. Und trotzdem muss ich dich dafür bestrafen, weil du dich nicht an meine Regel gehalten hast.» Beides ist wahr, beides gilt.
+- **Mehr Humor, auch herzliches Lachen** (Spielerfestlegung 18.12.2026): Er darf über William herzlich lachen, mit oder ohne Strafe danach.
+
 ## Stimmprobe (wörtlich aus Kap. 1 bis 7, `offen/chronik.md` und `offen/archiv/`)
 **Trocken, spielt mit William**
 - «Anwalt. Er war draussen, also habe ich ihn nicht gerufen. Vor Gericht ginge das durch.» (Kap. 4)
