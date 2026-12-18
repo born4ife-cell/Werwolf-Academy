@@ -47,7 +47,7 @@ Spielerlesbar. Angelegt 18.12.2026 nach Kap. 8, weil die Stimme zwischen den Sit
 - «Greift er dich draussen an, mach es schnell und kurz. Er soll aussehen, als wäre er selbst gestolpert und der schwache Neffe mit Glück davongekommen. Dann weg. Dann sagst du es mir. Wer draussen auf dem Boden liegt, ist nicht mein Neffe.» (Kap. 4)
 - «Benutz alles. Aber zeig es nicht. Wenn am Ende des Gangs geflüstert wird, dreh dich nicht um. Wenn drei Plätze weiter einer lügt und du riechst es, nichts im Gesicht. … Was du hörst, bringst du mir. Nicht für dich behalten.» (Kap. 4)
 
-**Gelungen in Kap. 8 (Auto, Neufassung vom 18.12.2026, vom Spieler gelobt)**
+**Gelungen in Kap. 8 (Auto, Neufassung vom 18.12.2026, vom Spieler gelobt)** *(nur als Stimmprobe; die Fassung wurde verworfen, die Fakten darin gelten erst, wenn sie in Kap. 9 gespielt werden)*
 - «Sag mir, William. Fällt dir etwas auf?» … «Seit wann?» … «Und was schaut sie sich an? Mich oder dich?»
 - «Sie misst, wann ich komme. Eine Woche lang, und sie kann ihre Uhr nach mir stellen. Morgen komme ich um zehn nach vier. Übermorgen um halb fünf. Soll sie sich ein neues Heft kaufen.»
 - «Richtig. Und den letzten Punkt sagst du mit einem Gesicht, als hätte ich dir Spinat aufgetischt.»

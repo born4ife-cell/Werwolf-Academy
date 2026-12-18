@@ -25,7 +25,7 @@ Spielerfestlegung 15.12.2026 (Kap. 2): Ein zweiter, verschlossener Umschlag für
 >
 > Er wird nicht weich werden, warte nicht darauf. Aber er stirbt für dich, ohne nachzudenken, und wer dich anfasst, den bringt er um. Bei ihm ist das keine Redensart.
 >
-> Ich bin von ihm weggegangen, weil ich dich wollte und weil es dich bei ihm nicht hätte geben dürfen. Nicht, weil er mir etwas getan hätte. Er hat mir nie etwas getan. Wenn du ihn hasst, dann für das, was er tut. Nicht für das, was ich ihm angetan habe.
+> Wir sind auseinandergegangen, er und ich, weil ich dich wollte und weil es dich bei ihm nicht hätte geben dürfen. Wir haben es zusammen entschieden. Er hat mir nie etwas getan. Wenn du ihn hasst, dann für das, was er tut. Nicht für diese Trennung; die war genauso meine. *(rückwirkend angepasst, Spielerfestlegung 18.12.2026)*
 >
 > Lauf nicht weg. Ich weiss, dass du es kannst, ich habe es dir beigebracht. Bei ihm bist du sicher, nirgends sonst. Ich habe fünfzehn Jahre lang einen anderen Ort gesucht. Es gibt keinen.
 >
