@@ -57,7 +57,7 @@ Spielerlesbar. Angelegt 18.12.2026. Zusammengetragen aus `regie/` und `offen/` (
 
 | Romankapitel | Fertig am | Eingearbeitet bis | Offen / nachbessern |
 |---|---|---|---|
-| 1 | | | |
+| 1 | 18.12.2026 | R11 | Offen: R10-Satz «Einmal lass ich es dir durchgehen» (Küche, Ausweichen bei der Frage nach den Verfolgern) ersetzt durch «Bei mir funktioniert es nicht»; die Folge (keine Strafe dafür) bleibt. Raffael entscheidet, ob dort eine Strafe hingehört. |
 | 2 | | | |
 | 3 | | | |
 | 4 | | | |

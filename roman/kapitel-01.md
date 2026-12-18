@@ -655,3 +655,619 @@ Er schaut auf meinen Teller und deutet mit dem Kinn auf den Rest. «Iss auf.»
 Dann geht sein Blick einmal zur Hintertür, hinaus zu den Kräuterbeeten im Regen.
 
 «Wenn du aufgegessen hast, ziehst du die Jacke aus und kommst mit. Wir gehen einmal ums Haus. Ich will sehen, ob du von der Klippe etwas mitgebracht hast, das nicht hierhergehört.»
+
+Ich esse auf und kratze den Teller aus, bis der Löffel quietscht. Dann ziehe ich den Hoodie über den Kopf und lasse ihn nass über den Hocker fallen, wo er einen dunklen Fleck auf das Holz macht. Darunter klebt mir das schwarze T-Shirt am Rücken. Die Kette in meiner Hosentasche drückt gegen meinen Oberschenkel, ein kleines, hartes Gewicht.
+
+Er nimmt mein Handgelenk.
+
+Seine Hand ist warm, und sie lässt sich nicht abschütteln, und so führt er mich durch die Hintertür hinaus in den Regen. Nach drei Schritten bin ich wieder nass bis auf die Haut. Meine Wange brennt, vom Schlag und von etwas anderem, das noch heisser ist und das ich lieber nicht genauer anschaue.
+
+Ich zerre an seiner Hand. Sie bleibt, wo sie ist.
+
+«Hat …» Ich setze neu an. Der Regen läuft mir in den Mund. «Hat Mama gewusst, dass du … dass du so …» Die Worte wollen nicht. Ich weiss nicht einmal, welches Wort ich suche. *So.* Einer, der lacht und zuschlägt im selben Atemzug. «Hat sie das gewusst, oder was?»
+
+Er antwortet nicht. Er geht weiter, zwischen den Kräuterbeeten hindurch, unter der Terrasse vorbei, auf die Mauer des alten Gartens zu, ohne schneller oder langsamer zu werden, egal wie ich ziehe. Hinter uns liegt die Küche wie ein gelbes Viereck im Schwarz. Vor uns nur Regen und die Umrisse der Steineichen.
+
+Am Eingang zum alten Garten bleibt er stehen. Mein Handgelenk lässt er nicht los. Er dreht sich nicht um.
+
+«Ja.»
+
+Er wartet einen Atemzug.
+
+«Besser als jeder andere. Sie wusste, wer ich bin, was ich tue und wie ich es tue. Genauer als ich selbst, meistens.»
+
+Dann dreht er sich doch um und sieht mich durch den Regen an.
+
+«Und trotzdem hat sie dich zu mir geschickt.» Ein Herzschlag. «Denk darüber nach, was das heisst. Nicht jetzt. Später. Wenn du im Bett liegst und nicht schlafen kannst.»
+
+*Er wird dich hart anfassen. Lass ihn. Und lass dich nicht von ihm brechen.*
+
+Blaue Tinte. Ihre Schrift, die bei *brechen* ein wenig nach rechts kippt, so als hätte sie das Wort schneller geschrieben als die anderen.
+
+Mehr sagt er nicht. Er dreht sich wieder nach vorn und geht weiter.
+
+Er geht nicht einfach. Immer wieder bleibt er stehen, hebt das Kinn in den Regen und atmet ein, und dann geht er weiter, ein paar Schritte, und hebt wieder das Kinn. So wie ich es auf dem Weg hierher gemacht habe, an den Bahnhöfen, an der Klippe. Nur dass es bei ihm aussieht, als hätte er es nie anders gemacht. Unten an der Mauer zur Klippe bleibt er lange stehen. Er fasst in den Efeu, genau an die Stelle, an der ich raufgeklettert bin, als könnte er es an den Blättern sehen. Dann auf den Boden, wo ich gelandet bin, in die zertretenen Rosmarinzweige, die im Regen noch immer nach Harz riechen. Von dort aus dreht er den Kopf zum Klippenpfad und atmet noch einmal tief ein, lange, mit geschlossenen Augen. Dann zum schmalen Weg, der vom Hafen heraufkommt.
+
+Ich warte. Ich weiss nicht, worauf. Dass er etwas findet. Dass er nichts findet. Ich weiss nicht, was schlimmer wäre.
+
+Zurück auf der Terrasse, unter der offenen Fenstertür des Arbeitszimmers, wo der nasse Vorhang noch immer am Rahmen klebt, bleibt er ein letztes Mal stehen.
+
+«Nur du.»
+
+Er hält kurz inne. Seine Hand um mein Handgelenk drückt für einen Augenblick fester zu.
+
+«Für heute Nacht.»
+
+«Und jetzt?» Der Regen läuft mir vom Haar in die Augen, und ich blinzle ihn weg. «Was hast du jetzt mit mir vor?»
+
+Er antwortet nicht gleich.
+
+«Ich kann sonst nirgends hin.» Es kommt leiser heraus, als ich wollte, und ich hasse den Regen dafür, dass er es nicht übertönt. «Ich hab niemanden. Es gab immer nur uns zwei. Mama und mich.»
+
+Da lässt er mein Handgelenk los.
+
+Stattdessen legt er mir die Hand an den Hinterkopf, in mein nasses Haar, und zieht mich kurz an sich, bis meine Stirn an seiner Brust liegt. Ein, zwei Sekunden lang. Länger nicht. Dann lässt er mich los.
+
+«Zwei *waren* es.»
+
+Ein Atemzug.
+
+«Jetzt hast du ein Rudel. Mich. Und hinter mir die ganze Stadt.»
+
+Er macht eine kurze Pause und sagt trocken:
+
+«Über *nirgends hin* müssen wir nicht mehr reden. Du bist angekommen. Ziemlich nass, über die falsche Mauer, aber angekommen.»
+
+Er tritt einen Schritt zurück und betrachtet mich im Regen, von oben bis unten. Sein Blick verändert sich. Er ist nicht kalt. Er wägt ab, so wie einer schaut, kurz bevor er losrennt, und der Regen läuft ihm übers Gesicht, und er wischt ihn nicht weg.
+
+«Du wolltest wissen, was ich mit dir vorhabe.»
+
+Er wartet einen Moment.
+
+«Als Erstes finde ich heraus, was du bist. Nicht auf dem Papier. Hier draussen.»
+
+«Ich hab übrigens noch einen Brief für dich dabei.» Ich verziehe den Mund. Ich weiss, was ich da tue, und er weiss es wahrscheinlich auch. «Den durfte ich nicht aufmachen, hat sie gesagt. Der wäre mit Blutmagie geschützt.» Ich lache. «So was Albernes. Ein Brief. Blutmagie gibt es nicht.»
+
+Dass sich vor einer halben Stunde ein Holzkasten erst aufgemacht hat, als wir beide hineingeblutet haben, schiebe ich ganz nach hinten. Hinter die Treppe im Lagerhaus. Hinter alles.
+
+«Jedenfalls steht da laut Mama alles drin, was du dringend über meine» – ich male mit zwei Fingern Anführungszeichen in den Regen – «*Erziehung* wissen musst.» Ich schnaube. «Alles Quatsch.»
+
+Bei *Blutmagie gibt es nicht* hebt er eine Braue. Er sagt nichts. Er sieht mich ein paar Sekunden lang an, so wie man jemanden ansieht, den man gerade mit der Hand in der Keksdose erwischt hat und bei dem man noch überlegt, ob man es lustig findet.
+
+«Du schindest Zeit.»
+
+Ein Atemzug.
+
+«Gut. Hol ihn. Ich lese ihn.» Er nickt zur Küche hin. «Der Platz, auf den ich mit dir will, läuft nicht weg. Du auch nicht. Das haben wir vorhin geklärt.»
+
+Wir gehen zurück in die Küche. Er bleibt in der Tür stehen, Regen tropft von seinem Hemd auf die Schwelle, und er lässt mich den Rucksack allein holen. Ich ziehe den Umschlag aus dem Innenfach. Er ist dick und schwer, das Papier weich vom vielen Anfassen, und vorne steht in Mamas Schrift nur ein Wort: *Magnus*. Ich halte ihn ihm hin.
+
+Er nimmt ihn und legt die flache Hand darauf. Unter seiner Handfläche gibt das Papier nach, als würde sich ein Knoten lösen. Ganz leise, ein Geräusch wie Seide, die man auseinanderzieht. Dann ist der Umschlag offen.
+
+Er liest im Licht der Küchenlampe, neben dem Riss in der Marmorkante. Mehrere Blätter, auf beiden Seiten beschrieben, in kleiner, enger blauer Tinte. Er liest schweigend und blickt dabei kein einziges Mal auf. Er liest langsam, als würde er jedes Wort einzeln in die Hand nehmen.
+
+An einer Stelle hält er inne. Seine Augen bleiben auf derselben Zeile liegen, lange. Dann huschen sie kurz zu meiner linken Wange und sofort zurück aufs Papier.
+
+Er liest bis zum Ende. Dann liest er die letzten Zeilen ein zweites Mal.
+
+Er faltet die Blätter sorgfältig zusammen, Kante auf Kante, steckt sie in die Brusttasche seines Hemds und drückt einmal mit der flachen Hand darauf, als wollte er sichergehen, dass sie da sind.
+
+Er sieht mich an. Sein Gesicht verrät nichts. Lange sagt er gar nichts. Dann, trocken, nur ein Satz:
+
+«Blutmagie gibt es nicht, ja?»
+
+Er wartet einen Atemzug.
+
+«Gerade eben ist sie unter meiner Hand aufgegangen.»
+
+Nach einer kurzen Pause, leiser:
+
+«Quatsch war das nicht.»
+
+Mehr sagt er nicht dazu. Er deutet mit dem Kinn zur Hintertür.
+
+«Gehen wir.»
+
+«Das kann auch Zufall gewesen sein.» Er ist schon draussen, und ich renne ihm nach, durch die Pfützen zwischen den Kräuterbeeten, bis ich neben ihm bin. «Irgendein Trick oder so. Und was steht da jetzt drin? Mama übertreibt immer total. So wild ist das alles gar nicht.»
+
+Er geht weiter, ohne mich anzusehen.
+
+«Sie hat an mich geschrieben. Nicht an dich.»
+
+Ein paar Schritte lang nur der Regen und der Kies unter unseren Schuhen. Dann, trocken:
+
+«Eins verrate ich dir. Sie hat geschrieben, du würdest mich so weit bringen, dass ich dich umbringen will. Wahrscheinlich in der ersten Woche.» Er wirft mir einen Blick von der Seite zu. «Sie hat sich verschätzt. Du hast keine Stunde gebraucht.»
+
+Hinter den Stallungen öffnet sich ein Platz.
+
+Festgestampfte Erde, ungefähr so gross wie ein halbes Fussballfeld, die heute Nacht zu Schlamm geworden ist. Er glänzt schwarz, und Pfützen stehen darin wie Löcher. Am Rand Holzpfähle in einer Reihe, manche gesplittert, alle voller Kerben, tief und hell im dunklen Holz, als hätte jemand jahrelang auf sie eingeschlagen. Mit Fäusten. Mit Dingen, die härter sind als Fäuste. An einer Seite ein niedriges Steinhaus mit geschlossener Tür. Er greift an die Stallmauer, und eine einzelne Lampe springt an und wirft einen gelben Kreis auf den Matsch, in dem der Regen wie Nadeln steht. Dahinter Olivenbäume, silbrig im Rand des Lichts, und hinter den Olivenbäumen nichts als Schwarz.
+
+Er geht in die Mitte des Lichtkreises und dreht sich zu mir um. Ohne Eile krempelt er die Ärmel noch ein Stück höher, obwohl sie schon oben sind. Der Regen läuft ihm über das Gesicht.
+
+«Hier hört dich niemand. Hier sieht dich niemand.» Er breitet kurz die Hände aus, die Handflächen nach oben, und lässt sie wieder sinken. «Nur ich.»
+
+Er wartet.
+
+«Fang an.»
+
+«Was? Ich soll dich angreifen, oder wie?» Ich bleibe am Rand des Lichtkreises stehen und stecke die Hände in die nassen Hosentaschen. «Ich will dir nicht wehtun, alter Mann.»
+
+Er lacht laut. Kurz, mitten in den Regen hinein.
+
+«Fünfunddreissig.»
+
+Ein Moment.
+
+«Du willst mir nicht wehtun. Wie rücksichtsvoll. Das hat in diesem Haus noch keiner zu mir gesagt. Die meisten wollten.»
+
+Noch lachend kommt er einen Schritt auf mich zu. Dann noch einen. Er hat es nicht eilig. Er bleibt so dicht vor mir stehen, dass er mich mit ausgestrecktem Arm berühren könnte.
+
+Dann hört er auf zu lachen.
+
+Der Druck kommt wieder, aber diesmal ist er anders als in der Küche. Er drückt mich nicht hinunter. Er kracht auf mich herunter, wie ein Eimer Eiswasser, den mir einer über den Kopf kippt, damit ich endlich aufwache. Die Luft im gelben Lichtkreis sackt ab, und sogar der Regen fühlt sich schwerer an, als würde jeder Tropfen mehr wiegen.
+
+Im selben Moment trifft mich seine rechte Hand, flach, mitten auf die Brust.
+
+Es ist ein Stoss, kein Schlag, aber er ist so stark, dass meine Füsse den Boden verlieren. Ich fliege rückwärts und lande mit dem Rücken im Schlamm. Die Luft schiesst mir aus der Lunge, und kaltes Wasser läuft mir in den Kragen, den Rücken hinunter.
+
+Er bleibt, wo er ist, und sieht auf mich herunter. Seine Stimme ist tief, kalt und ganz ohne Ausdruck.
+
+«Fünfzehn Jahre.»
+
+Ein Atemzug.
+
+«Mit Spritzen weggesperrt. Dein ganzes Leben lang. Und da drin sitzt einer, der das alles mitgemacht hat. In dir.»
+
+Noch eine Pause.
+
+«Mit dir rede ich gar nicht. Ich rede mit ihm.»
+
+Er beugt sich ein Stück zu mir herunter, gerade so weit, dass seine Stimme mich im Schlamm erreicht, ohne lauter zu werden.
+
+«Komm raus.» Er hält kurz inne. «Oder gefällt es dir im Käfig besser?»
+
+Dann richtet er sich wieder auf und wartet. Seine Hände hängen locker herunter. Er nimmt keine Deckung. Der Druck lässt nicht nach.
+
+Unter meinen Rippen, in meinem Bauch, an der Stelle, die seit Varnholm keine Ruhe gibt, wirft sich etwas gegen die Gitterstäbe.
+
+«Ich hasse Käfige.» Es kommt als Knurren aus mir heraus. Dann schreie ich es. «Ich HASSE Käfige!»
+
+Ich stemme mich aus dem Schlamm hoch und stehe, bevor ich weiss, wie. Das Wasser läuft mir aus den Haaren über das Gesicht, und ich funkle ihn an.
+
+«Du willst sehen, was Mama mir beigebracht hat? Und du willst dieses Ding sehen, das in mir drin ist? Dieses Monster, wegen dem sie tot ist?» Meine Stimme kippt. «Gut. Wie du willst.»
+
+Dann, ganz leise, nur für mich: «Komm raus. Komm raus, wo immer du bist.»
+
+Ich suche den Mond.
+
+Er ist nicht zu sehen. Über mir ist nur Regen und schwarze Wolken, die so tief hängen, dass die Lampe an der Stallmauer ihre Bäuche gelb färbt. Aber ich finde ihn trotzdem, hinter allem, dort oben links über dem Meer. Ein Stück fehlt ihm schon, eine Woche nach dem Vollmond, eine Woche nach der Tür. Er ist viel zu schwach. Aber es wird reichen.
+
+Ich ziehe an ihm.
+
+Er kommt. Zuerst als Kribbeln auf der Haut, wie Gänsehaut, nur kälter, und es kriecht mir die Arme hinauf bis in den Nacken. Dann spüre ich ihn in den Fingern. Zwischen meinen Fingerspitzen bilden sich Fäden, fein und silbern, von einem Finger zum nächsten, immer mehr, ein Netz, bis es zwischen meinen Handflächen leuchtet wie der Mond selbst und die Regentropfen, die hineinfallen, aufglühen und verdampfen. Es tut nicht weh. Es fühlt sich an, als hätte jemand eine Tür aufgerissen, gegen die ich mein ganzes Leben gelehnt habe, ohne es zu wissen.
+
+Und es hört nicht auf. Es kommt immer mehr.
+
+Seine Augen werden für einen Moment weit. Dann werden sie schmal.
+
+Ich gehe auf ihn los.
+
+Gerade als ich lossprinte, leuchtet es auch auf seinen Armen. Er versteckt es nicht. Ein Licht läuft über seine Haut, ruhiger als meins, schwerer, wie etwas, das genau weiss, was es tut, und schon sehr lange. Der gelbe Kreis der Lampe wird weiss, von zwei Monden.
+
+Ich komme tief, so wie Mama es mir beigebracht hat. Nicht ins Gesicht, wo jeder hinschlägt und jeder es kommen sieht, sondern in die Mitte, unter die Rippen, mit allem, was ich habe. Er weicht nicht aus. Er dreht sich nur ein halbes Stück, so dass ich ihn nicht mitten in den Bauch treffe, sondern an der Seite, und meine leuchtende Faust kracht in seine Rippen. Es fühlt sich an, als würde ich gegen eine Wand schlagen, eine warme. Sein Hemd reisst an der Stelle, als hätte es jemand angesengt, darunter ein roter Streifen auf der Haut. Er schwankt ein wenig, und ein kurzer Atemstoss kommt aus ihm heraus. Mehr nicht.
+
+Mit der anderen Hand schlage ich nach oben, auf seinen Hals.
+
+Er fängt mein Handgelenk mitten in der Luft. Die silbernen Fäden graben sich in seine Handfläche, und ich rieche verbrannte Haut. Seine. Er lässt nicht los. Er nutzt meinen eigenen Schwung, dreht sich, schiebt mich über seine Hüfte, und für einen Moment sind Himmel und Lampe und Boden an der falschen Stelle, alles kippt, und der Regen fällt von der Seite. Dann knalle ich hinter ihm in den Schlamm. Kurz bevor ich aufschlage, lässt er mein Handgelenk los, damit ich mir den Arm nicht breche.
+
+Er dreht sich um und sieht auf mich herunter. Aus dem Riss in seinem Hemd läuft Blut, und der Regen verdünnt es zu Rosa. Aus seiner Handfläche steigt ein dünner Dampf. Er grinst, mit Zähnen, und es ist kein menschliches Grinsen. Es ist das Grinsen von etwas, das gerade erst richtig wach geworden ist.
+
+«Ein Monster, ja?»
+
+Ein Atemzug.
+
+«Ein gutes Monster.»
+
+Noch eine Pause. Seine Stimme wird tiefer.
+
+«Steh auf. Das war nicht einmal die Hälfte. Ich weiss, wie die Hälfte aussieht.»
+
+«ICH HAB GESAGT, ICH HASSE KÄFIGE!» Ich schreie ihn durch den Regen an, und meine Stimme bricht in der Mitte. «ICH MACH, WAS ICH WILL! NIEMAND SAGT MIR, WAS ICH TUN SOLL UND WAS NICHT! NIEMAND!»
+
+Ich springe nicht auf. Meine Füsse ändern einfach die Richtung, und ich rutsche flach durch den Schlamm, direkt in seine Beine. Gleichzeitig schicke ich alles, was in meinen Händen brennt, nach unten in meine Fersen. Das Licht schiesst mir die Beine hinunter, silbern, durch die nasse Hose hindurch, und ich treffe ihn so hart an den Knöcheln, dass es mir selbst bis in die Hüfte fährt.
+
+Er verliert den Boden unter den Füssen.
+
+Wirklich. Für einen Augenblick kippt er zur Seite, und auf seinem Gesicht ist etwas, das ich heute Nacht noch nicht gesehen habe: Er ist überrascht. Ehrlich überrascht, mit offenem Mund, wie ein Mann, der eine Stufe übersehen hat.
+
+Er fällt nicht. Nicht ganz. Ein Knie und eine Hand schlagen in den Schlamm, dass es bis zur Lampe spritzt, und noch während er fällt, greift seine freie Hand nach meinem Knöchel, als ich an ihm vorbeischlittere. Er packt mein leuchtendes Bein. Ich rieche wieder verbrannte Haut. Er lässt trotzdem nicht los.
+
+Er zieht.
+
+Ich rutsche auf dem Rücken durch den Matsch zurück zu ihm, und er kommt aus dem Knie in einem einzigen Ruck hoch und ist über mir. Ein Knie auf meiner Brust, so, dass er mir die Rippen nicht zerdrückt, aber so, dass ich nicht hochkomme. Seine rechte Hand liegt um meinen Hals. Er drückt nicht zu, er hält nur. Mit der linken presst er mein rechtes Handgelenk neben meinem Kopf in den Schlamm.
+
+Und dann der Druck. Diesmal alles. Schwerer als alles, was heute Nacht war, schwerer als in der Küche, schwerer als vorhin, und er kommt von oben auf mich herunter, genau auf das, was in mir tobt. Das Licht auf seinen Armen legt sich über meins wie eine Decke über ein Feuer.
+
+Er beugt sein Gesicht zu mir herunter. Zwischen uns läuft der Regen, von seinem Kinn auf meine Stirn. Er atmet schwer, aber seine Stimme ist ruhig und klar. Er lacht nicht.
+
+«Niemand, ja?»
+
+Ein Atemzug.
+
+«Gut. Lass dir von niemandem auf der Welt etwas befehlen. Von keinem Lehrer, von keinem Rat, von keinem, der dich *Bastard* nennt.»
+
+Noch eine Pause. Die Hand an meinem Hals wird ein wenig schwerer.
+
+«Ausser von mir.»
+
+Er bleibt so. Er bewegt sich nicht. Unter ihm wirft sich das Ding in mir gegen ihn, wieder und wieder, und er nimmt jeden Stoss hin, ohne auch nur zu blinzeln.
+
+«Lass mich los», fauche ich.
+
+Ich stemme mich gegen ihn. Nicht mit den Armen, die kommen nicht hoch. Mit dem anderen. Mit dem, was da drin ist, diesem … diesem Ding. Diesem *Wolf*.
+
+Zum ersten Mal habe ich das Wort in meinem Kopf, ohne es gleich wegzuschieben, und er ist genau da. Er knurrt. Er schnappt. Er wirft sich gegen die Wand aus Gewicht, die über mir liegt, und jedes Mal, wenn er dagegenkracht, kracht es in mir mit. Ich will raus. Ich will frei sein. Ich will etwas zerreissen, irgendetwas, irgendwen, ganz egal, wen.
+
+Das Licht an meinen Händen flackert. Es wird heller, dann dunkler, dann wieder heller, wie eine Glühbirne kurz bevor sie durchbrennt.
+
+Er lässt mich nicht los. Er sagt nichts. Ein paar Atemzüge lang wartet er nur, schwer und unbewegt, und nimmt hin, was gegen ihn drückt.
+
+Es hört nicht auf.
+
+Er nimmt die Hand von meinem Hals. Damit dreht er meinen Kopf zur Seite und greift mir in den Nacken, aber diesmal hält er mich nicht. Er packt die Haut und die Muskeln hinten am Hals mit allen Fingern und drückt sie zusammen, hart. Es tut weh. Richtig weh. Ein heisser, heller Schmerz, der mir in den Schädel schiesst und hinter den Augen explodiert. Meine Wange drückt in den Schlamm. Es schmeckt nach Erde.
+
+Gleichzeitig drückt seine linke Hand mein Handgelenk zusammen, bis ich die Knochen knirschen spüre. Sie brechen nicht. Das Knie auf meiner Brust wird schwerer, gerade so viel, dass ich nur noch flach atmen kann.
+
+Knapp über meinem Ohr kommt ein tiefes Knurren aus seiner Kehle. Das ist kein Mensch mehr. Vielleicht war es nie einer.
+
+Dann seine Stimme, langsam, leise, Wort für Wort.
+
+«Das tut weh.»
+
+Ein Atemzug.
+
+«Gut so. Lauf nicht davor weg. Bleib im Schmerz.»
+
+Der Griff in meinem Nacken wird noch ein bisschen fester.
+
+«Der in dir spürt denselben Schmerz. Wo es wehtut, da ist er. Nicht überall. Da. Da packst du ihn.»
+
+Noch eine Pause.
+
+«Hör nur auf meine Stimme. Atme. Ein.»
+
+Er wartet.
+
+«Aus.»
+
+Er lässt nicht los, nicht mit den Händen und nicht mit dem Druck. Nur seine Stimme bleibt gleich, gleich tief, gleich langsam. *Ein. Aus.* Und unter dem Schmerz, mitten drin, an genau der Stelle, wo es am heissesten brennt, spüre ich ihn.
+
+Den Wolf.
+
+Er ist nicht mehr überall. Er ist da.
+
+Ich ziehe ihn an mich.
+
+Ich packe ihn genau da, wo es am meisten brennt, und drücke ihn an mich, an meine Brust, von innen, so wie man jemanden festhält, der um sich schlägt. Er knurrt. Er schnappt nach mir. Ich lasse nicht los. Ich drücke ihn tiefer, und ich höre auf, mich gegen den Schmerz zu stemmen. Ich lasse ihn einfach da sein, heiss und hell in meinem Nacken, und mitten drin bin ich und halte fest.
+
+*Nimm dich zurück*, flüstere ich ihm zu, ohne die Lippen zu bewegen. *Zurück. Ich hab dich. Nimm dich zurück.*
+
+Er wird leiser. Kleiner. Das Knurren wird zu etwas, das fast ein Winseln ist. Das Licht an meinen Händen zieht sich zurück in die Fingerspitzen, wird dünn, ein letzter silberner Faden zwischen Daumen und Zeigefinger, und dann ist es weg, und nur noch die gelbe Lampe scheint auf uns beide im Schlamm.
+
+Über mir spüre ich, wie er es merkt. Der Griff in meinem Nacken lockert sich. Der Druck hebt sich von mir wie eine Hand, die man wegnimmt. Das Knie auf meiner Brust wird leichter.
+
+Darauf habe ich gewartet.
+
+Mein Knie schiesst hoch und trifft ihn voll in den Bauch. Ich höre, wie ihm die Luft rausgeht. Ich drehe mich unter ihm weg, rolle durch den Matsch, komme auf alle viere, und für einen Herzschlag bin ich frei. Ich habe schon den Fuss unter mir, die Olivenbäume vor mir, die Dunkelheit dahinter, und die Dunkelheit kenne ich, in der Dunkelheit bin ich gut.
+
+Hinter mir brüllt er.
+
+Es ist kein Wort. Es ist Wut, roh und laut, und dann schliesst sich seine Hand um meinen Knöchel wie eine Eisenklammer und reisst mich zurück. Mein Kinn schlägt in den Schlamm, und ich beisse mir auf die Zunge. Seine linke Hand landet flach auf meinem unteren Rücken und drückt mich so fest in den Boden, dass ich mich nicht mehr rühren kann.
+
+Seine rechte Hand knallt auf meinen Hintern. Hart. Durch die nasse Hose brennt es wie Feuer.
+
+Sein Atem ist direkt an meinem Ohr. Er faucht.
+
+«Hör auf.»
+
+Er atmet schwer. Und dann, tiefer:
+
+«Lass es gut sein, kleiner Welpe. Gegen deinen Vater gewinnst du noch lange nicht.»
+
+«Vergiss es», knurre ich.
+
+Ich bäume mich auf, versuche mich herumzuwerfen, schlage mit dem freien Arm nach hinten, irgendwohin, wo er sein muss.
+
+Der zweite Schlag kommt, genau auf dieselbe Stelle.
+
+Ich schreie. Der Schrei macht die Wut noch grösser, sie schiesst hoch, und ich werfe mich wieder gegen seine Hand auf meinem Rücken. Der dritte Schlag. Der vierte. Immer genau dieselbe Stelle, die längst nicht mehr brennt, sondern lodert. Ich schreie, ich trete, ich kratze mit den Fingern durch den Schlamm, und jeder Schlag holt die Wut wieder hoch, und jedes Mal kommt sie ein bisschen weniger weit.
+
+Beim zehnten zähle ich nicht mehr mit. Es sind mehr.
+
+Irgendwann liege ich einfach da. Mein Gesicht im Schlamm, mein Atem stossweise, und die Wut ist noch da, aber sie hat keine Kraft mehr dahinter. Ein einziger klarer Gedanke steht mitten darin, so nüchtern, dass er mich fast mehr ärgert als alles andere: Ich habe nicht den Hauch einer Chance. Nicht heute. Nicht gegen ihn.
+
+Mein Körper hört auf, sich zu wehren.
+
+Der nächste Schlag kommt nicht.
+
+Seine Hand bleibt nicht da, wo sie war. Sie wandert hoch, in die Mitte meines Rückens, und liegt dort flach und schwer. Sie drückt mich nicht mehr runter. Sie ist einfach da. Auch die andere Hand auf meinem Kreuz lässt nach. Und der Druck in der Luft verschwindet, so wie in der Küche, auf einmal, bis nur noch der Regen bleibt und mein Atem und seiner.
+
+Er nimmt sein Gewicht von mir und hockt sich neben mich in den Schlamm, ein Knie im Dreck, die Hand noch immer auf meinem Rücken. Eine Weile sagt er nichts. Ich spüre, wie seine Handfläche sich mit meinem Atem hebt und senkt, bis der langsamer wird.
+
+Dann, leise. Die Wut ist weg. Es klingt trocken, und ein bisschen Lachen ist auch darin.
+
+«Das vorhin war gut.»
+
+Ein Atemzug.
+
+«Du hast so getan, als gibst du auf. Sogar das Licht hast du ausgemacht. Ich hab es dir geglaubt. Das passiert mir nicht oft.»
+
+Eine kurze Pause.
+
+«Eine Lüge im Kampf ist keine Lüge. Das ist eine Taktik. Mach das, so oft du willst. Auch bei mir.»
+
+Noch eine Pause. Seine Stimme wird einen Hauch tiefer.
+
+«Aber zu glauben, dass du nach dem Knie einfach wegkommst, war naiv. Wenn du das nächste Mal eine Sekunde frei bist, dann bringst du es zu Ende. Nicht weglaufen. Wer wegläuft, wird von hinten geholt. Das hast du gerade gelernt.»
+
+Er schiebt mir den Arm unter die Schulter und zieht mich hoch, bis ich im Schlamm sitze, an sein Knie gelehnt. Sein Arm bleibt um meinen Rücken. Er sieht mir ins Gesicht, das voller Dreck ist, und der Regen spült ihn in Streifen herunter.
+
+«Kannst du aufstehen?»
+
+Während er auf eine Antwort wartet, wischt er mir mit dem Daumen einmal den Schlamm von der Wange.
+
+«Wir gehen rein. Ich hab etwas für dich.»
+
+«Man darf Kinder nicht schlagen», murmle ich. Meine Stimme ist dünn. Ich bin nah dran zu heulen, weil mein Hintern so wehtut. Und irgendwo, ganz weit hinten, wo ich nicht hinschauen will, war es auch gut. Das sage ich nicht. Das denke ich nicht einmal zu Ende.
+
+Er steht auf.
+
+«Menschenkinder nicht.»
+
+Mehr sagt er nicht. Er legt mir eine Hand auf die Schulter, als ich mich hochstemme, nur kurz, und lässt mich gleich wieder los.
+
+Jeder Schritt zurück zum Haus tut weh. Ich gehe trotzdem aufrecht, mit geradem Rücken, mit glattem Gesicht. Ich humple nicht. Das hat Mama mir beigebracht, lange bevor ich wusste, wofür: Wer humpelt, sagt allen, wo er verletzt ist. Er passt sein Tempo meinem an, ohne etwas zu sagen, und bleibt einen halben Schritt hinter mir, wo er die ganze Nacht schon war. Helfen tut er mir nicht. Ich würde es auch nicht wollen.
+
+Irgendwo zwischen den Stallungen und den Kräuterbeeten frage ich ihn. Ich drehe mich nicht um dabei.
+
+«Wirst du mich beschützen? Vor dem, was da draussen will, dass ich tot bin?»
+
+Er bleibt stehen. Er wartet, bis ich mich umdrehe. Dann sieht er mich durch den Regen an, und in seinem Gesicht ist kein Witz.
+
+«Das war entschieden, als ich dich gerochen habe.»
+
+Eine kurze Pause.
+
+«Was da draussen ist, kommt erst an dich ran, wenn ich tot bin.» Ein Atemzug. «Und ich sterbe nicht leicht. Es haben schon andere versucht, mir das auszureden.»
+
+Dann geht er weiter.
+
+Hintertür, Küche, wo mein Hoodie noch über dem Hocker hängt und der Riss im Marmor im Licht wie ein Haar aussieht. Gang, Halle. Wir hinterlassen eine Spur aus Schlamm und Wasser über den Steinboden, und es ist ihm egal. Die breite Steintreppe hinauf, Stufe um Stufe, unter meinen nassen Füssen kalt und glatt, kein Knarren, kein Laut, nur das Tropfen von uns beiden. Oben nach rechts in einen Flügel, in dem die Teppiche dicker sind und die Luft wärmer und nach ihm riecht. Eine Tür.
+
+Sein Schlafzimmer. Dunkles Holz, ein breites, altes Bett mit vier Pfosten, schwere Vorhänge vor hohen Fenstern, durch deren Ritzen ab und zu der Blitz zuckt, ein Hemd über einer Sessellehne. Eine einzelne Leselampe. Er lässt mich in der Tür stehen und geht durch in einen Nebenraum. Ich höre, wie sich dort etwas öffnet. Ohne Schlüssel, ohne Klicken, nur ein schweres, leises Schwingen, wie wenn sich eine Tür aus Metall bewegt, die sehr gut geölt ist. Dann kommt er zurück, mit etwas in einem schwarzen Tuch.
+
+Unter der Leselampe schlägt er das Tuch auseinander.
+
+Ein Armband. Etwa so breit wie ein Finger, aus altem, dunkel angelaufenem Metall, kein Silber, es glänzt nicht, es schluckt das Licht. Aussen ist ein feines Band eingraviert, das einmal ganz herumläuft: der Mond, von schwarz zu voll und wieder zu schwarz, jede Phase so klein wie ein Fingernagel. Es gibt keinen Verschluss. Keine Naht. Es sieht aus wie ein Ring, aber nicht wie etwas, das man zumachen kann. Innen, an einer Stelle, ein paar flache Kratzer, heller als der Rest.
+
+«Das ist alt. Es gehört den Blacks. Vor mir hat es mein Grossvater getragen. Wer davor, steht in keinem Buch, das ich kenne.»
+
+Er wartet einen Atemzug. Sein Mundwinkel zuckt.
+
+«Ich hab es auch getragen. Zwei Jahre, da war ich ein, zwei Jahre älter als du. Die Kratzer da sind von meinen Fingernägeln. Ich wollte es runterkriegen. Es hat gewonnen.»
+
+Er hält es mir auf Augenhöhe hin. Er erklärt es knapp, wie eine Anleitung, die man nur einmal hört.
+
+«Ein Käfig ist das nicht. Der da drin verschwindet nicht, wenn du das trägst. Er schläft auch nicht.»
+
+Kurze Pause.
+
+«Es macht zwei Dinge. Erstens: Dein Licht kommt nicht mehr nach draussen. Vorhin auf dem Platz hast du auf diesem Hügel geleuchtet wie ein Leuchtturm. Ich weiss nicht, wer alles hingeschaut hat. Mit dem da leuchtest du nicht mehr.»
+
+Er wartet einen Moment.
+
+«Zweitens: Wenn er wieder so aus dir rausbricht wie heute Nacht, ganz, mit allem, hält es ihn auf halbem Weg an. Dann kommt nicht mehr alles raus. So lange, bis du ihn selbst halten kannst. Nicht eine Sekunde, so wie vorhin. Immer.»
+
+Er macht eine Pause.
+
+«Es schliesst sich mit Blut. Aufgehen tut es nur mit meinem.»
+
+Er sieht auf mein linkes Handgelenk hinunter. Er hält das Armband in der Hand, legt es mir aber nicht an. Er wartet.
+
+«Nein. Das will ich nicht.» Ich ziehe den Arm zurück, hinter meinen Rücken. «Ich kann ihn kontrollieren. Das hast du gesehen. Ich hatte ihn im Griff!» Meine Stimme wird lauter, sie füllt das ganze Zimmer. «Du hast kein Recht, mich zu irgendwas zu zwingen. Ich bin ich. Ich muss nicht machen, was du sagst. Vater hin oder her.»
+
+Ich sehe ihm finster direkt in die Augen. Im Licht der Lampe glänzen sie, grau und hell, und sie halten mich fest, als hätten sie Hände. Drei Sekunden lang, nicht länger, habe ich Angst. Ganz kurz und ganz tief, so tief, dass mir die Knie weich werden. Ich weiss nicht, ob ich das bin oder das, was in mir sitzt.
+
+Er rührt sich nicht. Drei Sekunden lang lässt er meinen Blick nicht los, und irgendetwas in seinen Augen bewegt sich, ganz kurz, wie ein Fisch unter dunklem Wasser.
+
+Dann redet er. Leise und tief.
+
+«*Vater* hin oder her.»
+
+Er lässt es einen Atemzug lang im Zimmer stehen, als würde er es von allen Seiten betrachten.
+
+«Hin, würde ich sagen.»
+
+Bei *im Griff* wird er trocken.
+
+«Im Griff, ja. Zweimal. Für eine Sekunde. Das war stark.» Ein Atemzug. «Und in der Sekunde, in der ich lockergelassen habe, hattest du mir schon das Knie im Bauch und warst weg. Danach kamen über zehn. Wer hatte ihn da im Griff? Du oder ich?»
+
+Bei *Recht* wird seine Stimme kühler.
+
+«Recht.»
+
+Er macht einen Schritt auf mich zu.
+
+«Rechte hab ich alle. Bis du fünfundzwanzig bist, gehörst du mir. Mein Blut, mein Rudel, mein Welpe. So ist das bei uns. Ob ich dir das anlege oder abnehme, entscheide ich. Nicht du. Nicht der Rat. Ich.»
+
+Ein Atemzug.
+
+«Wenn du das heute Nacht nicht trägst, erlebst du vielleicht den nächsten Abend nicht. Dann hass mich lieber. Das halte ich aus. Das andere nicht.»
+
+Er greift nach meinem linken Handgelenk. Ich will es wegziehen, und er zieht mich samt Arm an seine Brust und hält ihn dort fest. Sein Griff ist hart, aber er tut meinem Handgelenk nicht weh. Ich winde mich, ich stemme die Füsse in den Teppich. Er hält mich einfach.
+
+In seiner rechten Handfläche, wo mein Licht ihn vorhin verbrannt hat, ist die Haut noch offen, rot und glänzend, und es sickert Blut heraus. In dieser Hand hält er das Armband, und mit dem Daumen streicht er sein Blut innen darauf, eine dunkle Spur über die alten Kratzer.
+
+Für einen Augenblick wird das Metall weich.
+
+Es sollte hart sein, kalt, alt. Aber es fühlt sich an wie warmes Wachs, und er legt es um mein Handgelenk. Wo die beiden Enden sich berühren, fliessen sie ineinander, und die Naht ist weg. Einfach weg, als hätte es nie eine gegeben. Das Band mit dem Mond läuft jetzt einmal ganz um mein Handgelenk herum, ohne Unterbrechung, Neumond an Vollmond an Neumond.
+
+Es ist schwer. Viel schwerer, als es aussieht.
+
+Und das in mir drin ist auf einmal weit weg.
+
+Es ist nicht weg. Ich spüre es noch, es ist noch da. Aber es ist, als wäre zwischen ihm und mir eine dicke Wand hochgezogen worden, aus Stein, aus diesem Haus. Sein Knurren kommt gedämpft bei mir an, wie Wasser, das man durch eine Mauer rauschen hört, wie Meer hinter einem Fenster.
+
+Er lässt mein Handgelenk nicht los. Er sieht mir ins Gesicht und wartet.
+
+«Mach das wieder ab!»
+
+Ich reisse mit der rechten Hand an dem Armband, zerre, drehe, versuche die Finger darunterzukriegen. Da ist nichts, woran man ziehen könnte, es liegt an wie eine zweite Haut, und es rutscht keinen Millimeter. Nur meine Haut darunter wird heiss und wund, ein brennender Ring um mein Handgelenk.
+
+«Mach es weg!»
+
+Ich trete nach ihm. Gegen das Schienbein, mit allem, was ich habe. Die Wut ist wieder da, heiss, als hätte ich heute Nacht nichts gelernt, als hätte ich nicht vor zehn Minuten mit dem Gesicht im Schlamm gelegen und mir selbst gesagt, dass ich keine Chance habe. Irgendwo in meinem Kopf ist trotzdem dieser Gedanke, klein und stur: Diesmal kriegst du ihn.
+
+Der Tritt sitzt. Es gibt ein dumpfes Geräusch, Knochen auf Knochen. Er bewegt sich nicht, nicht einmal sein Gesicht.
+
+«Du bist ein mieses Arschloch», knurre ich. Ich sehe ihm direkt in die Augen, ohne zu blinzeln. Er soll ruhig sehen, wie wenig ich mich von ihm beeindrucken lasse.
+
+Die Ohrfeige kommt ohne Pause. Diesmal rechts, härter als in der Küche. Mein Kopf fliegt zur Seite, und ich taumle, aber ich falle nicht, weil seine linke Hand mich vorne am T-Shirt packt und festhält.
+
+Er zieht mich an meinem Shirt zu sich heran, nah an sein Gesicht. Leise:
+
+«Zwei.»
+
+Ein Atemzug.
+
+«Beim dritten Mal gibt es den Gürtel.»
+
+Mehr nicht. Er lässt mein Shirt los, packt mich an der Schulter und dreht mich mit dem ganzen Körper zu einer Tür hinten im Zimmer, und dann schiebt er mich vorwärts, hart. Er stösst die Tür auf, macht Licht. Ein Bad, weisse Fliesen, die im Licht so hell sind, dass sie wehtun, eine Wanne auf Füssen, ein Spiegel über einem Becken aus Stein. Er deutet mit dem Kinn hinein.
+
+«Bad. Wasch dir den Dreck ab.»
+
+Er bleibt in der Tür stehen.
+
+Ich gehe ins Bad. Er bleibt draussen.
+
+Ich schäle mich aus den Sachen. Sie sind so voll Schlamm, dass sie fast von selbst stehen bleiben würden. Die Hose, das T-Shirt, die Socken, die mehr Loch als Socke sind, die Schuhe, die ich mit den Fersen abstreife. Mamas Sachen, alles, was sie mir gekauft hat und von dem sie gesagt hat, die Fasern verstecken mich. Meine einzigen. Sie landen als nasser Klumpen auf den weissen Fliesen.
+
+*Du blödes, verwichstes, dämliches Arschgesicht. Fick dich hundertmal ins Knie.*
+
+Ich beuge mich über den Rand der Wanne und drehe den Hahn auf. Das Wasser kommt sofort heiss, so heiss, dass Dampf aufsteigt, und das Geräusch füllt den ganzen Raum, ein Rauschen, das alles andere zudeckt. Mein Hintern meldet sich, als ich mich bücke. Beide Wangen brennen. Im Spiegel über dem Waschbecken, der schon anläuft, sehe ich kurz jemanden, der aussieht, als hätte man ihn aus einem Graben gezogen. Dunkle Haare, die am Kopf kleben, Dreck bis zu den Augenbrauen, rote Flecken auf beiden Wangen, und Augen, die grau sind. Die gleiche Farbe wie seine. Ich schaue weg.
+
+Hinter mir in der Tür bewegt sich nichts. Ich spüre ihn trotzdem. Dann sind seine Schritte weg, durchs Schlafzimmer, eine Tür, und eine Weile ist da nur das Wasser.
+
+Er kommt zurück. Auf den Holzhocker neben der Tür legt er ein Handtuch, ein altes graues T-Shirt, das mir bis zu den Knien gehen wird, und eine weiche Hose mit Kordel. Nichts davon gehört mir. Alles riecht nach ihm.
+
+Dann bückt er sich nach dem Klumpen auf den Fliesen.
+
+«Das kommt raus. Agata wäscht es morgen.»
+
+«Ich brauch Klamotten», sage ich und lasse mich ins Wasser gleiten.
+
+Es ist so heiss, dass es mir den Atem nimmt, und als mein Hintern den Wannenboden berührt, ziehe ich scharf die Luft ein, zwischen den Zähnen. Dann sitze ich. Das Wasser wird sofort braun. Ich reibe mir den Schlamm von den Armen, von den Schultern, von der Brust. Darunter bin ich schmal, kein Gramm zu viel, die Muskeln zeichnen sich unter der Haut ab, weil ich fast jeden Tag trainiert habe, seit ich denken kann.
+
+Schnell sein. Wendig sein. Klettern, in der Halle und am Fels, bis die Finger bluten und die Haut an den Kuppen hart wird wie Horn. Schwimmen, im Meer, im kalten See, so lange, bis man die Füsse nicht mehr spürt. Bogenschiessen, hundert Pfeile am Tag. Pistole, Gewehr, auseinandernehmen, zusammensetzen, mit verbundenen Augen. Kampfsport, eine Art nach der anderen, immer, wenn wir irgendwo neu waren, als wäre jede Stadt nur ein anderer Trainingsraum. Mama hat nie gesagt, wofür. Ich habe gefragt, wofür, und sie hat gesagt, für nichts, für alles, mach weiter.
+
+Jetzt weiss ich es. Auf einmal, mitten in der braunen Brühe.
+
+Sie hat mich mein ganzes Leben lang auf genau diesen Tag vorbereitet. Auf den Tag, an dem sie uns finden.
+
+Hinter mir zieht er die Hose aus dem Klumpen auf den Fliesen und greift in die Tasche, ohne zu zögern. Die Kette kommt heraus. Er hält sie kurz ins Licht, auf Augenhöhe, so dass ich den Stein schwingen sehe, langsam, hin und her.
+
+«Die behalte ich.»
+
+Sie verschwindet in seiner Brusttasche, neben Mamas Brief. Den Rest der Sachen klemmt er sich unter den Arm.
+
+«Und ich brauch ein Handy», sage ich. «Einen Laptop. Zum Lernen. Ich will nicht dumm sterben, nur weil ich nie in eine Schule gegangen bin. Ich bin gerade am Stoff der zwölften Klasse.» Ich tauche den Kopf kurz unter und komme prustend wieder hoch. «Ich hab mal einen IQ-Test gemacht, bei einem Psychiater. Hundertdreiunddreissig. Und ADHS. Aber das hat sie dir ja sicher alles in ihrem tollen geheimen Brief geschrieben.»
+
+Ich wische mir das Wasser aus den Augen.
+
+«Und ich will eigenes Geld. Zum Ausgeben.»
+
+Er antwortet der Reihe nach, kurz, so wie man eine Liste abhakt.
+
+«Klamotten: morgen.»
+
+«Handy: morgen. Ein altes. Anrufen kannst du damit nur mich.»
+
+«Laptop: Ab Montag gehst du auf die Akademie. Dort kriegst du einen.»
+
+Er sieht auf mich herunter, wie ich im braunen Wasser sitze. Sein Mundwinkel zuckt.
+
+«Zwölfte Klasse.» Eine Pause. «Ob das da oben reicht, wirst du sehen. Die rechnen dort nicht nur mit Zahlen.»
+
+«Stand nicht drin.» Trocken. «Hundertdreiunddreissig.» Er sagt es, als würde er es sich auf der Zunge zergehen lassen, und schnaubt kurz durch die Nase. Mehr kommt nicht.
+
+«Geld: brauchst du nicht. Was du brauchst, kriegst du von mir.»
+
+Er geht zur Tür. Halb draussen sagt er, ohne sich umzudrehen:
+
+«Wenn das Wasser kalt ist, kommst du raus. Das Zimmer nebenan.»
+
+Dann ist er weg. Die Tür lässt er halb offen.
+
+Ich ziehe den Stöpsel. Das braune Wasser gurgelt weg, in einem Strudel, der den Schlamm mitnimmt, die Klippe, den Trainingsplatz, und ich drehe den Hahn wieder auf, so heiss, wie es geht. Frisches Wasser steigt mir um die Hüften, um den Bauch, bis an die Brust, und ich lehne mich zurück, bis mir der Rand der Wanne in den Nacken drückt. Alles an mir wird schwer und warm. Ausser dem Hintern, der unter Wasser weiter vor sich hin lodert.
+
+*Wenn das Wasser kalt ist, kommst du raus.*
+
+Ich grinse an die Decke. Wasser raus, heisses Wasser rein. So wird es nie kalt. Ich kann einfach hierbleiben. Für immer. Bis ich so schrumpelig bin wie eine Rosine.
+
+Nach dem zweiten Mal Nachfüllen greife ich nach der Flasche am Rand. *Men Aktiv Forest, 5 in 1.* Sie riecht nach dem, was draufsteht, nach Tannen und irgendwas Scharfem, das in der Nase kribbelt. Was die fünf Sachen sind, steht nirgends. Ich schäume mir trotzdem eine dicke weisse Haube in die Haare, und schon das fühlt sich sauberer an als alles in den letzten vier Tagen.
+
+Dann drehe ich mich auf den Bauch.
+
+Erst jetzt merke ich, wie gross die Wanne ist. Viel grösser als jede Wanne, in der ich je gesessen habe, in Pensionen, in Ferienwohnungen, in dieser einen Wohnung in Varnholm mit dem Sprung in der Emaille, an dem ich mir zweimal das Knie aufgeschnitten habe. Ich kann mich ganz hinlegen, die Beine ausgestreckt, ohne dass die Füsse anstossen. Ich lasse das Gesicht unter Wasser sinken und blase Luft aus, und es blubbert wie bei einem Frosch, und es ist still da unten, warm und still, und keiner ist da, und nichts tut weh.
+
+Etwas klatscht auf meinen Hintern, der nur knapp unter Wasser liegt.
+
+Es brennt wie Feuer. Im selben Moment packt mich eine Hand in den nassen Haaren und zieht meinen Kopf aus dem Wasser, damit ich mich nicht verschlucke, vermutlich. Ich huste, ich pruste, Wasser und Schaum laufen mir übers Gesicht und in die Augen, und alles brennt nach Tannen.
+
+Über mir, tief und rau, die Stimme meines neuen Alpha-Vaters. Ich habe ihn ja schon so lieb gewonnen.
+
+«Was hab ich vorhin gesagt?»
+
+«Dass ich rauskommen soll, wenn das Wasser kalt ist.» Ich huste, Schaum läuft mir aus der Nase. «Fühl doch selber. Ist es kalt, hä?»
+
+Er hält mich weiter an den Haaren fest und sieht auf mich herunter. Eine Sekunde. Dann lacht er, kurz und ehrlich, so dass es von den Fliesen zurückkommt.
+
+«Kalt ist es nicht. Da hast du recht. Ich hab mich ungenau ausgedrückt, und du hast es gefunden.»
+
+Er lässt meine Haare los, greift ins Wasser und zieht den Stöpsel. Das Wasser fängt an zu kreisen und läuft ab.
+
+«Dann sag ich es jetzt genau: Raus. Sofort.»
+
+Das Handtuch vom Hocker wirft er mir über den Kopf.
+
+Diesmal wartet er nicht in der Tür, sondern stellt sich direkt neben die Wanne. Er deutet mit dem Kinn auf den Schaum in meinen Haaren. «Ausspülen.» Und dreht die Brause auf. Kalt. Eiskalt. Ich schreie auf, und er verzieht keine Miene, bis der letzte Schaum weg ist und ich zittere, dass mir die Zähne klappern.
+
+Sein graues T-Shirt geht mir bis über die Oberschenkel, die Ärmel bis über die Handrücken. Die Hose mit der Kordel muss ich zweimal umschlagen und so fest zubinden, wie es geht. Er schiebt mich mit einer Hand an der Schulter durch sein Schlafzimmer, auf den Gang, zur nächsten Tür.
+
+Das Zimmer riecht, als wäre es lange zu gewesen. Staub, altes Holz, und darunter das Meer, salzig und kalt, das durch die Ritzen der Fenster kommt. Er macht Licht. Ein grosses dunkles Bett mit vier Pfosten und Stangen oben, an denen einmal ein Himmel gehangen haben muss. Ein Ohrensessel und eine Kommode unter weissen Tüchern, die im Licht aussehen wie Leute, die sich nicht bewegen. Eine ganze Wand ist Fenster, dahinter Regen und schwarzes Meer, und ab und zu zuckt ganz hinten am Horizont ein Blitz. Zwei Türen: die, durch die wir gekommen sind, und eine kleinere in der Ecke. Das Bett steht mit dem Kopfende zur Gangtür. Wenn ich darin liege, sehe ich sie nicht.
+
+Er sagt nichts. Er packt den Pfosten am Fussende und zieht das schwere Bett über den Boden, dass das Holz kreischt, und dreht es schräg, bis das Kopfende in der Ecke an der Fensterwand steht. Von dort sieht man beides. Die Tür und das Fenster. Die Tücher reisst er vom Sessel und von der Kommode und lässt sie auf den Boden fallen, wo sie liegen bleiben wie abgeworfene Haut.
+
+Dann schlägt er die Decke zurück. Die Bettwäsche darunter ist frisch. Sie riecht nach Seife, nicht nach Staub. Für einen Augenblick sieht er sie an, als hätte er etwas anderes erwartet.
+
+«Schlaf.»
+
+Er wartet einen Atemzug und deutet mit dem Kinn auf die Tür.
+
+«Die bleibt offen. Ich bin nebenan.»
+
+Unten in der Küche, auf dem Steinboden neben dem Hocker, steht mein Rucksack. Mit dem Geld im Futter. Mit den Karten im Portemonnaie.
+
+«Das ist ein Altleutezimmer», schimpfe ich und krieche ins Bett, so müde, dass ich die Matratze kaum spüre. Unter der Decke zerre ich mir die Hose wieder runter und schiebe sie mit dem Fuss ans Fussende. «Viel zu heiss», murmle ich.
+
+Das Kissen ist weich und riecht nach Seife. Meine Augen fallen zu, ob ich will oder nicht, und ich kriege gerade noch einen Satz raus, ungefähr so:
+
+«Du wohnst wie 'ne Oma … das Zeug hier ist älter als jeder, der noch lebt, Mann …»
+
+Aus der Tür, wo er steht, kommt seine Stimme, trocken:
+
+«Und wer hat sich vorhin von der Oma den Hintern versohlen lassen?»
+
+Eine Antwort fällt mir sogar ein, eine gute. Sie kommt nur nicht mehr bis zum Mund.
+
+Das Letzte, was ich mitbekomme: Das Licht geht aus. Die Tür bleibt offen. Draussen über dem Meer blitzt es, weit weg, und der Donner kommt so spät, dass ich ihn nicht mehr höre.
