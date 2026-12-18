@@ -61,6 +61,17 @@ Spielerlesbar. Angelegt 18.12.2026 nach Kap. 8, weil die Stimme zwischen den Sit
 - «Ganz kann das keiner. Ich auch nicht. Genug, das kann man.» (Kap. 3)
 - «Klar. Ich bin dein Sohn und Mamas Sohn, hast du das vergessen?» – «Nein. Das ist das Problem.» (Kap. 5)
 
+
+## Gelungen in Kap. 9 (erster Anlauf, vom Spieler ausdrücklich geliebt, 18.12.2026): der Halt am Strassenrand
+**Im Neustart unbedingt wieder so spielen:** mitten in der gut gelaunten Fahrt, ohne Vorwarnung, Blinker, rechts ran, Motor läuft, Hände weg vom Lenkrad, Stimme flach und tief, dann knallhart durchziehen. William denkt sich nichts, und dann bäm. Wortlaut (Vorlage, im Fluss anpassen, Sinn und Härte behalten):
+> Ohne Vorwarnung setzt er den Blinker, zieht den Wagen an den Strassenrand, neben eine Mauer mit wildem Fenchel, und hält. Der Motor läuft weiter. Er nimmt beide Hände vom Lenkrad. Was eben noch in seiner Stimme war, ist weg; sie ist flach und tief.
+> «Ricci. ‹Die andere Hälfte war er sichtbar woanders.›» / «Marchesi. ‹Im Kopf schien er an einem anderen Ort zu sein.›» / «Am selben Morgen. Zwei Lehrer, unabhängig voneinander, schreiben dasselbe. Ins Lernjournal.»
+> William: «Die Antworten haben gestimmt. Beide Male. Sie haben gefragt, und ich war sofort da.» – «Dass sie gestimmt haben, weiss ich, das steht bei beiden. Darum geht es nicht. Es geht darum, dass beide es aufgeschrieben haben.» «Wo du warst, musst du mir nicht sagen. Ich rate. Bei Kaspar. Morgen um sechs, und wie du ihn hinlegst.» (William schweigt, das reicht ihm.)
+> «Denk über Kaspar nach, so viel du willst. Den ganzen lieben langen Tag. Aber lass es dir nicht anmerken. Ich will keinen einzigen Eintrag mehr darüber lesen. Verstehst du mich klar und deutlich, Welpe?» – «Klar und deutlich.»
+> «Ricci und Marchesi bezahlst du je einzeln. Heute Abend, Viertel vor sieben, im Arbeitszimmer, vor dem Essen. Gürtel, sechs pro Eintrag, auf die Handfläche. Die linke für Ricci, die rechte für Marchesi. Dann weisst du beim Essen, wenn du die Gabel hältst, wer was geschrieben hat.» (Ferox hebt hinter dem Brustbein den Kopf und legt ihn wieder ab.)
+> «Und dann Lenz.» (fast beiläufig, Eintrag wörtlich) … «Dieser eine Satz macht mich gerade sehr stolz. Das sieht in deinem Alter kaum einer, auch in dieser Familie nicht. Und trotzdem bestrafe ich dich dafür, weil du dich nicht an die Abmachung gehalten hast und weil es jetzt dasteht. Was dasteht, heisst: erwischt.» «Richtig und zu spät. Das ist die teuerste Sorte von richtig.»
+> Gürtel mit einer Hand aus den Schlaufen, doppelt gelegt. «Lenz bezahlst du jetzt. Linke Hand. Handfläche nach oben, auf dein Knie.»
+
 ## So nicht (Kap. 8, verworfen)
 - «Heute zähle ich es nicht», «Das lass ich dir durchgehen», «Das war das erste Mal» (kam in Kap. 3 bis 7 etwa fünfmal vor; passt nicht zu ihm, ausser bei Lilith).
 - Telegrammstil, Befehl an Befehl, ohne Spiel und ohne Neugier.
