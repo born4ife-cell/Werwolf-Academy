@@ -3,13 +3,13 @@
 Spielerlesbar. Angelegt 18.12.2026 (Spielerfestlegung): Jede Strafe oder Folge, die Magnus (oder eine andere Autorität) William androht oder «zählt», steht hier, mit Datum, Wortlaut (sinngemäss) und Stand. **Was hier offen steht, findet statt.** Die Spielleitung liest die Liste vor jeder Szene mit Magnus und am Ende jedes Spieltags; der `chronist` prüft sie am Kapitelende. Erledigtes wandert nach unten ins Archiv (mit Datum, wie es bezahlt wurde). Was William nicht weiss, steht nicht hier.
 
 ## Offen
-- **Do 2.10., 16:45 (Kap. 9), Magnus, Hof, Auto:** Armband 07:38 warm (Danilos Kopf), erst um 16:44 alles gebracht. Er hat ab 07:38 gezählt: ein Hieb auf die Finger pro Stunde, dazu eins fürs «Armbändchen». Wie viele, soll ich selbst sagen. Jetzt, im Auto.
+- **Do 2.10., 16:47 (Kap. 9), Hof, Auto:** Ich habe am Türgriff gezogen: «auch abgerechnet, heute Abend, nicht jetzt».
 - **Do 2.10., 16:30 (Kap. 9), Magnus, Auto am Strassenrand:** Ricci und Marchesi (beide: im Kopf woanders): heute Abend, 18:45, Arbeitszimmer, vor dem Essen, Gürtel, je sechs auf die Handfläche, links für Ricci, rechts für Marchesi.
-- **Do 2.10., 16:32 (Kap. 9), Magnus, Auto:** Ich habe am Türgriff gezogen, um abzuhauen: «Das wird später abgerechnet, nicht jetzt.» Wann und womit, sagt er.
 - **So 28.9. (Kap. 2), Magnus:** Dass ich vor elf nicht im Zimmer geblieben bin (Balken, Bibliothek) und mich Kaspar erwischt hat: «gezählt». Wann und womit, sagt er. Seither nicht genannt.
 - **Do 2.10., 06:5x (Kap. 8), Magnus, Dusche:** Der eine Schleck im Oberschenkel (Ferox, vor der Erlaubnis): «Ist gezählt.» Wann, sagt er.
 
 ## Bedingungen (gelten, solange nichts anderes gesagt ist; treten ein, sobald es passiert)
+- **Do 2.10., 16:48 (Kap. 9), Magnus, Hof:** Wird das Armband warm und ich sage es ihm nicht: zwei Hiebe auf die Finger für jede Stunde, in der ich es nicht sage.
 - **Do 2.10., 16:23 (Kap. 9), Auto, Magnus:** Nach jeder Lektion schaue ich aufs Handy, jedes Mal. Hat er geschrieben, antworte ich vor der nächsten Glocke, ein Wort reicht («Gelesen»). Ist seine Nachricht nach einer Stunde ungelesen, ruft er in der Akademie an, holt mich aus dem Unterricht und liest sie mir im Gang vor; am Abend bezahle ich noch einmal (womit, sagt er dann).
 - **Mi 1.10., 19:03:** Ändere ich etwas, das Marta oder Magnus angeordnet haben (Tape u. Ä.), ohne vorher zu fragen: «Nächstes Mal zählt es.»
 - **Mi 1.10., 04:52:** «Wenn ich nicht geboren wäre» / «Ich bin schuld», nie wieder, im Mund und im Kopf. Was beim Brechen passiert, hat Magnus nicht gesagt.
@@ -26,6 +26,7 @@ Spielerlesbar. Angelegt 18.12.2026 (Spielerfestlegung): Jede Strafe oder Folge, 
 - **Mi 1.10., 16:29:** Mache ich etwas anders, als er gesagt hat, sage ich es vorher, nicht nachher.
 
 ## Archiv (erledigt)
+- *(Kap. 9, Do 2.10., 16:47)* Armband 07:38 (Danilos Kopf), erst 16:44 gebracht: neun Stunden plus eins fürs «Armbändchen» = zehn mit dem kurz gewickelten Gürtel auf die Fingerrücken der rechten Hand, im Auto im Hof, selbst gezählt.
 - *(Kap. 9, Do 2.10., 16:35)* «Du spinnst» / «Lass meine Hände in Ruhe»: sechs mit dem Gürtel auf die rechte Handfläche, im Auto.
 - *(Kap. 9, Do 2.10., 16:34)* Lenz: zwölf mit dem Gürtel auf die linke Handfläche (sechs, verdoppelt, weil er die Hand hinlegen musste), im Auto, ich habe stillgehalten und laut gezählt.
 - *(Kap. 9, Do 2.10., 16:23)* SMS von 09:19 sieben Stunden nicht gelesen: im Auto vorlesen müssen, eine Ohrfeige rechts. Nicht heilen bis Fr früh.
