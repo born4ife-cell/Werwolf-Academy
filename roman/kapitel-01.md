@@ -333,3 +333,325 @@ Er geht nicht vor. Er bleibt einen halben Schritt hinter mir, da, wo man jemande
 Mein Rucksack liegt auf dem Steinboden, wo er ihn hat fallen lassen.
 
 Ich schnappe ihn mir, schwinge ihn über eine Schulter und gehe in die Richtung, in die er mich gedreht hat. Hinter mir seine Schritte, die man kaum hört, obwohl er so gross ist, und das ist fast das Unheimlichste an ihm. Ein Gang, Steinboden, kälter als die Halle, ein Geruch nach Wachs und altem Holz. Eine Tür, die er mir über meine Schulter hinweg aufdrückt, ohne dass ich ihn den Arm heben sehe.
+
+«Der Vertrag ist übrigens nicht so der Hammer», sage ich nach hinten, weil die Stille in diesem Gang so dick ist, dass ich irgendwas hineinwerfen muss. «Falls dich die bescheidene Meinung eines Laien interessiert. Dein *Nein* am Rand hab ich auch gesehen. Klingt, als würdest du ziemlich viel hergeben für so eine Verbindung.»
+
+Hinter mir schnaubt er kurz durch die Nase. Zum *Laien* sagt er nichts.
+
+Beim *Nein am Rand* wird seine Stimme tiefer. Sein Schritt bleibt gleich.
+
+«Mit einem Blick bis an den Rand. Gute Augen.» Ein, zwei Schritte nur der Steinboden. «Lies auf fremden Schreibtischen, so viel du willst. Aber wer dem Besitzer des Schreibtischs danach erzählt, was er gelesen hat, ist ein Idiot. Und Idioten werden in diesem Haus nicht alt.»
+
+Er klingt nicht wütend. Er klingt, als würde er mir erklären, wie man einen Knoten macht.
+
+Dann geht ein Licht an.
+
+Eine Küche, gross genug, um ein Restaurant darin zu führen, und so hell nach dem Gang, dass ich blinzeln muss. Kupfertöpfe hängen an einem Balken unter der Decke, in einer Reihe, nach Grösse geordnet, der kleinste so gross wie meine Faust, der grösste so gross wie ein Eimer. In der Mitte eine Arbeitsfläche aus Marmor, weiss mit grauen Adern, kalt, als ich die Hand darauflege. Ein gewaltiger Herd mit Gasflammen, schwarz und glänzend. Hinten eine Tür nach draussen, vor dem Fenster daneben Regen auf Kräuterbeeten, Rosmarin, Salbei, etwas Hohes, das sich im Wind biegt. Alles aufgeräumt. Jeder Lappen gefaltet, jedes Messer an seinem Platz an der Magnetleiste, die Klinge nach unten. Es riecht nach Seife, nach Knoblauch, nach Brot von heute Morgen. Man merkt, dass diese Küche jemandem gehört, und dieser Jemand ist nicht er.
+
+Er bewegt sich trotzdem, als wüsste er, wo alles steht. Mit dem Kinn zeigt er auf einen Holzhocker an der Arbeitsfläche.
+
+«Setz dich.»
+
+Ich setze mich. Den Rucksack stelle ich neben den Hocker auf den Boden, so, dass er an meinem Bein lehnt.
+
+Aus dem Kühlschrank und aus einer Kammer, deren Tür er mit dem Fuss aufstösst, holt er ein ganzes Brot, einen Brocken harten Käse, Schinken, der in Papier eingeschlagen ist, und ein Glas Oliven. Auf dem Herd entdeckt er einen Topf mit Deckel, hebt ihn an, riecht hinein und dreht das Gas darunter auf. Die Flamme springt blau hoch. Fleisch und Bohnen, so wie es riecht, und Rosmarin. Das Brot schneidet er in Scheiben, so dick wie mein Daumen, mit einem einzigen Messer und schnell, ohne hinzusehen, und seine Finger sind nie da, wo die Klinge ist. Ein Krug Wasser. Ein Glas Milch. Das Brett mit Brot, Käse und Schinken schiebt er mir hin, über den Marmor, bis es an meine Handgelenke stösst.
+
+«Iss das, bis der Eintopf warm ist.»
+
+Dann lehnt er sich mir gegenüber an die Arbeitsfläche, verschränkt die Arme und sieht mich an. Erst jetzt beantwortet er meine Frage. Seine Stimme ist trocken.
+
+«Was ich hergebe, entscheide ich. Der Rat will, dass ich einen Erben mache. Die Valerius wollen, dass dessen Mutter von ihnen kommt. Und ich unterschreibe, wenn der Rat dafür Ruhe gibt. Mehr ist es nicht. Ein Geschäft. Ich habe schon schlechtere gemacht, aber selten mit so viel Siegellack.»
+
+Er betrachtet mich von oben bis unten, wie ich da auf dem Hocker sitze, mit Rost an den Händen und Wasser, das mir aus den Haaren in den Kragen läuft. Sein Mundwinkel zuckt.
+
+«Du hast das alles ein bisschen komplizierter gemacht.»
+
+Dann schweigt er und wartet darauf, dass ich esse.
+
+Ich esse.
+
+Ich stopfe das Brot in mich hinein, den Käse, den Schinken, alles durcheinander, als hätte ich seit Tagen nichts gegessen. So ungefähr stimmt das auch. Ein Schokoriegel in Sanmarco, am Bahnhofskiosk, mit Münzen bezahlt, die ich einzeln abgezählt habe. Ein halbes Sandwich an einer Raststätte, das mir ein Lastwagenfahrer hingeschoben hat, ohne etwas zu fragen. Wasser aus Bahnhofstoiletten. Essen stand ziemlich weit unten auf der Liste. Ganz oben stand: weiter. Und darunter: nicht anhalten. Nicht denken.
+
+*Ich hoffe, du hast gegessen, bevor du es aufgemacht hast.*
+
+Er sieht mir mit verschränkten Armen dabei zu, sagt nichts und schneidet noch eine Scheibe Brot ab, die er auf das Brett legt, bevor ich die letzte aufgegessen habe.
+
+«Weisst du, was komisch ist?» Ich rede mit vollem Mund. «Ich hab dich am Geruch gefunden. Wie so ein bescheuerter Hund. Hast du schon mal was so Dämliches gehört?»
+
+*Hund.*
+
+Nicht das andere Wort. Das andere Wort ist Mamas Wort, und solange ich es nicht sage, kann es noch sein, dass sie sich das alles zusammengesponnen hat. Dass es eine Krankheit war, so was im Kopf, eine, die man nicht sieht, die man vererben kann, so wie andere Leute ihre Augenfarbe vererben. Trotz der Tür, die ich aus dem Rahmen gerissen habe. Trotz des Lichts zwischen meinen Fingern. Trotz der drei Männer und allem, was ich in ihren letzten Stunden gesehen habe.
+
+Er antwortet nicht gleich. Ein paar Sekunden lang sieht er mir nur ins Gesicht.
+
+«Kein Hund.»
+
+Seine Stimme ist flach. Auf den Witz geht er nicht ein.
+
+«Wolf. Sag es.»
+
+Er wartet nicht, ob ich es tue.
+
+«Einer Blutspur am Geruch zu folgen ist nicht dämlich. Das machen wir, seit es uns gibt. Du hast es zum ersten Mal gemacht, ohne dass es dir einer gezeigt hat, allein, über eine Strecke, für die ich drei Männer und zwei Wagen gebraucht hätte. Und warst in vier Tagen hier.» Eine kurze Pause. «Ein bescheuerter Hund schafft das nicht. Ein bescheuerter Hund wäre in Sanmarco hinter einem Würstchenstand geblieben.»
+
+Er dreht sich zum Herd und rührt im Topf. Dampf steigt auf, und plötzlich riecht die ganze Küche nach Fleisch, Rosmarin und Bohnen und nach etwas Süsslichem, Zwiebeln, die lange gekocht haben, so dass mir der Magen einen Satz macht, als hätte er gerade erst gemerkt, wie leer er ist. Er schöpft mir einen tiefen Teller voll, steckt einen Löffel hinein, dass er stehen bleibt, schiebt das Brett zur Seite und stellt den Teller vor mich hin.
+
+Diesmal geht er nicht auf die andere Seite zurück. Er bleibt direkt neben meinem Hocker stehen, eine Hand auf dem Marmor, und schaut auf mich herunter. So steht er zwischen mir und dem Fenster. Zwischen mir und der Tür nach draussen. Ich merke es, weil ich so was immer merke. Jetzt klingt er, als ginge es um etwas Praktisches, ein Rohr, das tropft, ein Schloss, das klemmt.
+
+«Iss. Und dabei antwortest du mir.»
+
+Er wartet einen Herzschlag lang.
+
+«Ist dir jemand gefolgt? Wann und wo hast du die zuletzt gesehen, die hinter dir her sind?»
+
+Ich lasse den Löffel im Teller stehen.
+
+«Wieso glaubst du, dass mir jemand folgt?» Ich kneife die Augen zusammen und mustere ihn über den Tellerrand hinweg. «Und seh ich für dich aus wie ein Wolf? Also, ich weiss ja nicht. Du jedenfalls nicht.»
+
+Nur ein Mundwinkel lächelt.
+
+«Nein. Genau darum geht es. Wölfe sehen nicht aus wie Wölfe. Deshalb sitzen wir ganz oben in der Welt, die du kennst. Bei den Banken, bei den Gerichten, in den Hotels am Hafen. Bis hinunter zu dem Mann mit dem Schnauz, der dir den Weg gezeigt hat.»
+
+Dann ist das Lächeln weg. Seine Hand bleibt auf dem Marmor, aber er beugt sich ein Stück zu mir herunter, und seine Stimme wird leise und kühl.
+
+«Wieso ich glaube, dass dir jemand folgt.»
+
+Er lässt es einen Moment liegen, als würde er die Frage von allen Seiten ansehen, bevor er sie mir zurückgibt.
+
+«Deine Mutter ist tot. Das hast du mir eben selbst gesagt. Mitten im Satz ist dir aus *kennen* ein *gekannt* geworden. Jemand hat sie umgebracht. Für diese Leute gibt es keinen Grund, dich am Leben zu lassen, und viele, es nicht zu tun. Du hast deinen Geruch mit einer Kette versteckt, bist vier Tage unterwegs gewesen, an meiner Klippe hochgeklettert und hinten rein. Nicht durchs Tor. Durchs Tor kommen die, die eingeladen sind, und die, die nichts zu fürchten haben.» Er lässt meinen Blick nicht los. «Wer nicht verfolgt wird, kommt nicht so rein.»
+
+Bei *folgt* ist mir etwas durch den Kopf geschossen, ohne dass ich es wollte.
+
+Die Eisentreppe im Lagerhaus, nass vom Hafen, Rost unter den Händen wie vorhin an der Mauer. Ein Körper, der nach unten fällt, nicht schreit, einfach fällt, und das Geräusch, als der Kopf auf der untersten Stufe aufschlägt, ein Geräusch, das ich nicht beschreiben kann und das ich nicht vergesse. Schritte hinter mir. Das Gesicht des Jüngsten, nass, mit offenem Mund, der mich eingeholt hat, am Ende der Gasse, und dann nur dagestanden hat, die Hände leer. Das Rütteln zwischen zwei Waggons, die Kälte des Metalls im Rücken. Ich drücke es weg. Schnell und fest, mit der ganzen Kraft, mit der ich seit Mittwoch alles wegdrücke, und schiebe mir einen Löffel Eintopf hinterher, der zu heiss ist und mir den Gaumen verbrennt.
+
+«Ausweichen kannst du gut», sagt er. «Bei jedem auf der Welt, von mir aus. Das wirst du brauchen.»
+
+Seine Stimme wird noch eine Spur kälter.
+
+«Bei mir funktioniert es nicht. Das hast du gerade gesehen.»
+
+Er macht eine Pause.
+
+«Wie viele? Wie viele leben noch?»
+
+Er rührt sich nicht. Er wartet. Vom Teller steigt Dampf auf.
+
+Ich habe ihm keine Zahl gesagt.
+
+Ich habe ihm nicht gesagt, dass irgendwer nicht mehr lebt.
+
+«Was?» Es kommt schärfer heraus, als ich will. «Wovon redest du?»
+
+Ich sehe ihn an, ohne es zu wollen. Direkt in diese hellen Augen.
+
+Und dann kommt es hoch.
+
+Ich habe es nicht gerufen. Es ist einfach da, so wie Wasser in einem Keller einfach da ist, wenn man die Tür aufmacht.
+
+Kalter Stein im Rücken. Silber an meinen Handgelenken, an den Knöcheln, und um meinen Hals ein Ring, der mich an die Wand drückt, sobald ich den Kopf drehe. Es schneidet ein. Es brennt. Es frisst sich in die Haut, als hätte es Zähne. Unter dem Lagerhaus riecht es nach Teer, nach Hafenwasser, nach Rost, nach Schimmel, der in den Fugen wächst, und nach ihrem Blut. Eine einzelne Lampe an einem Kabel, die schaukelt, wenn einer der Männer daran vorbeigeht, und mit ihr schaukeln die Schatten. Vor mir ein Tisch. Darauf Mama, die Arme über den Kopf gezogen, die Hände an einen Eisenring gekettet, der in den Tisch geschraubt ist. Ihr Gesicht ist geschwollen, die Lippe aufgeplatzt, die Bluse zerrissen, und sie sieht zu mir herüber und versucht zu lächeln. Damit ich nicht hinsehe. Auf das, was sie mit ihr gemacht haben. Drei Schatten zwischen ihr und mir.
+
+Und mitten in diesem Bild ist noch etwas anderes.
+
+Jemand ist da, der nicht da sein dürfte. Nicht in dem Keller. In meinem Kopf. Wie ein Atem im Nacken, nur innen.
+
+«Nein!» Ich höre mich schreien. «Geh da raus!»
+
+Meine Hände packen die Kante der Arbeitsfläche, und unter meinen Fingern knackt der Marmor, hell und trocken wie ein Ast, auf den man im Wald tritt. Der Hocker schrammt nach hinten über den Boden, ein Kreischen von Holz auf Stein. Unter meinen Rippen reisst etwas an der Kette, an der es seit sechs Tagen hängt, und die Luft um mich herum wird schwer, und diesmal kommt das Gewicht von mir.
+
+Er ist schneller.
+
+Ich habe ihn nicht einmal um mich herumgehen sehen, und schon liegt seine rechte Hand in meinem Nacken, fest, so fest, dass ich den Kopf nicht mehr drehen kann. Seine linke legt sich von oben auf mein rechtes Handgelenk und drückt. Er quetscht es nicht. Er löst meine Finger nur, Stück für Stück, von der Kante, einen nach dem anderen, als würde er Krallen von einem Ast lösen.
+
+Und dann ist er überall.
+
+Kein Geruch diesmal, nichts, was mir Angst machen soll. Etwas Älteres. Schwereres. Es füllt den ganzen Raum, von den Kupfertöpfen bis zum Steinboden, und senkt sich auf mich. Es trifft auf das, was aus mir herausdrückt, und schiebt es zurück, langsam und ohne nachzugeben, wie eine Hand, die eine Tür zudrückt, gegen die sich von innen jemand stemmt.
+
+Seine Stimme ist dicht hinter meinem Ohr. Leise, knapp, jedes Wort klar.
+
+«William.»
+
+Ein Atemzug.
+
+«Lass los. Atme. Hör auf meine Stimme.»
+
+Der Griff in meinem Nacken wird fester.
+
+«Du bist hier. In meiner Küche. Nicht dort.» Eine kurze Pause. «Niemand fasst dich an. Ausser mir.»
+
+Er hält mich fest. Er wartet. Der Druck lässt nicht nach, und unter meinen Fingerspitzen spüre ich den feinen Riss im Stein. Weiss mit grauen Adern, und jetzt eine Ader mehr.
+
+Ich atme schwer. Meine Finger lösen sich von der Kante, der letzte von selbst. Und dann brennen mir die Augen, und ich kann nichts dagegen tun. Gar nichts. Genauso wenig wie damals.
+
+«Ich musste zusehen.» Meine Stimme ist nur noch ein Kratzen, das ich nicht kenne. «Ich konnte nichts machen.»
+
+Er antwortet nicht. Mit der Hand in meinem Nacken dreht er mich samt Hocker zu sich herum, bis ich vor ihm sitze und er auf mich heruntersieht. Er sieht die Tränen. Er schaut nicht weg, und er wischt sie mir nicht ab. Er lässt sie da, wo sie sind, als hätten sie das Recht dazu.
+
+Der Druck ist noch da. Aber er drückt mich nicht mehr nach unten. Er hält mich nur noch.
+
+Dann kommt es von ganz unten.
+
+Tief aus mir, ein Grollen, das sich durch die Brust nach oben schiebt, von einer Stelle, von der ich nicht wusste, dass ich sie habe. Als ich weiterrede, klingt meine Stimme nicht mehr nach meiner.
+
+«Ich finde sie. Jeden Einzelnen. Und dann bring ich sie um, genau so, wie sie sie umgebracht haben. Nur tausendmal schlimmer. Die sollen leiden.»
+
+Er unterbricht mich nicht. Er hört bis zum letzten Wort zu.
+
+Dann hebt er mit der Hand in meinem Nacken mein Kinn ein Stück an, damit ich ihn ansehen muss. Seine Stimme ist leise. Er befiehlt nicht, aber weich ist sie auch nicht.
+
+«Sie hatten dich mit Silber an die Wand gekettet. Bis an den Hals. Das schafft nicht einmal ein ausgewachsener Wolf, und ich kenne welche, die es versucht haben.»
+
+Ein Atemzug.
+
+«Und du bist trotzdem rausgekommen. Und einen hast du runtergeholt.»
+
+Ich habe ihm nichts von der Wand erzählt. Von meinem Hals auch nicht. Und schon gar nicht von der Treppe.
+
+«Wir finden sie. Alle.» Seine Augen werden kalt, und diesmal gilt es nicht mir. «Aber nicht du allein. Und nicht jetzt. Mit mir.» Eine Pause. «Sie haben meine Gefährtin angefasst. Sie haben meinen Welpen in Ketten gelegt. Angefangen haben sie.»
+
+Noch eine Pause.
+
+«Beenden tun wir es.»
+
+Die Hand in meinem Nacken packt nicht mehr zu. Sie hält mich nur noch. Sein Daumen streicht mir einmal über den Nacken, hinter dem Ohr entlang, und dann lässt er die Hand dort liegen.
+
+«Deinen Welpen?» Ich wische mir mit dem Handrücken über die Augen, wütend, viel zu fest, so dass es wehtut. «Ich versteh das nicht. Bis vor kurzem war ich ein ganz normaler Junge. Okay, wir haben nirgends richtig gewohnt. Ich war nie lange an einem Ort. Mama hat mich selbst unterrichtet, an Küchentischen, in Zügen, in Wartesälen. In einer echten Schule war ich, wenn man alles zusammenzählt, vielleicht ein paar Monate. Eine Woche hier, zwei Wochen da.» Meine Stimme wird lauter, ohne dass ich es will. «Alles, was ich weiss, hab ich von ihr. Alles, was ich kann, hab ich von ihr.»
+
+Ich hole Luft.
+
+«Bis die Spritze nicht mehr gewirkt hat. Und beim letzten Vollmond …» Ich schüttle den Kopf. «Ich weiss fast nichts mehr davon. Nur die Tür. Ein paar Tage später waren sie da. Sie haben Mama *Schwesterherz* genannt. Und mich einen Bastard. Eine verbotene Kreuzung.» Ich lache kurz, und es klingt nicht wie ein Lachen. Es klingt wie etwas, das kaputtgeht. «Keine Ahnung, was das alles heissen soll. Sie haben gesagt, sie würden schon noch rausfinden, was für Kräfte in mir stecken. Die waren völlig irre.»
+
+Bei *Spritze* zuckt eine seiner Brauen. Er sagt nichts dazu, aber ich sehe, dass er es sich merkt. Es geht irgendwo hinter seine Augen und wird dort abgelegt, an einen Platz, wo er es wiederfindet.
+
+Er wartet, bis ich fertig bin. Dann lässt er meinen Nacken los, schiebt mir den Teller wieder hin und klopft mit dem Löffel einmal an den Rand. Ein heller, kleiner Ton in der grossen Küche.
+
+«Iss. Sonst wird es kalt. Essen und zuhören geht gleichzeitig, das kann sogar ein Bastard. Und du bist keiner.»
+
+Er lehnt sich mir gegenüber an die Arbeitsfläche und verschränkt die Arme. Er erzählt keine Geschichte, und er hält keinen Vortrag. Er legt mir eins nach dem anderen hin, wie Karten auf einen Tisch.
+
+«Du warst nie ein normaler Junge. Nicht einen Tag lang.»
+
+Er macht eine Pause.
+
+«Wir sind Wölfe. Wir leben zwischen den Menschen, wir sehen aus wie sie, und wir sitzen in ihrer Welt ganz oben. Wir leben im Rudel. Ein Rudel braucht einen, der es anführt. Den Alpha.» Er deutet mit dem Kinn auf sich selbst, beiläufig, wie man auf ein Möbelstück zeigt, das schon immer da stand. «Hier bin ich das. Die Blacks.»
+
+Er lässt mir einen Moment.
+
+«Deine Mutter war eine Tochter der Morvan. Altes Haus, viel Geld, sehr stark und sehr stolz darauf, nichts zu vergessen. Zwischen den Blacks und den Morvan gibt es ein Verbot. Wir dürfen keine Kinder miteinander haben. Der Rat hat das so entschieden. Ein Welpe mit beiden Blutlinien wäre zu stark, heisst es.»
+
+Um seinen Mund zuckt etwas, das man nicht lächeln nennen kann.
+
+«Damit haben sie ausnahmsweise recht gehabt.»
+
+Ein Atemzug.
+
+«Wenn eine Mutter das Verbot bricht, werden sie und ihr Kind beseitigt. So lautet das Gesetz. Die Männer waren ihre Brüder. Deshalb *Schwesterherz*.»
+
+Er sieht mich direkt an. Als er weiterspricht, ist seine Stimme tiefer und kälter.
+
+«Und *Bastard*.»
+
+Er wartet einen Atemzug.
+
+«Wenn das noch einmal jemand zu dir sagt, schneide ich ihm die Zunge raus und nehme sie mit nach Hause. Du bist kein Bastard. Du bist mein Sohn.»
+
+Er sagt das Wort, als wäre es ein Möbelstück wie *Alpha*. Als stünde es schon immer da.
+
+Ich esse. Und mitten in sein Schweigen hinein, mit vollem Mund, sage ich: «Ich hab nicht mal einen Nachnamen. Früher haben Bastarde wenigstens alle denselben Ersatznamen gekriegt. Nicht mal den hab ich.» Ich steche mit dem Löffel in ein Stück Fleisch. «Mich gibt's offiziell gar nicht. Keine Versicherungskarte, kein Pass. Nichts. Es gibt mich einfach nicht.»
+
+Er hört mit verschränkten Armen zu. Bei *es gibt mich nicht* atmet er kurz durch die Nase aus. Fast ein Lachen. Aber nur fast.
+
+«Wen es nicht gibt, den findet man schwer.»
+
+Er wartet einen Moment.
+
+«Damit hat deine Mutter dich fünfzehn Jahre lang am Leben gehalten. Kein einziges Blatt Papier mit deinem Namen, in keinem Amt, in keinem Register, nirgends. Das ist keine Lücke. Das ist Handwerk. Gutes.»
+
+Er zuckt mit den Schultern. Seine Stimme ist trocken.
+
+«Papiere bekommst du. Versicherungskarte in einem Tag, Pass in drei. Das Amt in dieser Stadt hat seine Stempel von mir, nicht umgekehrt.»
+
+Dann löst er sich von der Arbeitsfläche, stützt eine Hand neben meinem Teller auf und kommt mit dem Gesicht nah an meins. Seine Stimme wird tiefer und sehr deutlich.
+
+«Du heisst Black.»
+
+Eine kurze Pause.
+
+«Auf dem Papier bist du mein Neffe. Kein entfernter Vetter um drei Ecken, mein Neffe, Blut von meinem Haus. So steht es dann überall, und so sagst du es jedem, der fragt. Draussen sage ich niemandem, dass du mein Sohn bist. Und du sagst es auch keinem.»
+
+Noch eine Pause. Er sieht nicht weg.
+
+«Was du in diesem Haus bist, vor mir, steht in keinem Pass.»
+
+Er richtet sich wieder auf und deutet mit dem Kinn auf den Teller. «Iss.»
+
+«Wieso? Was?» Ich lasse den Löffel in den Teller fallen, dass die Brühe spritzt. «Ich krieg einen Pass, und da steht dann *Neffe* drin …» Ich schüttle den Kopf, so heftig, dass mir eine nasse Strähne in die Stirn fällt. «Dann will ich keinen. Den kannst du behalten. Entweder ich bin dein Sohn, dann soll das auch so im Pass stehen. Oder du kannst ihn dir sonst wohin schieben. Am besten dahin, wo nie die Sonne scheint.»
+
+Er lacht.
+
+Diesmal richtig. Er legt den Kopf ein Stück in den Nacken, und es kommt tief aus dem Bauch, laut genug, dass es von den Kupfertöpfen zurückhallt und der kleinste von ihnen an seinem Haken leise klirrt.
+
+«Wo nie die Sonne scheint.» Er lacht noch, als er es wiederholt, als müsste er den Satz einmal im eigenen Mund haben, um ihn zu glauben. «In meiner eigenen Küche.»
+
+Er lacht immer noch, als er um die Arbeitsfläche herumkommt und neben mir stehen bleibt. Er sieht auf mich herunter, und seine Mundwinkel sind noch oben.
+
+Dann sind sie unten.
+
+Die Ohrfeige kommt mit der flachen rechten Hand auf meine linke Wange, hart genug, dass mein Kopf zur Seite fliegt. Es knallt einmal trocken durch die Küche. Für einen Moment ist da nur Hitze und ein hoher Ton im Ohr, ein Pfeifen, das nicht aufhört, und dann setzt das Brennen ein, so breit wie seine Hand.
+
+Mama hat mich nie geschlagen. Nicht ein einziges Mal. Nicht, als ich ihr Portemonnaie leer gemacht habe, um mir in Brenna ein Messer zu kaufen. Nicht, als ich drei Tage weg war.
+
+Mit derselben Hand fasst er mein Kinn und dreht mein Gesicht zu sich zurück. Er tut mir dabei nicht weh, aber ich kann den Kopf nicht wegdrehen. Seine Stimme ist leise und ruhig, ganz ohne Ton.
+
+«Das Lachen war echt. Du hast ein gutes Mundwerk.»
+
+Er lässt mir einen Atemzug.
+
+«Aber so redest du nicht mit deinem Vater. Nicht mit deinem Alpha. Nicht mit mir. Auch nicht, wenn wir allein sind. Gerade dann nicht.»
+
+Er hält mein Kinn und sieht mir in die Augen.
+
+«An dem Tag, an dem in deinem Pass *Sohn* steht, kannst du ihn gleich als Totenschein benutzen. Der Rat liest ihn. Die Morvan lesen ihn. Die Leute, die deine Mutter umgebracht haben, lesen ihn. Dann hätte ich ihnen eigenhändig die Erlaubnis ausgestellt, dich umzubringen, mit meinem Stempel darauf.»
+
+Er macht eine Pause.
+
+«Ich schreibe es an dem Tag hinein, an dem feststeht, dass dich keiner mehr anrühren kann. Welcher Tag das ist, entscheide ich. Bis dahin bist du draussen mein Neffe.»
+
+Er lässt mein Kinn los, aber nur, um mir die Hand in den Nacken zu legen. Einmal drückt er fest zu, und dann bleibt die Hand dort.
+
+«Wenn du es willst, dann warte. Ich hab auch gewartet. Fünfzehn Jahre.»
+
+Danach sagt er nichts mehr.
+
+Ich drücke mir die Hand an die Wange und starre ihn an. Unter meinen Fingern pocht es, warm und dick, als hätte ich da ein zweites Herz bekommen.
+
+«Das tut weh», fauche ich. «Ich spür jeden einzelnen Finger.» Ich funkle ihn an. «Das darfst du nicht. Das ist verboten.»
+
+Bei *jeden einzelnen Finger* hebt sich einer seiner Mundwinkel ein wenig.
+
+«Alle fünf? Gut gezählt.»
+
+Bei *verboten* sieht er aufrichtig belustigt aus. Seine Brauen gehen nach oben, beide, und bleiben dort.
+
+«Von wem?»
+
+Er wartet nicht auf eine Antwort.
+
+«Die Gesetze der Menschen sind für Menschen gemacht. Für ihre Kinder, damit ihnen keiner wehtut, der stärker ist. Ein gutes Gesetz. Für Menschen.» Er macht eine kurze Pause. «Bist du einer?»
+
+Mit dem Kinn deutet er knapp auf meine Wange.
+
+«Bei uns ist so etwas keine Schande. Es zeigt allen, die dich ansehen, dass hinter dir einer steht, der die Hand erhebt. Und wer dich anrührt, bekommt es mit dem zu tun, dem die Hand gehört.»
+
+Er wartet einen Atemzug. Seine Stimme ist trocken.
+
+«Morgen früh ist es weg. Deine Haut heilt schneller als die eines Menschen. Auch darin bist du keiner.»
+
+Er nimmt die Hand aus meinem Nacken und richtet sich auf. Jetzt klingt er wieder, als wäre das hier ein ganz normaler Ablauf, als hätte er das schon hundertmal gemacht, mit hundert Söhnen, die nachts über seine Mauer klettern.
+
+«Bist du fertig?»
+
+Er schaut auf meinen Teller und deutet mit dem Kinn auf den Rest. «Iss auf.»
+
+Dann geht sein Blick einmal zur Hintertür, hinaus zu den Kräuterbeeten im Regen.
+
+«Wenn du aufgegessen hast, ziehst du die Jacke aus und kommst mit. Wir gehen einmal ums Haus. Ich will sehen, ob du von der Klippe etwas mitgebracht hast, das nicht hierhergehört.»
