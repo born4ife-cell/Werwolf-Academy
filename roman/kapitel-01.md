@@ -598,7 +598,7 @@ Dann sind sie unten.
 
 Die Ohrfeige kommt mit der flachen rechten Hand auf meine linke Wange, hart genug, dass mein Kopf zur Seite fliegt. Es knallt einmal trocken durch die Küche. Für einen Moment ist da nur Hitze und ein hoher Ton im Ohr, ein Pfeifen, das nicht aufhört, und dann setzt das Brennen ein, so breit wie seine Hand.
 
-Mama hat mich nie geschlagen. Nicht ein einziges Mal. Nicht, als ich ihr Portemonnaie leer gemacht habe, um mir in Brenna ein Messer zu kaufen. Nicht, als ich drei Tage weg war.
+Mama hat mich nie geschlagen. Nicht ein einziges Mal.
 
 Mit derselben Hand fasst er mein Kinn und dreht mein Gesicht zu sich zurück. Er tut mir dabei nicht weh, aber ich kann den Kopf nicht wegdrehen. Seine Stimme ist leise und ruhig, ganz ohne Ton.
 
