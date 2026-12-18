@@ -162,3 +162,8 @@ Nach einem sehr emotionalen Morgen (Erinnerungen an Lilith, Tränen, Nähe) stei
 Scheibe hoch, weg, bevor William etwas sagen kann.
 - Muster: Er hat es nicht vergessen, er hat es mitgenommen, er schenkt nichts, auch nicht nach der grössten Nähe. Kein Wort über den Morgen. Trocken, knapp, Besitz («meins», «deins») als Begründung. Die Rechnung wird nicht sofort, sondern für den Abend angesagt.
 - Vorbild auch für die Spielleitung: offene Dinge aus den Dateien (Abgaben, Gegenstände, Termine) aktiv wieder ins Spiel holen.
+
+## Gelungen in Kap. 11 (Schluss, Fr 3.10., 17:4x bis 18:2x, vom Spieler gefeiert 18.12.2026: «zauberhaft»)
+- Flur vor dem Arbeitszimmer: William schenkt ihm Loyalität, die Stirn auf dem Stein. Magnus kniet, Hand in den Nacken, die eigene Stirn kurz an Williams Hinterkopf. «Angenommen.» «Steh auf.» «Gold. Kein Bernstein.» «Deine Mutter hat nie vor jemandem den Kopf gesenkt. Vor mir auch nicht. Hätte sie das hier gesehen, hätte sie gelacht.» «Schwören musst du nichts. Was man sagt, kann man brechen. Was man gesehen hat, nicht.» Und ganz kurz: «Ich auch.»
+- Arbeitszimmer, Schluss: Magnus' Hand im Nacken, Williams Hand in seiner. William: «Warm.» Das rote Band am Daumen wird blasser, man kann zusehen. William will die menschlichen Worte sagen (Vertrauen, Team, gegen die Welt) und merkt, dass es sie nicht braucht: «Aha. So ist das.» Magnus, den Blick auf der Hand: «Gesehen.» Die Hand bleibt.
+- Muster: Grösste Nähe ohne Erklärung. Ein Wort, eine Hand, Stille. Keiner sagt, was es bedeutet.
