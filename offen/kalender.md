@@ -100,10 +100,10 @@ Spielzeit ohne Jahreszahl. Herbstsemester der Akademie Monteluna (läuft schon s
 - **Offene Bezahlung (kein Termin):** Dass ich vor elf Uhr nicht im Zimmer geblieben bin (Balken, Bibliothek) und dass mich Kaspar erwischt hat, hat Magnus «gezählt». Wann das fällig wird, sagt er (So 28.9., 10:57 und 12:14). Am Mo 29.9. um 16:35 hat er vier andere Dinge bezahlen lassen (Wolf gerufen, Spuren weggemacht, eine Sekunde zu lang, sechs aus dem Auto); Balken und Bibliothek hat er dabei nicht genannt.
 
 ## 4. Hausaufgaben und Abgaben
-- **Würfelsumme (Magnus, Mi 1.10., 16:20 im Auto):** die Summe der ersten n Kubikzahlen allgemein für n beweisen, ohne Zeichnung, nur der Beweis, eine Seite; **erst Magnus zeigen, dann Galli.** Geschrieben Do 2.10., 17:15 bis 17:40 (Induktion, eine Seite). Noch nicht bei Magnus.
+- **Würfelsumme (Magnus, Mi 1.10., 16:20 im Auto):** die Summe der ersten n Kubikzahlen allgemein für n beweisen, ohne Zeichnung, nur der Beweis, eine Seite; **erst Magnus zeigen, dann Galli.** Noch nicht geschrieben.
 - **Galli-Blatt (7. Jahrgang, bekommen Mi 1.10., 10:15):** alle acht Aufgaben gelöst (Mi 16:42 bis 17:31), die sechste (Vorzeichenfehler in der vorletzten Zeile) neu geschrieben (19:30 bis 19:38, neues Blatt, Zeile frei an der Stelle, wo das Vorzeichen zurückkehrt); Magnus hat alles gelesen («Gut», 19:39). Vor der Abgabe an Galli noch einmal zu Magnus (Termin hat Galli keinen genannt). **Abgegeben Do 2.10., 13:52.** *(Vorher, Mi 1.10., 16:20: Hälfte vor dem Abendessen, Rest morgen: überholt, ich habe alles gelöst.)*
 - *(erledigt, Mi 1.10., 19:39, Magnus hat gesehen)* Die Strand-Seite als Kopie zeigen: «Der letzte Absatz ist gut. Der erste Satz ist zu lang, den nächsten halbier» (gilt ab jetzt für künftige Texte; abgegeben ist sie schon).
-- **Naturwissenschaften (Ricci), bis Fr 3.10.:** verpasste Stunde vom Di 30.9. nachholen (Blatt, im Rucksack). **Fertig Do 2.10., 17:15** (Auftrieb, sechs Fragen und eine Rechnung), abgeben Fr.
+- **Naturwissenschaften (Ricci), bis Fr 3.10.:** verpasste Stunde vom Di 30.9. nachholen (Blatt, im Rucksack).
 - *(erledigt, abgegeben Mi 1.10., 09:33)* Mathe-Lösungsweg (Galli).
 - **Mathematik (Galli), freiwillig/ohne Termin:** ein Blatt aus dem Stoff des siebten Jahrgangs (bekommen Mi 1.10., 10:15): siehe oben, Galli-Blatt (alle acht gelöst, Magnus hat gesehen).
 - *(erledigt, Lernzeit Mo 29.9.)* **Mathematik (Galli), bis Mi 1.10.:** Lösungsweg der Tafelaufgabe vom Mo 29.9., sauber auf Papier. (Fünf Zeilen, im Heft; abgeben am Mi.)
