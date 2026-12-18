@@ -1,932 +1,1040 @@
 {
-  "_hinweis": "Datenfelder: CLAUDE.md 6b und regie/oberflaechen.md. Die Jahreszahl in Datumsfeldern ist nur technisch (Wochentage); angezeigt wird sie nie.",
-  "jetzt": {
-    "datum": "2025-10-02",
-    "uhrzeit": "20:58",
-    "wochentag": "Donnerstag",
-    "akku": 100
-  },
-  "kontakte": [
+ "_hinweis": "Datenfelder: CLAUDE.md 6b und regie/oberflaechen.md. Die Jahreszahl in Datumsfeldern ist nur technisch (Wochentage); angezeigt wird sie nie.",
+ "jetzt": {
+  "datum": "2025-10-03",
+  "uhrzeit": "18:25",
+  "wochentag": "Freitag",
+  "akku": 100
+ },
+ "kontakte": [
+  {
+   "id": "magnus",
+   "name": "Magnus",
+   "bild": "",
+   "gross": ""
+  }
+ ],
+ "chats": [
+  {
+   "mit": "magnus",
+   "gruppe": false,
+   "nachrichten": [
     {
-      "id": "magnus",
-      "name": "Magnus",
-      "bild": "",
-      "gross": ""
+     "von": "magnus",
+     "datum": "2025-10-02",
+     "uhrzeit": "09:19",
+     "text": "Gelesen. Morgen Kreis. Regeln wie besprochen.",
+     "gelesen": true
+    },
+    {
+     "von": "ich",
+     "datum": "2025-10-03",
+     "uhrzeit": "07:33",
+     "text": "Meldung. Fr 3.10., 07:31, Kreuzgang, Appell. Tiago (Black, 5. Jahrgang, Reihe hinter mir) hat einen Furz von geschätzt vier Sekunden Dauer abgelassen. Ziel: eine Nase, die dir gehört. Getroffen. Folgen: Augen tränen, Wolf beleidigt. Der Täter zeigt keine Reue. Vorschlag: Neumond.",
+     "gelesen": true
+    },
+    {
+     "von": "magnus",
+     "datum": "2025-10-03",
+     "uhrzeit": "07:34",
+     "text": "Neu. Angenommen. Die Nase verbuche ich als Kriegsschaden. Jetzt Gino.",
+     "gelesen": true
+    },
+    {
+     "von": "ich",
+     "datum": "2025-10-03",
+     "uhrzeit": "09:18",
+     "text": "Gelesen.",
+     "gelesen": true
+    },
+    {
+     "von": "magnus",
+     "datum": "2025-10-03",
+     "uhrzeit": "14:36",
+     "text": "Ricci gelesen. Das ist fünf. Tor.",
+     "gelesen": true
+    },
+    {
+     "von": "ich",
+     "datum": "2025-10-03",
+     "uhrzeit": "14:38",
+     "text": "Gelesen.",
+     "gelesen": true
     }
+   ]
+  }
+ ],
+ "altes_handy_archiv": {
+  "hinweis": "Altes Handy, am 24.9. zerstört. Nicht auf dem neuen Gerät.",
+  "kontakte": [
+   {
+    "id": "mama",
+    "name": "Mama",
+    "bild": "",
+    "gross": ""
+   }
   ],
   "chats": [
-    {
-      "mit": "magnus",
-      "gruppe": false,
-      "nachrichten": [
-        {
-          "von": "magnus",
-          "datum": "2025-10-02",
-          "uhrzeit": "09:19",
-          "text": "Gelesen. Morgen Kreis. Regeln wie besprochen.",
-          "gelesen": true
-        },
-        {
-          "von": "ich",
-          "datum": "2025-10-03",
-          "uhrzeit": "07:33",
-          "text": "Meldung. Fr 3.10., 07:31, Kreuzgang, Appell. Tiago (Black, 5. Jahrgang, Reihe hinter mir) hat einen Furz von geschätzt vier Sekunden Dauer abgelassen. Ziel: eine Nase, die dir gehört. Getroffen. Folgen: Augen tränen, Wolf beleidigt. Der Täter zeigt keine Reue. Vorschlag: Neumond.",
-          "gelesen": true
-        },
-        {
-          "von": "magnus",
-          "datum": "2025-10-03",
-          "uhrzeit": "07:34",
-          "text": "Neu. Angenommen. Die Nase verbuche ich als Kriegsschaden. Jetzt Gino.",
-          "gelesen": true
-        },
-        {
-          "von": "ich",
-          "datum": "2025-10-03",
-          "uhrzeit": "09:18",
-          "text": "Gelesen.",
-          "gelesen": true
-        }
-      ]
-    }
-  ],
-  "altes_handy_archiv": {
-    "hinweis": "Altes Handy, am 24.9. zerstört. Nicht auf dem neuen Gerät.",
-    "kontakte": [
-      {
-        "id": "mama",
-        "name": "Mama",
-        "bild": "",
-        "gross": ""
-      }
-    ],
-    "chats": [
-      {
-        "mit": "mama",
-        "gruppe": false,
-        "nachrichten": [
-          {
-            "von": "mama",
-            "datum": "2025-09-20",
-            "uhrzeit": "18:12",
-            "text": "Bin um acht zurück. Iss was. Nicht das Müsli von morgen.",
-            "gelesen": true
-          },
-          {
-            "von": "ich",
-            "datum": "2025-09-20",
-            "uhrzeit": "18:15",
-            "text": "zu spät",
-            "gelesen": true
-          },
-          {
-            "von": "mama",
-            "datum": "2025-09-21",
-            "uhrzeit": "16:40",
-            "text": "Heute Nacht bleibst du drin. Egal was. Ich bin früh zu Hause.",
-            "gelesen": true
-          },
-          {
-            "von": "mama",
-            "datum": "2025-09-21",
-            "uhrzeit": "23:58",
-            "text": "Atme. Ich bin gleich da.",
-            "gelesen": true
-          },
-          {
-            "von": "ich",
-            "datum": "2025-09-22",
-            "uhrzeit": "09:03",
-            "text": "sorry wegen der tür",
-            "gelesen": true
-          },
-          {
-            "von": "mama",
-            "datum": "2025-09-22",
-            "uhrzeit": "09:05",
-            "text": "Die Tür ist mir egal. Du bist mir nicht egal. Wir reden heute Abend.",
-            "gelesen": true
-          },
-          {
-            "von": "mama",
-            "datum": "2025-09-23",
-            "uhrzeit": "14:30",
-            "text": "Pack heute nichts aus. Rucksack bleibt gepackt.",
-            "gelesen": true
-          },
-          {
-            "von": "mama",
-            "datum": "2025-09-24",
-            "uhrzeit": "19:47",
-            "text": "Komm nicht nach Hause. Geh zum Bahnhof. Du weisst, wohin. Ich komme nach.",
-            "gelesen": true
-          },
-          {
-            "von": "ich",
-            "datum": "2025-09-24",
-            "uhrzeit": "19:48",
-            "text": "was ist los",
-            "gelesen": true
-          },
-          {
-            "von": "ich",
-            "datum": "2025-09-24",
-            "uhrzeit": "19:48",
-            "text": "mama",
-            "gelesen": true
-          },
-          {
-            "von": "ich",
-            "datum": "2025-09-24",
-            "uhrzeit": "19:51",
-            "text": "ich komm jetzt",
-            "gelesen": true
-          }
-        ]
-      }
-    ],
-    "anrufe": [
-      {
-        "mit": "mama",
-        "datum": "2025-09-24",
-        "uhrzeit": "19:52",
-        "richtung": "aus",
-        "verpasst": false,
-        "dauer": "0:00"
-      },
-      {
-        "mit": "mama",
-        "datum": "2025-09-24",
-        "uhrzeit": "19:53",
-        "richtung": "aus",
-        "verpasst": false,
-        "dauer": "0:00"
-      }
+   {
+    "mit": "mama",
+    "gruppe": false,
+    "nachrichten": [
+     {
+      "von": "mama",
+      "datum": "2025-09-20",
+      "uhrzeit": "18:12",
+      "text": "Bin um acht zurück. Iss was. Nicht das Müsli von morgen.",
+      "gelesen": true
+     },
+     {
+      "von": "ich",
+      "datum": "2025-09-20",
+      "uhrzeit": "18:15",
+      "text": "zu spät",
+      "gelesen": true
+     },
+     {
+      "von": "mama",
+      "datum": "2025-09-21",
+      "uhrzeit": "16:40",
+      "text": "Heute Nacht bleibst du drin. Egal was. Ich bin früh zu Hause.",
+      "gelesen": true
+     },
+     {
+      "von": "mama",
+      "datum": "2025-09-21",
+      "uhrzeit": "23:58",
+      "text": "Atme. Ich bin gleich da.",
+      "gelesen": true
+     },
+     {
+      "von": "ich",
+      "datum": "2025-09-22",
+      "uhrzeit": "09:03",
+      "text": "sorry wegen der tür",
+      "gelesen": true
+     },
+     {
+      "von": "mama",
+      "datum": "2025-09-22",
+      "uhrzeit": "09:05",
+      "text": "Die Tür ist mir egal. Du bist mir nicht egal. Wir reden heute Abend.",
+      "gelesen": true
+     },
+     {
+      "von": "mama",
+      "datum": "2025-09-23",
+      "uhrzeit": "14:30",
+      "text": "Pack heute nichts aus. Rucksack bleibt gepackt.",
+      "gelesen": true
+     },
+     {
+      "von": "mama",
+      "datum": "2025-09-24",
+      "uhrzeit": "19:47",
+      "text": "Komm nicht nach Hause. Geh zum Bahnhof. Du weisst, wohin. Ich komme nach.",
+      "gelesen": true
+     },
+     {
+      "von": "ich",
+      "datum": "2025-09-24",
+      "uhrzeit": "19:48",
+      "text": "was ist los",
+      "gelesen": true
+     },
+     {
+      "von": "ich",
+      "datum": "2025-09-24",
+      "uhrzeit": "19:48",
+      "text": "mama",
+      "gelesen": true
+     },
+     {
+      "von": "ich",
+      "datum": "2025-09-24",
+      "uhrzeit": "19:51",
+      "text": "ich komm jetzt",
+      "gelesen": true
+     }
     ]
-  },
+   }
+  ],
   "anrufe": [
-    {
-      "geraet": "normal",
-      "mit": "magnus",
-      "richtung": "aus",
-      "status": "beendet",
-      "datum": "2025-09-30",
-      "uhrzeit": "08:12",
-      "dauer": 4
-    },
-    {
-      "geraet": "normal",
-      "mit": "magnus",
-      "richtung": "aus",
-      "status": "beendet",
-      "datum": "2025-09-30",
-      "uhrzeit": "12:43",
-      "dauer": 3
-    },
-    {
-      "geraet": "normal",
-      "mit": "magnus",
-      "richtung": "aus",
-      "status": "beendet",
-      "verpasst": false,
-      "datum": "2025-10-01",
-      "uhrzeit": "10:17",
-      "dauer": 0
-    },
-    {
-      "geraet": "normal",
-      "mit": "magnus",
-      "richtung": "aus",
-      "status": "beendet",
-      "verpasst": true,
-      "datum": "2025-10-01",
-      "uhrzeit": "10:18",
-      "dauer": 0
-    }
-  ],
-  "mails": [],
-  "kalender": [
-    {
-      "datum": "2025-09-29",
-      "von": "06:00",
-      "bis": "",
-      "titel": "Training mit Kaspar, jeden Morgen (Magnus' Anordnung)",
-      "wer": "kyle"
-    },
-    {
-      "datum": "2025-09-29",
-      "von": "07:30",
-      "bis": "",
-      "titel": "Appell im Kreuzgang (Mo–Fr)",
-      "wer": "kyle"
-    },
-    {
-      "datum": "2025-09-29",
-      "von": "16:15",
-      "bis": "",
-      "titel": "Abholung am Tor, diese Woche jeden Tag Magnus (Mo–Fr)",
-      "wer": "kyle"
-    },
-    {
-      "datum": "2025-10-05",
-      "von": "",
-      "bis": "",
-      "titel": "Neumond: Gerichtstag der Rudel",
-      "wer": "kyle"
-    },
-    {
-      "datum": "",
-      "von": "",
-      "bis": "",
-      "titel": "Herbstturnier in der Arena (Ende Oktober, nach dem Vollmond; Tag noch offen)",
-      "wer": "kyle"
-    },
-    {
-      "datum": "2025-11-11",
-      "von": "",
-      "bis": "",
-      "titel": "Mein 16. Geburtstag",
-      "wer": "gemeinsam"
-    },
-    {
-      "datum": "2025-09-30",
-      "von": "16:00",
-      "bis": "",
-      "titel": "Gespräch mit Magnus (Arbeitszimmer)",
-      "wer": "kyle"
-    },
-    {
-      "datum": "2025-10-01",
-      "von": "06:00",
-      "bis": "",
-      "titel": "Training mit Kaspar",
-      "wer": "kyle"
-    },
-    {
-      "datum": "2025-10-01",
-      "von": "",
-      "bis": "",
-      "titel": "Mathematik (Galli): Abgabe Lösungsweg",
-      "wer": "kyle"
-    },
-    {
-      "datum": "2025-10-03",
-      "von": "",
-      "bis": "",
-      "titel": "Sprache und Literatur (Strand): eine Seite",
-      "wer": "kyle"
-    },
-    {
-      "datum": "2025-10-03",
-      "von": "",
-      "bis": "",
-      "titel": "Wunde: drei Tage (bis Fr 3.10.), nicht nass machen",
-      "wer": "kyle"
-    },
-    {
-      "datum": "2025-10-03",
-      "von": "05:53",
-      "bis": "",
-      "titel": "Lichtkreis auf dem Trainingsplatz (vor Kaspar)",
-      "wer": "kyle"
-    },
-    {
-      "datum": "2025-10-03",
-      "von": "06:00",
-      "bis": "",
-      "titel": "Kaspar",
-      "wer": "kyle"
-    },
-    {
-      "datum": "2025-10-03",
-      "von": "07:45",
-      "bis": "",
-      "titel": "Arena: Kreis (Grey)",
-      "wer": "kyle"
-    },
-    {
-      "datum": "2025-10-03",
-      "von": "13:50",
-      "bis": "",
-      "titel": "Ricci-Blatt abgeben",
-      "wer": "kyle"
-    },
-    {
-      "datum": "2025-10-03",
-      "von": "16:10",
-      "bis": "",
-      "titel": "Abholung (hinten rechts)",
-      "wer": "kyle"
-    },
-    {
-      "datum": "2025-10-04",
-      "von": "nachmittags",
-      "bis": "",
-      "titel": "Training mit Magnus (falls Kreis wie besprochen)",
-      "wer": "kyle"
-    }
-  ],
-  "hausaufgaben": [
-    {
-      "fach": "Mathematik",
-      "aufgabe": "Lösungsweg der Tafelaufgabe vom Mo 29.9., sauber auf Papier.",
-      "faellig": "2025-10-01 23:59",
-      "lehrkraft": "Professor Galli",
-      "erledigt": true,
-      "stand": "Abgegeben Mi 1.10., 09:33."
-    },
-    {
-      "fach": "Sprache und Literatur",
-      "aufgabe": "Eine Seite zu «Der Leuchtturmwärter»: Was sagt der Erzähler nicht, und woran merkt man es?",
-      "faellig": "2025-10-03 23:59",
-      "lehrkraft": "Frau Dr. Strand",
-      "erledigt": true,
-      "stand": "Abgegeben Mi 1.10., 15:02, Lernzeit, übers Schulportal."
-    },
-    {
-      "fach": "Mathematik",
-      "aufgabe": "Blatt aus dem Stoff des siebten Jahrgangs (freiwillig, ohne Termin), bekommen Mi 1.10., 10:15.",
-      "faellig": "",
-      "lehrkraft": "Professor Galli",
-      "erledigt": true,
-      "stand": "Alle acht Aufgaben gelöst, die sechste neu geschrieben. Magnus hat alles gelesen. Abgegeben Do 2.10., 13:52."
-    },
-    {
-      "fach": "Mathematik",
-      "aufgabe": "Die Summe der ersten n Kubikzahlen allgemein für n beweisen, ohne Zeichnung, nur der Beweis, eine Seite. Erst Magnus zeigen, dann Galli.",
-      "faellig": "",
-      "lehrkraft": "Professor Galli",
-      "erledigt": true,
-      "stand": "Fertig Do 2.10., 18:37, eine Seite, Induktion. Magnus hat es um 18:45 gelesen. Geht an Galli."
-    },
-    {
-      "fach": "Naturwissenschaften",
-      "aufgabe": "Verpasste Stunde vom Dienstag (30.9.) nachholen: Blatt aus dem Rucksack.",
-      "faellig": "2025-10-03 13:50",
-      "lehrkraft": "Frau Dr. Ricci",
-      "erledigt": true,
-      "stand": "Fertig Do 2.10., 18:22; Fehler in Aufgabe 5 (Einheiten) selbst gefunden, um 19:57 alles neu geschrieben. Abgabe Fr 3.10., 13:50."
-    }
-  ],
-  "lernjournal": [
-    {
-      "datum": "2025-09-29",
-      "uhrzeit": "09:15",
-      "fach": "Kampftraining",
-      "lehrkraft": "Meister Grey",
-      "text": "Fünf Minuten gegen Ferro. Einseitig verprügelt worden. Fällt gut. Hat dem Gegner das Bein kaputtgemacht, bevor er wieder aufstand.",
-      "gelesen": {
-        "mom": true,
-        "dad": false
-      }
-    },
-    {
-      "datum": "2025-09-29",
-      "uhrzeit": "10:15",
-      "fach": "Mathematik",
-      "lehrkraft": "Professor Galli",
-      "text": "Hat die Aufgabe an der Tafel im Kopf gelöst, als Einziger richtig, und den Lösungsweg verweigert. Ein Ergebnis ohne Weg ist eine Behauptung. Bis Mittwoch: der Weg, sauber, auf Papier.",
-      "gelesen": {
-        "mom": true,
-        "dad": false
-      }
-    },
-    {
-      "datum": "2025-09-29",
-      "uhrzeit": "11:05",
-      "fach": "Sprache und Literatur",
-      "lehrkraft": "Frau Dr. Strand",
-      "text": "Erster Tag. William hat sich ohne Murren in unsere Lektüre («Der Leuchtturmwärter») eingefunden und flüssig vorgelesen, mit einem sicheren Gefühl für Pausen. Auf die Frage, was der Wärter seiner Tochter verschweigt, gab er eine knappe, treffende Antwort, die er auf Nachfrage nicht ausführen wollte. Das Ausführen ist aber das Fach. Bis Freitag eine Seite: Was sagt der Erzähler nicht, und woran merkt man es?",
-      "gelesen": {
-        "mom": true,
-        "dad": false
-      }
-    },
-    {
-      "datum": "2025-09-29",
-      "uhrzeit": "11:55",
-      "fach": "Wolfskunde",
-      "lehrkraft": "Dottore Marchesi",
-      "text": "Ein aufmerksamer Neuling. Auf meine Frage, warum der Jüngere vor dem Älteren den Blick senkt, antwortete er mit dem Buch und nicht mit einer eigenen Meinung, was in seinem Alter klug ist. Willkommen im Haus.",
-      "gelesen": {
-        "mom": true,
-        "dad": false
-      }
-    },
-    {
-      "datum": "2025-09-29",
-      "uhrzeit": "13:45",
-      "fach": "Menschenwelt und Macht",
-      "lehrkraft": "Frau Lenz",
-      "text": "Fallstudie Fischereigenossenschaft. Black hat die ganze Stunde geschwiegen und dann in einem Satz den einzigen Plan geliefert, bei dem niemand merkt, dass es eine Übernahme war. Ich will mehr davon hören, und zwar früher.",
-      "gelesen": {
-        "mom": true,
-        "dad": false
-      }
-    },
-    {
-      "datum": "2025-09-29",
-      "uhrzeit": "14:35",
-      "fach": "Geschichte",
-      "lehrkraft": "Herr Nieri",
-      "text": "Die Pax Lunaris und die Grenzziehung im Norden. Aufmerksam, hat mitgeschrieben. Hat mich auf einen Fehler im Datum an der Tafel hingewiesen, höflich. Das Datum stimmte tatsächlich nicht.",
-      "gelesen": {
-        "mom": true,
-        "dad": false
-      }
-    },
-    {
-      "datum": "2025-09-30",
-      "uhrzeit": "09:15",
-      "fach": "Kampftraining",
-      "lehrkraft": "Meister Grey",
-      "text": "Erstes Blut bei ihm, Sieger Ferro. Hat einen vermeidbaren Tritt auf einer alten Wunde genommen. Nach dem Grund gefragt: kurz, um das Suchen des Gegners mit einem Treffer zu beenden. Nicht gelogen, nicht alles. Ferro ist unmittelbar danach selbst eingeknickt, dieselbe Art Schwäche wie gestern. Ursache unklar. Beobachten. Krankenstation.",
-      "gelesen": {
-        "mom": true,
-        "dad": false
-      }
-    },
-    {
-      "datum": "2025-09-30",
-      "uhrzeit": "10:15",
-      "fach": "Sprache und Literatur",
-      "lehrkraft": "Frau Dr. Strand",
-      "text": "William hat heute auf ärztliche Anweisung stehend an der Rückwand gearbeitet. Auf meine Frage, warum der Wärter das Licht auch in der Nacht anzündet, in der er weiss, dass kein Schiff kommt, hat er zum ersten Mal nicht nur geantwortet, sondern ausgeführt: drei klar gebaute Sätze, mit einer Stelle aus dem Text belegt. Genau so geht das Fach. Die Seite bis Freitag erwarte ich mit Interesse.",
-      "gelesen": {
-        "mom": true,
-        "dad": false
-      }
-    },
-    {
-      "datum": "2025-09-30",
-      "uhrzeit": "11:05",
-      "fach": "Wolfskunde",
-      "lehrkraft": "Dottore Marchesi",
-      "text": "Thema: der Stellvertreter im Rudelrecht. Auf meine Fangfrage, ob der Stellvertreter die Schuld übernimmt oder nur die Strafe, hat Black die richtige Unterscheidung getroffen und sie mit dem siebten Kapitel begründet. «Die Strafe wandert, die Schuld bleibt im Haus.» Haltung tadellos, den ganzen Morgen. Haltung ist die halbe Lektion.",
-      "gelesen": {
-        "mom": true,
-        "dad": false
-      }
-    },
-    {
-      "datum": "2025-09-30",
-      "uhrzeit": "11:55",
-      "fach": "Menschenwelt und Macht",
-      "lehrkraft": "Frau Lenz",
-      "text": "Fallstudie Hafenkonzession. Diesmal früh gesprochen, wie verlangt: den Beamten nicht bestechen, sondern dem Konkurrenten die Bestechung nachweisen und ihn damit aus dem Rennen nehmen. Billiger, sauberer, niemand kann es uns anhängen. So.",
-      "gelesen": {
-        "mom": true,
-        "dad": false
-      }
-    },
-    {
-      "datum": "2025-10-01",
-      "uhrzeit": "09:15",
-      "fach": "Kampftraining",
-      "lehrkraft": "Meister Grey",
-      "text": "Zugeschaut, wie angeordnet. Auf Nachfrage genau beschrieben, was er gesehen hat: Füsse, Rhythmus, wann ich eingreife. Nichts Falsches gesagt. Nicht alles. Sitzt, als wäre nichts. Morgen wieder Bank.",
-      "gelesen": {
-        "mom": true,
-        "dad": false
-      }
-    },
-    {
-      "datum": "2025-10-01",
-      "uhrzeit": "10:15",
-      "fach": "Mathematik",
-      "lehrkraft": "Professor Galli",
-      "text": "Der Weg vom Montag: abgegeben, sauber, fünf Zeilen. Na also. Heute an der Tafel die Aufgabe bewiesen und dann ungefragt die Summe der Würfel gezeigt, mit Zeichnung. Das steht nicht im Stoff dieses Jahrgangs. Ich habe ihm ein Blatt aus dem Stoff des siebten mitgegeben. Mal sehen, ob er es auch auf Papier kann.",
-      "gelesen": {
-        "mom": true,
-        "dad": false
-      }
-    },
-    {
-      "datum": "2025-10-01",
-      "uhrzeit": "11:05",
-      "fach": "Geschichte",
-      "lehrkraft": "Herr Nieri",
-      "text": "Die Pax Lunaris, zweiter Teil: warum der Frieden im Norden zweihundert Jahre hielt. William hat sich dreimal gemeldet und beim dritten Mal etwas gesagt, das ich mir aufgeschrieben habe: Der Vertrag habe nicht gehalten, weil beide Seiten ihn wollten, sondern weil keine es sich leisten konnte, ihn als Erste zu brechen. Sehr erfreulich. Gute Laune im Unterricht, angenehm.",
-      "gelesen": {
-        "mom": true,
-        "dad": false
-      }
-    },
-    {
-      "datum": "2025-10-01",
-      "uhrzeit": "11:55",
-      "fach": "Naturwissenschaften",
-      "lehrkraft": "Frau Dr. Ricci",
-      "text": "Erste Stunde mit William. Versuch zur Dichte von Flüssigkeiten, in Zweiergruppen. Sauber gemessen, Protokoll vollständig, als Einziger den Messfehler der eigenen Waage bemerkt und herausgerechnet. Fragt nach, wenn er etwas nicht versteht, ohne sich zu zieren. Die verpasste Stunde vom Dienstag holt er bis Freitag nach (Blatt mitgegeben).",
-      "gelesen": {
-        "mom": true,
-        "dad": false
-      }
-    },
-    {
-      "datum": "2025-10-01",
-      "uhrzeit": "13:45",
-      "fach": "Wolfskunde: Kontrolle",
-      "lehrkraft": "Dottore Marchesi",
-      "text": "Übung: den Wolf bis hinter die Augen rufen und auf mein Klopfen wieder senken. Black hat, wie mit seinem Onkel vereinbart, nichts nach oben geholt und stattdessen die Atmung gezeigt: zehn Minuten ruhig, gleichmässig, keinen Laut, auch als neben ihm einer die Kontrolle verlor und knurrte. Ruhe wie ein Alter. Das ist der halbe Weg.",
-      "gelesen": {
-        "mom": true,
-        "dad": false
-      }
-    },
-    {
-      "datum": "2025-10-01",
-      "uhrzeit": "14:35",
-      "fach": "Sprache und Literatur",
-      "lehrkraft": "Frau Dr. Strand",
-      "text": "Kapitel elf. William hat heute sitzend mitgearbeitet und die Stelle mit dem zerbrochenen Glas vorgelesen, ohne Hast. Auf meine Frage, warum der Wärter das Glas nicht ersetzt, kam eine eigene Deutung, begründet und mit Gegenargument. Er hat angekündigt, seine Seite heute in der Lernzeit abzugeben. Ich freue mich darauf.",
-      "gelesen": {
-        "mom": true,
-        "dad": false
-      }
-    },
-    {
-      "datum": "2025-10-02",
-      "uhrzeit": "09:15",
-      "fach": "Kampftraining",
-      "lehrkraft": "Meister Grey",
-      "text": "Zweiter Tag Bank. Drei Dinge gesehen, alle drei richtig. Das dritte hatte ich selbst noch nicht. Morgen in den Kreis.",
-      "gelesen": {
-        "mom": true,
-        "dad": false
-      }
-    },
-    {
-      "datum": "2025-10-02",
-      "uhrzeit": "10:15",
-      "fach": "Naturwissenschaften",
-      "lehrkraft": "Frau Dr. Ricci",
-      "text": "Hebelgesetz, Versuch mit Gewichten. Messungen korrekt, Rechnung korrekt, alles in der halben Zeit. Die andere Hälfte war er sichtbar woanders. Auf Nachfrage war er sofort wieder da und wusste, wo wir sind. Das Blatt vom Dienstag erwarte ich morgen.",
-      "gelesen": {
-        "mom": true,
-        "dad": false
-      }
-    },
-    {
-      "datum": "2025-10-02",
-      "uhrzeit": "11:05",
-      "fach": "Wolfskunde",
-      "lehrkraft": "Dottore Marchesi",
-      "text": "Thema: der Blick zwischen Rudeln, wann man ihn hält und wann man ihn gibt. Black hat zugehört und mitgeschrieben und auf meine Frage, wer bei einer Begegnung im Gang zuerst wegschaut, ohne Zögern richtig geantwortet. Im Kopf schien er an einem anderen Ort zu sein. Die Haltung hat darunter nicht gelitten.",
-      "gelesen": {
-        "mom": true,
-        "dad": false
-      }
-    },
-    {
-      "datum": "2025-10-02",
-      "uhrzeit": "11:55",
-      "fach": "Menschenwelt und Macht",
-      "lehrkraft": "Frau Lenz",
-      "text": "Fallstudie Weingut im Konkurs. Black hat wieder bis kurz vor Schluss geschwiegen, gegen die Abmachung. Dann der eine Satz: nicht das Weingut kaufen, sondern die Schulden. Richtig. Zu spät.",
-      "gelesen": {
-        "mom": true,
-        "dad": false
-      }
-    },
-    {
-      "datum": "2025-10-02",
-      "uhrzeit": "13:45",
-      "fach": "Geschichte",
-      "lehrkraft": "Herr Nieri",
-      "text": "Die Pax Lunaris, dritter Teil: der Bruch. Heute ruhig, hat mitgeschrieben, nicht gemeldet. Auf direkte Frage nach dem Jahr des Bruchs richtig geantwortet.",
-      "gelesen": {
-        "mom": true,
-        "dad": false
-      }
-    },
-    {
-      "datum": "2025-10-02",
-      "uhrzeit": "14:35",
-      "fach": "Mathematik",
-      "lehrkraft": "Professor Galli",
-      "text": "Das Blatt aus dem siebten Jahrgang: acht von acht. Die sechste sichtlich neu geschrieben, die Stelle, an der das Vorzeichen kippt, eigens begründet. So sieht ein Weg aus. Nächste Woche ein Blatt aus dem achten.",
-      "gelesen": {
-        "mom": true,
-        "dad": false
-      }
-    },
-    {
-      "datum": "2025-10-02",
-      "uhrzeit": "16:15",
-      "fach": "Wahlfach: Etikette und Rang zwischen den Rudeln",
-      "lehrkraft": "Dottore Marchesi",
-      "text": "Übung: der Blick zwischen Häusern. Black hat gegen Valerius nachgegeben und es nach dem Buch richtig begründet: Der Sohn eines Alphas geht dem Neffen vor. Wie er nachgegeben hat, steht in keinem Buch. Darauf kommen wir zurück.",
-      "gelesen": {
-        "mom": true,
-        "dad": false
-      }
-    }
-  ],
-  "konto": {
-    "karte": "keine Karte",
-    "stand": 0,
-    "buchungen": []
-  },
-  "benachrichtigungen": [],
-  "dc": {
-    "name": "Zweithandy",
-    "kontakte": [],
-    "chats": [],
-    "foren": [],
-    "briefkasten": [],
-    "tor": {
-      "lesezeichen": [],
-      "verlauf": []
-    },
-    "werkzeuge": [],
-    "cloud": {},
-    "vpn": {
-      "aktiv": false,
-      "server": ""
-    },
-    "anrufe": [],
-    "wallet": {
-      "name": "",
-      "adresse": "",
-      "start_btc": 0,
-      "guthaben_btc": 0,
-      "kurs_usd": {},
-      "transaktionen": []
-    },
-    "markt": {
-      "plattform": "",
-      "verkaeufer": "",
-      "bewertung": 0,
-      "bewertungen": 0,
-      "angebote": [],
-      "regeln": ""
-    },
-    "ich_bild": "",
-    "nummer": "",
-    "_hinweis": "Geheimgerät der Spielfigur (optional). Gibt es keins: status/besitz.dc = {gibt:false}. Name, Währung und Inhalte bei der Vorbereitung festlegen."
-  },
-  "stundenplan": {
-    "Montag": [
-      [
-        "07:30",
-        "07:45",
-        "Appell im Kreuzgang"
-      ],
-      [
-        "07:45",
-        "09:15",
-        "Kampftraining (Grey)"
-      ],
-      [
-        "09:30",
-        "10:15",
-        "Mathematik (Galli)"
-      ],
-      [
-        "10:20",
-        "11:05",
-        "Sprache und Literatur (Strand)"
-      ],
-      [
-        "11:10",
-        "11:55",
-        "Wolfskunde (Marchesi)"
-      ],
-      [
-        "12:00",
-        "13:00",
-        "Mittagspause"
-      ],
-      [
-        "13:00",
-        "13:45",
-        "Menschenwelt und Macht (Lenz)"
-      ],
-      [
-        "13:50",
-        "14:35",
-        "Geschichte (Nieri)"
-      ],
-      [
-        "14:45",
-        "16:15",
-        "Lernzeit"
-      ]
-    ],
-    "Dienstag": [
-      [
-        "07:30",
-        "07:45",
-        "Appell im Kreuzgang"
-      ],
-      [
-        "07:45",
-        "09:15",
-        "Kampftraining (Grey)"
-      ],
-      [
-        "09:30",
-        "10:15",
-        "Sprache und Literatur (Strand)"
-      ],
-      [
-        "10:20",
-        "11:05",
-        "Wolfskunde (Marchesi)"
-      ],
-      [
-        "11:10",
-        "11:55",
-        "Menschenwelt und Macht (Lenz)"
-      ],
-      [
-        "12:00",
-        "13:00",
-        "Mittagspause"
-      ],
-      [
-        "13:00",
-        "13:45",
-        "Mathematik (Galli)"
-      ],
-      [
-        "13:50",
-        "14:35",
-        "Naturwissenschaften (Ricci)"
-      ],
-      [
-        "14:45",
-        "16:15",
-        "Wahlfach: Rudelrecht und Gericht"
-      ]
-    ],
-    "Mittwoch": [
-      [
-        "07:30",
-        "07:45",
-        "Appell im Kreuzgang"
-      ],
-      [
-        "07:45",
-        "09:15",
-        "Kampftraining (Grey)"
-      ],
-      [
-        "09:30",
-        "10:15",
-        "Mathematik (Galli)"
-      ],
-      [
-        "10:20",
-        "11:05",
-        "Geschichte (Nieri)"
-      ],
-      [
-        "11:10",
-        "11:55",
-        "Naturwissenschaften (Ricci)"
-      ],
-      [
-        "12:00",
-        "13:00",
-        "Mittagspause"
-      ],
-      [
-        "13:00",
-        "13:45",
-        "Wolfskunde: Kontrolle (Marchesi)"
-      ],
-      [
-        "13:50",
-        "14:35",
-        "Sprache und Literatur (Strand)"
-      ],
-      [
-        "14:45",
-        "16:15",
-        "Lernzeit"
-      ]
-    ],
-    "Donnerstag": [
-      [
-        "07:30",
-        "07:45",
-        "Appell im Kreuzgang"
-      ],
-      [
-        "07:45",
-        "09:15",
-        "Kampftraining (Grey)"
-      ],
-      [
-        "09:30",
-        "10:15",
-        "Naturwissenschaften (Ricci)"
-      ],
-      [
-        "10:20",
-        "11:05",
-        "Wolfskunde (Marchesi)"
-      ],
-      [
-        "11:10",
-        "11:55",
-        "Menschenwelt und Macht (Lenz)"
-      ],
-      [
-        "12:00",
-        "13:00",
-        "Mittagspause"
-      ],
-      [
-        "13:00",
-        "13:45",
-        "Geschichte (Nieri)"
-      ],
-      [
-        "13:50",
-        "14:35",
-        "Mathematik (Galli)"
-      ],
-      [
-        "14:45",
-        "16:15",
-        "Wahlfach: Etikette und Rang zwischen den Rudeln"
-      ]
-    ],
-    "Freitag": [
-      [
-        "07:30",
-        "07:45",
-        "Appell im Kreuzgang"
-      ],
-      [
-        "07:45",
-        "09:15",
-        "Kampftraining (Grey)"
-      ],
-      [
-        "09:30",
-        "10:15",
-        "Mathematik (Galli)"
-      ],
-      [
-        "10:20",
-        "11:05",
-        "Sprache und Literatur (Strand)"
-      ],
-      [
-        "11:10",
-        "11:55",
-        "Wolfskunde: Kontrolle (Marchesi)"
-      ],
-      [
-        "12:00",
-        "13:00",
-        "Mittagspause"
-      ],
-      [
-        "13:00",
-        "13:45",
-        "Menschenwelt und Macht (Lenz)"
-      ],
-      [
-        "13:50",
-        "14:35",
-        "Naturwissenschaften (Ricci)"
-      ],
-      [
-        "14:45",
-        "16:15",
-        "Lernzeit"
-      ]
-    ]
-  },
-  "projekte": [],
-  "hintergrund": "william.webp",
-  "ich_bild": "",
-  "laptop": {
-    "adresse": "",
-    "dokumente": [],
-    "mails": [],
-    "noten": [],
-    "klasse": "Fünfter Jahrgang"
-  },
-  "jack": {
-    "name": "Rileys Handy",
-    "ich_bild": "",
-    "kontakte": [],
-    "chats": [],
-    "anrufe": [],
-    "hintergrund": ""
-  },
-  "geloescht_archiv": [],
-  "retro": true,
-  "apps": [
-    "chats",
-    "anrufe",
-    "lernjournal",
-    "einstellungen"
+   {
+    "mit": "mama",
+    "datum": "2025-09-24",
+    "uhrzeit": "19:52",
+    "richtung": "aus",
+    "verpasst": false,
+    "dauer": "0:00"
+   },
+   {
+    "mit": "mama",
+    "datum": "2025-09-24",
+    "uhrzeit": "19:53",
+    "richtung": "aus",
+    "verpasst": false,
+    "dauer": "0:00"
+   }
   ]
+ },
+ "anrufe": [
+  {
+   "geraet": "normal",
+   "mit": "magnus",
+   "richtung": "aus",
+   "status": "beendet",
+   "datum": "2025-09-30",
+   "uhrzeit": "08:12",
+   "dauer": 4
+  },
+  {
+   "geraet": "normal",
+   "mit": "magnus",
+   "richtung": "aus",
+   "status": "beendet",
+   "datum": "2025-09-30",
+   "uhrzeit": "12:43",
+   "dauer": 3
+  },
+  {
+   "geraet": "normal",
+   "mit": "magnus",
+   "richtung": "aus",
+   "status": "beendet",
+   "verpasst": false,
+   "datum": "2025-10-01",
+   "uhrzeit": "10:17",
+   "dauer": 0
+  },
+  {
+   "geraet": "normal",
+   "mit": "magnus",
+   "richtung": "aus",
+   "status": "beendet",
+   "verpasst": true,
+   "datum": "2025-10-01",
+   "uhrzeit": "10:18",
+   "dauer": 0
+  },
+  {
+   "geraet": "normal",
+   "mit": "magnus",
+   "richtung": "aus",
+   "status": "beendet",
+   "verpasst": true,
+   "datum": "2025-10-03",
+   "uhrzeit": "12:08",
+   "dauer": 0
+  },
+  {
+   "geraet": "normal",
+   "mit": "magnus",
+   "richtung": "ein",
+   "status": "beendet",
+   "verpasst": false,
+   "datum": "2025-10-03",
+   "uhrzeit": "12:09",
+   "dauer": "7:12"
+  }
+ ],
+ "mails": [],
+ "kalender": [
+  {
+   "datum": "2025-09-29",
+   "von": "06:00",
+   "bis": "",
+   "titel": "Training mit Kaspar, jeden Morgen (Magnus' Anordnung)",
+   "wer": "kyle"
+  },
+  {
+   "datum": "2025-09-29",
+   "von": "07:30",
+   "bis": "",
+   "titel": "Appell im Kreuzgang (Mo–Fr)",
+   "wer": "kyle"
+  },
+  {
+   "datum": "2025-09-29",
+   "von": "16:15",
+   "bis": "",
+   "titel": "Abholung am Tor, diese Woche jeden Tag Magnus (Mo–Fr)",
+   "wer": "kyle"
+  },
+  {
+   "datum": "2025-10-05",
+   "von": "",
+   "bis": "",
+   "titel": "Neumond: Gerichtstag der Rudel",
+   "wer": "kyle"
+  },
+  {
+   "datum": "",
+   "von": "",
+   "bis": "",
+   "titel": "Herbstturnier in der Arena (Ende Oktober, nach dem Vollmond; Tag noch offen)",
+   "wer": "kyle"
+  },
+  {
+   "datum": "2025-11-11",
+   "von": "",
+   "bis": "",
+   "titel": "Mein 16. Geburtstag",
+   "wer": "gemeinsam"
+  },
+  {
+   "datum": "2025-09-30",
+   "von": "16:00",
+   "bis": "",
+   "titel": "Gespräch mit Magnus (Arbeitszimmer)",
+   "wer": "kyle"
+  },
+  {
+   "datum": "2025-10-01",
+   "von": "06:00",
+   "bis": "",
+   "titel": "Training mit Kaspar",
+   "wer": "kyle"
+  },
+  {
+   "datum": "2025-10-01",
+   "von": "",
+   "bis": "",
+   "titel": "Mathematik (Galli): Abgabe Lösungsweg",
+   "wer": "kyle"
+  },
+  {
+   "datum": "2025-10-03",
+   "von": "",
+   "bis": "",
+   "titel": "Sprache und Literatur (Strand): eine Seite",
+   "wer": "kyle"
+  },
+  {
+   "datum": "2025-10-03",
+   "von": "",
+   "bis": "",
+   "titel": "Wunde: drei Tage (bis Fr 3.10.), nicht nass machen",
+   "wer": "kyle"
+  },
+  {
+   "datum": "2025-10-03",
+   "von": "05:53",
+   "bis": "",
+   "titel": "Lichtkreis auf dem Trainingsplatz (vor Kaspar)",
+   "wer": "kyle"
+  },
+  {
+   "datum": "2025-10-03",
+   "von": "06:00",
+   "bis": "",
+   "titel": "Kaspar",
+   "wer": "kyle"
+  },
+  {
+   "datum": "2025-10-03",
+   "von": "07:45",
+   "bis": "",
+   "titel": "Arena: Kreis (Grey)",
+   "wer": "kyle"
+  },
+  {
+   "datum": "2025-10-03",
+   "von": "13:50",
+   "bis": "",
+   "titel": "Ricci-Blatt abgeben",
+   "wer": "kyle"
+  },
+  {
+   "datum": "2025-10-03",
+   "von": "16:10",
+   "bis": "",
+   "titel": "Abholung (hinten rechts)",
+   "wer": "kyle"
+  },
+  {
+   "datum": "2025-10-04",
+   "von": "nachmittags",
+   "bis": "",
+   "titel": "Training mit Magnus (falls Kreis wie besprochen)",
+   "wer": "kyle"
+  }
+ ],
+ "hausaufgaben": [
+  {
+   "fach": "Mathematik",
+   "aufgabe": "Lösungsweg der Tafelaufgabe vom Mo 29.9., sauber auf Papier.",
+   "faellig": "2025-10-01 23:59",
+   "lehrkraft": "Professor Galli",
+   "erledigt": true,
+   "stand": "Abgegeben Mi 1.10., 09:33."
+  },
+  {
+   "fach": "Sprache und Literatur",
+   "aufgabe": "Eine Seite zu «Der Leuchtturmwärter»: Was sagt der Erzähler nicht, und woran merkt man es?",
+   "faellig": "2025-10-03 23:59",
+   "lehrkraft": "Frau Dr. Strand",
+   "erledigt": true,
+   "stand": "Abgegeben Mi 1.10., 15:02, Lernzeit, übers Schulportal. Korrigiert Fr 3.10., 11:04: 84 %, Rang 4 von 31. Kommentar: Deutung trägt, letzter Absatz eigener Gedanke («notiert»), aber kein einziger Beleg; mit Zitaten über neunzig."
+  },
+  {
+   "fach": "Mathematik",
+   "aufgabe": "Blatt aus dem Stoff des siebten Jahrgangs (freiwillig, ohne Termin), bekommen Mi 1.10., 10:15.",
+   "faellig": "",
+   "lehrkraft": "Professor Galli",
+   "erledigt": true,
+   "stand": "Alle acht Aufgaben gelöst, die sechste neu geschrieben. Magnus hat alles gelesen. Abgegeben Do 2.10., 13:52."
+  },
+  {
+   "fach": "Mathematik",
+   "aufgabe": "Die Summe der ersten n Kubikzahlen allgemein für n beweisen, ohne Zeichnung, nur der Beweis, eine Seite. Erst Magnus zeigen, dann Galli.",
+   "faellig": "",
+   "lehrkraft": "Professor Galli",
+   "erledigt": true,
+   "stand": "Fertig Do 2.10., 18:37, eine Seite, Induktion. Magnus hat es um 18:45 gelesen. Geht an Galli. Abgegeben Fr 3.10., 09:31; Galli hat es in der Stunde gelesen und zurückgegeben (ohne Rot)."
+  },
+  {
+   "fach": "Naturwissenschaften",
+   "aufgabe": "Verpasste Stunde vom Dienstag (30.9.) nachholen: Blatt aus dem Rucksack.",
+   "faellig": "2025-10-03 13:50",
+   "lehrkraft": "Frau Dr. Ricci",
+   "erledigt": true,
+   "stand": "Fertig Do 2.10., 18:22; Fehler in Aufgabe 5 (Einheiten) selbst gefunden, um 19:57 alles neu geschrieben. Abgegeben Fr 3.10., 13:51."
+  },
+  {
+   "fach": "Mathematik",
+   "aufgabe": "Blatt aus dem Stoff des achten Jahrgangs, zehn Aufgaben, kein Termin («Ich merke, wann es kommt»).",
+   "faellig": "",
+   "lehrkraft": "Professor Galli",
+   "erledigt": false,
+   "stand": "Stand Fr 3.10., 16:05: 1 bis 7 gelöst mit Weg, 8 angefangen (Abschätzung fehlt), 9 und 10 offen."
+  }
+ ],
+ "lernjournal": [
+  {
+   "datum": "2025-09-29",
+   "uhrzeit": "09:15",
+   "fach": "Kampftraining",
+   "lehrkraft": "Meister Grey",
+   "text": "Fünf Minuten gegen Ferro. Einseitig verprügelt worden. Fällt gut. Hat dem Gegner das Bein kaputtgemacht, bevor er wieder aufstand.",
+   "gelesen": {
+    "mom": true,
+    "dad": false
+   }
+  },
+  {
+   "datum": "2025-09-29",
+   "uhrzeit": "10:15",
+   "fach": "Mathematik",
+   "lehrkraft": "Professor Galli",
+   "text": "Hat die Aufgabe an der Tafel im Kopf gelöst, als Einziger richtig, und den Lösungsweg verweigert. Ein Ergebnis ohne Weg ist eine Behauptung. Bis Mittwoch: der Weg, sauber, auf Papier.",
+   "gelesen": {
+    "mom": true,
+    "dad": false
+   }
+  },
+  {
+   "datum": "2025-09-29",
+   "uhrzeit": "11:05",
+   "fach": "Sprache und Literatur",
+   "lehrkraft": "Frau Dr. Strand",
+   "text": "Erster Tag. William hat sich ohne Murren in unsere Lektüre («Der Leuchtturmwärter») eingefunden und flüssig vorgelesen, mit einem sicheren Gefühl für Pausen. Auf die Frage, was der Wärter seiner Tochter verschweigt, gab er eine knappe, treffende Antwort, die er auf Nachfrage nicht ausführen wollte. Das Ausführen ist aber das Fach. Bis Freitag eine Seite: Was sagt der Erzähler nicht, und woran merkt man es?",
+   "gelesen": {
+    "mom": true,
+    "dad": false
+   }
+  },
+  {
+   "datum": "2025-09-29",
+   "uhrzeit": "11:55",
+   "fach": "Wolfskunde",
+   "lehrkraft": "Dottore Marchesi",
+   "text": "Ein aufmerksamer Neuling. Auf meine Frage, warum der Jüngere vor dem Älteren den Blick senkt, antwortete er mit dem Buch und nicht mit einer eigenen Meinung, was in seinem Alter klug ist. Willkommen im Haus.",
+   "gelesen": {
+    "mom": true,
+    "dad": false
+   }
+  },
+  {
+   "datum": "2025-09-29",
+   "uhrzeit": "13:45",
+   "fach": "Menschenwelt und Macht",
+   "lehrkraft": "Frau Lenz",
+   "text": "Fallstudie Fischereigenossenschaft. Black hat die ganze Stunde geschwiegen und dann in einem Satz den einzigen Plan geliefert, bei dem niemand merkt, dass es eine Übernahme war. Ich will mehr davon hören, und zwar früher.",
+   "gelesen": {
+    "mom": true,
+    "dad": false
+   }
+  },
+  {
+   "datum": "2025-09-29",
+   "uhrzeit": "14:35",
+   "fach": "Geschichte",
+   "lehrkraft": "Herr Nieri",
+   "text": "Die Pax Lunaris und die Grenzziehung im Norden. Aufmerksam, hat mitgeschrieben. Hat mich auf einen Fehler im Datum an der Tafel hingewiesen, höflich. Das Datum stimmte tatsächlich nicht.",
+   "gelesen": {
+    "mom": true,
+    "dad": false
+   }
+  },
+  {
+   "datum": "2025-09-30",
+   "uhrzeit": "09:15",
+   "fach": "Kampftraining",
+   "lehrkraft": "Meister Grey",
+   "text": "Erstes Blut bei ihm, Sieger Ferro. Hat einen vermeidbaren Tritt auf einer alten Wunde genommen. Nach dem Grund gefragt: kurz, um das Suchen des Gegners mit einem Treffer zu beenden. Nicht gelogen, nicht alles. Ferro ist unmittelbar danach selbst eingeknickt, dieselbe Art Schwäche wie gestern. Ursache unklar. Beobachten. Krankenstation.",
+   "gelesen": {
+    "mom": true,
+    "dad": false
+   }
+  },
+  {
+   "datum": "2025-09-30",
+   "uhrzeit": "10:15",
+   "fach": "Sprache und Literatur",
+   "lehrkraft": "Frau Dr. Strand",
+   "text": "William hat heute auf ärztliche Anweisung stehend an der Rückwand gearbeitet. Auf meine Frage, warum der Wärter das Licht auch in der Nacht anzündet, in der er weiss, dass kein Schiff kommt, hat er zum ersten Mal nicht nur geantwortet, sondern ausgeführt: drei klar gebaute Sätze, mit einer Stelle aus dem Text belegt. Genau so geht das Fach. Die Seite bis Freitag erwarte ich mit Interesse.",
+   "gelesen": {
+    "mom": true,
+    "dad": false
+   }
+  },
+  {
+   "datum": "2025-09-30",
+   "uhrzeit": "11:05",
+   "fach": "Wolfskunde",
+   "lehrkraft": "Dottore Marchesi",
+   "text": "Thema: der Stellvertreter im Rudelrecht. Auf meine Fangfrage, ob der Stellvertreter die Schuld übernimmt oder nur die Strafe, hat Black die richtige Unterscheidung getroffen und sie mit dem siebten Kapitel begründet. «Die Strafe wandert, die Schuld bleibt im Haus.» Haltung tadellos, den ganzen Morgen. Haltung ist die halbe Lektion.",
+   "gelesen": {
+    "mom": true,
+    "dad": false
+   }
+  },
+  {
+   "datum": "2025-09-30",
+   "uhrzeit": "11:55",
+   "fach": "Menschenwelt und Macht",
+   "lehrkraft": "Frau Lenz",
+   "text": "Fallstudie Hafenkonzession. Diesmal früh gesprochen, wie verlangt: den Beamten nicht bestechen, sondern dem Konkurrenten die Bestechung nachweisen und ihn damit aus dem Rennen nehmen. Billiger, sauberer, niemand kann es uns anhängen. So.",
+   "gelesen": {
+    "mom": true,
+    "dad": false
+   }
+  },
+  {
+   "datum": "2025-10-01",
+   "uhrzeit": "09:15",
+   "fach": "Kampftraining",
+   "lehrkraft": "Meister Grey",
+   "text": "Zugeschaut, wie angeordnet. Auf Nachfrage genau beschrieben, was er gesehen hat: Füsse, Rhythmus, wann ich eingreife. Nichts Falsches gesagt. Nicht alles. Sitzt, als wäre nichts. Morgen wieder Bank.",
+   "gelesen": {
+    "mom": true,
+    "dad": false
+   }
+  },
+  {
+   "datum": "2025-10-01",
+   "uhrzeit": "10:15",
+   "fach": "Mathematik",
+   "lehrkraft": "Professor Galli",
+   "text": "Der Weg vom Montag: abgegeben, sauber, fünf Zeilen. Na also. Heute an der Tafel die Aufgabe bewiesen und dann ungefragt die Summe der Würfel gezeigt, mit Zeichnung. Das steht nicht im Stoff dieses Jahrgangs. Ich habe ihm ein Blatt aus dem Stoff des siebten mitgegeben. Mal sehen, ob er es auch auf Papier kann.",
+   "gelesen": {
+    "mom": true,
+    "dad": false
+   }
+  },
+  {
+   "datum": "2025-10-01",
+   "uhrzeit": "11:05",
+   "fach": "Geschichte",
+   "lehrkraft": "Herr Nieri",
+   "text": "Die Pax Lunaris, zweiter Teil: warum der Frieden im Norden zweihundert Jahre hielt. William hat sich dreimal gemeldet und beim dritten Mal etwas gesagt, das ich mir aufgeschrieben habe: Der Vertrag habe nicht gehalten, weil beide Seiten ihn wollten, sondern weil keine es sich leisten konnte, ihn als Erste zu brechen. Sehr erfreulich. Gute Laune im Unterricht, angenehm.",
+   "gelesen": {
+    "mom": true,
+    "dad": false
+   }
+  },
+  {
+   "datum": "2025-10-01",
+   "uhrzeit": "11:55",
+   "fach": "Naturwissenschaften",
+   "lehrkraft": "Frau Dr. Ricci",
+   "text": "Erste Stunde mit William. Versuch zur Dichte von Flüssigkeiten, in Zweiergruppen. Sauber gemessen, Protokoll vollständig, als Einziger den Messfehler der eigenen Waage bemerkt und herausgerechnet. Fragt nach, wenn er etwas nicht versteht, ohne sich zu zieren. Die verpasste Stunde vom Dienstag holt er bis Freitag nach (Blatt mitgegeben).",
+   "gelesen": {
+    "mom": true,
+    "dad": false
+   }
+  },
+  {
+   "datum": "2025-10-01",
+   "uhrzeit": "13:45",
+   "fach": "Wolfskunde: Kontrolle",
+   "lehrkraft": "Dottore Marchesi",
+   "text": "Übung: den Wolf bis hinter die Augen rufen und auf mein Klopfen wieder senken. Black hat, wie mit seinem Onkel vereinbart, nichts nach oben geholt und stattdessen die Atmung gezeigt: zehn Minuten ruhig, gleichmässig, keinen Laut, auch als neben ihm einer die Kontrolle verlor und knurrte. Ruhe wie ein Alter. Das ist der halbe Weg.",
+   "gelesen": {
+    "mom": true,
+    "dad": false
+   }
+  },
+  {
+   "datum": "2025-10-01",
+   "uhrzeit": "14:35",
+   "fach": "Sprache und Literatur",
+   "lehrkraft": "Frau Dr. Strand",
+   "text": "Kapitel elf. William hat heute sitzend mitgearbeitet und die Stelle mit dem zerbrochenen Glas vorgelesen, ohne Hast. Auf meine Frage, warum der Wärter das Glas nicht ersetzt, kam eine eigene Deutung, begründet und mit Gegenargument. Er hat angekündigt, seine Seite heute in der Lernzeit abzugeben. Ich freue mich darauf.",
+   "gelesen": {
+    "mom": true,
+    "dad": false
+   }
+  },
+  {
+   "datum": "2025-10-02",
+   "uhrzeit": "09:15",
+   "fach": "Kampftraining",
+   "lehrkraft": "Meister Grey",
+   "text": "Zweiter Tag Bank. Drei Dinge gesehen, alle drei richtig. Das dritte hatte ich selbst noch nicht. Morgen in den Kreis.",
+   "gelesen": {
+    "mom": true,
+    "dad": false
+   }
+  },
+  {
+   "datum": "2025-10-02",
+   "uhrzeit": "10:15",
+   "fach": "Naturwissenschaften",
+   "lehrkraft": "Frau Dr. Ricci",
+   "text": "Hebelgesetz, Versuch mit Gewichten. Messungen korrekt, Rechnung korrekt, alles in der halben Zeit. Die andere Hälfte war er sichtbar woanders. Auf Nachfrage war er sofort wieder da und wusste, wo wir sind. Das Blatt vom Dienstag erwarte ich morgen.",
+   "gelesen": {
+    "mom": true,
+    "dad": false
+   }
+  },
+  {
+   "datum": "2025-10-02",
+   "uhrzeit": "11:05",
+   "fach": "Wolfskunde",
+   "lehrkraft": "Dottore Marchesi",
+   "text": "Thema: der Blick zwischen Rudeln, wann man ihn hält und wann man ihn gibt. Black hat zugehört und mitgeschrieben und auf meine Frage, wer bei einer Begegnung im Gang zuerst wegschaut, ohne Zögern richtig geantwortet. Im Kopf schien er an einem anderen Ort zu sein. Die Haltung hat darunter nicht gelitten.",
+   "gelesen": {
+    "mom": true,
+    "dad": false
+   }
+  },
+  {
+   "datum": "2025-10-02",
+   "uhrzeit": "11:55",
+   "fach": "Menschenwelt und Macht",
+   "lehrkraft": "Frau Lenz",
+   "text": "Fallstudie Weingut im Konkurs. Black hat wieder bis kurz vor Schluss geschwiegen, gegen die Abmachung. Dann der eine Satz: nicht das Weingut kaufen, sondern die Schulden. Richtig. Zu spät.",
+   "gelesen": {
+    "mom": true,
+    "dad": false
+   }
+  },
+  {
+   "datum": "2025-10-02",
+   "uhrzeit": "13:45",
+   "fach": "Geschichte",
+   "lehrkraft": "Herr Nieri",
+   "text": "Die Pax Lunaris, dritter Teil: der Bruch. Heute ruhig, hat mitgeschrieben, nicht gemeldet. Auf direkte Frage nach dem Jahr des Bruchs richtig geantwortet.",
+   "gelesen": {
+    "mom": true,
+    "dad": false
+   }
+  },
+  {
+   "datum": "2025-10-02",
+   "uhrzeit": "14:35",
+   "fach": "Mathematik",
+   "lehrkraft": "Professor Galli",
+   "text": "Das Blatt aus dem siebten Jahrgang: acht von acht. Die sechste sichtlich neu geschrieben, die Stelle, an der das Vorzeichen kippt, eigens begründet. So sieht ein Weg aus. Nächste Woche ein Blatt aus dem achten.",
+   "gelesen": {
+    "mom": true,
+    "dad": false
+   }
+  },
+  {
+   "datum": "2025-10-02",
+   "uhrzeit": "16:15",
+   "fach": "Wahlfach: Etikette und Rang zwischen den Rudeln",
+   "lehrkraft": "Dottore Marchesi",
+   "text": "Übung: der Blick zwischen Häusern. Black hat gegen Valerius nachgegeben und es nach dem Buch richtig begründet: Der Sohn eines Alphas geht dem Neffen vor. Wie er nachgegeben hat, steht in keinem Buch. Darauf kommen wir zurück.",
+   "gelesen": {
+    "mom": true,
+    "dad": false
+   }
+  },
+  {
+   "datum": "2025-10-03",
+   "uhrzeit": "09:15",
+   "fach": "Kampftraining",
+   "lehrkraft": "Meister Grey",
+   "text": "Kreis gegen Ferro. Den ersten Treffer genommen, den zweiten nicht. Ferro ist über sein eigenes Knie gefallen, zum dritten Mal in fünf Tagen. Danach Pratzen mit Viola, sauber. Glück, nennt man das.",
+   "gelesen": {
+    "mom": true,
+    "dad": false
+   }
+  },
+  {
+   "datum": "2025-10-03",
+   "uhrzeit": "10:15",
+   "fach": "Mathematik",
+   "lehrkraft": "Professor Galli",
+   "text": "Die Summe der Würfel, allgemein bewiesen: eine Seite, ohne Bild, ohne Naht. Auf die Frage, wo das Bild geblieben ist, hat er mir meinen eigenen Satz vom Montag zurückgegeben. Verdient. Nebenbei den Druckfehler in Aufgabe siebzehn gefunden, der seit dreiundzwanzig Jahren im Buch steht. Das Blatt aus dem achten Jahrgang hat er heute bekommen, nicht erst nächste Woche.",
+   "gelesen": {
+    "mom": true,
+    "dad": false
+   }
+  },
+  {
+   "datum": "2025-10-03",
+   "uhrzeit": "11:05",
+   "fach": "Sprache und Literatur",
+   "lehrkraft": "Frau Dr. Strand",
+   "text": "Kapitel zwölf. William hat die erste Seite vorgelesen, ruhig, mit richtigen Pausen, auch an der Stelle mit dem Brief, an der die meisten stolpern. Danach hat er sich nicht mehr gemeldet, auf Nachfrage aber genau geantwortet. Die Seite zum «Leuchtturmwärter» ist zurück: 84 %. Eine kluge Deutung ohne einen einzigen Beleg. Das Denken ist da, das Handwerk kommt noch.",
+   "gelesen": {
+    "mom": true,
+    "dad": false
+   }
+  },
+  {
+   "datum": "2025-10-03",
+   "uhrzeit": "11:55",
+   "fach": "Wolfskunde: Kontrolle",
+   "lehrkraft": "Dottore Marchesi",
+   "text": "Übung: den Wolf unten halten, während der Nachbar ihn reizt (Geruch von Blut auf einem Tuch, dann Knurren am Ohr). Black hat gehalten, die ganze Zeit, ohne Licht in den Augen und ohne den Kiefer zu zeigen. Valerius als sein Reizender hat sich Mühe gegeben, mehr als nötig. «Wer reizt, verrät, was ihn selbst reizt.» Darauf achten wir nächste Woche.",
+   "gelesen": {
+    "mom": true,
+    "dad": false
+   }
+  },
+  {
+   "datum": "2025-10-03",
+   "uhrzeit": "13:45",
+   "fach": "Menschenwelt und Macht",
+   "lehrkraft": "Frau Lenz",
+   "text": "Fallstudie: Nachfolge in einer Reederei, drei Erben, ein Testament. Black hat diesmal in der ersten Viertelstunde gesprochen, wie abgemacht. Sein Vorschlag: nicht den stärksten Erben bekämpfen, sondern den schwächsten zum Freund machen, weil der am Ende die Stimme hat, die entscheidet. Kalt und richtig. Rinaldi hat widersprochen und es nicht begründen können.",
+   "gelesen": {
+    "mom": true,
+    "dad": false
+   }
+  },
+  {
+   "datum": "2025-10-03",
+   "uhrzeit": "14:35",
+   "fach": "Naturwissenschaften",
+   "lehrkraft": "Frau Dr. Ricci",
+   "text": "Biologie des Wolfs: Heilung eines definierten Schnitts, Messung alle zehn Minuten. Williams Schnitt war nach zwanzig Minuten bis auf drei Millimeter geschlossen, bei Minute dreissig wieder offen, mit ausgefransten Rändern. Ein Schnitt, der sich von selbst wieder öffnet, ist mir neu. Ich vermute, er hat nachgeholfen. In welche Richtung, kläre ich noch. Messung ungültig, wir wiederholen sie nächste Woche, zu zweit. Das Blatt vom Dienstag ist da, sauber.",
+   "gelesen": {
+    "mom": true,
+    "dad": false
+   }
+  }
+ ],
+ "konto": {
+  "karte": "keine Karte",
+  "stand": 0,
+  "buchungen": []
+ },
+ "benachrichtigungen": [],
+ "dc": {
+  "name": "Zweithandy",
+  "kontakte": [],
+  "chats": [],
+  "foren": [],
+  "briefkasten": [],
+  "tor": {
+   "lesezeichen": [],
+   "verlauf": []
+  },
+  "werkzeuge": [],
+  "cloud": {},
+  "vpn": {
+   "aktiv": false,
+   "server": ""
+  },
+  "anrufe": [],
+  "wallet": {
+   "name": "",
+   "adresse": "",
+   "start_btc": 0,
+   "guthaben_btc": 0,
+   "kurs_usd": {},
+   "transaktionen": []
+  },
+  "markt": {
+   "plattform": "",
+   "verkaeufer": "",
+   "bewertung": 0,
+   "bewertungen": 0,
+   "angebote": [],
+   "regeln": ""
+  },
+  "ich_bild": "",
+  "nummer": "",
+  "_hinweis": "Geheimgerät der Spielfigur (optional). Gibt es keins: status/besitz.dc = {gibt:false}. Name, Währung und Inhalte bei der Vorbereitung festlegen."
+ },
+ "stundenplan": {
+  "Montag": [
+   [
+    "07:30",
+    "07:45",
+    "Appell im Kreuzgang"
+   ],
+   [
+    "07:45",
+    "09:15",
+    "Kampftraining (Grey)"
+   ],
+   [
+    "09:30",
+    "10:15",
+    "Mathematik (Galli)"
+   ],
+   [
+    "10:20",
+    "11:05",
+    "Sprache und Literatur (Strand)"
+   ],
+   [
+    "11:10",
+    "11:55",
+    "Wolfskunde (Marchesi)"
+   ],
+   [
+    "12:00",
+    "13:00",
+    "Mittagspause"
+   ],
+   [
+    "13:00",
+    "13:45",
+    "Menschenwelt und Macht (Lenz)"
+   ],
+   [
+    "13:50",
+    "14:35",
+    "Geschichte (Nieri)"
+   ],
+   [
+    "14:45",
+    "16:15",
+    "Lernzeit"
+   ]
+  ],
+  "Dienstag": [
+   [
+    "07:30",
+    "07:45",
+    "Appell im Kreuzgang"
+   ],
+   [
+    "07:45",
+    "09:15",
+    "Kampftraining (Grey)"
+   ],
+   [
+    "09:30",
+    "10:15",
+    "Sprache und Literatur (Strand)"
+   ],
+   [
+    "10:20",
+    "11:05",
+    "Wolfskunde (Marchesi)"
+   ],
+   [
+    "11:10",
+    "11:55",
+    "Menschenwelt und Macht (Lenz)"
+   ],
+   [
+    "12:00",
+    "13:00",
+    "Mittagspause"
+   ],
+   [
+    "13:00",
+    "13:45",
+    "Mathematik (Galli)"
+   ],
+   [
+    "13:50",
+    "14:35",
+    "Naturwissenschaften (Ricci)"
+   ],
+   [
+    "14:45",
+    "16:15",
+    "Wahlfach: Rudelrecht und Gericht"
+   ]
+  ],
+  "Mittwoch": [
+   [
+    "07:30",
+    "07:45",
+    "Appell im Kreuzgang"
+   ],
+   [
+    "07:45",
+    "09:15",
+    "Kampftraining (Grey)"
+   ],
+   [
+    "09:30",
+    "10:15",
+    "Mathematik (Galli)"
+   ],
+   [
+    "10:20",
+    "11:05",
+    "Geschichte (Nieri)"
+   ],
+   [
+    "11:10",
+    "11:55",
+    "Naturwissenschaften (Ricci)"
+   ],
+   [
+    "12:00",
+    "13:00",
+    "Mittagspause"
+   ],
+   [
+    "13:00",
+    "13:45",
+    "Wolfskunde: Kontrolle (Marchesi)"
+   ],
+   [
+    "13:50",
+    "14:35",
+    "Sprache und Literatur (Strand)"
+   ],
+   [
+    "14:45",
+    "16:15",
+    "Lernzeit"
+   ]
+  ],
+  "Donnerstag": [
+   [
+    "07:30",
+    "07:45",
+    "Appell im Kreuzgang"
+   ],
+   [
+    "07:45",
+    "09:15",
+    "Kampftraining (Grey)"
+   ],
+   [
+    "09:30",
+    "10:15",
+    "Naturwissenschaften (Ricci)"
+   ],
+   [
+    "10:20",
+    "11:05",
+    "Wolfskunde (Marchesi)"
+   ],
+   [
+    "11:10",
+    "11:55",
+    "Menschenwelt und Macht (Lenz)"
+   ],
+   [
+    "12:00",
+    "13:00",
+    "Mittagspause"
+   ],
+   [
+    "13:00",
+    "13:45",
+    "Geschichte (Nieri)"
+   ],
+   [
+    "13:50",
+    "14:35",
+    "Mathematik (Galli)"
+   ],
+   [
+    "14:45",
+    "16:15",
+    "Wahlfach: Etikette und Rang zwischen den Rudeln"
+   ]
+  ],
+  "Freitag": [
+   [
+    "07:30",
+    "07:45",
+    "Appell im Kreuzgang"
+   ],
+   [
+    "07:45",
+    "09:15",
+    "Kampftraining (Grey)"
+   ],
+   [
+    "09:30",
+    "10:15",
+    "Mathematik (Galli)"
+   ],
+   [
+    "10:20",
+    "11:05",
+    "Sprache und Literatur (Strand)"
+   ],
+   [
+    "11:10",
+    "11:55",
+    "Wolfskunde: Kontrolle (Marchesi)"
+   ],
+   [
+    "12:00",
+    "13:00",
+    "Mittagspause"
+   ],
+   [
+    "13:00",
+    "13:45",
+    "Menschenwelt und Macht (Lenz)"
+   ],
+   [
+    "13:50",
+    "14:35",
+    "Naturwissenschaften (Ricci)"
+   ],
+   [
+    "14:45",
+    "16:15",
+    "Lernzeit"
+   ]
+  ]
+ },
+ "projekte": [],
+ "hintergrund": "william.webp",
+ "ich_bild": "",
+ "laptop": {
+  "adresse": "",
+  "dokumente": [],
+  "mails": [],
+  "noten": [],
+  "klasse": "Fünfter Jahrgang"
+ },
+ "jack": {
+  "name": "Rileys Handy",
+  "ich_bild": "",
+  "kontakte": [],
+  "chats": [],
+  "anrufe": [],
+  "hintergrund": ""
+ },
+ "geloescht_archiv": [],
+ "retro": true,
+ "apps": [
+  "chats",
+  "anrufe",
+  "lernjournal",
+  "einstellungen"
+ ]
 }
